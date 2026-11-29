@@ -431,6 +431,14 @@
                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSQL-v1.0.0/BigSQL-1.0.0-win-x64.zip",
                    "released":  "2026-11-18"
                },
+    "BigStartup":  {
+                       "version":  "1.0.0",
+                       "zip":  "BigStartup-1.0.0-win-x64.zip",
+                       "size":  66352255,
+                       "sha256":  "8902ffd7dc9075c99ea41bf14a1d665f56d10717e78fad525c1757ba3f791f7a",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigStartup-v1.0.0/BigStartup-1.0.0-win-x64.zip",
+                       "released":  "2026-11-29"
+                   },
     "BigSteganography":  {
                              "version":  "1.0.0",
                              "zip":  "BigSteganography-1.0.0-win-x64.zip",

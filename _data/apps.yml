@@ -1736,6 +1736,38 @@
     - path: '%LOCALAPPDATA%\BigClipboard\History.db.broken-*'
       text: { ko: "기록 파일을 열 수 없을 때(다른 PC나 계정에서 옮겨 온 경우 등) 옮겨 둔 옛 파일이에요. 암호화된 기록이 남아 있으니 필요 없으면 지우세요.", en: "The old history file, moved aside when it could not be opened (for example after copying it from another PC or account). It still holds encrypted history, so delete it if you do not need it." }
 
+- name: BigStartup
+  category: desktop
+  summary: { ko: "시작 프로그램과 예약 작업을 한눈에 보고 켜고 끄기", en: "See, enable and disable startup programs and scheduled tasks in one place" }
+  tagline: { ko: "Windows와 함께 켜지는 프로그램을 지우지 않고 끄세요", en: "Turn off what starts with Windows, without deleting anything" }
+  intro: { ko: "BigStartup은 Run 키, 시작 폴더, 스토어 앱 시작 작업, 예약 작업을 한 화면에 모아 보여 주고 켜고 끄는 프로그램이에요. 끄기는 작업 관리자와 같은 StartupApproved 값을 쓰기 때문에 항목을 지우지 않고, Windows 설정·작업 관리자와 상태가 똑같이 보여요. 프로그램은 일반 권한으로 실행되고, 컴퓨터 전체 항목이나 권한이 필요한 예약 작업을 바꿀 때만 UAC 확인을 받아요.", en: "BigStartup gathers Run keys, Startup folders, Store app startup tasks and scheduled tasks on one screen and lets you enable or disable them. Disabling writes the same StartupApproved values as Task Manager, so nothing is deleted and the state matches Windows Settings and Task Manager. The program runs with normal rights and asks for UAC confirmation only when you change machine-wide entries or scheduled tasks that need it." }
+  features:
+    - title: { ko: "시작 항목 한곳에 모으기", en: "Every startup source in one list" }
+      text: { ko: "사용자·컴퓨터 Run 키(32비트 포함), 사용자·공용 시작 폴더, RunOnce, 정책 Run 키, 스토어 앱 시작 작업을 원본에서 직접 읽어 상태·게시자·명령·원본과 함께 보여 줘요.", en: "User and machine Run keys (32-bit included), user and common Startup folders, RunOnce, policy Run keys and Store app startup tasks are read straight from their sources and shown with state, publisher, command and source." }
+    - title: { ko: "작업 관리자와 같은 방식으로 끄기", en: "Disable the way Task Manager does" }
+      text: { ko: "끄기와 켜기는 StartupApproved 값만 바꾸므로 Run 키 값이나 바로 가기 파일은 그대로 남아요. 끈 시각도 비고 열에 보여 줘요. RunOnce·정책 항목은 읽기 전용이고, 스토어 앱은 Windows 설정으로 바꾸도록 안내해요.", en: "Enabling and disabling change only the StartupApproved value, so Run key values and shortcut files stay where they are, and the time an item was disabled shows in the Note column. RunOnce and policy entries are read-only, and Store apps point you to Windows Settings." }
+    - title: { ko: "서명과 파일 확인", en: "Signature and file check" }
+      text: { ko: "실행 파일의 디지털 서명(카탈로그 서명 포함)을 확인해 '서명됨·서명 없음·서명 오류·파일 없음'으로 보여 주고, 게시자 이름을 함께 표시해요. 해지 확인을 하지 않아 인터넷에 접속하지 않아요.", en: "The digital signature of each executable (catalog signatures included) is checked and shown as Signed, Unsigned, Invalid signature or File missing, along with the publisher name. Revocation is not checked, so it never goes online." }
+    - title: { ko: "예약 작업", en: "Scheduled tasks" }
+      text: { ko: "'예약 작업' 탭에서 숨김 작업을 포함한 예약 작업을 폴더·트리거·명령과 함께 보여 주고 켜고 끌 수 있어요. Microsoft 작업은 기본으로 숨기고, 보이게 한 뒤 끄려고 하면 경고해요.", en: "The 'Scheduled Tasks' tab lists scheduled tasks, hidden ones included, with folder, trigger and command, and lets you enable or disable them. Microsoft tasks are hidden by default and you are warned before disabling one." }
+    - title: { ko: "변경 기록과 실행 취소", en: "Change history and undo" }
+      text: { ko: "바꾼 항목은 '변경 기록' 탭에 원래 값과 함께 남고, 실행 취소(Ctrl+Z)로 마지막 변경을 원래 값 그대로 되돌려요. 바꾼 뒤 다시 읽어 다른 프로그램이 되돌렸는지도 알려 줘요.", en: "Every change is kept on the 'Change History' tab with the original value, and Undo (Ctrl+Z) restores the last change exactly. After each change the item is read back, so you are told if another program reverted it." }
+  howto:
+    - title: { ko: "항목 살펴보기", en: "Look through the items" }
+      text: { ko: "실행하면 '시작 프로그램' 탭에 시작 항목이 나와요. 머리글에 전체 수와 켜진 수가 나오고, 다른 프로그램에서 바꿨으면 '새로 고침'(F5)으로 다시 읽어요.", en: "When it starts, the 'Startup Programs' tab lists the startup items, with the total and enabled counts in the header. If another program changed something, click 'Refresh' (F5) to read them again." }
+    - title: { ko: "켜고 끄기", en: "Enable or disable" }
+      text: { ko: "항목을 고르고(Ctrl·Shift로 여러 개) '켜기'나 '끄기'를 누르거나, 행을 두 번 눌러 상태를 바꾸세요. 컴퓨터 Run 키·공용 시작 폴더처럼 비고에 '관리자'라고 나온 항목은 UAC 확인 창에서 허용해야 바뀌어요.", en: "Select items (Ctrl or Shift for several) and click 'Enable' or 'Disable', or double-click a row to toggle it. Items marked 'Administrator' in the Note column, such as machine Run keys and the common Startup folder, change after you allow the UAC prompt." }
+    - title: { ko: "예약 작업 다루기", en: "Work with scheduled tasks" }
+      text: { ko: "'예약 작업' 탭에서 같은 방법으로 켜고 끄세요. Microsoft 작업까지 보려면 '보기 → Microsoft 예약 작업 표시'를 켜고, 자세히 보려면 '파일 → 작업 스케줄러 열기'를 누르세요.", en: "On the 'Scheduled Tasks' tab, enable or disable tasks the same way. Turn on 'View → Show Microsoft Scheduled Tasks' to see Microsoft tasks too, and use 'File → Open Task Scheduler' for the details." }
+    - title: { ko: "되돌리고 확인하기", en: "Undo and check" }
+      text: { ko: "'실행 취소'(Ctrl+Z)로 마지막 변경을 되돌리고, '변경 기록' 탭에서 바꾼 시각과 내용을 확인하세요. '파일 위치'로 실행 파일 폴더를 열고 '편집 → 명령 복사'로 명령을 복사할 수 있어요.", en: "Use 'Undo' (Ctrl+Z) to roll back the last change and check times and changes on the 'Change History' tab. 'File Location' opens the executable's folder and 'Edit → Copy Command' copies the command." }
+  uses: { ko: ["Windows 시작이 느려져 함께 켜지는 프로그램을 줄이고 싶을 때", "작업 관리자에 안 보이는 예약 작업까지 한 번에 확인하고 싶을 때", "모르는 시작 항목의 게시자와 서명을 확인하고 싶을 때"], en: ["When Windows starts slowly and you want fewer programs launching with it", "When you want to check scheduled tasks that Task Manager does not show", "When you want to see the publisher and signature of an unfamiliar startup item"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigStartup.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, Microsoft 예약 작업 표시 여부를 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window position and whether Microsoft scheduled tasks are shown. Deleting it resets these settings." }
+    - path: '[exe]\CONFIGURATION\BigStartup.history.json'
+      text: { ko: "바꾼 항목과 원래 값을 기록해 실행 취소에 써요. 최근 200개만 남겨요. 지우면 변경 기록과 실행 취소할 내용이 사라져요.", en: "Changed items and their original values, used for undo. Only the latest 200 are kept. Deleting it clears the change history and anything left to undo." }
+
 - name: BigView
   category: desktop
   summary: { ko: "마우스 주변을 크게 보여 주는 돋보기", en: "A magnifier that follows your mouse" }
