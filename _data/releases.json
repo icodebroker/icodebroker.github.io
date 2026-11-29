@@ -160,12 +160,12 @@
                          "released":  "2026-11-28"
                      },
     "BigEdit":  {
-                    "version":  "1.0.0",
-                    "zip":  "BigEdit-1.0.0-win-x64.zip",
-                    "size":  60436672,
-                    "sha256":  "7155ed8aae8a6b6fa3f349c3d6fc2b35ca7acec3f6e9f547c377176e95af3604",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigEdit-v1.0.0/BigEdit-1.0.0-win-x64.zip",
-                    "released":  "2026-11-18"
+                    "version":  "1.0.1",
+                    "zip":  "BigEdit-1.0.1-win-x64.zip",
+                    "size":  60437763,
+                    "sha256":  "de36dafbac8cecb7b73ffb3297bc30f23e38f4d607dd15c6026ee8d66157900f",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigEdit-v1.0.1/BigEdit-1.0.1-win-x64.zip",
+                    "released":  "2026-11-29"
                 },
     "BigExplorer":  {
                         "version":  "1.0.4",
