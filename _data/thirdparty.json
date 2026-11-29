@@ -1207,6 +1207,118 @@
                            "url":  null
                        }
                    ],
+    "BigPDF":  [
+                   {
+                       "name":  ".NET Runtime / WPF",
+                       "license":  "MIT",
+                       "url":  "https://github.com/dotnet/runtime"
+                   },
+                   {
+                       "name":  "PDFium chromium/8179 (in pdfium.dll), Copyright 2014 The PDFium Authors",
+                       "license":  "BSD-3-Clause, Apache-2.0",
+                       "url":  "https://pdfium.googlesource.com/pdfium/"
+                   },
+                   {
+                       "name":  "Abseil (in pdfium.dll)",
+                       "license":  "Apache-2.0",
+                       "url":  "https://abseil.io"
+                   },
+                   {
+                       "name":  "Anti-Grain Geometry 2.3 (in pdfium.dll), Copyright (C) 2002-2005 Maxim Shemanarev",
+                       "license":  "AGG License",
+                       "url":  null
+                   },
+                   {
+                       "name":  "Dragonbox (in pdfium.dll)",
+                       "license":  "Apache-2.0 WITH LLVM-exception OR BSL-1.0",
+                       "url":  "https://github.com/jk-jeon/dragonbox"
+                   },
+                   {
+                       "name":  "fast_float (in pdfium.dll)",
+                       "license":  "MIT",
+                       "url":  "https://github.com/fastfloat/fast_float"
+                   },
+                   {
+                       "name":  "FreeType (in pdfium.dll). Portions of this software are copyright (c) The FreeType Project (www.freetype.org). All rights reserved.",
+                       "license":  "FTL",
+                       "url":  "https://freetype.org"
+                   },
+                   {
+                       "name":  "HarfBuzz (in pdfium.dll)",
+                       "license":  "Old MIT",
+                       "url":  "https://harfbuzz.github.io"
+                   },
+                   {
+                       "name":  "Highway (in pdfium.dll)",
+                       "license":  "Apache-2.0",
+                       "url":  "https://github.com/google/highway"
+                   },
+                   {
+                       "name":  "ICU (in pdfium.dll)",
+                       "license":  "Unicode-3.0",
+                       "url":  "https://icu.unicode.org"
+                   },
+                   {
+                       "name":  "Little CMS (in pdfium.dll)",
+                       "license":  "MIT",
+                       "url":  "https://www.littlecms.com"
+                   },
+                   {
+                       "name":  "libjpeg-turbo (in pdfium.dll). This software is based in part on the work of the Independent JPEG Group.",
+                       "license":  "IJG, BSD-3-Clause, Zlib",
+                       "url":  "https://libjpeg-turbo.org"
+                   },
+                   {
+                       "name":  "OpenJPEG (in pdfium.dll)",
+                       "license":  "BSD-2-Clause",
+                       "url":  "https://www.openjpeg.org"
+                   },
+                   {
+                       "name":  "libpng (in pdfium.dll)",
+                       "license":  "libpng-2.0",
+                       "url":  "http://www.libpng.org/pub/png/libpng.html"
+                   },
+                   {
+                       "name":  "LLVM libc (in pdfium.dll)",
+                       "license":  "Apache-2.0 WITH LLVM-exception",
+                       "url":  "https://libc.llvm.org"
+                   },
+                   {
+                       "name":  "simdutf (in pdfium.dll)",
+                       "license":  "MIT",
+                       "url":  "https://github.com/simdutf/simdutf"
+                   },
+                   {
+                       "name":  "zlib (in pdfium.dll)",
+                       "license":  "Zlib",
+                       "url":  "https://zlib.net"
+                   },
+                   {
+                       "name":  "bblanchon.PDFium.Win32",
+                       "license":  "Apache-2.0",
+                       "url":  "https://github.com/bblanchon/pdfium-binaries"
+                   },
+                   {
+                       "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                       "license":  "MIT",
+                       "url":  "https://dot.net/"
+                   },
+                   {
+                       "name":  "Microsoft.Extensions.Logging.Abstractions",
+                       "license":  "MIT",
+                       "url":  "https://dot.net/"
+                   },
+                   {
+                       "name":  "PDFsharp",
+                       "license":  "MIT",
+                       "url":  "https://docs.pdfsharp.net/"
+                   },
+                   {
+                       "name":  "NanumGothicCoding",
+                       "license":  "SIL OFL 1.1",
+                       "url":  null
+                   }
+               ],
     "BigPiano":  [
                      {
                          "name":  ".NET Runtime / WPF",

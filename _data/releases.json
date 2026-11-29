@@ -351,6 +351,14 @@
                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPainter-v1.0.0/BigPainter-1.0.0-win-x64.zip",
                        "released":  "2026-11-22"
                    },
+    "BigPDF":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigPDF-1.0.0-win-x64.zip",
+                   "size":  71081279,
+                   "sha256":  "1452d196bba1f17d3e6e7a3bbfb4425445ec6ac7fd91c4298cddb5b14469803e",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPDF-v1.0.0/BigPDF-1.0.0-win-x64.zip",
+                   "released":  "2026-11-29"
+               },
     "BigPiano":  {
                      "version":  "1.0.0",
                      "zip":  "BigPiano-1.0.0-win-x64.zip",

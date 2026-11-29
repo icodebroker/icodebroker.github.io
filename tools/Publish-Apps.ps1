@@ -239,6 +239,27 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'zlib (in libSkiaSharp)'; license = 'Zlib'; url = 'https://zlib.net' })
     }
 
+    # BigPDF : bblanchon.PDFium.Win32 패키지의 pdfium.dll에 들어 있는 PDFium과 그 구성 요소 (전문은 zip의 LICENSES\BigPDF-THIRD-PARTY-LICENSES.txt)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigPDF')
+    {
+        [void]$list.Add([ordered]@{ name = 'PDFium chromium/8179 (in pdfium.dll), Copyright 2014 The PDFium Authors'; license = 'BSD-3-Clause, Apache-2.0'; url = 'https://pdfium.googlesource.com/pdfium/' })
+        [void]$list.Add([ordered]@{ name = 'Abseil (in pdfium.dll)'; license = 'Apache-2.0'; url = 'https://abseil.io' })
+        [void]$list.Add([ordered]@{ name = 'Anti-Grain Geometry 2.3 (in pdfium.dll), Copyright (C) 2002-2005 Maxim Shemanarev'; license = 'AGG License'; url = $null })
+        [void]$list.Add([ordered]@{ name = 'Dragonbox (in pdfium.dll)'; license = 'Apache-2.0 WITH LLVM-exception OR BSL-1.0'; url = 'https://github.com/jk-jeon/dragonbox' })
+        [void]$list.Add([ordered]@{ name = 'fast_float (in pdfium.dll)'; license = 'MIT'; url = 'https://github.com/fastfloat/fast_float' })
+        [void]$list.Add([ordered]@{ name = 'FreeType (in pdfium.dll). Portions of this software are copyright (c) The FreeType Project (www.freetype.org). All rights reserved.'; license = 'FTL'; url = 'https://freetype.org' })
+        [void]$list.Add([ordered]@{ name = 'HarfBuzz (in pdfium.dll)'; license = 'Old MIT'; url = 'https://harfbuzz.github.io' })
+        [void]$list.Add([ordered]@{ name = 'Highway (in pdfium.dll)'; license = 'Apache-2.0'; url = 'https://github.com/google/highway' })
+        [void]$list.Add([ordered]@{ name = 'ICU (in pdfium.dll)'; license = 'Unicode-3.0'; url = 'https://icu.unicode.org' })
+        [void]$list.Add([ordered]@{ name = 'Little CMS (in pdfium.dll)'; license = 'MIT'; url = 'https://www.littlecms.com' })
+        [void]$list.Add([ordered]@{ name = 'libjpeg-turbo (in pdfium.dll). This software is based in part on the work of the Independent JPEG Group.'; license = 'IJG, BSD-3-Clause, Zlib'; url = 'https://libjpeg-turbo.org' })
+        [void]$list.Add([ordered]@{ name = 'OpenJPEG (in pdfium.dll)'; license = 'BSD-2-Clause'; url = 'https://www.openjpeg.org' })
+        [void]$list.Add([ordered]@{ name = 'libpng (in pdfium.dll)'; license = 'libpng-2.0'; url = 'http://www.libpng.org/pub/png/libpng.html' })
+        [void]$list.Add([ordered]@{ name = 'LLVM libc (in pdfium.dll)'; license = 'Apache-2.0 WITH LLVM-exception'; url = 'https://libc.llvm.org' })
+        [void]$list.Add([ordered]@{ name = 'simdutf (in pdfium.dll)'; license = 'MIT'; url = 'https://github.com/simdutf/simdutf' })
+        [void]$list.Add([ordered]@{ name = 'zlib (in pdfium.dll)'; license = 'Zlib'; url = 'https://zlib.net' })
+    }
+
     $packageTable = [ordered]@{}
 
     # 테스트 프로젝트의 패키지는 배포본에 들어가지 않는다.
@@ -609,6 +630,12 @@ foreach($appDirectory in $appDirectoryList)
     if($gplAppList -contains $name)
     {
         Copy-Item $gplLicenseFilePath (Join-Path $stagePath 'LICENSES')
+    }
+
+    # BigPDF는 PDFium 구성 요소마다 라이선스 전문이 필요해 앱에 내장한 전체 고지(도움말 > 오픈 소스 라이선스와 같은 내용)를 그대로 넣는다.
+    if($name -eq 'BigPDF')
+    {
+        Copy-Item (Join-Path $appDirectory.FullName 'BigPDF\RESOURCE\THIRD-PARTY-NOTICES.txt') (Join-Path (Join-Path $stagePath 'LICENSES') 'BigPDF-THIRD-PARTY-LICENSES.txt')
     }
 
     if($name -eq 'BigRailway')
