@@ -267,6 +267,13 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'Microsoft Visual C++ Runtime (vcruntime140.dll, vcruntime140_1.dll; shipped with the Python embeddable package)'; license = 'Microsoft Distributable Code'; url = $null })
     }
 
+    # BigQR : ZXingCpp 패키지의 네이티브 ZXing.dll(zxing-cpp 3.2.0)에 들어 있는 libzueci (전문은 zip의 LICENSES\BigQR-THIRD-PARTY-LICENSES.txt)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigQR')
+    {
+        [void]$list.Add([ordered]@{ name = 'zxing-cpp 3.2.0 (native core, ZXing.dll), Copyright 2016 ZXing authors, 2016 Nu-book Inc., 2017-2026 Axel Waggershauser'; license = 'Apache-2.0'; url = 'https://github.com/zxing-cpp/zxing-cpp' })
+        [void]$list.Add([ordered]@{ name = 'libzueci 1.0.1 (in ZXing.dll), Copyright (C) 2022 gitlost'; license = 'BSD-3-Clause'; url = 'https://github.com/gitlost/libzueci' })
+    }
+
     $packageTable = [ordered]@{}
 
     # 테스트 프로젝트와 조사 자료(RESEARCH, 내려받은 원본 소스)의 패키지는 배포본에 들어가지 않는다.
@@ -643,6 +650,12 @@ foreach($appDirectory in $appDirectoryList)
     if($name -eq 'BigPDF')
     {
         Copy-Item (Join-Path $appDirectory.FullName 'BigPDF\RESOURCE\THIRD-PARTY-NOTICES.txt') (Join-Path (Join-Path $stagePath 'LICENSES') 'BigPDF-THIRD-PARTY-LICENSES.txt')
+    }
+
+    # BigQR은 libzueci BSD-3-Clause 조건 전문과 Apache-2.0 전문이 든 앱 내장 고지(도움말 > 타사 라이선스와 같은 내용)를 그대로 넣는다.
+    if($name -eq 'BigQR')
+    {
+        Copy-Item (Join-Path $appDirectory.FullName 'BigQR\RESOURCE\THIRD-PARTY-NOTICES.txt') (Join-Path (Join-Path $stagePath 'LICENSES') 'BigQR-THIRD-PARTY-LICENSES.txt')
     }
 
     # BigRegex는 내장한 Python 런타임 zip의 LICENSE.txt(PSF 라이선스와 함께 든 구성 요소·Microsoft 배포 조건)를 그대로 넣는다.

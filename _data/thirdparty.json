@@ -1380,6 +1380,33 @@
                           "url":  null
                       }
                   ],
+    "BigQR":  [
+                  {
+                      "name":  ".NET Runtime / WPF",
+                      "license":  "MIT",
+                      "url":  "https://github.com/dotnet/runtime"
+                  },
+                  {
+                      "name":  "zxing-cpp 3.2.0 (native core, ZXing.dll), Copyright 2016 ZXing authors, 2016 Nu-book Inc., 2017-2026 Axel Waggershauser",
+                      "license":  "Apache-2.0",
+                      "url":  "https://github.com/zxing-cpp/zxing-cpp"
+                  },
+                  {
+                      "name":  "libzueci 1.0.1 (in ZXing.dll), Copyright (C) 2022 gitlost",
+                      "license":  "BSD-3-Clause",
+                      "url":  "https://github.com/gitlost/libzueci"
+                  },
+                  {
+                      "name":  "ZXingCpp",
+                      "license":  "Apache-2.0",
+                      "url":  "https://github.com/zxing-cpp/zxing-cpp"
+                  },
+                  {
+                      "name":  "NanumGothicCoding",
+                      "license":  "SIL OFL 1.1",
+                      "url":  null
+                  }
+              ],
     "BigRadio":  [
                      {
                          "name":  ".NET Runtime / WPF",

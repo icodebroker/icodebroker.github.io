@@ -383,6 +383,14 @@
                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPlayer-v1.0.1/BigPlayer-1.0.1-win-x64.zip",
                       "released":  "2026-11-21"
                   },
+    "BigQR":  {
+                  "version":  "1.0.0",
+                  "zip":  "BigQR-1.0.0-win-x64.zip",
+                  "size":  67531683,
+                  "sha256":  "cfcb70d5e6f7c9a194603481010923b8fb193065c5c805381cc4b50a069f06af",
+                  "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigQR-v1.0.0/BigQR-1.0.0-win-x64.zip",
+                  "released":  "2026-11-29"
+              },
     "BigRadio":  {
                      "version":  "1.0.1",
                      "zip":  "BigRadio-1.0.1-win-x64.zip",

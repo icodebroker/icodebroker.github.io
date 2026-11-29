@@ -1536,6 +1536,38 @@
     - path: '[exe]\SAVE\'
       text: { ko: "'이미지 저장'(Ctrl+S)과 자동 저장으로 만든 PNG예요. 내가 만든 결과물이에요. exe 옆 IMAGE 폴더는 그림을 직접 넣는 곳이고 프로그램은 읽기만 해요.", en: "PNGs made with 'Save image' (Ctrl+S) and auto-save. These are your own results. The IMAGE folder next to the exe is where you add pictures yourself; the app only reads it." }
 
+- name: BigQR
+  category: media
+  summary: { ko: "QR 코드 만들기와 이미지·웹캠으로 읽기", en: "Make QR codes and read them from images or a webcam" }
+  tagline: { ko: "QR 코드를 만들고, 그림이나 웹캠으로 바로 읽어요", en: "Make QR codes and read them straight from pictures or a webcam" }
+  intro: { ko: "BigQR은 글자나 주소를 QR 코드로 만들어 PNG·SVG로 저장하고, 그림 파일·클립보드·웹캠에 비친 QR 코드를 읽는 프로그램이에요. 만드는 부분은 직접 구현했고 segno, libqrencode, zxing-cpp와 비트 단위로 대조해 검증했으며, 읽는 부분은 공개 데이터셋에서 가장 많이 읽은 zxing-cpp를 써요. 읽은 주소는 자동으로 열지 않고, 실제 호스트와 비슷하게 생긴 가짜 주소 경고를 보여 준 뒤 확인을 받아요.", en: "BigQR turns text or addresses into QR codes you can save as PNG or SVG, and reads QR codes from image files, the clipboard or a webcam. The encoder is an original implementation checked bit for bit against segno, libqrencode and zxing-cpp, and reading uses zxing-cpp, which read the most codes on a public dataset. Addresses it reads are never opened automatically; it shows the real host and look-alike address warnings first and asks you to confirm." }
+  features:
+    - title: { ko: "QR 코드 만들기", en: "Make QR codes" }
+      text: { ko: "입력하는 대로 미리보기가 바로 바뀌고, 숫자·영숫자·바이트 모드를 알아서 섞어 가장 작은 버전을 골라요. 한글처럼 ASCII가 아닌 글자는 UTF-8 ECI를 넣어 휴대폰에서도 깨지지 않게 해요.", en: "The preview updates as you type, and it mixes numeric, alphanumeric and byte modes to pick the smallest version. Non-ASCII text such as Korean gets a UTF-8 ECI so it does not turn into garbage on phones." }
+    - title: { ko: "오류 정정과 저장", en: "Error correction and saving" }
+      text: { ko: "오류 정정 레벨 L·M·Q·H를 고르고, PNG는 모듈당 1~40픽셀로, SVG는 크기에 상관없이 선명한 벡터로 저장해요. 둘레에 4모듈 여백을 넣어요.", en: "Choose error correction level L, M, Q or H, and save a PNG at 1-40 pixels per module or an SVG that stays sharp at any size. A 4-module quiet zone is added around it." }
+    - title: { ko: "이미지에서 읽기", en: "Read from images" }
+      text: { ko: "그림 파일을 열거나 끌어다 놓거나 Ctrl+V로 붙여 넣으면 한 장 안의 여러 코드를 한 번에 읽어요. QR, Micro QR, rMQR과 반전·좌우 반전된 코드, 잡음 낀 사진도 읽어요.", en: "Open, drop or paste (Ctrl+V) a picture and it reads every code in it at once. It handles QR, Micro QR and rMQR, inverted and mirrored codes, and noisy photos." }
+    - title: { ko: "웹캠으로 읽기", en: "Read with a webcam" }
+      text: { ko: "카메라를 골라 시작을 누르고 QR 코드를 비추면 바로 읽고, 이번에 읽은 코드를 목록으로 모아요. 다른 탭으로 가거나 창을 최소화하면 카메라를 꺼요.", en: "Pick a camera, click Start and hold up a QR code to read it right away; the codes read this session are collected in a list. The camera turns off when you switch tabs or minimize the window." }
+    - title: { ko: "내용 알아보기", en: "Understands the content" }
+      text: { ko: "주소, Wi-Fi, 연락처, 전자 메일, 전화, 문자 메시지, 위치를 알아보고 항목별로 나눠 보여 줘요. 주소에 사용자 정보(@ 앞)나 국제화 도메인, 여러 문자 체계가 섞이면 경고하고, 브라우저로 열기 전에 확인을 받아요.", en: "Recognizes addresses, Wi-Fi, contacts, email, phone, SMS and locations and shows them field by field. It warns about user info before @, internationalized domains and mixed scripts in addresses, and asks before opening a browser." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Korean or English UI, light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "QR 코드 만들기", en: "Make a QR code" }
+      text: { ko: "'만들기' 탭의 '내용' 칸에 글자나 주소를 넣으면 오른쪽 미리보기에 QR 코드가 바로 나와요. 휴대폰 화면이나 인쇄물처럼 가려지거나 더러워질 수 있으면 '오류 정정'을 Q나 H로 올리세요.", en: "Type text or an address in the 'Content' box on the 'Create' tab and the QR code appears in the preview on the right. If it may get covered or dirty, as on printouts, raise 'Error correction' to Q or H." }
+    - title: { ko: "저장하기", en: "Save it" }
+      text: { ko: "'PNG 모듈 크기'를 고른 뒤 'PNG 저장'(Ctrl+S)을 누르거나, 크기를 마음대로 바꿔 쓸 거라면 'SVG 저장'을 누르세요.", en: "Choose a 'PNG module size' and click 'Save PNG' (Ctrl+S), or click 'Save SVG' if you will resize it freely." }
+    - title: { ko: "그림에서 읽기", en: "Read from a picture" }
+      text: { ko: "'이미지 읽기' 탭에서 '이미지 열기'(Ctrl+O)를 누르거나 그림 파일을 끌어다 놓거나 캡처한 그림을 Ctrl+V로 붙여 넣으세요. '읽은 코드 목록'에서 하나를 고르면 내용이 나오고 '텍스트 복사'로 복사해요.", en: "On the 'Read Image' tab, click 'Open Image' (Ctrl+O), drop an image file, or paste a screenshot with Ctrl+V. Pick an entry under 'Codes found' to see its content, and copy it with 'Copy Text'." }
+    - title: { ko: "웹캠으로 읽기", en: "Read with a webcam" }
+      text: { ko: "'웹캠' 탭에서 카메라를 고르고 '시작'을 누른 뒤 QR 코드를 가이드 안에 비추세요. 주소면 '브라우저로 열기…'를 눌러 확인 창에서 호스트를 확인하고 열어요. 다 쓰면 '정지'를 누르세요.", en: "On the 'Webcam' tab, pick a camera, click 'Start' and hold the QR code inside the guide. For an address, click 'Open in Browser…', check the host in the confirmation box and open it. Click 'Stop' when you are done." }
+  uses: { ko: ["웹 주소나 Wi-Fi 정보를 QR 코드로 만들어 나눠 줄 때", "캡처한 화면이나 사진 속 QR 코드 내용을 PC에서 확인할 때", "모르는 QR 코드의 주소를 열기 전에 실제 호스트를 확인하고 싶을 때"], en: ["When you want to share a web address or Wi-Fi details as a QR code", "When you want to check the content of a QR code in a screenshot or photo on your PC", "When you want to see the real host behind an unknown QR code before opening it"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigQR.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 마지막 탭, 오류 정정 레벨, PNG 모듈 크기, 마지막으로 만든 내용, 고른 카메라를 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window position, the last tab, error correction level, PNG module size, the last content you encoded and the selected camera. Deleting it resets these settings." }
+
 - name: BigCalculator
   category: desktop
   summary: { ko: "공학·프로그래머 모드와 변환기 계산기", en: "Standard, scientific and programmer calculator" }
