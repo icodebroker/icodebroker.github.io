@@ -87,6 +87,14 @@
                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClustering-v1.0.0/BigClustering-1.0.0-win-x64.zip",
                           "released":  "2026-11-18"
                       },
+    "BigColor":  {
+                     "version":  "1.0.0",
+                     "zip":  "BigColor-1.0.0-win-x64.zip",
+                     "size":  66316244,
+                     "sha256":  "53da8b93c44f0fb9a4448212e2e257f119de8c8b75d4af763d4075813eb39358",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigColor-v1.0.0/BigColor-1.0.0-win-x64.zip",
+                     "released":  "2026-11-29"
+                 },
     "BigContourMap":  {
                           "version":  "1.0.0",
                           "zip":  "BigContourMap-1.0.0-win-x64.zip",
