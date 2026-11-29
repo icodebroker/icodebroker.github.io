@@ -940,6 +940,40 @@
     - path: '.claude\worktrees\'
       text: { ko: "고른 Git 저장소 안에 역할마다 만드는 작업 트리예요. worktree-역할 이름 브랜치와 병합할 때 만든 커밋도 저장소에 남아요. 프로그램이 지우지 않으니 필요 없으면 git worktree remove, git branch -d로 정리하세요. Claude CLI의 대화 기록은 Claude CLI가 자기 폴더에 저장해요.", en: "Worktrees created for each role inside the Git repository you choose. The worktree-role branches and the commits made when merging also stay in the repository. The app does not remove them, so clean up with git worktree remove and git branch -d when no longer needed. Claude CLI keeps its own chat history in its own folder." }
 
+- name: BigRegex
+  category: dev
+  summary: { ko: ".NET과 Python 정규식을 실제로 실행해 비교하는 테스트 도구", en: "A regex tester that really runs .NET and Python and compares them" }
+  tagline: { ko: "같은 정규식이 .NET과 Python에서 다르게 동작하는지 바로 확인하세요", en: "See right away whether a regex behaves differently in .NET and Python" }
+  intro: { ko: "BigRegex는 패턴과 테스트 문자열을 입력하는 즉시 .NET 10 Regex와 내장된 Python 3.14.7 re를 실제로 실행해 일치, 그룹, 치환 결과를 나란히 보여 주는 정규식 테스트 프로그램이에요. 흉내 낸 엔진이 아니라 진짜 엔진의 결과라서, 두 엔진이 다르게 읽는 문법도 결과 차이로 바로 드러나고 '문법 차이' 탭이 그 이유를 설명해 줘요. Python을 따로 설치하지 않아도 되고, 결과는 CPython과 .NET을 직접 실행한 오라클과 1만여 건을 대조해 검증했어요.", en: "BigRegex is a regex tester that runs the .NET 10 Regex engine and a bundled Python 3.14.7 re for real as you type a pattern and test string, and shows their matches, groups and replacements side by side. These are the real engines, not imitations, so syntax the two read differently shows up at once as a difference in results, and the 'Syntax differences' tab explains why. No separate Python install is needed, and the results were checked against more than ten thousand cases run directly on CPython and .NET." }
+  features:
+    - title: { ko: "두 엔진 실시간 실행", en: "Both engines, live" }
+      text: { ko: "입력할 때마다 .NET과 Python에서 실행해 일치 위치와 그룹 값을 두 열로 보여 주고, 테스트 문자열에는 두 엔진 같은 일치, .NET만, Python만을 다른 색으로 칠해요.", en: "Every edit runs the pattern in .NET and Python and shows match positions and group values in two columns, while the test string is colored by matches found by both, .NET only and Python only." }
+    - title: { ko: "치환 비교", en: "Replacement comparison" }
+      text: { ko: "치환식 하나를 두 엔진이 각자 해석한 결과를 나란히 보여 주고, 다르면 첫 차이 위치를 알려 줘요. .NET의 $1과 Python의 \\1처럼 표기가 다른 경우를 바로 확인할 수 있어요.", en: "One replacement string is interpreted by each engine and the results are shown side by side, with the first differing position when they differ. Cases such as .NET's $1 versus Python's \\1 are easy to spot." }
+    - title: { ko: "문법 차이 설명", en: "Syntax differences explained" }
+      text: { ko: "\\Z의 뜻, 이름 그룹 표기, 가변 길이 뒤보기, 대소문자 무시와 \\w·\\s에 드는 글자처럼 두 엔진이 다른 곳을 찾아 위치와 함께 설명하고, 다른 엔진에서 같은 뜻의 표기를 알려 줘요.", en: "It finds where the two engines differ, such as the meaning of \\Z, named group syntax, variable-length lookbehind, case-insensitive matching and which characters \\w and \\s include, explains each with its position, and gives the equivalent syntax for the other engine." }
+    - title: { ko: "엔진별 옵션", en: "Per-engine options" }
+      text: { ko: "대소문자 무시, 여러 줄, . 이 줄바꿈 포함, 공백·주석 무시는 두 엔진에 함께 걸고, 오른쪽에서 왼쪽·명시적 캡처·ECMAScript·문화 무관(.NET)과 ASCII(Python)는 한쪽에만 걸어요.", en: "Ignore case, multiline, dot matches newline and ignore whitespace apply to both engines, while right to left, explicit capture, ECMAScript and culture invariant (.NET) and ASCII (Python) apply to one side only." }
+    - title: { ko: "멈추지 않는 실행", en: "Never hangs" }
+      text: { ko: "백트래킹이 폭주하는 패턴은 2초에서 멈추고 '시간 초과'로 알려 줘요. .NET 결과는 같은 런타임의 NonBacktracking 엔진으로 한 번 더 검산해, 엔진 자체 버그로 결과가 달라지면 경고해요.", en: "Patterns with runaway backtracking are stopped after 2 seconds and reported as a timeout. The .NET result is cross-checked with the NonBacktracking engine of the same runtime, with a warning when an engine bug makes them disagree." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Korean or English UI, light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "패턴과 문자열 입력하기", en: "Enter a pattern and text" }
+      text: { ko: "위쪽 '패턴' 칸에 정규식을, 왼쪽 '테스트 문자열'에 찾을 글을 입력하세요. 처음 실행하면 예제가 들어 있고, '파일 > 예제 불러오기'로 다시 불러오거나 '모두 지우기'로 비울 수 있어요.", en: "Type the regex in the 'Pattern' box at the top and the text to search in 'Test string' on the left. A sample is loaded on first run; reload it with 'File > Load example' or empty everything with 'Clear all'." }
+    - title: { ko: "옵션 고르기", en: "Pick options" }
+      text: { ko: "패턴 아래 '공통' 옵션은 두 엔진에, '.NET 전용'·'Python 전용' 옵션은 그 엔진에만 걸려요. 오른쪽 위 판정이 '두 엔진 결과 같음'인지 '결과 다름'인지 보세요.", en: "The 'Common' options under the pattern apply to both engines, and the '.NET only' and 'Python only' options to that engine alone. Check whether the verdict at the top right says the results are the same or differ." }
+    - title: { ko: "일치와 치환 비교하기", en: "Compare matches and replacements" }
+      text: { ko: "'일치 비교' 탭에서 엔진별 일치와 그룹을 보고, '치환' 탭에 치환식을 넣으면 .NET 결과와 Python 결과가 나란히 나와요.", en: "The 'Matches' tab lists each engine's matches and groups. Type a replacement string on the 'Replace' tab to see the .NET and Python results side by side." }
+    - title: { ko: "차이 이유 확인하기", en: "Find out why they differ" }
+      text: { ko: "'문법 차이' 탭에서 두 엔진이 다르게 읽는 부분과 위치, 다른 엔진의 대응 표기를 확인하세요. 실제 판정은 위의 실행 결과로 해요.", en: "The 'Syntax differences' tab shows the parts the engines read differently, their positions and the equivalent syntax for the other engine. The real verdict always comes from the actual run results." }
+  uses: { ko: ["C#에서 쓰던 정규식을 Python으로 옮기거나 그 반대로 옮길 때", "정규식이 두 언어에서 같은 결과를 내는지 확인해야 할 때", "치환식 표기나 대소문자 무시 동작이 엔진마다 어떻게 다른지 알고 싶을 때"], en: ["When you move a regex from C# to Python or the other way around", "When a regex has to give the same results in both languages", "When you want to know how replacement syntax or case-insensitive matching differs between engines"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigRegex.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 고른 탭과 마지막으로 입력한 패턴·옵션·테스트 문자열·치환식을 저장해요. 지우면 처음 설정과 예제로 돌아가요.", en: "Theme, language, zoom, window position, the selected tab and the last pattern, options, test string and replacement. Deleting it brings back the default settings and the sample." }
+    - path: '%LOCALAPPDATA%\BigRegex\PYTHON\'
+      text: { ko: "처음 실행할 때 풀어 두는 내장 Python 3.14.7(약 12MB)이에요. 지워도 다시 풀어요(옛 버전 폴더는 남으니 지워도 돼요).", en: "The bundled Python 3.14.7 (about 12 MB), unpacked on first run. Safe to delete; it is unpacked again (folders from older versions stay behind and can be deleted)." }
+
 - name: BigPacket
   category: network
   summary: { ko: "계층별로 보는 패킷 모니터", en: "A packet monitor sorted by layer" }

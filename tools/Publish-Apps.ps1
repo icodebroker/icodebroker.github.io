@@ -260,11 +260,18 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'zlib (in pdfium.dll)'; license = 'Zlib'; url = 'https://zlib.net' })
     }
 
+    # BigRegex : exe에 내장했다가 %LOCALAPPDATA%\BigRegex\PYTHON에 풀어 쓰는 python.org embeddable 최소 구성 (전문은 zip의 LICENSES\BigRegex-Python-LICENSE.txt)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigRegex')
+    {
+        [void]$list.Add([ordered]@{ name = 'Python 3.14.7 Windows embeddable package (python.exe, python314.dll, standard library, unicodedata), Copyright (c) 2001 Python Software Foundation'; license = 'PSF-2.0'; url = 'https://www.python.org' })
+        [void]$list.Add([ordered]@{ name = 'Microsoft Visual C++ Runtime (vcruntime140.dll, vcruntime140_1.dll; shipped with the Python embeddable package)'; license = 'Microsoft Distributable Code'; url = $null })
+    }
+
     $packageTable = [ordered]@{}
 
-    # 테스트 프로젝트의 패키지는 배포본에 들어가지 않는다.
+    # 테스트 프로젝트와 조사 자료(RESEARCH, 내려받은 원본 소스)의 패키지는 배포본에 들어가지 않는다.
     $projectFileList = Get-ChildItem $appDirectoryPath -Recurse -Filter *.csproj |
-        Where-Object { $_.FullName -notmatch '\\(bin|obj|publish)\\' } |
+        Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|RESEARCH)\\' } |
         Where-Object { $_.Name -notmatch 'Test\.csproj$' }
 
     foreach($projectFile in $projectFileList)
@@ -335,9 +342,9 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
 
 function Get-LicenseFileList([string]$appDirectoryPath)
 {
-    # 검증용 파이썬 가상 환경(.venv)의 패키지는 배포본에 들어가지 않는다.
+    # 검증용 파이썬 가상 환경(.venv)의 패키지와 조사 자료(RESEARCH)는 배포본에 들어가지 않는다.
     return Get-ChildItem $appDirectoryPath -Recurse -File -Include '*LICENSE*.txt', '*OFL*.txt' |
-        Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|\.venv)\\' } |
+        Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|\.venv|RESEARCH)\\' } |
         Sort-Object Name -Unique
 }
 
@@ -636,6 +643,16 @@ foreach($appDirectory in $appDirectoryList)
     if($name -eq 'BigPDF')
     {
         Copy-Item (Join-Path $appDirectory.FullName 'BigPDF\RESOURCE\THIRD-PARTY-NOTICES.txt') (Join-Path (Join-Path $stagePath 'LICENSES') 'BigPDF-THIRD-PARTY-LICENSES.txt')
+    }
+
+    # BigRegex는 내장한 Python 런타임 zip의 LICENSE.txt(PSF 라이선스와 함께 든 구성 요소·Microsoft 배포 조건)를 그대로 넣는다.
+    if($name -eq 'BigRegex')
+    {
+        $runtimeArchive = [System.IO.Compression.ZipFile]::OpenRead((Join-Path $appDirectory.FullName 'BigRegexLibrary\RESOURCE\PythonRuntime.zip'))
+
+        [System.IO.Compression.ZipFileExtensions]::ExtractToFile($runtimeArchive.GetEntry('LICENSE.txt'), (Join-Path (Join-Path $stagePath 'LICENSES') 'BigRegex-Python-LICENSE.txt'))
+
+        $runtimeArchive.Dispose()
     }
 
     if($name -eq 'BigRailway')

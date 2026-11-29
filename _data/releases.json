@@ -399,6 +399,14 @@
                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigReader-v1.0.0/BigReader-1.0.0-win-x64.zip",
                       "released":  "2026-11-18"
                   },
+    "BigRegex":  {
+                     "version":  "1.0.0",
+                     "zip":  "BigRegex-1.0.0-win-x64.zip",
+                     "size":  84349955,
+                     "sha256":  "d8f90f64665df97a315129902295356adbe68e7e6b22b45f656c775f989070fd",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRegex-v1.0.0/BigRegex-1.0.0-win-x64.zip",
+                     "released":  "2026-11-29"
+                 },
     "BigRemote":  {
                       "version":  "1.0.0",
                       "zip":  "BigRemote-1.0.0-win-x64.zip",

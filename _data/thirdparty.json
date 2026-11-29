@@ -1529,6 +1529,33 @@
                           "url":  null
                       }
                   ],
+    "BigRegex":  [
+                     {
+                         "name":  ".NET Runtime / WPF",
+                         "license":  "MIT",
+                         "url":  "https://github.com/dotnet/runtime"
+                     },
+                     {
+                         "name":  "Python 3.14.7 Windows embeddable package (python.exe, python314.dll, standard library, unicodedata), Copyright (c) 2001 Python Software Foundation",
+                         "license":  "PSF-2.0",
+                         "url":  "https://www.python.org"
+                     },
+                     {
+                         "name":  "Microsoft Visual C++ Runtime (vcruntime140.dll, vcruntime140_1.dll; shipped with the Python embeddable package)",
+                         "license":  "Microsoft Distributable Code",
+                         "url":  null
+                     },
+                     {
+                         "name":  "AvalonEdit",
+                         "license":  "MIT",
+                         "url":  "http://www.avalonedit.net/"
+                     },
+                     {
+                         "name":  "NanumGothicCoding",
+                         "license":  "SIL OFL 1.1",
+                         "url":  null
+                     }
+                 ],
     "BigRemote":  [
                       {
                           "name":  ".NET Runtime / WPF",
