@@ -455,6 +455,14 @@
                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSQL-v1.0.1/BigSQL-1.0.1-win-x64.zip",
                    "released":  "2026-11-30"
                },
+    "BigSQLite":  {
+                      "version":  "1.0.0",
+                      "zip":  "BigSQLite-1.0.0-win-x64.zip",
+                      "size":  72173910,
+                      "sha256":  "b6ae09d9752ead4d8f7f84b14bfe7ff37c25b16f8034459ff6231acc169b2f44",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSQLite-v1.0.0/BigSQLite-1.0.0-win-x64.zip",
+                      "released":  "2026-11-30"
+                  },
     "BigStartup":  {
                        "version":  "1.0.0",
                        "zip":  "BigStartup-1.0.0-win-x64.zip",

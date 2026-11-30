@@ -99,6 +99,7 @@ function Get-PackageLicense([string]$name, [string]$version)
         'FFmpeg.AutoGen'             = 'MIT'
         'BitMiracle.LibTiff.NET'     = 'BSD-3-Clause'
         'XmpCore'                    = 'BSD-3-Clause'
+        'SQLite'                     = 'Public domain'
     }
 
     $license    = $null
@@ -194,8 +195,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'matplotlib colormaps viridis, inferno'; license = 'CC0-1.0'; url = 'https://matplotlib.org/' })
     }
 
-    # BigCalendar·BigLH·BigClipboard : SQLitePCLRaw가 싣는 네이티브 SQLite
-    if(@('BigCalendar', 'BigLH', 'BigClipboard') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigCalendar·BigLH·BigClipboard·BigSQLite : SQLitePCLRaw가 싣는 네이티브 SQLite
+    if(@('BigCalendar', 'BigLH', 'BigClipboard', 'BigSQLite') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'SQLite (e_sqlite3)'; license = 'Public domain'; url = 'https://sqlite.org/copyright.html' })
     }

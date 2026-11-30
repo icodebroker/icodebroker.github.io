@@ -166,6 +166,7 @@ $settingFileTable = @{
     'BigJSON'       = 'APPDATA\BigJSON\BigJSON.json'
     'BigCSV'        = 'APPDATA\BigCSV\BigCSV.json'
     'BigSQL'        = 'APPDATA\BigSQL\BigSQL.json'
+    'BigSQLite'     = 'APPDATA\BigSQLite\BigSQLite.json'
     'BigMigration'  = 'APPDATA\BigMigration\BigMigration.json'
     'BigCURL'       = 'APPDATA\BigCURL\settings.json'
     'BigDocker'     = 'APPDATA\BigDocker\BigDocker.json'
