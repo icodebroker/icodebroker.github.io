@@ -16,6 +16,7 @@
 #   (관리자 앱을 일반 권한으로) ... -App BigDisk,BigPacket -RunAsInvoker
 #   (파일을 연 상태로) ... -App BigContourMap -OpenFile 'D:\UTILITY\BigContourMap\data\glo30_seorak.tif'
 #   (데이터 사본을 넣고) ... -App BigLH -ConfigurationFile 'D:\UTILITY\BigLH\publish\CONFIGURATION\BigLH.db'
+#   (exe가 여러 개인 앱) ... -App BigVideoStream -ExeName BigVideoStreamServer
 #   (관리자 PowerShell에서) powershell -ExecutionPolicy Bypass -File .\tools\Capture-Apps.ps1 -App BigDisk,BigPacket
 
 param(
@@ -37,6 +38,8 @@ param(
     [string]$OpenFile = '',
     # 이 파일들을 임시 실행 폴더의 CONFIGURATION에 복사해 둔다 (예: 데이터베이스 사본)
     [string[]]$ConfigurationFile = @(),
+    # publish 폴더의 exe 이름이 앱 이름과 다를 때 (설정 파일도 CONFIGURATION\<exe>.json, 결과는 capture\<언어>\<exe>.png)
+    [string]$ExeName = '',
     [int]$SettleSeconds = 4
 )
 
@@ -264,7 +267,8 @@ New-Item -ItemType Directory -Force $workRootPath | Out-Null
 
 foreach($name in $App)
 {
-    $exePath = Join-Path $utilityRootPath "$name\publish\$name.exe"
+    $exeFileName = if($ExeName) { $ExeName } else { $name }
+    $exePath     = Join-Path $utilityRootPath "$name\publish\$exeFileName.exe"
 
     if(-not (Test-Path $exePath)) { Write-Warning "$name : exe 없음"; continue }
 
@@ -343,7 +347,7 @@ foreach($name in $App)
     }
     else
     {
-        $settingFile = Join-Path $stagePath "CONFIGURATION\$name.json"
+        $settingFile = Join-Path $stagePath "CONFIGURATION\$exeFileName.json"
     }
 
     New-Item -ItemType Directory -Force (Split-Path -Parent $settingFile) | Out-Null
@@ -359,11 +363,11 @@ foreach($name in $App)
 
         if($OpenFile)
         {
-            $process = Start-Process -FilePath (Join-Path $stagePath "$name.exe") -ArgumentList ('"' + $OpenFile + '"') -WorkingDirectory $stagePath -PassThru
+            $process = Start-Process -FilePath (Join-Path $stagePath "$exeFileName.exe") -ArgumentList ('"' + $OpenFile + '"') -WorkingDirectory $stagePath -PassThru
         }
         else
         {
-            $process = Start-Process -FilePath (Join-Path $stagePath "$name.exe") -WorkingDirectory $stagePath -PassThru
+            $process = Start-Process -FilePath (Join-Path $stagePath "$exeFileName.exe") -WorkingDirectory $stagePath -PassThru
         }
 
         if($RunAsInvoker) { Remove-Item Env:__COMPAT_LAYER -ErrorAction SilentlyContinue }
@@ -454,7 +458,7 @@ foreach($name in $App)
 
         New-Item -ItemType Directory -Force $captureDirectoryPath | Out-Null
 
-        $imagePath = Join-Path $captureDirectoryPath 'image01.png'
+        $imagePath = Join-Path $captureDirectoryPath $(if($ExeName) { "$ExeName.png" } else { 'image01.png' })
         $blank     = [WindowCapture]::IsBlank($bitmap)
         if($keepAspect)
         {

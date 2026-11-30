@@ -1402,6 +1402,46 @@
     - path: '%LOCALAPPDATA%\BigRadio\FFMPEG\'
       text: { ko: "실행할 때 풀어 두는 FFmpeg DLL과 라이선스예요. 지워도 다시 풀어요.", en: "FFmpeg DLLs and license unpacked at startup. Safe to delete; they are unpacked again." }
 
+- name: BigVideoStream
+  category: media
+  summary: { ko: "내 PC 동영상 폴더를 RTSP로 내보내는 서버와 클라이언트", en: "An RTSP server for your video folder, plus a client" }
+  tagline: { ko: "PC에 있는 동영상을 다른 PC에서 바로 틀어요", en: "Play the videos on one PC from another" }
+  intro: { ko: "BigVideoStream은 서버(BigVideoStreamServer)와 클라이언트(BigVideoStreamClient) 두 프로그램으로 되어 있어요. 서버는 고른 폴더의 동영상을 RTSP로 내보내고, 클라이언트는 서버의 동영상 목록을 썸네일과 함께 보여 주고 골라서 재생해요. 영상은 다시 인코딩하지 않고 그대로 보내므로 H.264·H.265 동영상만 내보낼 수 있고, 소리는 AAC가 아니면 AAC로 바꿔 보내요. 클라이언트는 rtsp:// 주소를 직접 넣어 다른 RTSP 서버도 열 수 있어요.", en: "BigVideoStream comes as two apps, a server (BigVideoStreamServer) and a client (BigVideoStreamClient). The server streams the videos in a folder you choose over RTSP, and the client lists the server's videos with thumbnails so you can pick one and play it. Video is sent as is, without re-encoding, so only H.264 and H.265 videos can be streamed; audio that isn't AAC is converted to AAC. The client can also open other RTSP servers when you type an rtsp:// address." }
+  features:
+    - title: { ko: "폴더를 그대로 서버로", en: "A folder becomes a server" }
+      text: { ko: "MP4·MKV·MOV·M4V·AVI·TS 파일을 하위 폴더까지 찾아 목록을 만들고, 파일이 바뀌면 다시 읽어요. 길이·해상도·비트레이트·코덱을 보여 주고 지원하지 않는 코덱은 따로 표시해요.", en: "Lists MP4, MKV, MOV, M4V, AVI and TS files, including subfolders, and rescans when files change. Shows duration, resolution, bitrate and codec, and marks unsupported codecs." }
+    - title: { ko: "다시 인코딩하지 않는 송출", en: "Streaming without re-encoding" }
+      text: { ko: "H.264·H.265 영상을 그대로 RTP로 보내 CPU를 적게 써요. UDP와 TCP(인터리브) 전송, 탐색, 파일 끝에서 처음부터 반복을 지원해요.", en: "H.264 and H.265 video is sent over RTP as is, so CPU use stays low. Supports UDP and TCP (interleaved) transport, seeking and looping from the start at the end of a file." }
+    - title: { ko: "접속 관리", en: "Connection control" }
+      text: { ko: "세션 화면에서 누가 무엇을 보는지와 비트레이트를 보고 연결을 끊을 수 있어요. 전체·IP별 연결 수, 세션 수, 대역폭 제한과 Digest/Basic 인증을 설정해요.", en: "The Sessions view shows who is watching what and at what bitrate, and lets you disconnect a session. Set limits on total and per-IP connections, sessions and bandwidth, and turn on Digest/Basic authentication." }
+    - title: { ko: "목록과 썸네일로 고르는 클라이언트", en: "Pick from a list with thumbnails" }
+      text: { ko: "서버에 연결하면 동영상 목록을 썸네일과 함께 보여 주고 검색할 수 있어요. 최근 서버 10개를 기억하고, 끊기면 다시 연결해요.", en: "Connect to a server to see and search its videos with thumbnails. The last 10 servers are remembered, and the client reconnects if the stream drops." }
+    - title: { ko: "재생 조작", en: "Playback controls" }
+      text: { ko: "Space로 재생/일시 정지, ←/→로 10초 이동, M으로 음소거, F11로 전체 화면이에요. 화면 비율과 스트림 정보 표시를 고를 수 있어요.", en: "Space plays or pauses, Left/Right moves 10 seconds, M mutes and F11 goes full screen. Choose the aspect ratio and whether to show stream info." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "두 프로그램 모두 한국어/영어, 밝은/어두운 테마, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Both apps switch between Korean and English and light or dark themes, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "서버에 폴더 정하기", en: "Choose a folder on the server" }
+      text: { ko: "BigVideoStreamServer.exe를 실행하고 '미디어 폴더' 옆 '찾아보기'로 동영상 폴더를 고르세요. 처음에는 Windows 동영상 폴더가 잡혀 있어요. 목록이 바로 채워지고, 파일을 더한 뒤 '다시 스캔'을 눌러도 돼요.", en: "Run BigVideoStreamServer.exe and pick your video folder with Browse next to 'Media folder'. It starts with your Windows Videos folder. The list fills in right away, and you can click Rescan after adding files." }
+    - title: { ko: "서버 시작하기", en: "Start the server" }
+      text: { ko: "'▶ 시작'을 누르면 RTSP(8554)와 목록 API(8080) 주소가 위쪽에 나와요. 처음 시작할 때 Windows 방화벽이 물어보면 허용해야 다른 PC에서 들어올 수 있어요. 포트·인증·제한은 왼쪽 '설정'에서 바꾸고 '저장'을 누르세요.", en: "Click ▶ Start and the RTSP (8554) and catalog API (8080) addresses appear at the top. If Windows Firewall asks the first time, allow it so other PCs can connect. Change ports, authentication and limits under Settings on the left and click Save." }
+    - title: { ko: "클라이언트로 연결하기", en: "Connect with the client" }
+      text: { ko: "BigVideoStreamClient.exe를 실행하고 '서버' 칸에 서버 PC의 주소(예: 192.168.0.10)를 넣은 뒤 '연결'을 누르세요. 인증을 켰다면 사용자와 비밀번호도 넣어요.", en: "Run BigVideoStreamClient.exe, type the server PC's address (for example 192.168.0.10) in the Server box and click Connect. If authentication is on, enter the user name and password too." }
+    - title: { ko: "골라서 재생하기", en: "Pick and play" }
+      text: { ko: "왼쪽 목록에서 동영상을 두 번 클릭하거나 Enter를 누르면 재생돼요. 다른 RTSP 서버나 IP 카메라는 아래 URL 칸에 rtsp:// 주소를 넣고 'URL 열기'를 누르세요.", en: "Double-click a video in the list on the left, or press Enter, to play it. For other RTSP servers or IP cameras, type an rtsp:// address in the URL box below and click Open URL." }
+  uses: { ko: ["거실 PC에 모아 둔 동영상을 다른 방 PC에서 볼 때", "사내망에서 교육 영상을 여러 사람에게 내보낼 때", "RTSP 서버나 IP 카메라 스트림을 시험해 볼 때"], en: ["When you watch videos stored on one PC from a PC in another room", "When you stream training videos to several people on an office network", "When you want to test an RTSP server or IP camera stream"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigVideoStreamServer.json'
+      text: { ko: "서버의 미디어 폴더, 포트, 제한, 인증, 테마, 언어, 확대와 창을 저장해요. 비밀번호는 Windows DPAPI로 암호화해 다른 사용자나 PC에서는 풀 수 없어요. 지우면 처음 설정으로 돌아가요.", en: "The server's media folder, ports, limits, authentication, theme, language, zoom and window. The password is encrypted with Windows DPAPI and can't be decrypted by another user or PC. Deleting it resets these settings." }
+    - path: '[exe]\CONFIGURATION\BigVideoStreamClient.json'
+      text: { ko: "클라이언트의 최근 서버 10개, 마지막 URL, 전송 방식, 볼륨, 테마, 언어, 확대와 창을 저장해요. 비밀번호는 DPAPI로 암호화해요. 지우면 최근 서버 목록도 사라져요.", en: "The client's last 10 servers, last URL, transport, volume, theme, language, zoom and window. Passwords are encrypted with DPAPI. Deleting it also clears the recent server list." }
+    - path: '[exe]\LOG\'
+      text: { ko: "두 프로그램이 날짜별로 남기는 로그(yyyyMMdd.log)예요. 저절로 지워지지 않으니 필요 없으면 지워도 돼요.", en: "Daily logs (yyyyMMdd.log) written by both apps. They are not deleted automatically; delete them whenever you like." }
+    - path: '[exe]\THUMBNAIL\'
+      text: { ko: "서버가 동영상마다 만들어 두는 썸네일(JPEG)이에요. 지워도 다시 만들어요.", en: "Thumbnails (JPEG) the server makes for each video. Safe to delete; they are made again." }
+    - path: '%LOCALAPPDATA%\BigVideoStream\FFMPEG\'
+      text: { ko: "실행할 때 풀어 두는 FFmpeg DLL과 라이선스예요. 두 프로그램이 함께 쓰고, 지워도 다시 풀어요.", en: "FFmpeg DLLs and license unpacked at startup, shared by both apps. Safe to delete; they are unpacked again." }
+
 - name: BigAudio
   category: media
   summary: { ko: "이퀄라이저와 A-B 반복이 있는 오디오 플레이어", en: "Audio player with equalizer and A-B repeat" }

@@ -20,7 +20,9 @@ Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $utilityRootPath       = 'D:\UTILITY'
-$excludeNameList       = @('BigChat', 'BigVideoStream')
+$excludeNameList       = @('BigChat')
+# exe가 여러 개인 앱. 모두 같은 zip에 넣는다(나머지 앱은 publish\<앱>.exe 하나).
+$exeNameTable          = @{ 'BigVideoStream' = @('BigVideoStreamServer', 'BigVideoStreamClient') }
 # GPL 구성 요소(libmpv)가 들어 있어 실행 파일 전체가 GPL-2.0-or-later인 앱. README·릴리스 노트의 조건이 다르고 zip에 GPL 전문을 넣는다.
 $gplAppList            = @('BigPlayer')
 $gplLicenseFilePath    = Join-Path $PSScriptRoot 'licenses\GPL-2.0-LICENSE.txt'
@@ -158,6 +160,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
     if(@('BigRadio', 'BigAudio', 'BigWave') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'FFmpeg n8.1.3 (avcodec, avformat, avutil, swresample; shared DLLs)'; license = 'LGPL-3.0-or-later'; url = 'https://ffmpeg.org' })
+    }
+
+    # BigVideoStream도 같은 빌드에 avdevice·avfilter·swscale을 더 넣었다 (%LOCALAPPDATA%\BigVideoStream\FFMPEG).
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigVideoStream')
+    {
+        [void]$list.Add([ordered]@{ name = 'FFmpeg n8.1.3 (avcodec, avdevice, avfilter, avformat, avutil, swresample, swscale; shared DLLs)'; license = 'LGPL-3.0-or-later'; url = 'https://ffmpeg.org' })
     }
 
     # exe에 내장된 데이터 (출처 표기가 필요한 것 포함)
@@ -356,8 +364,17 @@ function Get-LicenseFileList([string]$appDirectoryPath)
         Sort-Object Name -Unique
 }
 
-function Get-ReadmeText([string]$name, [string]$version)
+function Get-ReadmeText([string]$name, [string]$version, [string[]]$exeNameList)
 {
+    $runTextKo = "$name.exe를 두 번 클릭하면 실행됩니다."
+    $runTextEn = "Double-click $name.exe to start."
+
+    if($exeNameList.Count -gt 1)
+    {
+        $runTextKo = (($exeNameList | ForEach-Object { "$_.exe" }) -join ' 또는 ') + '를 두 번 클릭하면 실행됩니다.'
+        $runTextEn = 'Double-click ' + (($exeNameList | ForEach-Object { "$_.exe" }) -join ' or ') + ' to start.'
+    }
+
     if($gplAppList -contains $name)
     {
         return @"
@@ -366,7 +383,7 @@ $name $version
 
 [한국어]
 
-설치 없이 바로 쓰는 무료 프로그램입니다. $name.exe를 두 번 클릭하면 실행됩니다.
+설치 없이 바로 쓰는 무료 프로그램입니다. $runTextKo
 Windows 10/11 64비트에서 돌아가며 .NET을 따로 설치할 필요가 없습니다.
 
 소개와 새 버전: $siteUrl/apps/$name/
@@ -384,7 +401,7 @@ GPL 조건에 따라 복사·수정·재배포할 수 있습니다. GPL 전문�
 
 [English]
 
-A free app that runs without installing. Double-click $name.exe to start.
+A free app that runs without installing. $runTextEn
 Runs on Windows 10/11 (64-bit). No .NET installation needed.
 
 About and updates: $siteUrl/en/apps/$name/
@@ -413,7 +430,7 @@ $name $version
 
 [한국어]
 
-설치 없이 바로 쓰는 무료 프로그램입니다. $name.exe를 두 번 클릭하면 실행됩니다.
+설치 없이 바로 쓰는 무료 프로그램입니다. $runTextKo
 Windows 10/11 64비트에서 돌아가며 .NET을 따로 설치할 필요가 없습니다.
 
 소개와 새 버전: $siteUrl/apps/$name/
@@ -430,7 +447,7 @@ THIRD-PARTY-NOTICES.txt와 LICENSES 폴더를 보세요.
 
 [English]
 
-A free app that runs without installing. Double-click $name.exe to start.
+A free app that runs without installing. $runTextEn
 Runs on Windows 10/11 (64-bit). No .NET installation needed.
 
 About and updates: $siteUrl/en/apps/$name/
@@ -586,10 +603,14 @@ $summaryList = New-Object System.Collections.ArrayList
 
 foreach($appDirectory in $appDirectoryList)
 {
-    $name    = $appDirectory.Name
-    $exePath = Join-Path $appDirectory.FullName "publish\$name.exe"
+    $name        = $appDirectory.Name
+    $exeNameList = @($name)
 
-    if(-not (Test-Path $exePath))
+    if($exeNameTable.ContainsKey($name)) { $exeNameList = $exeNameTable[$name] }
+
+    $exePathList = @($exeNameList | ForEach-Object { Join-Path $appDirectory.FullName "publish\$_.exe" })
+
+    if($exePathList | Where-Object { -not (Test-Path $_) })
     {
         Write-Host "건너뜀 (publish exe 없음): $name"
         continue
@@ -597,7 +618,7 @@ foreach($appDirectory in $appDirectoryList)
 
     #region 버전·zip 이름
 
-    $projectFile = Get-ChildItem $appDirectory.FullName -Recurse -Filter "$name.csproj" |
+    $projectFile = Get-ChildItem $appDirectory.FullName -Recurse -Filter "$($exeNameList[0]).csproj" |
         Where-Object { $_.FullName -notmatch '\\(bin|obj|publish)\\' } |
         Select-Object -First 1
 
@@ -625,11 +646,11 @@ foreach($appDirectory in $appDirectoryList)
 
     New-Item -ItemType Directory -Force (Join-Path $stagePath 'LICENSES') | Out-Null
 
-    Copy-Item $exePath $stagePath
+    Copy-Item $exePathList $stagePath
 
     $thirdPartyList = Get-ThirdPartyList $appDirectory.FullName
 
-    [System.IO.File]::WriteAllText((Join-Path $stagePath 'README.txt'), (Get-ReadmeText $name $version).Replace("`r`n", "`n").Replace("`n", "`r`n"), $utf8Bom)
+    [System.IO.File]::WriteAllText((Join-Path $stagePath 'README.txt'), (Get-ReadmeText $name $version $exeNameList).Replace("`r`n", "`n").Replace("`n", "`r`n"), $utf8Bom)
     [System.IO.File]::WriteAllText((Join-Path $stagePath 'THIRD-PARTY-NOTICES.txt'), (Get-NoticeText $name $thirdPartyList).Replace("`r`n", "`n").Replace("`n", "`r`n"), $utf8Bom)
 
     foreach($licenseFile in (Get-LicenseFileList $appDirectory.FullName))
