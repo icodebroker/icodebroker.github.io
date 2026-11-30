@@ -1226,6 +1226,36 @@
     - path: '%TEMP%\BigHosts'
       text: { ko: "관리자 권한 저장에 넘기는 요청 파일을 잠깐 두는 곳이에요. 저장이 끝나면 지워요.", en: "Holds the request handed to the administrator save for a moment. It is deleted when the save finishes." }
 
+- name: BigPing
+  category: network
+  summary: { ko: "여러 호스트에 동시에 핑을 보내고 지연을 그래프로 보기", en: "Ping many hosts at once and watch latency as graphs" }
+  tagline: { ko: "어느 구간이 언제 느려지고 끊겼는지 한눈에 보세요", en: "See at a glance which host slowed down or dropped, and when" }
+  intro: { ko: "BigPing은 여러 호스트에 일정한 간격으로 ICMP 핑을 보내고 호스트마다 응답 시간 그래프와 통계를 보여 주는 프로그램이에요. 관리자 권한 없이 실행되고, 응답 시간은 1ms 단위로 끊지 않고 마이크로초까지 재요. 그래프에는 응답 시간의 범위와 중앙값, 손실과 측정 공백을 구분해 그리고, 최소·중앙값·p95·최대, 지터, 손실률과 실패 원인을 함께 보여 줘요. 측정 기록은 CSV로 내보내 다른 도구에서 다시 계산할 수 있어요.", en: "BigPing sends ICMP pings to many hosts at a fixed interval and shows a latency graph and statistics for each host. It runs without administrator rights and measures round-trip time in microseconds instead of whole milliseconds. The graph shows the latency range and median and keeps losses apart from gaps in measurement, next to the minimum, median, p95 and maximum, jitter, loss rate and the reasons for failures. The records can be exported to CSV so you can recalculate them in other tools." }
+  features:
+    - title: { ko: "여러 호스트 동시 측정", en: "Many hosts at once" }
+      text: { ko: "이름이나 IP 주소를 쉼표나 공백으로 나눠 한 번에 최대 50개까지 추가할 수 있어요. 간격은 0.5~10초, 시간 초과는 0.5~5초 중에서 고르고, 호스트마다 보내는 시각을 엇갈려 한꺼번에 몰리지 않게 해요.", en: "Add up to 50 names or IP addresses at once, separated by commas or spaces. Pick an interval from 0.5 to 10 seconds and a timeout from 0.5 to 5 seconds; send times are staggered between hosts so the pings do not go out in bursts." }
+    - title: { ko: "정직한 지연 그래프", en: "Honest latency graphs" }
+      text: { ko: "그래프 칸마다 최소~최대 띠와 중앙값 선을 그리고, 손실은 빨간 세로선, 측정 공백과 DNS 실패는 회색으로 표시해요. 손실이나 공백을 넘어서 선을 잇지 않아 빈 구간을 정상처럼 보이게 만들지 않아요. 그래프 창은 5분부터 24시간까지 고를 수 있어요.", en: "Each graph column shows a min-to-max band with a median line; losses are red vertical lines and gaps or DNS failures are gray. Lines are never drawn across a loss or gap, so missing periods do not look normal. The graph window ranges from 5 minutes to 24 hours." }
+    - title: { ko: "통계와 실패 원인", en: "Statistics and failure reasons" }
+      text: { ko: "호스트마다 최소/중앙값/p95/최대, 지터(연속으로 성공한 응답 사이 응답 시간 차이의 평균), 손실률과 가장 길게 이어진 손실 수를 보여 줘요. 실패는 시간 초과·도달 불가·TTL 만료·잘못된 응답·DNS 실패로 나눠 세요.", en: "Each host shows min/median/p95/max, jitter (the mean difference in round-trip time between consecutive successful replies), loss rate and the longest run of losses. Failures are counted separately as timeout, unreachable, TTL expired, bad reply and DNS failure." }
+    - title: { ko: "밀리지 않는 측정 일정", en: "A schedule that does not drift" }
+      text: { ko: "보내는 시각을 시작 시각 기준으로 미리 정해 두어 오래 측정해도 간격이 밀리지 않아요. PC가 바빠 한 간격 넘게 늦어지면 놓친 칸은 몰아서 보내지 않고 그래프에 공백으로 남겨요. 이름은 10분마다 다시 조회해 주소가 바뀌어도 따라가요.", en: "Send times are fixed in advance from the start time, so the interval does not drift over long runs. If the PC falls more than one interval behind, the missed slots are left as gaps in the graph instead of being sent all at once. Names are looked up again every 10 minutes to follow address changes." }
+    - title: { ko: "CSV 내보내기", en: "CSV export" }
+      text: { ko: "호스트마다 최근 86,400개(1초 간격이면 24시간)의 기록을 메모리에 두고, 예정 시각·송신 지연·상태·마이크로초 응답 시간·ICMP 자체 값(ms)·TTL·응답 주소를 CSV로 내보내요. 기록은 따로 저장하지 않으니 남기려면 내보내세요.", en: "The latest 86,400 records per host (24 hours at a 1-second interval) are kept in memory and can be exported to CSV with the scheduled time, send delay, status, round-trip time in microseconds, ICMP's own value in ms, TTL and reply address. Records are not saved otherwise, so export them to keep them." }
+  howto:
+    - title: { ko: "호스트 추가하기", en: "Add hosts" }
+      text: { ko: "'호스트' 칸에 이름이나 IP 주소를 입력하고 Enter나 '추가'를 누르세요. 쉼표나 공백으로 나눠 여러 개를 한 번에 넣을 수 있고, 카드의 '제거'로 뺄 수 있어요.", en: "Type a name or IP address in the 'Host' box and press Enter or click 'Add'. Separate several with commas or spaces, and use 'Remove' on a card to take one out." }
+    - title: { ko: "측정 시작하기", en: "Start monitoring" }
+      text: { ko: "'간격'·'시간 초과'·'그래프 창'을 고르고 '측정 시작'(F5)을 누르세요. 다시 누르면 멈춰요. 측정 중에 끄면 다음에 실행할 때 같은 호스트로 바로 측정을 이어 가요.", en: "Choose 'Interval', 'Timeout' and 'Window', then click 'Start' (F5). Press it again to stop. If you close the program while monitoring, it starts monitoring the same hosts again the next time it runs." }
+    - title: { ko: "그래프와 통계 읽기", en: "Read the graphs and statistics" }
+      text: { ko: "카드 왼쪽에 마지막 응답 시간과 통계가, 오른쪽에 그래프가 나와요. 빨간 세로선은 응답이 없던 때, 회색은 측정하지 못했거나 이름을 찾지 못한 때예요. 화면이 작으면 Ctrl + +/−로 확대하세요.", en: "The left side of each card shows the last round-trip time and statistics, and the right side shows the graph. Red vertical lines mark missing replies, and gray marks times that were not measured or when the name could not be resolved. Use Ctrl + +/− to zoom the screen." }
+    - title: { ko: "CSV로 내보내기", en: "Export to CSV" }
+      text: { ko: "'CSV 내보내기'나 '파일 → CSV로 내보내기'를 누르고 저장할 파일을 고르세요. 모든 호스트의 기록이 한 파일에 들어가요.", en: "Click 'Export CSV' or 'File → Export to CSV' and choose a file. The records of all hosts go into one file." }
+  uses: { ko: ["인터넷이 가끔 끊기거나 느려질 때 공유기·회선·외부 서버 중 어디서 생기는지 확인할 때", "공유기·게이트웨이·외부 서버까지의 지연을 나란히 비교할 때", "서버 이전이나 회선 변경 전후의 지연과 손실을 기록해 둘 때"], en: ["When your connection sometimes drops or slows and you want to see whether the router, the line or an outside server is at fault", "When you compare latency to your router, gateway and outside servers side by side", "When you record latency and loss before and after moving a server or changing a line"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigPing.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 호스트 목록, 간격·시간 초과·그래프 창, 측정 중 여부를 저장해요. 측정 기록은 저장하지 않아요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window position, the host list, interval, timeout, graph window and whether monitoring was on. Measurement records are not saved. Deleting it resets these settings." }
+
 - name: BigImageView
   category: media
   summary: { ko: "썸네일로 빠르게 훑는 이미지 뷰어", en: "An image viewer for browsing by thumbnail" }

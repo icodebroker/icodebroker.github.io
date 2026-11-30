@@ -375,6 +375,14 @@
                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPiano-v1.0.0/BigPiano-1.0.0-win-x64.zip",
                      "released":  "2026-11-18"
                  },
+    "BigPing":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigPing-1.0.0-win-x64.zip",
+                    "size":  66316170,
+                    "sha256":  "b75f9af6c5ba55515950d87b7566004138d77c792841cad1af9a098f3602b694",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPing-v1.0.0/BigPing-1.0.0-win-x64.zip",
+                    "released":  "2026-11-30"
+                },
     "BigPlayer":  {
                       "version":  "1.0.1",
                       "zip":  "BigPlayer-1.0.1-win-x64.zip",
