@@ -448,12 +448,12 @@
                   "released":  "2026-11-28"
               },
     "BigSQL":  {
-                   "version":  "1.0.0",
-                   "zip":  "BigSQL-1.0.0-win-x64.zip",
-                   "size":  71524431,
-                   "sha256":  "911a441e89c4867adafde447ac02dc79edc38c0e343bb9909a986aab8141b83e",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSQL-v1.0.0/BigSQL-1.0.0-win-x64.zip",
-                   "released":  "2026-11-18"
+                   "version":  "1.0.1",
+                   "zip":  "BigSQL-1.0.1-win-x64.zip",
+                   "size":  71524894,
+                   "sha256":  "c7f0911c19b1b875f0229bfe3c96b25524aad793ee500cb8ddc418be1711244b",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSQL-v1.0.1/BigSQL-1.0.1-win-x64.zip",
+                   "released":  "2026-11-30"
                },
     "BigStartup":  {
                        "version":  "1.0.0",

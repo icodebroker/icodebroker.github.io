@@ -735,7 +735,7 @@
     - title: { ko: "접속·쿼리 목록", en: "Saved connections & queries" }
       text: { ko: "이름 붙인 접속 목록(SSL 모드, 비밀번호 암호화 저장)과 쿼리 목록을 저장해 두고 다시 써요.", en: "Keep named connections (with SSL mode and encrypted passwords) and a named query list for reuse." }
     - title: { ko: "보기 설정", en: "View options" }
-      text: { ko: "한국어/영어 화면, 다크/라이트 모드, Ctrl +/−로 확대·축소, 글꼴 크기 설정을 지원해요.", en: "Korean/English UI, dark/light mode, Ctrl +/− zoom and a font size setting." }
+      text: { ko: "한국어/영어 화면, 다크/라이트 모드, 도구 모음의 확대 버튼이나 Ctrl +/−/0으로 확대·축소(접속 창 같은 대화 상자도 같은 배율로 열려요), 글꼴 크기 설정을 지원해요.", en: "Korean/English UI, dark/light mode, zoom with the toolbar zoom buttons or Ctrl +/−/0 (dialogs such as the Connection window open at the same zoom), and a font size setting." }
   howto:
     - title: { ko: "서버에 접속하기", en: "Connect to a server" }
       text: { ko: "도구 모음의 '접속'을 누르면 'PostgreSQL 접속' 창이 열려요. '새로'를 누르고 호스트·포트·사용자·패스워드·SSL 모드를 넣은 뒤 '목록'으로 데이터베이스를 골라요. '저장'하면 접속 목록에 남고, '접속'(또는 목록에서 두 번 클릭)으로 연결돼요.", en: "Click Connect on the toolbar to open the PostgreSQL Connection window. Click New, enter the host, port, user, password and SSL mode, then pick a database with List. Save keeps it in the connection list, and Connect (or double-clicking it in the list) opens the connection." }
