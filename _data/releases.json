@@ -239,6 +239,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHash-v1.0.0/BigHash-1.0.0-win-x64.zip",
                     "released":  "2026-11-28"
                 },
+    "BigHex":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigHex-1.0.0-win-x64.zip",
+                   "size":  66318878,
+                   "sha256":  "2cbbc1ca5b46c350acdc08f1a746289bb1b48bc1b0a387f21b15519d89090c9f",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHex-v1.0.0/BigHex-1.0.0-win-x64.zip",
+                   "released":  "2026-11-30"
+               },
     "BigHosts":  {
                      "version":  "1.0.0",
                      "zip":  "BigHosts-1.0.0-win-x64.zip",

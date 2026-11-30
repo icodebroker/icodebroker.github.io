@@ -311,7 +311,41 @@
   uses: { ko: ["내려받은 설치 파일이 배포처에서 밝힌 SHA-256과 같은지 확인할 때", "여러 파일을 옮기거나 백업한 뒤 손상 없이 복사됐는지 확인할 때", "다른 사람에게 보낼 파일의 체크섬 파일을 만들어 함께 줄 때"], en: ["When you want to check that a downloaded installer matches the SHA-256 published by its source", "When you want to confirm that files were copied without damage after a move or backup", "When you want to make a checksum file to send along with files you share"] }
   data_files:
     - path: '[exe]\CONFIGURATION\BigHash.json'
-      text: { ko: "테마, 언어, 확대, 창 위치만 저장해요. 파일 목록과 해시는 저장하지 않아요.", en: "Only theme, language, zoom and window position. The file list and hashes are not saved." }
+      text: { ko: "테마, 언어, 확대, 창 위치만 저장해요. 파일 목록과 해시는 저장하지 않아요.", en: "Only theme, language, zoom and window position. The file list andhashes are not saved." }
+
+- name: BigHex
+  category: files
+  summary: { ko: "대용량 파일 16진수 뷰어·편집기", en: "A hex viewer and editor for large files" }
+  tagline: { ko: "몇 GB 파일도 바로 열고, 바꾼 바이트만 안전하게 저장해요", en: "Open multi-gigabyte files instantly and save only the bytes you changed, safely" }
+  intro: { ko: "BigHex는 파일을 16진수와 ASCII로 보여 주고 바이트를 고치는 프로그램이에요. 파일을 통째로 메모리에 올리지 않고 화면에 보이는 부분만 읽기 때문에 몇 GB짜리 파일도 바로 열려요. 바이트 시퀀스를 ?? 와일드카드와 함께 찾아 강조하고, 저장할 때는 먼저 기록을 남겨 두어 저장 중에 프로그램이 꺼져도 다음 실행 때 파일을 저장 전이나 저장 후 상태로 맞춰 놓아요.", en: "BigHex shows a file as hex and ASCII and lets you edit its bytes. It reads only the part shown on screen instead of loading the whole file into memory, so even multi-gigabyte files open right away. It finds byte sequences, with ?? wildcards, and highlights them, and it writes a record before saving, so if the program is shut down mid-save, the next run puts the file back to its state before or after the save." }
+  features:
+    - title: { ko: "큰 파일도 바로 열기", en: "Large files open instantly" }
+      text: { ko: "화면에 보이는 부분만 읽어서 파일 크기와 상관없이 바로 열리고 부드럽게 스크롤돼요. 16진수 오프셋을 입력하면 그 위치로 바로 이동해요. 읽기 전용 파일이나 다른 프로그램이 쓰는 중인 파일은 '보기 전용'으로 열어요.", en: "Only the part on screen is read, so files open right away and scroll smoothly whatever their size. Type a hex offset to jump straight to it. Read-only files and files another program is writing open as 'Read-only'." }
+    - title: { ko: "덮어쓰기와 삽입·삭제", en: "Overwrite, insert and delete" }
+      text: { ko: "16진수 칸이나 ASCII 칸에 바로 입력해 바이트를 고쳐요. Insert 키로 삽입 모드로 바꾸면 바이트를 끼워 넣을 수 있고, Delete·Backspace로 지울 수 있어요. 실행 취소는 10,000번까지, 복사·붙여넣기는 16진수 문자열로 16MiB까지 돼요.", en: "Type straight into the hex or ASCII column to change bytes. Press Insert to switch to insert mode and add bytes, and delete them with Delete or Backspace. Undo goes back up to 10,000 steps, and copy and paste use hex strings of up to 16 MiB." }
+    - title: { ko: "바이트 시퀀스 찾기", en: "Find byte sequences" }
+      text: { ko: "DE AD ?? EF처럼 16진수로 입력하고, ??는 아무 바이트와 일치해요. 이전·다음 찾기는 끝에 닿으면 반대쪽 끝부터 이어서 찾고, 화면에 보이는 일치는 모두 강조해요. '개수'로 파일 전체의 일치 수를 세고, 오래 걸리면 취소할 수 있어요.", en: "Enter hex such as DE AD ?? EF, where ?? matches any byte. Find previous and next wrap around to the other end, and every match on screen is highlighted. 'Count' counts the matches in the whole file and can be canceled if it takes long." }
+    - title: { ko: "바꾼 부분만 저장", en: "Save only what changed" }
+      text: { ko: "길이가 그대로면 바꾼 바이트만 제자리에 써서 큰 파일도 바로 저장돼요. 쓰기 전에 옛 바이트를 기록해 두어서, 저장 중에 강제로 꺼져도 다음 실행 때 저장을 마친 상태로 두거나 저장 전으로 되돌려요.", en: "If the length stays the same, only the changed bytes are written in place, so even large files save right away. The old bytes are recorded before writing, so if the program is shut down mid-save, the next run keeps the finished save or restores the content from before it." }
+    - title: { ko: "길이가 바뀌면 새 파일로 교체", en: "Length changes replace the file safely" }
+      text: { ko: "삽입·삭제로 길이가 바뀌면 같은 폴더에 새 파일을 다 쓴 뒤 원본과 바꿔요. 만든 날짜·속성·권한은 그대로 옮기고, 하드 링크나 대체 데이터 스트림처럼 사라질 것이 있으면 먼저 알려 줘요. 저장에 실패하면 원본은 바뀌지 않아요.", en: "When inserts or deletes change the length, a new file is fully written in the same folder and then swapped with the original. The creation date, attributes and permissions carry over, and you are warned first if something would be lost, such as hard links or alternate data streams. If saving fails, the original is not changed." }
+    - title: { ko: "다른 프로그램의 변경 감지", en: "Detects changes by other programs" }
+      text: { ko: "파일을 연 뒤 다른 프로그램이 바꾸면 다시 읽을지 물어요. 편집 중이면 덮어쓰지 않고 저장을 막아서, 다른 이름으로 저장하거나 다시 읽을 수 있게 해요.", en: "If another program changes the file after you open it, BigHex asks whether to reload. If you have edits, it blocks saving instead of overwriting, so you can save under another name or reload." }
+  howto:
+    - title: { ko: "파일 열기", en: "Open a file" }
+      text: { ko: "'열기'(Ctrl+O)를 눌러 파일을 고르세요. 아래쪽 상태 표시줄에 커서의 오프셋과 파일 길이, 선택한 바이트 수가 나와요.", en: "Click 'Open' (Ctrl+O) and pick a file. The status bar at the bottom shows the cursor offset, the file length and the number of selected bytes." }
+    - title: { ko: "바이트 고치기", en: "Edit bytes" }
+      text: { ko: "고칠 위치를 누르고 16진수를 입력하세요. Tab으로 16진수 칸과 ASCII 칸을 오가고, Insert로 덮어쓰기와 삽입을 바꿔요. Ctrl+Z로 실행 취소, Ctrl+Y로 다시 실행해요.", en: "Click where you want to edit and type hex digits. Tab moves between the hex and ASCII columns, and Insert switches between overwrite and insert. Ctrl+Z undoes and Ctrl+Y redoes." }
+    - title: { ko: "찾기와 이동", en: "Find and go to" }
+      text: { ko: "'검색'(Ctrl+F)에 DE AD ?? EF처럼 입력하고 '다음'(F3)이나 '이전'(Shift+F3)을 누르세요. 특정 위치로 가려면 '오프셋'(Ctrl+G)에 1F400이나 0x1F400처럼 입력하고 '이동'을 누르세요.", en: "Type something like DE AD ?? EF in 'Find' (Ctrl+F) and click 'Next' (F3) or 'Prev' (Shift+F3). To jump to a position, type 1F400 or 0x1F400 in 'Offset' (Ctrl+G) and click 'Go'." }
+    - title: { ko: "저장하기", en: "Save" }
+      text: { ko: "'저장'(Ctrl+S)을 누르면 바꾼 부분만 저장되고, 길이가 바뀌었으면 파일 전체를 새로 써요. '다른 이름'(Ctrl+Shift+S)으로 원본을 두고 새 파일로 저장할 수도 있어요. 화면이 작으면 Ctrl + +/−로 확대하세요.", en: "Click 'Save' (Ctrl+S) to save only the changed bytes; if the length changed, the whole file is rewritten. Use 'Save As' (Ctrl+Shift+S) to keep the original and save a new file. Use Ctrl + +/− to zoom the screen." }
+  uses: { ko: ["파일 형식의 머리말이나 매직 넘버를 직접 확인하거나 고칠 때", "몇 GB짜리 덤프나 디스크 이미지에서 특정 바이트 패턴을 찾을 때", "깨진 파일의 일부 바이트를 고쳐 다시 열리게 할 때"], en: ["When you want to check or fix a file format's header or magic number by hand", "When you look for a byte pattern in a multi-gigabyte dump or disk image", "When you patch a few bytes of a broken file so it opens again"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigHex.json'
+      text: { ko: "테마, 언어, 확대, 창 위치만 저장해요. 연 파일이나 편집 내용은 저장하지 않아요.", en: "Only theme, language, zoom and window position. Opened files and edits are not saved." }
+    - path: '[exe]\CONFIGURATION\JOURNAL'
+      text: { ko: "저장하는 동안 옛 바이트나 임시 파일 위치를 기록해요. 저장이 끝나면 지워지고, 남아 있으면 다음 실행 때 읽어 파일을 저장 전이나 저장 후 상태로 맞춘 뒤 지워요. 길이가 바뀐 저장은 대상 파일과 같은 폴더에 .~BigHex-*.tmp 임시 파일을 잠시 만들어요.", en: "Records the old bytes or the temporary file location while saving. It is deleted when the save finishes; if it remains, the next run reads it, puts the file back to its state before or after the save, then deletes it. Saves that change the length briefly create a .~BigHex-*.tmp file in the same folder as the target file." }
 
 - name: BigFTP
   category: files
