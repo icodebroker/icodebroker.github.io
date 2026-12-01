@@ -296,12 +296,12 @@
                         "released":  "2026-11-18"
                     },
     "BigLauncher":  {
-                        "version":  "1.0.2",
-                        "zip":  "BigLauncher-1.0.2-win-x64.zip",
-                        "size":  60256016,
-                        "sha256":  "507aba7623e0768e29ae460c7523fc1426f7fbd9fedd70558766ab9883f89e56",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLauncher-v1.0.2/BigLauncher-1.0.2-win-x64.zip",
-                        "released":  "2026-11-28"
+                        "version":  "1.0.3",
+                        "zip":  "BigLauncher-1.0.3-win-x64.zip",
+                        "size":  60257055,
+                        "sha256":  "5304b0735a86be16b26c7480ab6a4e8a802d5a0c4b2f7ecd291d3a56cec07b11",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLauncher-v1.0.3/BigLauncher-1.0.3-win-x64.zip",
+                        "released":  "2026-12-02"
                     },
     "BigLH":  {
                   "version":  "1.0.1",
