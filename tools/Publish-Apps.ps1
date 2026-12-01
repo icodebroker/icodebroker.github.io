@@ -32,6 +32,9 @@ $railwayDataFilePath   = Join-Path $utilityRootPath 'BigRailway\BigRailwayLibrar
 $repository            = 'icodebroker/icodebroker.github.io'
 $siteUrl               = 'https://icodebroker.github.io'
 $nugetPackageRootPath  = 'D:\NugetPackages'
+# BigImageConvert에 내장한 libvips(NetVips.Native.win-x64)는 LGPL이라 zip에 LGPL-3.0 전문과 패키지의 구성 요소 고지를 넣는다.
+$lgplLicenseFilePath   = Join-Path $PSScriptRoot 'licenses\LGPL-3.0-LICENSE.txt'
+$libvipsNoticeFilePath = Join-Path $nugetPackageRootPath 'netvips.native.win-x64\8.18.8\THIRD-PARTY-NOTICES.md'
 $siteRootPath          = Split-Path -Parent $PSScriptRoot
 $releaseFilePath       = Join-Path $siteRootPath '_data\releases.json'
 $thirdPartyFilePath    = Join-Path $siteRootPath '_data\thirdparty.json'
@@ -288,6 +291,45 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigScribe')
     {
         [void]$list.Add([ordered]@{ name = 'Microsoft Visual C++ Runtime (msvcp140.dll, vcomp140.dll, vcruntime140.dll, vcruntime140_1.dll)'; license = 'Microsoft Distributable Code'; url = $null })
+    }
+
+    # BigImageConvert : NetVips.Native.win-x64 8.18.8의 libvips-42.dll에 정적으로 들어 있는 구성 요소 (THIRD-PARTY-NOTICES.md·versions.json, 전문은 zip의 LICENSES)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigImageConvert')
+    {
+        foreach($item in @(
+            @('libvips 8.18.8', 'LGPL-3.0-or-later', 'https://www.libvips.org'),
+            @('aom 3.15.3', 'BSD-2-Clause, AOM Patent License 1.0', 'https://aomedia.org'),
+            @('cairo 1.18.6', 'MPL-1.1', 'https://www.cairographics.org'),
+            @('cgif 0.5.4', 'MIT', 'https://github.com/dloebl/cgif'),
+            @('expat 2.11.0', 'MIT', 'https://libexpat.github.io'),
+            @('fontconfig 2.18.4', 'fontconfig License', 'https://www.freedesktop.org/wiki/Software/fontconfig/'),
+            @('FreeType 2.15.0', 'FTL', 'https://freetype.org'),
+            @('fribidi 1.0.18', 'LGPL-3.0', 'https://github.com/fribidi/fribidi'),
+            @('GLib 2.91.0', 'LGPL-3.0', 'https://gitlab.gnome.org/GNOME/glib'),
+            @('HarfBuzz 15.2.0', 'MIT', 'https://harfbuzz.github.io'),
+            @('Highway 1.4.0', 'BSD-3-Clause', 'https://github.com/google/highway'),
+            @('Little CMS 2.20', 'MIT', 'https://www.littlecms.com'),
+            @('libarchive 3.8.11', 'BSD-2-Clause', 'https://www.libarchive.org'),
+            @('libexif 0.6.26', 'LGPL-3.0', 'https://libexif.github.io'),
+            @('libffi 3.8.2', 'MIT', 'https://sourceware.org/libffi/'),
+            @('libheif 1.23.7', 'LGPL-3.0', 'https://github.com/strukturag/libheif'),
+            @('libimagequant 2.4.1', 'BSD-2-Clause', 'https://github.com/lovell/libimagequant'),
+            @('libnsgif', 'MIT', 'https://www.netsurf-browser.org/projects/libnsgif/'),
+            @('libpng 1.6.59', 'libpng-2.0', 'http://www.libpng.org/pub/png/libpng.html'),
+            @('librsvg 2.63.4', 'LGPL-3.0', 'https://gitlab.gnome.org/GNOME/librsvg'),
+            @('libtiff 4.7.2', 'libtiff License', 'https://libtiff.gitlab.io/libtiff/'),
+            @('libultrahdr 2.0.2', 'MIT', 'https://github.com/google/libultrahdr'),
+            @('libwebp 1.6.0', 'BSD-3-Clause', 'https://chromium.googlesource.com/webm/libwebp'),
+            @('libxml2 2.15.4', 'MIT', 'https://gitlab.gnome.org/GNOME/libxml2'),
+            @('Pango 1.58.2', 'LGPL-3.0', 'https://gitlab.gnome.org/GNOME/pango'),
+            @('pixman 0.46.4', 'MIT', 'https://www.pixman.org'),
+            @('proxy-libintl 0.5', 'LGPL-3.0', 'https://github.com/frida/proxy-libintl'),
+            @('zlib-ng 2.3.3', 'Zlib', 'https://github.com/zlib-ng/zlib-ng')))
+        {
+            [void]$list.Add([ordered]@{ name = $item[0] + ' (in libvips-42.dll)'; license = $item[1]; url = $item[2] })
+        }
+
+        [void]$list.Add([ordered]@{ name = 'mozjpeg 0826579 (in libvips-42.dll). This software is based in part on the work of the Independent JPEG Group.'; license = 'Zlib, IJG, BSD-3-Clause'; url = 'https://github.com/mozilla/mozjpeg' })
     }
 
     $packageTable = [ordered]@{}
@@ -695,6 +737,13 @@ foreach($appDirectory in $appDirectoryList)
         [System.IO.Compression.ZipFileExtensions]::ExtractToFile($runtimeArchive.GetEntry('LICENSE.txt'), (Join-Path (Join-Path $stagePath 'LICENSES') 'BigRegex-Python-LICENSE.txt'))
 
         $runtimeArchive.Dispose()
+    }
+
+    # BigImageConvert : libvips LGPL-3.0 전문과 NetVips.Native 패키지의 구성 요소 고지
+    if($name -eq 'BigImageConvert')
+    {
+        Copy-Item $lgplLicenseFilePath (Join-Path (Join-Path $stagePath 'LICENSES') 'libvips-LGPL-3.0-LICENSE.txt')
+        Copy-Item $libvipsNoticeFilePath (Join-Path (Join-Path $stagePath 'LICENSES') 'libvips-THIRD-PARTY-NOTICES.txt')
     }
 
     if($name -eq 'BigRailway')

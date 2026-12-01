@@ -263,6 +263,14 @@
                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHuffman-v1.0.0/BigHuffman-1.0.0-win-x64.zip",
                        "released":  "2026-11-18"
                    },
+    "BigImageConvert":  {
+                            "version":  "1.0.0",
+                            "zip":  "BigImageConvert-1.0.0-win-x64.zip",
+                            "size":  74486915,
+                            "sha256":  "ccb485ed9f6643521293508b28e2744cc42e178389b82ee91149cca3074aa91b",
+                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageConvert-v1.0.0/BigImageConvert-1.0.0-win-x64.zip",
+                            "released":  "2026-12-01"
+                        },
     "BigImageView":  {
                          "version":  "1.0.0",
                          "zip":  "BigImageView-1.0.0-win-x64.zip",

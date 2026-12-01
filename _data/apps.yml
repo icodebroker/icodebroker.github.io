@@ -1358,6 +1358,44 @@
     - path: '[exe]\CONFIGURATION\BigPainter.json'
       text: { ko: "테마, 언어, 확대, 창, 패널 폭, 마지막 폴더, 필터 값, 리샘플링, JPEG·WebP·GIF 옵션, 캡처 지연을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window, panel width, last folder, filter values, resampling, JPEG/WebP/GIF options and capture delay. Deleting it resets these settings." }
 
+- name: BigImageConvert
+  category: media
+  summary: { ko: "이미지를 한꺼번에 크기 조정·형식 변환하고 메타데이터 지우기", en: "Batch-resizes and converts images and strips their metadata" }
+  tagline: { ko: "사진 폴더를 끌어다 놓으면, 작은 WebP·AVIF로 한꺼번에 바꿔요", en: "Drop a photo folder and turn it all into small WebP or AVIF files" }
+  intro: { ko: "BigImageConvert는 여러 이미지를 한꺼번에 크기 조정하고 JPEG·PNG·WebP·AVIF로 바꾸는 프로그램이에요. 이미지 엔진으로 libvips를 쓰고, 크기 조정은 BigPainter의 리샘플링으로 해요. 위치(GPS)·기기 정보·썸네일 같은 메타데이터를 지우고 색을 sRGB로 맞춰, 웹에 올리거나 남에게 보낼 사진을 안전하고 가볍게 만들어요. 원본은 덮어쓰지 않아요.", en: "BigImageConvert resizes many images at once and converts them to JPEG, PNG, WebP or AVIF. It uses libvips as its image engine and BigPainter's resampling for resizing. It strips metadata such as location (GPS), device details and thumbnails and converts colors to sRGB, so photos you post online or send to others are safe and small. It never overwrites the originals." }
+  features:
+    - title: { ko: "여러 형식 읽고 쓰기", en: "Many formats in and out" }
+      text: { ko: "JPEG·PNG·WebP·AVIF·GIF·TIFF를 읽고 JPEG·PNG·WebP·AVIF나 원래 형식으로 저장해요. 파일이나 폴더를 창에 끌어다 놓아도 돼요.", en: "Reads JPEG, PNG, WebP, AVIF, GIF and TIFF and saves as JPEG, PNG, WebP, AVIF or the original format. You can also drag files or folders onto the window." }
+    - title: { ko: "크기 조정", en: "Resizing" }
+      text: { ko: "긴 변·너비·높이·상자 안에 맞춤·백분율로 크기를 정하고, 최근접·쌍선형·바이큐빅·Mitchell·Lanczos3 중에서 리샘플링을 골라요. 원본보다 크게 만들지 않는 것이 기본이에요.", en: "Set the size by long edge, width, height, fit in a box or percentage, and choose Nearest, Bilinear, Bicubic, Mitchell or Lanczos3 resampling. By default images are never enlarged." }
+    - title: { ko: "품질 숫자나 목표 크기", en: "Quality or target size" }
+      text: { ko: "형식마다 품질 숫자를 정하거나, '목표 크기 이하'로 정한 KB를 넘지 않는 가장 높은 품질을 찾아요. WebP·AVIF 무손실도 쓸 수 있어요.", en: "Set a quality number per format, or use Target file size to find the highest quality that stays under the KB you set. Lossless WebP and AVIF are available too." }
+    - title: { ko: "메타데이터 지우기", en: "Metadata removal" }
+      text: { ko: "메타데이터를 모두 지우거나 촬영 시각·저작권·작성자만 남겨요. 위치(GPS)·기기 모델·일련번호·썸네일·XMP는 항상 지우고, 사진 방향은 픽셀에 먼저 적용해요.", en: "Remove all metadata, or keep only the capture time, copyright and author. Location (GPS), device model, serial number, thumbnails and XMP are always removed, and photo orientation is applied to the pixels first." }
+    - title: { ko: "색 관리", en: "Color management" }
+      text: { ko: "ICC 프로필을 읽어 sRGB로 바꾸거나 원본 프로필을 그대로 둘 수 있어요. 투명한 그림을 JPEG로 저장할 때는 정한 배경색을 깔아요.", en: "Convert to sRGB using the ICC profile or keep the original profile. When a transparent image is saved as JPEG, the background color you choose is filled in." }
+    - title: { ko: "안전한 저장", en: "Safe saving" }
+      text: { ko: "원본 폴더 안 converted 폴더(또는 고른 폴더)에 임시 파일로 쓴 뒤 바꿔 넣어, 중간에 꺼져도 깨진 파일이 남지 않아요. 같은 이름은 번호 붙이기·건너뛰기·덮어쓰기 중에서 고르고, 원본은 덮어쓰지 않아요.", en: "Files are written to a temporary file in a converted folder inside the source folder (or a folder you choose) and then swapped in, so a crash never leaves a broken file. For name clashes choose Add number, Skip or Overwrite; originals are never overwritten." }
+    - title: { ko: "결과 확인", en: "Results at a glance" }
+      text: { ko: "파일마다 상태·픽셀·용량과 결과·사유를 보여 주고, 결과를 CSV로 저장할 수 있어요.", en: "Each file shows its status, pixels, size and result or reason, and the results can be saved as CSV." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어, 밝은/어두운 테마, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Switch between Korean and English and light or dark themes, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "이미지 넣기", en: "Add images" }
+      text: { ko: "'파일 추가'·'폴더 추가'를 누르거나 파일·폴더를 목록에 끌어다 놓으세요.", en: "Click Add Files or Add Folders, or drag files and folders onto the list." }
+    - title: { ko: "형식·크기 고르기", en: "Choose format and size" }
+      text: { ko: "오른쪽에서 출력 형식과 품질, 크기 조정 방법을 고르세요.", en: "On the right, choose the output format, quality and resize method." }
+    - title: { ko: "메타데이터·출력 정하기", en: "Set metadata and output" }
+      text: { ko: "메타데이터를 얼마나 남길지, 출력 폴더와 파일명({name}·{width}·{height}), 같은 이름일 때 할 일을 정하세요. 출력 폴더를 비워 두면 원본 폴더 안 converted 폴더에 저장해요.", en: "Choose how much metadata to keep, the output folder, the file name ({name}, {width}, {height}) and what to do with name clashes. With no output folder, files go to a converted folder inside the source folder." }
+    - title: { ko: "변환하기", en: "Convert" }
+      text: { ko: "'변환 시작'(F5)을 누르세요. 진행 중에 '취소'(Esc)로 멈출 수 있고, 끝나면 파일마다 결과를 확인하세요.", en: "Click Start (F5). Press Cancel (Esc) to stop, and check each file's result when it finishes." }
+  uses: { ko: ["블로그·쇼핑몰에 올릴 사진을 작게 줄일 때", "사진을 보내기 전에 위치 정보를 지울 때", "JPEG 사진을 WebP·AVIF로 바꿔 용량을 줄일 때"], en: ["When shrinking photos for a blog or online store", "When removing location data before sending photos", "When converting JPEG photos to WebP or AVIF to save space"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigImageConvert.json'
+      text: { ko: "테마, 언어, 확대, 창과 형식·품질·크기·메타데이터·색·출력 옵션을 저장해요. 지우면 처음 설정으로 돌아가요. 변환하는 동안에는 출력 폴더에 .~BigImageConvert-*.tmp 임시 파일을 잠시 만들고, 강제 종료로 남은 것은 다음 변환 때 지워요.", en: "Theme, language, zoom, window and the format, quality, size, metadata, color and output options. Deleting it resets these settings. During conversion a .~BigImageConvert-*.tmp file is briefly created in the output folder; any left by a forced exit are deleted at the next conversion." }
+    - path: '%LOCALAPPDATA%\BigImageConvert\NATIVE\'
+      text: { ko: "처음 실행할 때 풀어 두는 이미지 엔진(libvips-42.dll)이에요. 지워도 다시 풀어요. 실행 파일 옆 NATIVE 폴더에 libvips-42.dll을 두면 그것을 대신 써요.", en: "The image engine (libvips-42.dll), unpacked the first time the app runs. Safe to delete; it is unpacked again. If you put a libvips-42.dll in a NATIVE folder next to the program, that one is used instead." }
+
 - name: BigCapture
   category: media
   summary: { ko: "화면 캡처·주석·GIF/MP4 녹화", en: "Screen capture, annotation and GIF/MP4 recording" }
