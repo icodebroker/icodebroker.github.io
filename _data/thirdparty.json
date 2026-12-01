@@ -2266,6 +2266,53 @@
                          "url":  null
                      }
                  ],
+    "BigTextReader":  [
+                          {
+                              "name":  ".NET Runtime / WPF",
+                              "license":  "MIT",
+                              "url":  "https://github.com/dotnet/runtime"
+                          },
+                          {
+                              "name":  "NAudio.Core",
+                              "license":  "MIT",
+                              "url":  "https://naudio.github.io/NAudio/"
+                          },
+                          {
+                              "name":  "NAudio.Wasapi",
+                              "license":  "MIT",
+                              "url":  "https://naudio.github.io/NAudio/"
+                          },
+                          {
+                              "name":  "org.k2fsa.sherpa.onnx",
+                              "license":  "Apache-2.0",
+                              "url":  "https://github.com/k2-fsa/sherpa-onnx"
+                          },
+                          {
+                              "name":  "org.k2fsa.sherpa.onnx.runtime.win-x64",
+                              "license":  "Apache-2.0",
+                              "url":  "https://github.com/k2-fsa/sherpa-onnx"
+                          },
+                          {
+                              "name":  "SharpZipLib",
+                              "license":  "MIT",
+                              "url":  "https://github.com/icsharpcode/SharpZipLib"
+                          },
+                          {
+                              "name":  "System.Numerics.Tensors",
+                              "license":  "MIT",
+                              "url":  "https://dot.net/"
+                          },
+                          {
+                              "name":  "System.Speech",
+                              "license":  "MIT",
+                              "url":  "https://dot.net/"
+                          },
+                          {
+                              "name":  "NanumGothicCoding",
+                              "license":  "SIL OFL 1.1",
+                              "url":  null
+                          }
+                      ],
     "BigTop":  [
                    {
                        "name":  ".NET Runtime / WPF",

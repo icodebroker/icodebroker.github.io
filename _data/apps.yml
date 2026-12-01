@@ -2220,6 +2220,38 @@
     - path: 'HKCU\Software\Microsoft\Windows\CurrentVersion\Run (BigReader)'
       text: { ko: "'Windows 시작 시 자동 실행'을 켰을 때 생기는 값이에요. 끄면 지워지니 exe를 지우기 전에 이 옵션을 끄세요.", en: "Created when 'Start automatically with Windows' is on and removed when it is off, so turn the option off before deleting the exe." }
 
+- name: BigTextReader
+  category: desktop
+  summary: { ko: "붙여 넣은 글을 읽으며 단어·문장 표시", en: "Reads pasted text aloud, highlighting each word" }
+  tagline: { ko: "듣는 곳을 눈으로 따라가요", en: "Follow along as it reads" }
+  intro: { ko: "BigTextReader는 붙여 넣은 글을 소리 내어 읽으면서, 지금 읽는 단어와 문장을 화면에 색으로 표시해 주는 프로그램이에요. 소리와 표시가 맞춰 움직여서 귀로 들으며 눈으로 따라갈 수 있어요. Windows에 들어 있는 음성(SAPI5, OneCore)으로 바로 읽고, 원하면 Supertonic 음성 모델을 내려받아 쓸 수도 있어요.", en: "BigTextReader reads pasted text aloud and highlights the word and sentence being spoken, so you can follow along with your eyes while you listen. It works right away with the voices built into Windows (SAPI5 and OneCore), and you can download the Supertonic voice model if you like." }
+  features:
+    - title: { ko: "단어·문장 하이라이트", en: "Word and sentence highlight" }
+      text: { ko: "읽는 문장은 바탕색으로, 읽는 단어는 더 진한 색으로 표시하고 읽는 위치를 따라 저절로 스크롤해요. 단어만, 문장만으로도 바꿀 수 있어요.", en: "The current sentence gets a background color and the current word a stronger one, and the view scrolls to follow. You can switch to words only or sentences only." }
+    - title: { ko: "원하는 곳부터 읽기", en: "Start anywhere" }
+      text: { ko: "처음부터 읽거나, 커서 위치부터 읽거나, 문장을 두 번 클릭해 그 문장부터 읽을 수 있어요. 일시 정지와 재개도 돼요.", en: "Read from the beginning, from the cursor, or double-click a sentence to start there. Pause and resume any time." }
+    - title: { ko: "음성 엔진·속도", en: "Voice engine and speed" }
+      text: { ko: "SAPI5, Windows OneCore, Supertonic 중에서 고르고 속도를 0.75×~2.0×로 바꿀 수 있어요. 한글과 영어를 각각 맞는 목소리로 나눠 읽어요.", en: "Choose SAPI5, Windows OneCore or Supertonic and set the speed from 0.75× to 2.0×. Korean and English parts can be read in matching voices." }
+    - title: { ko: "긴 글도 가볍게", en: "Handles long text" }
+      text: { ko: "수십만 자 글을 붙여 넣어도 화면이 멈추지 않고, 마지막 글은 다음 실행 때 그대로 열려요.", en: "Hundreds of thousands of characters stay smooth, and your last text is back the next time you open it." }
+    - title: { ko: "한/영·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "화면을 한국어/영어로, 다크/라이트 테마와 Ctrl +/− 확대도 돼요.", en: "Korean or English interface, plus dark/light theme and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "글 붙여 넣기", en: "Paste your text" }
+      text: { ko: "BigTextReader.exe를 실행하고 읽을 글을 편집 칸에 붙여 넣으세요(Ctrl+V). '붙여넣기' 버튼을 누르면 클립보드의 글로 내용을 바꿔요.", en: "Run BigTextReader.exe and paste the text into the editor (Ctrl+V). The 'Paste' button replaces the contents with what's on the clipboard." }
+    - title: { ko: "읽기", en: "Read" }
+      text: { ko: "'읽기' 버튼(F5)을 누르면 처음부터 읽어요. Shift+F5는 커서 위치부터, 문장을 두 번 클릭하면 그 문장부터 읽어요. F6은 일시 정지/재개, Esc는 정지예요.", en: "Press 'Read' (F5) to read from the beginning. Shift+F5 reads from the cursor, and double-clicking a sentence starts there. F6 pauses or resumes, and Esc stops." }
+    - title: { ko: "목소리 고르기", en: "Pick a voice" }
+      text: { ko: "'읽기' 메뉴에서 음성 엔진, 속도, 한글/영문 나눠 읽기, 하이라이트 방식을 고르세요. Supertonic을 쓰려면 같은 메뉴의 'Supertonic 모델 내려받기'를 먼저 누르세요.", en: "Use the 'Read' menu to choose the speech engine, speed, separate Korean/English reading and highlight style. To use Supertonic, first choose 'Download Supertonic Model' in the same menu." }
+  uses: { ko: ["긴 글을 들으면서 눈으로도 따라가고 싶을 때", "외국어 문장을 들으며 어느 단어인지 확인하고 싶을 때", "쓴 글을 귀로 들으며 다듬고 싶을 때"], en: ["When you want to listen to long text and follow it on screen", "When you want to see which word is being said in a foreign-language sentence", "When you want to proofread your writing by ear"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigTextReader.json'
+      text: { ko: "음성 엔진, 속도, 하이라이트 방식, 모델 폴더, 테마, 언어, 확대, 창 위치를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigTextReader.json.broken-시각 이름으로 남겨 두고 처음 설정으로 시작해요.", en: "Speech engine, speed, highlight style, model folder, theme, language, zoom and window position. Deleting it resets these settings. If the file is corrupted, it is kept as BigTextReader.json.broken-time and the app starts with default settings." }
+    - path: '[exe]\CONFIGURATION\LastText.txt'
+      text: { ko: "끝낼 때 편집 칸에 있던 글이에요. 다음 실행 때 그대로 열려요. 지워도 돼요.", en: "The text that was in the editor when you closed the app, reopened at the next launch. Safe to delete." }
+    - path: '[exe]\MODEL\supertonic\'
+      text: { ko: "'Supertonic 모델 내려받기'를 눌렀을 때만 받는 음성 모델(약 139MB)이에요. 지워도 되고, 다시 쓰려면 다시 받으면 돼요. 'Supertonic 모델 폴더'에서 다른 폴더를 정하면 그곳을 써요.", en: "The speech model (about 139 MB), downloaded only when you choose 'Download Supertonic Model'. Safe to delete; download it again to use it. If you pick another folder under 'Supertonic Model Folder', that folder is used." }
+
 - name: BigStock
   category: desktop
   summary: { ko: "국내 주식 시세 수집과 차트", en: "Collect and chart Korean stock prices" }
