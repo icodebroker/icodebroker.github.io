@@ -102,6 +102,7 @@ function Get-PackageLicense([string]$name, [string]$version)
         'BitMiracle.LibTiff.NET'     = 'BSD-3-Clause'
         'XmpCore'                    = 'BSD-3-Clause'
         'SQLite'                     = 'Public domain'
+        'Whisper.net'                = 'MIT'
     }
 
     $license    = $null
@@ -156,8 +157,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'FFmpeg'; license = 'GPL-2.0-or-later'; url = 'https://ffmpeg.org' })
     }
 
-    # BigRadio·BigAudio·BigWave는 FFmpeg LGPL 공유 빌드(--enable-version3) DLL을 exe에 내장했다가 %LOCALAPPDATA%\<앱>\FFMPEG에 풀어 쓴다.
-    if(@('BigRadio', 'BigAudio', 'BigWave') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigRadio·BigAudio·BigWave·BigScribe는 FFmpeg LGPL 공유 빌드(--enable-version3) DLL을 exe에 내장했다가 %LOCALAPPDATA%\<앱>\FFMPEG에 풀어 쓴다.
+    if(@('BigRadio', 'BigAudio', 'BigWave', 'BigScribe') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'FFmpeg n8.1.3 (avcodec, avformat, avutil, swresample; shared DLLs)'; license = 'LGPL-3.0-or-later'; url = 'https://ffmpeg.org' })
     }
@@ -281,6 +282,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
     {
         [void]$list.Add([ordered]@{ name = 'zxing-cpp 3.2.0 (native core, ZXing.dll), Copyright 2016 ZXing authors, 2016 Nu-book Inc., 2017-2026 Axel Waggershauser'; license = 'Apache-2.0'; url = 'https://github.com/zxing-cpp/zxing-cpp' })
         [void]$list.Add([ordered]@{ name = 'libzueci 1.0.1 (in ZXing.dll), Copyright (C) 2022 gitlost'; license = 'BSD-3-Clause'; url = 'https://github.com/gitlost/libzueci' })
+    }
+
+    # BigScribe : whisper.cpp 런타임(cpu·vulkan·cuda)마다 함께 풀어 쓰는 VC++ 런타임 (whisper.cpp·Silero VAD·Whisper 가중치는 LICENSE 폴더 파일로 들어감)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigScribe')
+    {
+        [void]$list.Add([ordered]@{ name = 'Microsoft Visual C++ Runtime (msvcp140.dll, vcomp140.dll, vcruntime140.dll, vcruntime140_1.dll)'; license = 'Microsoft Distributable Code'; url = $null })
     }
 
     $packageTable = [ordered]@{}

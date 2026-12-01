@@ -17,6 +17,7 @@
 #   (파일을 연 상태로) ... -App BigContourMap -OpenFile 'D:\UTILITY\BigContourMap\data\glo30_seorak.tif'
 #   (데이터 사본을 넣고) ... -App BigLH -ConfigurationFile 'D:\UTILITY\BigLH\publish\CONFIGURATION\BigLH.db'
 #   (exe가 여러 개인 앱) ... -App BigVideoStream -ExeName BigVideoStreamServer
+#   (exe 옆 폴더를 복사해 두고) ... -App BigScribe -StageItem 'D:\UTILITY\BigScribe\publish\MODEL'
 #   (관리자 PowerShell에서) powershell -ExecutionPolicy Bypass -File .\tools\Capture-Apps.ps1 -App BigDisk,BigPacket
 
 param(
@@ -38,6 +39,8 @@ param(
     [string]$OpenFile = '',
     # 이 파일들을 임시 실행 폴더의 CONFIGURATION에 복사해 둔다 (예: 데이터베이스 사본)
     [string[]]$ConfigurationFile = @(),
+    # 이 파일·폴더들을 임시 실행 폴더(exe 옆)에 복사해 둔다 (예: 모델 폴더)
+    [string[]]$StageItem = @(),
     # publish 폴더의 exe 이름이 앱 이름과 다를 때 (설정 파일도 CONFIGURATION\<exe>.json, 결과는 capture\<언어>\<exe>.png)
     [string]$ExeName = '',
     [int]$SettleSeconds = 4
@@ -291,6 +294,11 @@ foreach($name in $App)
     {
         New-Item -ItemType Directory -Force (Join-Path $stagePath 'CONFIGURATION') | Out-Null
         Copy-Item $configurationFilePath (Join-Path $stagePath 'CONFIGURATION')
+    }
+
+    foreach($stageItemPath in $StageItem)
+    {
+        Copy-Item $stageItemPath $stagePath -Recurse
     }
 
     $languageValue = if($Language -eq 'en') { 1 } else { 0 }

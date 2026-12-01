@@ -1578,6 +1578,46 @@
     - path: '%LOCALAPPDATA%\BigWave\CACHE\'
       text: { ko: "연 파일을 디코딩한 임시 오디오(.pcm)예요. 클 수 있지만 파일을 닫거나 프로그램이 끝나면 Windows가 지워요.", en: "Temporary decoded audio (.pcm) of the open file. It can be large, but Windows deletes it when the file is closed or the app ends." }
 
+- name: BigScribe
+  category: media
+  summary: { ko: "마이크와 음원 파일의 음성을 인터넷 없이 받아쓰기", en: "Transcribes speech from a microphone or audio file, offline" }
+  tagline: { ko: "회의 녹음을 열면, 시각이 붙은 문장으로 받아써요", en: "Open a meeting recording and get time-stamped sentences" }
+  intro: { ko: "BigScribe는 마이크나 음원 파일의 한국어·영어 음성을 텍스트로 받아쓰는 프로그램이에요. OpenAI Whisper 모델을 whisper.cpp(Whisper.net)로 내 PC에서 돌리므로 음성을 인터넷으로 보내지 않아요. 음성이 있는 구간만 골라 받아쓰고, 문장마다 시작·끝 시각을 붙여 텍스트나 SRT 자막으로 저장할 수 있어요. 인터넷은 처음에 모델 파일(기본 약 574MB)을 Hugging Face에서 내려받을 때만 써요.", en: "BigScribe transcribes Korean and English speech from a microphone or an audio file to text. It runs OpenAI Whisper models on your own PC with whisper.cpp (Whisper.net), so your audio is never sent over the internet. It transcribes only the parts that contain speech and puts start and end times on every sentence, which you can save as text or SRT subtitles. The internet is used only to download a model file (about 574 MB by default) from Hugging Face the first time." }
+  features:
+    - title: { ko: "인터넷 없이 받아쓰기", en: "Offline transcription" }
+      text: { ko: "모델을 한 번 받아 두면 인터넷 연결 없이 받아써요. 인식 언어는 한국어·영어·자동 감지 중에서 골라요.", en: "Once a model is downloaded, transcription needs no internet connection. Choose Korean, English or Auto detect as the speech language." }
+    - title: { ko: "대부분의 음원·동영상 파일", en: "Most audio and video files" }
+      text: { ko: "FFmpeg 디코더가 들어 있어 WAV·MP3·M4A·FLAC·OGG·Opus·WMA와 MP4·MKV·MOV 같은 동영상의 소리도 열어요. 파일을 창에 끌어다 놓아도 돼요.", en: "The built-in FFmpeg decoder opens WAV, MP3, M4A, FLAC, OGG, Opus and WMA, plus the audio in videos such as MP4, MKV and MOV. You can also drag a file onto the window." }
+    - title: { ko: "마이크 실시간 받아쓰기", en: "Live microphone transcription" }
+      text: { ko: "말하는 동안 문장을 바로 보여 주고, 아직 확정하지 않은 문장은 따로 표시해요. 마이크 소리는 WAV로 녹음해 두고 7일이 지나면 지워요.", en: "Sentences appear while you speak, and ones that are not final yet are marked. Microphone audio is recorded as WAV and deleted after 7 days." }
+    - title: { ko: "GPU 가속", en: "GPU acceleration" }
+      text: { ko: "NVIDIA 드라이버와 CUDA cuBLAS가 있으면 CUDA, 없으면 Vulkan, 둘 다 없으면 CPU로 알아서 돌려요. 상태 표시줄에 쓰는 런타임이 나와요.", en: "Uses CUDA when the NVIDIA driver and CUDA cuBLAS are present, otherwise Vulkan, and otherwise the CPU. The status bar shows which runtime is in use." }
+    - title: { ko: "들으며 확인하기", en: "Check by listening" }
+      text: { ko: "문장을 두 번 클릭하면 그 문장부터 재생하고, 인식 확률이 낮은 문장은 눈에 띄게 표시해요. Ctrl+F와 F3로 글자를 찾아요.", en: "Double-click a sentence to play from there, and sentences with low recognition confidence are highlighted. Find text with Ctrl+F and F3." }
+    - title: { ko: "모델 골라 쓰기", en: "Pick a model" }
+      text: { ko: "small·large-v3-turbo-q5_0(기본)·large-v3-turbo·large-v3-q5_0 네 모델의 크기, 정확도, 속도를 비교해 받고 바꿔 쓸 수 있어요. 받은 파일은 SHA-256으로 확인해요.", en: "Compare the size, accuracy and speed of four models (small, large-v3-turbo-q5_0 (default), large-v3-turbo and large-v3-q5_0), then download and switch between them. Downloads are checked with SHA-256." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어, 밝은/어두운 테마, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Switch between Korean and English and light or dark themes, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "모델 받기", en: "Download a model" }
+      text: { ko: "처음에는 모델이 없어요. '모델 관리'(도구 > 모델 관리)에서 large-v3-turbo-q5_0의 '내려받기'를 누르세요. 모델은 실행 파일 옆 MODEL 폴더에 받고, 받다 끊기면 다음에 이어받아요.", en: "There is no model at first. Open Models (Tools > Manage Models...) and click Download for large-v3-turbo-q5_0. Models go to the MODEL folder next to the program, and an interrupted download resumes next time." }
+    - title: { ko: "음원 파일 받아쓰기", en: "Transcribe an audio file" }
+      text: { ko: "'인식 언어'를 고른 뒤 '음원 파일 열기'(파일 > 음원 파일 열기)로 파일을 고르거나 창에 끌어다 놓으세요. 진행률이 상태 표시줄에 나오고, 중간에 멈추려면 '취소'를 누르세요.", en: "Choose the speech language, then pick a file with Open Audio File (File > Open Audio File...) or drag it onto the window. Progress appears in the status bar; click Cancel to stop." }
+    - title: { ko: "마이크로 받아쓰기", en: "Transcribe from the microphone" }
+      text: { ko: "'마이크'에서 장치를 고르고 '마이크 시작'을 누른 뒤 말하세요. '마이크 중지'를 누르면 멈춰요. 녹음 파일은 도구 > 녹음 폴더 열기에서 볼 수 있어요.", en: "Choose a device under Microphone, click Start Microphone and speak. Click Stop Microphone to stop. Recordings are in Tools > Open Recording Folder." }
+    - title: { ko: "확인하고 저장하기", en: "Review and save" }
+      text: { ko: "문장을 두 번 클릭해 들어 보며 확인하세요. 'TXT 저장'·'SRT 저장'으로 파일로 남기거나 '복사'로 클립보드에 넣어요. '시각 포함'을 켜면 텍스트에도 [시작 ~ 끝] 시각이 붙어요.", en: "Double-click sentences to listen and check them. Save with Save TXT or Save SRT, or put everything on the clipboard with Copy. Turn on Include times to add [start ~ end] times to the text too." }
+  uses: { ko: ["회의나 강의 녹음을 글로 정리할 때", "동영상에 붙일 SRT 자막 초안을 만들 때", "음성을 외부 서비스로 보내기 곤란한 내용을 받아쓸 때"], en: ["When turning meeting or lecture recordings into text", "When drafting SRT subtitles for a video", "When transcribing audio you'd rather not send to an online service"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigScribe.json'
+      text: { ko: "테마, 언어, 확대, 창, 고른 모델, 인식 언어, 마이크, CPU만 사용, 시각 포함과 마지막 폴더를 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window, selected model, speech language, microphone, CPU-only option, Include times and last folders. Deleting it resets these settings." }
+    - path: '[exe]\MODEL\'
+      text: { ko: "모델 관리에서 내려받은 Whisper 모델(ggml-*.bin, 모델마다 0.5~1.6GB)이에요. 받는 중인 파일은 .part로 남아요. 지우면 다시 받아야 해요.", en: "Whisper models downloaded in Models (ggml-*.bin, 0.5 to 1.6 GB each). A download in progress is kept as .part. If deleted, you need to download it again." }
+    - path: '%LOCALAPPDATA%\BigScribe\RECORDING\'
+      text: { ko: "마이크로 받아쓸 때 녹음한 소리(yyyyMMdd_HHmmss.wav)예요. 7일이 지난 파일은 프로그램을 켤 때 지워요.", en: "Audio recorded during microphone transcription (yyyyMMdd_HHmmss.wav). Files older than 7 days are deleted when the app starts." }
+    - path: '%LOCALAPPDATA%\BigScribe\RUNTIME\, FFMPEG\, VAD\'
+      text: { ko: "처음 쓸 때 풀어 두는 whisper.cpp 런타임(CPU·Vulkan·CUDA), FFmpeg DLL, 음성 구간 검출(Silero VAD) 모델이에요. 지워도 다시 풀어요.", en: "The whisper.cpp runtimes (CPU, Vulkan, CUDA), FFmpeg DLLs and the voice activity detection (Silero VAD) model, unpacked the first time they are needed. Safe to delete; they are unpacked again." }
+
 - name: BigPiano
   category: media
   summary: { ko: "악보와 건반이 함께 움직이는 피아노", en: "A piano that plays with a moving score" }

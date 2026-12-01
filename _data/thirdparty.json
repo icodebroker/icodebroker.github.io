@@ -1720,6 +1720,88 @@
                       "url":  null
                   }
               ],
+    "BigScribe":  [
+                      {
+                          "name":  ".NET Runtime / WPF",
+                          "license":  "MIT",
+                          "url":  "https://github.com/dotnet/runtime"
+                      },
+                      {
+                          "name":  "FFmpeg n8.1.3 (avcodec, avformat, avutil, swresample; shared DLLs)",
+                          "license":  "LGPL-3.0-or-later",
+                          "url":  "https://ffmpeg.org"
+                      },
+                      {
+                          "name":  "Microsoft Visual C++ Runtime (msvcp140.dll, vcomp140.dll, vcruntime140.dll, vcruntime140_1.dll)",
+                          "license":  "Microsoft Distributable Code",
+                          "url":  null
+                      },
+                      {
+                          "name":  "FFmpeg.AutoGen",
+                          "license":  "MIT",
+                          "url":  "https://github.com/Ruslan-B/FFmpeg.AutoGen"
+                      },
+                      {
+                          "name":  "Microsoft.Extensions.AI.Abstractions",
+                          "license":  "MIT",
+                          "url":  "https://dot.net/"
+                      },
+                      {
+                          "name":  "NAudio",
+                          "license":  "MIT",
+                          "url":  "https://naudio.github.io/NAudio/"
+                      },
+                      {
+                          "name":  "NAudio.Core",
+                          "license":  "MIT",
+                          "url":  "https://naudio.github.io/NAudio/"
+                      },
+                      {
+                          "name":  "NAudio.Midi",
+                          "license":  "MIT",
+                          "url":  "https://naudio.github.io/NAudio/"
+                      },
+                      {
+                          "name":  "NAudio.Wasapi",
+                          "license":  "MIT",
+                          "url":  "https://naudio.github.io/NAudio/"
+                      },
+                      {
+                          "name":  "NAudio.WinMM",
+                          "license":  "MIT",
+                          "url":  "https://naudio.github.io/NAudio/"
+                      },
+                      {
+                          "name":  "System.Numerics.Tensors",
+                          "license":  "MIT",
+                          "url":  "https://dot.net/"
+                      },
+                      {
+                          "name":  "Whisper.net",
+                          "license":  "MIT",
+                          "url":  "https://github.com/sandrohanea/whisper.net"
+                      },
+                      {
+                          "name":  "NanumGothicCoding",
+                          "license":  "SIL OFL 1.1",
+                          "url":  null
+                      },
+                      {
+                          "name":  "openai-whisper",
+                          "license":  "MIT",
+                          "url":  null
+                      },
+                      {
+                          "name":  "silero-vad",
+                          "license":  "MIT",
+                          "url":  null
+                      },
+                      {
+                          "name":  "whisper.cpp",
+                          "license":  "MIT",
+                          "url":  null
+                      }
+                  ],
     "BigSQL":  [
                    {
                        "name":  ".NET Runtime / WPF",
