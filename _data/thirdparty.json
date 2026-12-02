@@ -1177,6 +1177,33 @@
                       "url":  null
                   }
               ],
+    "BigMarkdown":  [
+                        {
+                            "name":  ".NET Runtime / WPF",
+                            "license":  "MIT",
+                            "url":  "https://github.com/dotnet/runtime"
+                        },
+                        {
+                            "name":  "mermaid 12.3.0 (grammar, layout and shape code, theme values; via BigMermaidLibrary), Copyright (c) 2014 - 2022 Knut Sveidqvist",
+                            "license":  "MIT",
+                            "url":  "https://github.com/mermaid-js/mermaid"
+                        },
+                        {
+                            "name":  "AvalonEdit",
+                            "license":  "MIT",
+                            "url":  "http://www.avalonedit.net/"
+                        },
+                        {
+                            "name":  "Markdig",
+                            "license":  "BSD-2-Clause",
+                            "url":  "https://xoofx.github.io/markdig"
+                        },
+                        {
+                            "name":  "NanumGothicCoding",
+                            "license":  "SIL OFL 1.1",
+                            "url":  null
+                        }
+                    ],
     "BigMaze":  [
                     {
                         "name":  ".NET Runtime / WPF",

@@ -311,6 +311,14 @@
                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLH-v1.0.1/BigLH-1.0.1-win-x64.zip",
                   "released":  "2026-11-24"
               },
+    "BigMarkdown":  {
+                        "version":  "1.0.0",
+                        "zip":  "BigMarkdown-1.0.0-win-x64.zip",
+                        "size":  71508634,
+                        "sha256":  "171629c2bebdce756b7e775677d713eaac30acd2a52b3abfbba7d13257ff5110",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMarkdown-v1.0.0/BigMarkdown-1.0.0-win-x64.zip",
+                        "released":  "2026-12-03"
+                    },
     "BigMaze":  {
                     "version":  "1.0.0",
                     "zip":  "BigMaze-1.0.0-win-x64.zip",

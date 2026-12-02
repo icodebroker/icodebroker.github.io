@@ -219,6 +219,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'mermaid 12.3.0 (grammar, layout and shape code, theme values, samples), Copyright (c) 2014 - 2022 Knut Sveidqvist'; license = 'MIT'; url = 'https://github.com/mermaid-js/mermaid' })
     }
 
+    # BigMarkdown : mermaid 블록을 BigMermaidLibrary(BigMermaid 폴더, ProjectReference)로 그린다
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigMarkdown')
+    {
+        [void]$list.Add([ordered]@{ name = 'mermaid 12.3.0 (grammar, layout and shape code, theme values; via BigMermaidLibrary), Copyright (c) 2014 - 2022 Knut Sveidqvist'; license = 'MIT'; url = 'https://github.com/mermaid-js/mermaid' })
+    }
+
     # BigClassDiagram : BigMermaid의 classDiagram 파서·배치·렌더러를 복사 (mermaid 12.3.0, 배치 구조는 dagre-d3-es 7.0.14를 따름)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigClassDiagram')
     {
@@ -407,8 +413,16 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
 
 function Get-LicenseFileList([string]$appDirectoryPath)
 {
+    $searchPathList = @($appDirectoryPath)
+
+    # BigMarkdown은 다른 폴더의 BigMermaidLibrary(나눔고딕코딩 글꼴 포함)를 참조한다.
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigMarkdown')
+    {
+        $searchPathList += Join-Path (Split-Path -Parent $appDirectoryPath) 'BigMermaid\BigMermaidLibrary'
+    }
+
     # 검증용 파이썬 가상 환경(.venv)의 패키지와 조사 자료(RESEARCH)는 배포본에 들어가지 않는다.
-    return Get-ChildItem $appDirectoryPath -Recurse -File -Include '*LICENSE*.txt', '*OFL*.txt' |
+    return Get-ChildItem $searchPathList -Recurse -File -Include '*LICENSE*.txt', '*OFL*.txt' |
         Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|\.venv|RESEARCH)\\' } |
         Sort-Object Name -Unique
 }

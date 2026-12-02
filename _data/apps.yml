@@ -652,6 +652,38 @@
     - path: '[exe]\CONFIGURATION\BigClassDiagram.json'
       text: { ko: "테마, 언어, 확대, 창, 패널 폭, 마지막으로 분석한 폴더, 분석·다이어그램·내보내기 옵션을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window, panel widths, the last analyzed folder, and analysis, diagram and export options. Deleting it resets these settings." }
 
+- name: BigMarkdown
+  category: docs
+  summary: { ko: "쓰는 대로 미리보기를 그려 주는 마크다운 편집기", en: "A Markdown editor that draws the preview as you type" }
+  tagline: { ko: "마크다운을 쓰면서 결과를 바로 옆에서 확인하세요", en: "Write Markdown and see the result right beside it" }
+  intro: { ko: "BigMarkdown은 왼쪽에 마크다운을 쓰면 오른쪽에 미리보기를 바로 그려 주는 편집기예요. CommonMark 0.31.2와 GitHub 확장(표, 작업 목록, 취소선, 자동 링크)을 따르고, mermaid 코드 블록은 웹 브라우저 없이 다이어그램으로 그려요. 한글 옆 강조도 자연스럽게 처리하고, UTF-8과 CP949 파일을 모두 열 수 있어요.", en: "BigMarkdown is an editor that draws a preview on the right as soon as you write Markdown on the left. It follows CommonMark 0.31.2 and the GitHub extensions (tables, task lists, strikethrough and autolinks), and draws mermaid code blocks as diagrams without a web browser. It handles emphasis next to Korean text naturally and opens both UTF-8 and CP949 files." }
+  features:
+    - title: { ko: "실시간 미리보기", en: "Live preview" }
+      text: { ko: "글을 고치면 바뀐 부분만 다시 그려서 긴 문서도 바로 반영돼요. 편집기와 미리보기의 스크롤 위치도 맞춰 줘요.", en: "Only the changed parts are redrawn as you edit, so even long documents update right away. The editor and preview scroll positions stay in step." }
+    - title: { ko: "CommonMark + GitHub 확장", en: "CommonMark + GitHub extensions" }
+      text: { ko: "제목, 목록, 인용, 코드 블록, 링크, 이미지에 표(열 정렬), 작업 목록 체크 상자, 취소선, 자동 링크까지 그려요. 표는 내용 폭에 맞춰 열 너비를 정해요.", en: "Headings, lists, quotes, code blocks, links and images, plus tables with column alignment, task list check boxes, strikethrough and autolinks. Table columns are sized to fit their content." }
+    - title: { ko: "mermaid 다이어그램", en: "mermaid diagrams" }
+      text: { ko: "```mermaid 코드 블록을 BigMermaid와 같은 엔진으로 순서도, 시퀀스, 클래스, 간트 차트 등 다이어그램으로 그리고, 문법 오류는 위치와 함께 보여 줘요.", en: "```mermaid code blocks are drawn as flowcharts, sequence and class diagrams, Gantt charts and more with the same engine as BigMermaid, and syntax errors are shown with their position." }
+    - title: { ko: "편집기", en: "Editor" }
+      text: { ko: "줄 번호와 마크다운 문법 색이 있는 편집기에서 찾기·바꾸기(대/소문자 구분)를 쓸 수 있고, 편집기만·분할·미리보기만 보기와 전체 화면으로 바꿀 수 있어요.", en: "The editor has line numbers, Markdown syntax colors and find and replace with match case, and you can switch between editor only, split and preview only views or go full screen." }
+    - title: { ko: "안전한 파일 처리", en: "Careful file handling" }
+      text: { ko: "UTF-8(BOM 포함)과 CP949를 알아서 읽고 원래 인코딩과 줄바꿈 그대로 저장해요. 저장은 임시 파일에 다 쓴 뒤 바꿔서, 저장 중에 끊겨도 원래 파일이 깨지지 않아요. 인터넷 이미지는 허용한 뒤에만 불러와요.", en: "UTF-8 (with or without BOM) and CP949 are detected automatically and saved back with the original encoding and line endings. Saving writes a temporary file first and then swaps it in, so the original file survives an interrupted save. Images on the internet are only loaded after you allow them." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "문서 열기", en: "Open a document" }
+      text: { ko: "열기(Ctrl+O)로 .md 파일을 고르거나 창에 끌어다 놓으세요. 새 문서(Ctrl+N)로 빈 문서를 시작할 수 있고, 다음에 실행하면 마지막 문서를 커서 위치까지 다시 열어요.", en: "Choose a .md file with Open (Ctrl+O) or drag it onto the window. Start a blank document with New (Ctrl+N); the next time you run the app, the last document reopens at the same cursor position." }
+    - title: { ko: "쓰면서 확인하기", en: "Write and check" }
+      text: { ko: "왼쪽 편집기에 쓰면 오른쪽 미리보기가 바로 바뀌어요. 위쪽 편집기·분할·미리보기 버튼(Ctrl+1/2/3)으로 보기를 바꾸고, F11로 전체 화면을 켜거나 꺼요. 미리보기의 링크를 클릭하면 웹 브라우저로 열려요.", en: "Type in the editor on the left and the preview on the right changes right away. Switch views with the Editor, Split and Preview buttons at the top (Ctrl+1/2/3), and toggle full screen with F11. Click a link in the preview to open it in your web browser." }
+    - title: { ko: "찾기와 바꾸기", en: "Find and replace" }
+      text: { ko: "찾기(Ctrl+F), 다음 찾기(F3, 이전은 Shift+F3), 바꾸기(Ctrl+H)로 글을 찾아 바꿔요.", en: "Find text with Find (Ctrl+F) and Find Next (F3, Shift+F3 for previous), and replace it with Replace (Ctrl+H)." }
+    - title: { ko: "저장하기", en: "Save" }
+      text: { ko: "저장(Ctrl+S)이나 다른 이름으로 저장(Ctrl+Shift+S)으로 파일을 남기고, 파일 > 최근 파일에서 다시 열어요. 아래 상태 표시줄에 인코딩과 줄바꿈 방식이 보여요.", en: "Keep your work with Save (Ctrl+S) or Save As (Ctrl+Shift+S) and reopen it from File > Recent Files. The status bar at the bottom shows the encoding and line endings." }
+  uses: { ko: ["README나 위키 글을 쓰면서 GitHub에서 어떻게 보일지 미리 확인할 때", "mermaid 다이어그램이 들어간 설계 문서를 쓸 때", "CP949로 저장된 옛 마크다운 메모를 깨지지 않게 고칠 때"], en: ["Writing a README or wiki page and checking how it will look on GitHub", "Writing design documents that include mermaid diagrams", "Editing old Markdown notes saved in CP949 without breaking them"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigMarkdown.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 보기 방식과 편집기 비율, 한글 강조·원격 이미지·스크롤 맞춤 옵션, 마지막 문서 경로와 커서 위치, 최근 파일 목록을 저장해요. 문서 내용은 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 처음 설정으로 시작하고, 다음에 설정을 저장할 때 새로 써요.", en: "Theme, language, zoom, window position, view mode and editor ratio, CJK emphasis, remote image and scroll sync options, the last document path and cursor position, and the recent files list. Document text is not saved here. Deleting it resets these settings. If the file is corrupted, the app starts with default settings and rewrites the file the next time it saves settings." }
+
 - name: BigMindMap
   category: docs
   summary: { ko: "키보드로 빠르게 그리는 마인드맵", en: "A mind map you can build fast from the keyboard" }
