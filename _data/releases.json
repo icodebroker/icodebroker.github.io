@@ -583,6 +583,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWave-v1.0.0/BigWave-1.0.0-win-x64.zip",
                     "released":  "2026-11-23"
                 },
+    "BigWiFi":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigWiFi-1.0.0-win-x64.zip",
+                    "size":  66378903,
+                    "sha256":  "804350d9e955a65cf703148a4074421f6da8b7c8eb9be69b5742a3aa0fe3925b",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWiFi-v1.0.0/BigWiFi-1.0.0-win-x64.zip",
+                    "released":  "2026-12-02"
+                },
     "BigWorldWatch":  {
                           "version":  "1.0.0",
                           "zip":  "BigWorldWatch-1.0.0-win-x64.zip",
