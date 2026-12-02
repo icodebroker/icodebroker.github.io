@@ -1290,6 +1290,36 @@
     - path: '[exe]\CONFIGURATION\BigPing.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 호스트 목록, 간격·시간 초과·그래프 창, 측정 중 여부를 저장해요. 측정 기록은 저장하지 않아요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window position, the host list, interval, timeout, graph window and whether monitoring was on. Measurement records are not saved. Deleting it resets these settings." }
 
+- name: BigPort
+  category: network
+  summary: { ko: "어떤 프로세스가 어떤 포트를 쓰는지 실시간으로 보기", en: "See which process uses which port, live" }
+  tagline: { ko: "포트를 막고 있는 프로그램을 바로 찾으세요", en: "Find the program holding a port right away" }
+  intro: { ko: "BigPort는 PC의 TCP·UDP 포트와 연결을 그 포트를 쓰는 프로세스와 함께 실시간으로 보여 주는 프로그램이에요. 관리자 권한 없이도 서비스 프로세스까지 이름·경로·서비스 이름을 보여 주고, 새로 생긴 행은 파란색, 사라진 행은 잠시 흐린 빨간색으로 남겨 무엇이 바뀌었는지 알 수 있어요. 필요하면 연결 하나만 끊거나 프로세스를 종료할 수 있고, 관리자 권한이 필요한 동작만 그때 UAC로 확인을 받아요.", en: "BigPort shows the TCP and UDP ports and connections on your PC, live, together with the process that owns each one. Even without administrator rights it shows the name, path and service name of service processes, and new rows are highlighted in blue while removed rows stay briefly in faded red so you can see what changed. When needed you can close a single connection or end a process, and only the actions that need administrator rights ask for UAC confirmation at that moment." }
+  features:
+    - title: { ko: "포트와 프로세스를 한 표에", en: "Ports and processes in one table" }
+      text: { ko: "프로세스, PID, 프로토콜, 로컬·원격 주소와 포트, 상태, 서비스, 생성 시각, 실행 파일 경로를 한 줄에 보여 줘요. 열 머리글을 눌러 정렬하고, TCP/UDP와 IPv4/IPv6를 체크 상자로 골라 볼 수 있어요.", en: "Each row shows the process, PID, protocol, local and remote address and port, state, service, creation time and executable path. Click a column header to sort, and use the check boxes to show TCP/UDP and IPv4/IPv6." }
+    - title: { ko: "실시간 갱신과 바뀐 행 표시", en: "Live updates with change highlights" }
+      text: { ko: "0.5초·1초·2초·5초 간격으로 다시 읽고, 새 행은 파란색, 사라진 행은 흐린 빨간색으로 잠깐 남겨요. 갱신해도 선택과 스크롤 위치가 유지되고, 일시 정지(Ctrl+P)로 화면을 멈춰 둘 수 있어요.", en: "The tables are read again every 0.5, 1, 2 or 5 seconds; new rows turn blue and removed rows linger briefly in faded red. Selection and scroll position are kept across updates, and Pause (Ctrl+P) freezes the view." }
+    - title: { ko: "자세한 소유자 정보", en: "Detailed owner information" }
+      text: { ko: "같은 포트를 IPv4와 IPv6로 함께 받는 이중 모드 소켓, HTTP.sys를 거쳐 포트를 쓰는 프로세스, TIME_WAIT 행의 이전 소유자(추정), PID가 재사용됐을 수 있는 행을 '비고' 열에 알려 줘요.", en: "The 'Note' column points out dual-mode sockets that accept IPv4 and IPv6 on one port, processes using a port through HTTP.sys, the probable previous owner of TIME_WAIT rows, and rows whose PID may have been reused." }
+    - title: { ko: "연결 끊기·프로세스 종료", en: "Close a connection or end a process" }
+      text: { ko: "IPv4 TCP의 ESTABLISHED 연결은 프로세스를 그대로 둔 채 그 연결만 끊을 수 있어요. 프로세스를 종료할 때는 PID와 시작 시각을 다시 확인해 다른 프로세스를 잘못 끄지 않고, 시스템·보호 프로세스는 거부해요.", en: "An IPv4 TCP connection in ESTABLISHED state can be closed on its own while the process keeps running. When ending a process, BigPort checks the PID and start time again so it never ends a different process, and it refuses system and protected processes." }
+    - title: { ko: "예약된 포트 안내", en: "Reserved port hints" }
+      text: { ko: "검색한 포트를 쓰는 행이 없는데 그 포트가 Windows 예약 범위(Hyper-V·WSL·Docker가 흔한 원인)에 들어 있으면 그 범위를 알려 줘서, 포트를 열 수 없는 이유를 바로 알 수 있어요.", en: "If no row uses the port you searched for and that port falls in a range Windows has reserved (Hyper-V, WSL and Docker are common causes), BigPort shows the range so you know why the port cannot be opened." }
+    - title: { ko: "한/영·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "화면을 한국어/영어로, 다크/라이트 테마와 Ctrl +/− 확대도 돼요.", en: "Korean or English interface, plus dark/light theme and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "목록 보기", en: "View the list" }
+      text: { ko: "BigPort.exe를 실행하면 바로 포트 목록이 나와요. 위쪽 체크 상자로 TCP/UDP와 IPv4/IPv6를 고르고, '보기 → 갱신 간격'에서 다시 읽는 간격을 바꿀 수 있어요.", en: "Run BigPort.exe and the port list appears right away. Use the check boxes at the top to choose TCP/UDP and IPv4/IPv6, and change how often it refreshes under 'View → Update interval'." }
+    - title: { ko: "포트·프로세스 찾기", en: "Find a port or process" }
+      text: { ko: "검색 칸(Ctrl+F)에 숫자만 쓰면 포트나 PID로, 글자를 쓰면 프로세스·서비스·주소·상태·경로로 걸러요. 화면을 멈추고 보려면 '일시 정지'(Ctrl+P)를, 바로 다시 읽으려면 '새로 고침'(F5)을 누르세요.", en: "Type in the search box (Ctrl+F): numbers alone match a port or PID, and other text matches the process, service, address, state or path. Press 'Pause' (Ctrl+P) to freeze the view, or 'Refresh' (F5) to read again right away." }
+    - title: { ko: "연결 끊기·프로세스 종료", en: "Close a connection or end a process" }
+      text: { ko: "행을 고르고 '연결 끊기'나 '프로세스 종료'를 누른 뒤 확인하세요. 관리자 권한이 필요하면 UAC 확인 창이 떠요. 매번 확인받기 싫으면 '파일 → 관리자로 다시 시작'으로 실행하세요.", en: "Select a row, click 'Close connection' or 'Kill process', and confirm. If administrator rights are needed, a UAC prompt appears. To avoid the prompt each time, use 'File → Restart as administrator'." }
+  uses: { ko: ["'포트가 이미 사용 중'이라 서버가 안 뜰 때 그 포트를 잡고 있는 프로그램을 찾을 때", "어떤 프로그램이 어디로 연결하고 있는지 확인하고 싶을 때", "개발 중인 서버가 원하는 주소와 포트에서 수신 대기하는지 확인할 때"], en: ["When a server will not start because 'the port is already in use' and you want to find the program holding it", "When you want to check which programs are connecting where", "When you want to confirm that a server you are developing listens on the right address and port"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigPort.json'
+      text: { ko: "갱신 간격, TCP/UDP·IPv4/IPv6 표시, 열 너비·정렬, 테마, 언어, 확대, 창 위치를 저장해요. 포트 목록은 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigPort.json.broken-시각 이름으로 남겨 두고 처음 설정으로 시작해요.", en: "Refresh interval, TCP/UDP and IPv4/IPv6 display, column widths and sort order, theme, language, zoom and window position. The port list is not saved. Deleting it resets these settings. If the file is corrupted, it is kept as BigPort.json.broken-time and the app starts with default settings." }
+
 - name: BigImageView
   category: media
   summary: { ko: "썸네일로 빠르게 훑는 이미지 뷰어", en: "An image viewer for browsing by thumbnail" }

@@ -407,6 +407,14 @@
                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPlayer-v1.0.1/BigPlayer-1.0.1-win-x64.zip",
                       "released":  "2026-11-21"
                   },
+    "BigPort":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigPort-1.0.0-win-x64.zip",
+                    "size":  66305379,
+                    "sha256":  "8dfbaaa966e6c61ddc537ead3a8165116e6aadce85e20fb13a6cda2cbe97f2a2",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPort-v1.0.0/BigPort-1.0.0-win-x64.zip",
+                    "released":  "2026-12-02"
+                },
     "BigQR":  {
                   "version":  "1.0.0",
                   "zip":  "BigQR-1.0.0-win-x64.zip",
