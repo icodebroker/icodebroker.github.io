@@ -269,6 +269,8 @@
       text: { ko: "두 폴더를 하위 폴더까지 비교해 같음, 다름, 왼쪽에만, 오른쪽에만을 크기·수정 시각과 함께 보여 줘요. 크기가 같은 파일은 바이트까지 비교하고, 제외 패턴(.git;bin;obj 등)과 같은 항목 숨기기로 목록을 줄일 수 있어요.", en: "Two folders are compared down through their subfolders, listing identical, different, left-only and right-only items with sizes and modified times. Files of equal size are compared byte by byte, and exclude patterns (.git;bin;obj and so on) and 'Hide identical items' keep the list short." }
     - title: { ko: "큰 파일도 빠르게", en: "Fast on large files" }
       text: { ko: "공통 앞뒤 부분을 먼저 잘라 내고 선형 공간 알고리즘으로 비교해요. 차이가 너무 많아 시간이 오래 걸리면 근사 비교로 바꾸고 결과에 '근사 비교'라고 밝혀요. 512 MiB까지의 파일을 열 수 있어요.", en: "Common leading and trailing parts are trimmed first and the rest is compared with a linear-space algorithm. When there are so many differences that it would take too long, it switches to an approximate compare and says so in the result. Files up to 512 MiB can be opened." }
+    - title: { ko: "붙여넣기 비교", en: "Paste compare" }
+      text: { ko: "파일로 저장하지 않은 두 텍스트도 왼쪽과 오른쪽 칸에 붙여 넣어 바로 비교할 수 있어요. 붙여 넣은 텍스트는 비밀번호 같은 내용이 섞일 수 있어서 설정에 저장하지 않아요.", en: "Two pieces of text that aren't saved as files can be pasted into the left and right boxes and compared right away. Pasted text is not saved in the settings, since it may contain things like passwords." }
   howto:
     - title: { ko: "파일 고르기", en: "Pick the files" }
       text: { ko: "'텍스트 비교'(Ctrl+1)에서 왼쪽 파일과 오른쪽 파일을 '찾아보기'로 고르거나 경로를 입력하세요. 인코딩은 '자동'이 기본이고 파일마다 바꿀 수 있어요.", en: "In 'Text Compare' (Ctrl+1), choose the left and right files with 'Browse' or type their paths. The encoding is 'Auto' by default and can be changed for each file." }
@@ -278,6 +280,8 @@
       text: { ko: "'이전 차이'(Alt+↑)와 '다음 차이'(Alt+↓)로 바뀐 곳을 차례로 오가세요. 아래쪽 상태 표시줄에 지금 몇 번째 차이인지 나와요.", en: "Use 'Previous' (Alt+↑) and 'Next' (Alt+↓) to step through the changes. The status bar at the bottom shows which difference you are on." }
     - title: { ko: "폴더 비교하기", en: "Compare folders" }
       text: { ko: "'폴더 비교'(Ctrl+2)에서 두 폴더를 고르고 '비교'를 누르세요. 목록에서 양쪽에 모두 있는 파일을 두 번 클릭하면 그 파일을 텍스트 비교로 열어요.", en: "In 'Folder Compare' (Ctrl+2), choose two folders and click 'Compare'. Double-click a file that exists on both sides to open it in Text Compare." }
+    - title: { ko: "붙여 넣은 텍스트 비교하기", en: "Compare pasted text" }
+      text: { ko: "'붙여넣기 비교'(Ctrl+3)에서 '왼쪽 텍스트'와 '오른쪽 텍스트' 칸에 붙여 넣고 '비교'를 누르세요. '입력 편집'과 '결과 보기'로 입력 화면과 결과 화면을 오가요.", en: "In 'Paste Compare' (Ctrl+3), paste into the 'Left text' and 'Right text' boxes and click 'Compare'. 'Edit Input' and 'Show Result' switch between the input and the result." }
   uses: { ko: ["설정 파일이나 코드의 두 버전에서 무엇이 바뀌었는지 볼 때", "백업 폴더와 원본 폴더가 같은지 확인할 때", "인코딩이나 줄 끝이 다른 파일을 내용만으로 비교하고 싶을 때"], en: ["When you want to see what changed between two versions of a config file or source code", "When you want to check that a backup folder matches the original", "When you want to compare files by content even though their encodings or line endings differ"] }
   data_files:
     - path: '[exe]\CONFIGURATION\BigDiff.json'
