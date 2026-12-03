@@ -559,6 +559,14 @@
                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigStock-v1.0.0/BigStock-1.0.0-win-x64.zip",
                      "released":  "2026-11-18"
                  },
+    "BigSubtitle":  {
+                        "version":  "1.0.0",
+                        "zip":  "BigSubtitle-1.0.0-win-x64.zip",
+                        "size":  113361068,
+                        "sha256":  "535c0f8ca20ee192b067fa733378a62fcdd9e4ee7832b50dcf0aa583bdd822fe",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSubtitle-v1.0.0/BigSubtitle-1.0.0-win-x64.zip",
+                        "released":  "2026-12-03"
+                    },
     "BigTextReader":  {
                           "version":  "1.0.0",
                           "zip":  "BigTextReader-1.0.0-win-x64.zip",

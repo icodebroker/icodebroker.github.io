@@ -24,7 +24,7 @@ $excludeNameList       = @('BigChat')
 # exe가 여러 개인 앱. 모두 같은 zip에 넣는다(나머지 앱은 publish\<앱>.exe 하나).
 $exeNameTable          = @{ 'BigVideoStream' = @('BigVideoStreamServer', 'BigVideoStreamClient') }
 # GPL 구성 요소(libmpv)가 들어 있어 실행 파일 전체가 GPL-2.0-or-later인 앱. README·릴리스 노트의 조건이 다르고 zip에 GPL 전문을 넣는다.
-$gplAppList            = @('BigPlayer')
+$gplAppList            = @('BigPlayer', 'BigSubtitle')
 $gplLicenseFilePath    = Join-Path $PSScriptRoot 'licenses\GPL-2.0-LICENSE.txt'
 # BigRailway 내장 데이터는 OpenStreetMap(ODbL) 파생 데이터베이스라 zip에 데이터 파일(DATA\)과 ODbL 전문을 넣는다.
 $odblLicenseFilePath   = Join-Path $PSScriptRoot 'licenses\ODbL-1.0-LICENSE.txt'
@@ -154,7 +154,7 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
     [void]$list.Add([ordered]@{ name = '.NET Runtime / WPF'; license = 'MIT'; url = 'https://github.com/dotnet/runtime' })
 
     # NuGet이 아닌 네이티브 DLL로 들어간 구성 요소
-    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigPlayer')
+    if(@('BigPlayer', 'BigSubtitle') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'mpv (libmpv)'; license = 'GPL-2.0-or-later'; url = 'https://github.com/mpv-player/mpv' })
         [void]$list.Add([ordered]@{ name = 'FFmpeg'; license = 'GPL-2.0-or-later'; url = 'https://ffmpeg.org' })
