@@ -511,6 +511,14 @@
                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSearch-v1.0.0/BigSearch-1.0.0-win-x64.zip",
                       "released":  "2026-12-03"
                   },
+    "BigSort":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigSort-1.0.0-win-x64.zip",
+                    "size":  66283725,
+                    "sha256":  "c51509bc9cf6c778ebc360e68edfdec2811923df05880fa7addb46d421112b03",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSort-v1.0.0/BigSort-1.0.0-win-x64.zip",
+                    "released":  "2026-12-03"
+                },
     "BigSQL":  {
                    "version":  "1.0.1",
                    "zip":  "BigSQL-1.0.1-win-x64.zip",
@@ -562,8 +570,8 @@
     "BigSubtitle":  {
                         "version":  "1.0.0",
                         "zip":  "BigSubtitle-1.0.0-win-x64.zip",
-                        "size":  113361068,
-                        "sha256":  "535c0f8ca20ee192b067fa733378a62fcdd9e4ee7832b50dcf0aa583bdd822fe",
+                        "size":  113362235,
+                        "sha256":  "486b181ee309afec79381f995aa62768f18bf8d450a50f2da6c3e27888435275",
                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSubtitle-v1.0.0/BigSubtitle-1.0.0-win-x64.zip",
                         "released":  "2026-12-03"
                     },

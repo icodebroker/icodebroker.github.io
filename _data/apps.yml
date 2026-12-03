@@ -1838,7 +1838,7 @@
       text: { ko: "다크/라이트 테마, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요.", en: "Dark/light theme, Korean/English UI and Ctrl +/− zoom." }
   howto:
     - title: { ko: "자막과 미디어 열기", en: "Open a subtitle and media" }
-      text: { ko: "BigSubtitle.exe를 실행하고 '자막 열기'(Ctrl+O)와 '미디어 열기'(Ctrl+M)를 누르거나 파일을 창에 끌어다 놓으세요. 미디어를 열면 아래쪽 파형과 장면 전환 분석이 끝날 때까지 잠시 기다려요. 다음에 켜면 마지막 파일을 다시 열어요.", en: "Run BigSubtitle.exe and click 'Open Subtitle' (Ctrl+O) and 'Open Media' (Ctrl+M), or drop the files onto the window. After opening media, wait a moment for the waveform and shot change analysis at the bottom to finish. The last files are reopened the next time you start the app." }
+      text: { ko: "BigSubtitle.exe를 실행하고 '자막 열기'(Ctrl+O)와 '미디어 열기'(Ctrl+M)를 누르거나 파일을 창에 끌어다 놓으세요. 미디어를 열면 아래쪽 파형과 장면 전환 분석이 끝날 때까지 잠시 기다려요. 다음에 켜면 마지막 파일을 다시 열어요. 자막이나 미디어 하나만 닫으려면 '파일 → 자막 닫기/미디어 닫기'를 고르세요. 닫은 파일은 다음에 켤 때 다시 열지 않아요.", en: "Run BigSubtitle.exe and click 'Open Subtitle' (Ctrl+O) and 'Open Media' (Ctrl+M), or drop the files onto the window. After opening media, wait a moment for the waveform and shot change analysis at the bottom to finish. The last files are reopened the next time you start the app. To close just the subtitle or just the media, choose 'File → Close Subtitle/Close Media'; a closed file is not reopened next time." }
     - title: { ko: "cue 시각 맞추기", en: "Retime cues" }
       text: { ko: "목록이나 파형에서 cue를 고르고 Space로 재생하며 확인하세요. 파형에서 끌거나, 시작·끝 칸에 입력하고 '적용'(Ctrl+Enter)을 누르거나, '시작 ← 재생 위치'·'끝 ← 재생 위치'로 지금 위치를 넣어요. '프레임'(Ctrl+1)·'장면 전환'(Ctrl+2)·'대사 시작'(Ctrl+3)으로 한 번에 맞출 수도 있어요.", en: "Pick a cue in the list or on the waveform and press Space to play and check it. Drag it on the waveform, type in the Start and End boxes and click Apply (Ctrl+Enter), or use 'Start ← Play Position' and 'End ← Play Position' to take the current position. You can also snap with Frame (Ctrl+1), Shot Change (Ctrl+2) or Speech Onset (Ctrl+3)." }
     - title: { ko: "전체 싱크 한꺼번에 고치기", en: "Fix the whole sync at once" }
@@ -2782,3 +2782,37 @@
   data_files:
     - path: '[exe]\CONFIGURATION\BigFractal.json'
       text: { ko: "창, 테마, 언어와 프로그램 옵션을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Window, theme, language and app options. Deleting it resets these settings." }
+
+- name: BigSort
+  category: algo
+  summary: { ko: "정렬 알고리즘 21종을 시각화하고 횟수를 세어 보기", en: "Visualize 21 sorting algorithms and count their operations" }
+  tagline: { ko: "비교·교환·쓰기를 하나하나 세면서 정렬을 다시 봐요", en: "Replay every sort while counting each compare, swap and write" }
+  intro: { ko: "BigSort는 버블·삽입·셸부터 힙·병합·퀵, 팀 정렬(CPython)과 인트로 정렬(.NET)까지 정렬 알고리즘 21종이 배열을 정렬하는 과정을 막대로 보여 주는 프로그램이에요. 정렬하는 동안 비교·교환·쓰기·보조 쓰기·읽기를 모두 기록해 두고, 앞뒤로 오가며 재생해요. 센 횟수는 교과서와 논문의 식과 그 자리에서 대조하고, 팀 정렬은 CPython, 인트로 정렬은 .NET Array.Sort 실물과 같은지 검증했어요.", en: "BigSort shows 21 sorting algorithms sorting an array as bars, from bubble, insertion and Shell sort to heap, merge and quicksort, TimSort (CPython) and introsort (.NET). Every compare, swap, write, auxiliary write and read is recorded during the sort, and you can play it back and forth. The counts are checked on the spot against formulas from textbooks and papers, and TimSort and introsort are verified to match real CPython and .NET Array.Sort." }
+  features:
+    - title: { ko: "정렬 알고리즘 21종", en: "21 sorting algorithms" }
+      text: { ko: "교환·삽입·선택·힙·병합·퀵 계열과 계수·기수 정렬까지, 원전(Knuth, Hoare, Wild & Nebel 등)을 밝힌 구현을 골라 봐요.", en: "Exchange, insertion, selection, heap, merge and quicksort families plus counting and radix sort, each implemented from a cited source (Knuth, Hoare, Wild & Nebel and others)." }
+    - title: { ko: "기록 후 재생", en: "Record, then replay" }
+      text: { ko: "정렬 과정을 이벤트로 기록해 두어 재생·일시 정지·한 단계 앞뒤·처음과 끝으로 자유롭게 오가요. 진행 막대를 누르면 그 위치로 바로 가요.", en: "The sort is recorded as events, so you can play, pause, step forward or back, and jump to the start or end. Click the progress bar to jump to that point." }
+    - title: { ko: "다섯 가지 횟수와 이론 대조", en: "Five counts and a theory check" }
+      text: { ko: "비교·교환·쓰기·보조 쓰기·읽기를 현재/전체로 보여 주고, 알고리즘마다 알려진 식(정확한 값·상한·평균)과 측정값을 나란히 비교해요.", en: "Compares, swaps, writes, aux writes and reads are shown as current/total, next to each algorithm's known formulas (exact values, bounds or averages) and the measured values." }
+    - title: { ko: "입력 분포 7종과 시드", en: "Seven input patterns and seeds" }
+      text: { ko: "무작위·정렬됨·역순·거의 정렬·중복 많음·오르간 파이프·McIlroy 적대 입력을 4~1024개로 만들어요. 같은 시드면 언제나 같은 입력이에요.", en: "Generate 4 to 1024 items as random, sorted, reversed, nearly sorted, few unique, organ pipe or McIlroy adversary input. The same seed always gives the same input." }
+    - title: { ko: "최대 6개 나란히 비교", en: "Compare up to six side by side" }
+      text: { ko: "알고리즘을 최대 6개 골라 같은 입력으로 동시에 재생하고, 횟수 표에서 열마다 가장 적은 값을 강조해 보여 줘요.", en: "Pick up to six algorithms to play on the same input at once; the count table highlights the smallest value in each column." }
+    - title: { ko: "안정성 색칠", en: "Stability colors" }
+      text: { ko: "막대를 입력 위치 색으로 칠하면 안정 정렬은 같은 값끼리 색 순서가 그대로 남는 것을 눈으로 확인할 수 있어요.", en: "Color the bars by their input position to see that a stable sort keeps the color order among equal values." }
+    - title: { ko: "한/영·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대를 지원해요.", en: "Korean or English UI, dark or light theme, and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "입력 정하기", en: "Set up the input" }
+      text: { ko: "위쪽 '입력 분포'에서 분포를 고르고, '개수'(4~1024)와 '시드'를 입력한 뒤 Enter를 누르세요. '새 시드'(Ctrl+N)를 누르면 같은 분포로 다른 입력을 만들어요.", en: "Choose a pattern under 'Input' at the top, type a 'Count' (4 to 1024) and a 'Seed', and press Enter. Click 'New Seed' (Ctrl+N) to get a different input with the same pattern." }
+    - title: { ko: "알고리즘 재생하기", en: "Play an algorithm" }
+      text: { ko: "'시각화'(F2) 화면의 '알고리즘' 목록에서 하나를 고르면 바로 기록하고, '▶ 재생'(Space)으로 막대가 정렬되는 모습을 봐요. Ctrl+←/→로 한 단계씩, Ctrl+Home/End로 처음과 끝으로 가고, Ctrl+[ / ]로 속도를 바꿔요.", en: "In the 'Visualize' (F2) view, pick one from the 'Algorithms' list to record it, then click '▶ Play' (Space) to watch the bars get sorted. Use Ctrl+←/→ to step, Ctrl+Home/End to jump to the start or end, and Ctrl+[ / ] to change the speed." }
+    - title: { ko: "횟수와 이론 확인하기", en: "Check the counts and theory" }
+      text: { ko: "오른쪽 '횟수'에서 지금까지 센 값과 전체 값을, '특성'에서 안정·제자리 여부를, '이론 대조'에서 식으로 계산한 값과 측정값을 봐요.", en: "On the right, 'Counts' shows the values so far and in total, 'Properties' shows whether it is stable and in place, and 'Theory check' compares the formula values with the measured ones." }
+    - title: { ko: "여러 알고리즘 비교하기", en: "Compare several algorithms" }
+      text: { ko: "'비교'(F3) 화면으로 바꾸고 '비교할 알고리즘'에서 최대 6개를 체크하세요. 모두 같은 입력으로 함께 재생되고, 아래 횟수 표에서 결과를 한눈에 비교해요.", en: "Switch to the 'Compare' (F3) view and check up to six under 'Algorithms to compare'. They all play together on the same input, and the count table below compares the results at a glance." }
+  uses: { ko: ["정렬 알고리즘이 어떻게 움직이는지 눈으로 보고 싶을 때", "자료 구조·알고리즘 수업에서 정렬을 가르치거나 배울 때", "입력 모양에 따라 비교·교환 횟수가 얼마나 달라지는지 볼 때"], en: ["When you want to see how sorting algorithms actually move data", "When teaching or learning sorting in a data structures and algorithms class", "When you want to see how much the input shape changes the compare and swap counts"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigSort.json'
+      text: { ko: "창, 테마, 언어, 확대와 마지막으로 고른 알고리즘·입력 분포·개수·시드·속도·비교 목록을 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigSort.json.broken-시각 이름으로 남겨 두고 처음 설정으로 시작해요.", en: "Window, theme, language, zoom and the last chosen algorithm, input pattern, count, seed, speed and comparison list. Deleting it resets these settings. If the file is corrupted, it is kept as BigSort.json.broken-time and the app starts with default settings." }
