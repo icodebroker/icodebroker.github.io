@@ -191,6 +191,14 @@
                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFolderBackup-v1.0.0/BigFolderBackup-1.0.0-win-x64.zip",
                             "released":  "2026-11-26"
                         },
+    "BigFont":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigFont-1.0.0-win-x64.zip",
+                    "size":  66725296,
+                    "sha256":  "a1a4ca251913bfd73469ac013a0b9b5ab65f01b5366e7fe8fbd78a78557b4f19",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFont-v1.0.0/BigFont-1.0.0-win-x64.zip",
+                    "released":  "2026-12-03"
+                },
     "BigFormula":  {
                        "version":  "1.0.0",
                        "zip":  "BigFormula-1.0.0-win-x64.zip",

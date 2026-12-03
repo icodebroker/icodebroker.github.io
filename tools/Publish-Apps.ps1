@@ -207,6 +207,13 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'matplotlib colormaps viridis, inferno'; license = 'CC0-1.0'; url = 'https://matplotlib.org/' })
     }
 
+    # BigFont : 한글 집합·블록·글자 이름을 만드는 UCD 17.0 원문과 CP949 대응표 (전문은 zip의 LICENSES\UNICODE-LICENSE.txt)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigFont')
+    {
+        [void]$list.Add([ordered]@{ name = 'Unicode Character Database 17.0.0 (UnicodeData.txt, Blocks.txt, Jamo.txt), Copyright (c) 1991-2026 Unicode, Inc.'; license = 'Unicode-3.0'; url = 'https://www.unicode.org/Public/17.0.0/ucd/' })
+        [void]$list.Add([ordered]@{ name = 'cp949 to Unicode table 2.01 (CP949.TXT, Microsoft; unicode.org MAPPINGS)'; license = 'Unicode-3.0'; url = 'https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP949.TXT' })
+    }
+
     # BigCalendar·BigLH·BigClipboard·BigSQLite : SQLitePCLRaw가 싣는 네이티브 SQLite
     if(@('BigCalendar', 'BigLH', 'BigClipboard', 'BigSQLite') -contains (Split-Path -Leaf $appDirectoryPath))
     {
@@ -396,6 +403,7 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         elseif($text -match 'GUST Font License')  { $license = 'GUST Font License' }
         elseif($text -match 'Apache License')     { $license = 'Apache-2.0' }
         elseif($text -match 'MIT License')        { $license = 'MIT' }
+        elseif($text -match 'UNICODE LICENSE V3') { $license = 'Unicode-3.0' }
 
         $name = $licenseFile.BaseName -replace '(-GUST-FONT-LICENSE|-OFL|-LICENSE)$', ''
 

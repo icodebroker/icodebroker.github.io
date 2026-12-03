@@ -762,6 +762,33 @@
                                 "url":  null
                             }
                         ],
+    "BigFont":  [
+                    {
+                        "name":  ".NET Runtime / WPF",
+                        "license":  "MIT",
+                        "url":  "https://github.com/dotnet/runtime"
+                    },
+                    {
+                        "name":  "Unicode Character Database 17.0.0 (UnicodeData.txt, Blocks.txt, Jamo.txt), Copyright (c) 1991-2026 Unicode, Inc.",
+                        "license":  "Unicode-3.0",
+                        "url":  "https://www.unicode.org/Public/17.0.0/ucd/"
+                    },
+                    {
+                        "name":  "cp949 to Unicode table 2.01 (CP949.TXT, Microsoft; unicode.org MAPPINGS)",
+                        "license":  "Unicode-3.0",
+                        "url":  "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP949.TXT"
+                    },
+                    {
+                        "name":  "NanumGothicCoding",
+                        "license":  "SIL OFL 1.1",
+                        "url":  null
+                    },
+                    {
+                        "name":  "UNICODE",
+                        "license":  "Unicode-3.0",
+                        "url":  null
+                    }
+                ],
     "BigFormula":  [
                        {
                            "name":  ".NET Runtime / WPF",

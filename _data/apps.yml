@@ -716,6 +716,38 @@
     - path: '[exe]\CONFIGURATION\BigMarkdown.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 보기 방식과 편집기 비율, 한글 강조·원격 이미지·스크롤 맞춤 옵션, 마지막 문서 경로와 커서 위치, 최근 파일 목록을 저장해요. 문서 내용은 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 처음 설정으로 시작하고, 다음에 설정을 저장할 때 새로 써요.", en: "Theme, language, zoom, window position, view mode and editor ratio, CJK emphasis, remote image and scroll sync options, the last document path and cursor position, and the recent files list. Document text is not saved here. Deleting it resets these settings. If the file is corrupted, the app starts with default settings and rewrites the file the next time it saves settings." }
 
+- name: BigFont
+  category: docs
+  summary: { ko: "설치 글꼴 미리보기·글리프 지도·비교·한글 커버리지", en: "Preview, glyph map, comparison and Hangul coverage for installed fonts" }
+  tagline: { ko: "설치된 글꼴이 어떤 글자를 갖고 있는지 정확히 확인하세요", en: "See exactly which characters your installed fonts really have" }
+  intro: { ko: "BigFont는 PC에 설치된 글꼴을 글꼴 파일에서 직접 읽어 미리보기, 글리프 지도, 여러 글꼴 비교, 한글 커버리지를 보여 주는 프로그램이에요. 다른 글꼴로 대신 그리지 않기 때문에, 글꼴에 없는 글자는 점선 상자로 바로 드러나요. 현대 한글 11,172자, KS X 1001 2,350자, 자모를 글꼴마다 몇 자 갖고 있는지 세고, 옛한글 조합을 지원하는지도 알려 줘요.", en: "BigFont reads the fonts installed on your PC straight from the font files and shows a preview, a glyph map, a side-by-side comparison and Hangul coverage. It never draws with a fallback font, so characters a font does not have show up right away as dotted boxes. For each font it counts how many of the 11,172 modern Hangul syllables, the 2,350 KS X 1001 syllables and the Hangul jamo it has, and tells you whether it supports Old Hangul composition." }
+  features:
+    - title: { ko: "설치 글꼴 전체 목록", en: "Every installed font" }
+      text: { ko: "시스템·사용자·패키지로 설치된 글꼴을 모두 찾아, TTC 안의 글꼴까지 면 하나하나를 목록에 보여 줘요. 이름이나 파일 이름으로 검색(Ctrl+F)할 수 있어요.", en: "Fonts installed for the system, for the user and by packages are all found, and every face, including each font inside a TTC collection, is listed. Search by name or file name (Ctrl+F)." }
+    - title: { ko: "미리보기와 글꼴 정보", en: "Preview and font details" }
+      text: { ko: "원하는 문장을 원하는 크기로 그려 보고, 커닝·합자·작은 대문자·고정폭 숫자·스타일 세트 같은 OpenType 기능과 가변 글꼴 인스턴스를 바꿔 볼 수 있어요. 패밀리 이름, 버전, 글리프 수, cmap, 포함 허용 같은 정보도 함께 보여 줘요.", en: "Draw any text at any size, and switch OpenType features such as kerning, ligatures, small caps, tabular figures and stylistic sets, as well as variable font instances. Family names, version, glyph count, cmap and embedding permissions are shown alongside." }
+    - title: { ko: "글리프 지도", en: "Glyph map" }
+      text: { ko: "글꼴에 든 글리프를 글리프 번호 순서나 유니코드 블록별로 칸에 펼쳐 보여 줘요. 칸을 고르면 코드 포인트, 글자 이름, 글리프 이름, 전진 폭을 볼 수 있어요.", en: "Lay out the glyphs in a font as a grid, in glyph index order or by Unicode block. Pick a cell to see its code point, character name, glyph name and advance width." }
+    - title: { ko: "글꼴 비교", en: "Font comparison" }
+      text: { ko: "글꼴을 최대 8개까지 골라 같은 문장을 나란히 그려 보고, 기준선·어센더·디센더(hhea, typo, win 중 선택)·x 높이 같은 메트릭 선도 겹쳐 볼 수 있어요.", en: "Pick up to 8 fonts and draw the same text side by side, with optional metric lines such as the baseline, ascender and descender (hhea, typo or win) and x-height." }
+    - title: { ko: "한글 커버리지", en: "Hangul coverage" }
+      text: { ko: "모든 글꼴의 현대 음절, KS X 1001, 호환 자모, 첫가끝 자모, 자모 확장 A·B 개수와 옛한글 조합 지원을 한 표로 보여 줘요. 빠진 글자는 복사하거나 텍스트 파일로 저장할 수 있어요.", en: "One table shows, for every font, its modern syllables, KS X 1001, compatibility jamo, conjoining jamo and jamo extended A and B counts, plus Old Hangul composition support. Copy the missing characters or save them to a text file." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "글꼴 고르기", en: "Pick a font" }
+      text: { ko: "BigFont.exe를 실행하면 설치된 글꼴을 읽어 왼쪽 목록에 보여 줘요. 목록에서 글꼴을 고르거나 위쪽 검색 칸에 이름을 입력하세요. 글꼴을 새로 설치했으면 '파일 → 글꼴 다시 읽기'(F5)를 누르세요.", en: "When you run BigFont.exe, it reads the installed fonts and lists them on the left. Pick a font from the list or type its name in the search box at the top. If you installed new fonts, use 'File → Rescan fonts' (F5)." }
+    - title: { ko: "미리보기와 글리프 지도", en: "Preview and glyph map" }
+      text: { ko: "'미리보기' 탭에서 문장과 크기를 바꾸고 OpenType 기능을 켜고 꺼 보세요. '글리프 지도' 탭에서는 글리프 번호나 유니코드 블록을 골라 글자를 하나씩 살펴볼 수 있어요.", en: "On the 'Preview' tab, change the text and size and turn OpenType features on and off. On the 'Glyph map' tab, browse the characters one by one by glyph index or Unicode block." }
+    - title: { ko: "여러 글꼴 비교하기", en: "Compare fonts" }
+      text: { ko: "'비교' 탭에서 왼쪽 목록의 글꼴을 고르고 '선택한 글꼴 추가'를 누르세요. 비교 문장과 크기를 바꾸고, '메트릭 선'으로 기준선 등을 겹쳐 볼 수 있어요.", en: "On the 'Compare' tab, pick a font in the list on the left and click 'Add selected font'. Change the text and size, and turn on 'Metric lines' to overlay the baseline and other lines." }
+    - title: { ko: "한글 커버리지 확인하기", en: "Check Hangul coverage" }
+      text: { ko: "'한글 커버리지' 탭에서 글꼴마다 한글을 몇 자 갖고 있는지 보세요. 빠진 글자를 '빠진 글자 복사'로 클립보드에 넣거나 '빠진 글자 저장'(Ctrl+S)으로 파일에 남길 수 있어요.", en: "On the 'Hangul coverage' tab, see how many Hangul characters each font has. Put the missing characters on the clipboard with 'Copy missing' or keep them in a file with 'Save missing' (Ctrl+S)." }
+  uses: { ko: ["문서나 웹 페이지에 쓸 한글 글꼴이 필요한 글자를 다 갖고 있는지 확인할 때", "비슷한 글꼴 몇 개를 같은 문장으로 나란히 비교해 고를 때", "글꼴 파일에 든 글리프와 OpenType 기능, 포함 허용 정보를 살펴볼 때"], en: ["Checking whether a Korean font for a document or web page has every character you need", "Comparing a few similar fonts side by side with the same text before choosing one", "Looking at the glyphs, OpenType features and embedding permissions inside a font file"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigFont.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 마지막 탭과 고른 글꼴, 미리보기·비교 문장과 크기, 비교 글꼴 목록, 메트릭 종류를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigFont.json.broken-시각 이름으로 남겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the last tab and selected font, the preview and comparison text and sizes, the comparison font list and the metric type. Deleting it resets these settings. If the file is corrupted, it is kept as BigFont.json.broken-time and the app starts with default settings." }
+
 - name: BigMindMap
   category: docs
   summary: { ko: "키보드로 빠르게 그리는 마인드맵", en: "A mind map you can build fast from the keyboard" }
