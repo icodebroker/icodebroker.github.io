@@ -1240,6 +1240,34 @@
     - path: '[exe]\CONFIGURATION\BigJWT.json'
       text: { ko: "창, 테마, 언어, 확대, 마지막 탭과 발행 종류·알고리즘, 검증 옵션(허용 알고리즘·기대 iss·aud·typ·시계 오차)을 저장해요. 키·토큰·헤더·페이로드는 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigJWT.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Window, theme, language, zoom, the last tab, the issue kind and algorithms, and verify options (allowed algorithms, expected iss, aud and typ, clock skew). Keys, tokens, headers and payloads are never saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigJWT.json.broken-time and the app starts with default settings." }
 
+- name: BigGUID
+  category: dev
+  summary: { ko: "GUID(v4)·GUIDv7을 만들고 UUID를 붙여 넣으면 버전·시각을 풀어 주는 도구", en: "Generates GUIDs (v4) and GUIDv7s, and decodes the version and time of any UUID you paste" }
+  tagline: { ko: "같은 밀리초에 만들어도 순서가 지켜지는 GUIDv7", en: "GUIDv7s that stay in order even within the same millisecond" }
+  intro: { ko: "BigGUID는 무작위 GUID(v4)와 시각순으로 정렬되는 GUIDv7을 한 번에 최대 100,000개까지 만들고, UUID를 붙여 넣으면 버전·변형·시각을 풀어 보여 주는 프로그램이에요. .NET 기본 Guid.CreateVersion7은 같은 밀리초 안에서 만든 값의 순서를 보장하지 않아서, RFC 9562의 카운터 방식을 직접 구현해 같은 밀리초에 만든 값도 만든 순서대로 정렬돼요. 결과는 CPython 3.14와 PostgreSQL 18의 UUID 해석으로 대조해 확인했어요. 인터넷 연결 없이 동작해요.", en: "BigGUID generates random GUIDs (v4) and time-ordered GUIDv7s, up to 100,000 at a time, and decodes the version, variant and time of any UUID you paste. .NET's built-in Guid.CreateVersion7 does not keep values made within the same millisecond in order, so BigGUID implements the RFC 9562 counter method itself, and values made within the same millisecond still sort in the order they were made. The results were checked against how CPython 3.14 and PostgreSQL 18 read UUIDs. It works offline." }
+  features:
+    - title: { ko: "GUID(v4)·GUIDv7 생성", en: "GUID (v4) and GUIDv7" }
+      text: { ko: "무작위 122비트 GUID(v4)나 unix 밀리초 시각이 앞에 오는 GUIDv7을 1개부터 100,000개까지 만들어요. GUIDv7은 42비트 카운터로 같은 밀리초 안의 순서를 지키고, 시계가 거꾸로 가도 앞선 값보다 작아지지 않아요.", en: "Make anywhere from 1 to 100,000 random 122-bit GUIDs (v4) or GUIDv7s that start with the Unix millisecond time. GUIDv7 keeps order within the same millisecond with a 42-bit counter and never goes below an earlier value, even if the clock goes backwards." }
+    - title: { ko: "대소문자·하이픈", en: "Case and hyphens" }
+      text: { ko: "RFC 9562 출력 규칙인 소문자가 기본이고, 대문자나 하이픈 없는 32자 형식으로 바꿀 수 있어요. 형식만 바꿀 때는 다시 만들지 않고 같은 값을 다른 모양으로 보여 줘요.", en: "Lowercase, the RFC 9562 output rule, is the default, and you can switch to uppercase or the 32-character form without hyphens. Changing only the format shows the same values in a different form instead of making new ones." }
+    - title: { ko: "UUID 검사기", en: "UUID inspector" }
+      text: { ko: "하이픈 있는 형식·32자·중괄호·urn:uuid: 형식을 받아 정규 형식, 버전(1~8), 변형을 보여 줘요. v1·v6은 그레고리력 시각과 클록 시퀀스·노드를, v7은 밀리초 시각과 rand_a·rand_b를 풀고, 시각이 현재보다 미래면 경고해요.", en: "Accepts the hyphenated form, 32 characters, braces or urn:uuid: and shows the canonical form, the version (1–8) and the variant. It decodes the Gregorian time, clock sequence and node of v1 and v6, the millisecond time and rand_a and rand_b of v7, and warns when the time is in the future." }
+    - title: { ko: "결과에서 바로 검사", en: "Inspect straight from the results" }
+      text: { ko: "결과 목록의 줄을 클릭하면 그 값이 아래 검사기에 들어가 바로 풀어 보여 줘요. 모두 복사로 결과 전체를 줄마다 하나씩 클립보드에 넣을 수 있어요.", en: "Click a line in the results and that value goes into the inspector below and is decoded right away. Copy All puts every result on the clipboard, one per line." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "종류와 형식 고르기", en: "Pick the kind and format" }
+      text: { ko: "종류에서 GUID(v4 · 무작위)나 GUIDv7(시각순 정렬)을 고르고, 대소문자와 하이픈(-) 넣기를 정하세요. 고른 옵션은 다음 실행 때도 그대로예요.", en: "Choose GUID (v4 · random) or GUIDv7 (time-ordered) under Kind, then set Case and Include hyphens. Your choices are kept for the next run." }
+    - title: { ko: "만들고 복사하기", en: "Generate and copy" }
+      text: { ko: "개수에 1~100,000을 넣고 생성(F5)을 누르면 결과에 줄마다 하나씩 나와요. 모두 복사(Ctrl+Shift+C)로 클립보드에 넣으세요.", en: "Enter 1 to 100,000 in Count and press Generate (F5), and the results appear one per line. Put them on the clipboard with Copy All (Ctrl+Shift+C)." }
+    - title: { ko: "UUID 검사하기", en: "Inspect a UUID" }
+      text: { ko: "검사기 칸에 UUID를 붙여 넣거나 결과의 줄을 클릭하면 정규 형식, 버전, 변형, 시각, 세부 값이 바로 나와요. 형식이 맞지 않으면 받는 형식을 알려 줘요.", en: "Paste a UUID into the Inspector box or click a line in the results, and the canonical form, version, variant, time and details appear right away. If the format is wrong, it tells you which formats it accepts." }
+  uses: { ko: ["데이터베이스 기본 키로 쓸 시각순 GUIDv7을 만들 때", "로그나 DB에 남은 UUID가 언제 만들어졌는지 확인할 때", "시험 데이터에 넣을 GUID를 한꺼번에 많이 만들 때"], en: ["Making time-ordered GUIDv7s to use as database primary keys", "Finding out when a UUID found in a log or database was made", "Making many GUIDs at once for test data"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigGUID.json'
+      text: { ko: "테마, 언어, 확대, 창, 종류·대소문자·하이픈·개수 옵션을 저장해요. 만든 값과 검사한 UUID는 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigGUID.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window, and the kind, case, hyphen and count options. Generated values and inspected UUIDs are never saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigGUID.json.broken-time and the app starts with default settings." }
+
 - name: BigPacket
   category: network
   summary: { ko: "계층별로 보는 패킷 모니터", en: "A packet monitor sorted by layer" }

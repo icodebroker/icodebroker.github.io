@@ -231,6 +231,14 @@
                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGraph-v1.0.0/BigGraph-1.0.0-win-x64.zip",
                      "released":  "2026-11-18"
                  },
+    "BigGUID":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigGUID-1.0.0-win-x64.zip",
+                    "size":  66329939,
+                    "sha256":  "4717de3e8b4eaf9cb9d45639da76fb1c948f585fb5fad12b154541c2b5c55a4a",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGUID-v1.0.0/BigGUID-1.0.0-win-x64.zip",
+                    "released":  "2026-12-05"
+                },
     "BigHanoiTop":  {
                         "version":  "1.0.0",
                         "zip":  "BigHanoiTop-1.0.0-win-x64.zip",
