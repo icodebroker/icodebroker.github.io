@@ -667,7 +667,7 @@
     - title: { ko: "형식 중심 보기", en: "Focus on a type" }
       text: { ko: "형식 목록에서 하나를 고르면 그 형식과 정한 단계까지 연결된 형식만 그려서, 큰 프로젝트도 필요한 부분만 볼 수 있어요.", en: "Select a type from the list to draw only that type and the types connected to it within a chosen depth, so you can see just the part you need in a large project." }
     - title: { ko: "mermaid·PNG·SVG", en: "mermaid, PNG, SVG" }
-      text: { ko: "mermaid 문자열을 바로 복사해 README나 위키에 붙이거나, .mmd 파일과 PNG·SVG 이미지로 저장해요.", en: "Copy the mermaid text straight into a README or wiki, or save it as an .mmd file or a PNG or SVG image." }
+      text: { ko: "mermaid 문자열을 바로 복사해 README나 위키에 붙이거나, .mmd 파일과 PNG·SVG 이미지로 저장해요. 큰 다이어그램도 높은 DPI의 PNG로 빠짐없이 저장하고(최대 20억 픽셀, 진행률은 상태 표시줄에), 그보다 크면 SVG를 권해요.", en: "Copy the mermaid text straight into a README or wiki, or save it as an .mmd file or a PNG or SVG image. Even large diagrams save completely as high-DPI PNGs (up to 2 billion pixels, with progress in the status bar), and SVG is suggested for anything bigger." }
     - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
       text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대, 마우스 휠로 다이어그램 확대를 지원해요.", en: "Dark/light mode, Korean/English UI, Ctrl +/− zoom for the screen and mouse-wheel zoom for the diagram." }
   howto:
