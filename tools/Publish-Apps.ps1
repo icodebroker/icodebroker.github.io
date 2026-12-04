@@ -239,6 +239,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'dagre-d3-es 7.0.14 (layered layout structure), Copyright (c) 2013 Chris Pettitt'; license = 'MIT'; url = 'https://github.com/tbo47/dagre-es' })
     }
 
+    # BigSequenceDiagram : BigMermaid의 sequenceDiagram 파서·배치·렌더러와 테마 값을 가져옴 (mermaid 12.3.0)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigSequenceDiagram')
+    {
+        [void]$list.Add([ordered]@{ name = 'mermaid 12.3.0 (sequence diagram grammar, layout and shape code, theme values), Copyright (c) 2014 - 2022 Knut Sveidqvist'; license = 'MIT'; url = 'https://github.com/mermaid-js/mermaid' })
+    }
+
     # BigDuplicate : pHash/dHash를 imagehash 4.3.2 정의로 구하고, 회색조(Convert.c L24)·LANCZOS 크기 조정(Resample.c)은 Pillow 코드를 C#으로 옮김
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigDuplicate')
     {

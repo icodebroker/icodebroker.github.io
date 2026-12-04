@@ -2059,6 +2059,43 @@
                           "url":  null
                       }
                   ],
+    "BigSequenceDiagram":  [
+                               {
+                                   "name":  ".NET Runtime / WPF",
+                                   "license":  "MIT",
+                                   "url":  "https://github.com/dotnet/runtime"
+                               },
+                               {
+                                   "name":  "mermaid 12.3.0 (sequence diagram grammar, layout and shape code, theme values), Copyright (c) 2014 - 2022 Knut Sveidqvist",
+                                   "license":  "MIT",
+                                   "url":  "https://github.com/mermaid-js/mermaid"
+                               },
+                               {
+                                   "name":  "Basic.Reference.Assemblies.Net100",
+                                   "license":  "MIT",
+                                   "url":  "https://www.nuget.org/packages/Basic.Reference.Assemblies.Net100"
+                               },
+                               {
+                                   "name":  "Microsoft.CodeAnalysis.Analyzers",
+                                   "license":  "MIT",
+                                   "url":  "https://github.com/dotnet/roslyn"
+                               },
+                               {
+                                   "name":  "Microsoft.CodeAnalysis.Common",
+                                   "license":  "MIT",
+                                   "url":  "https://github.com/dotnet/roslyn"
+                               },
+                               {
+                                   "name":  "Microsoft.CodeAnalysis.CSharp",
+                                   "license":  "MIT",
+                                   "url":  "https://github.com/dotnet/roslyn"
+                               },
+                               {
+                                   "name":  "NanumGothicCoding",
+                                   "license":  "SIL OFL 1.1",
+                                   "url":  null
+                               }
+                           ],
     "BigSort":  [
                     {
                         "name":  ".NET Runtime / WPF",

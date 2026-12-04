@@ -519,6 +519,14 @@
                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSearch-v1.0.0/BigSearch-1.0.0-win-x64.zip",
                       "released":  "2026-12-03"
                   },
+    "BigSequenceDiagram":  {
+                               "version":  "1.0.0",
+                               "zip":  "BigSequenceDiagram-1.0.0-win-x64.zip",
+                               "size":  67988597,
+                               "sha256":  "e3367719cda35bfd425f12ecc9e4b30e140c1dfa0cf50befdcadf7d04b5494d8",
+                               "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSequenceDiagram-v1.0.0/BigSequenceDiagram-1.0.0-win-x64.zip",
+                               "released":  "2026-12-05"
+                           },
     "BigSort":  {
                     "version":  "1.0.0",
                     "zip":  "BigSort-1.0.0-win-x64.zip",
