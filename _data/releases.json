@@ -599,6 +599,14 @@
                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTop-v1.0.0/BigTop-1.0.0-win-x64.zip",
                    "released":  "2026-11-30"
                },
+    "BigVideo":  {
+                     "version":  "1.0.0",
+                     "zip":  "BigVideo-1.0.0-win-x64.zip",
+                     "size":  135830431,
+                     "sha256":  "f024f5096b4eb4cfbf9fe058ee57b8937945ce25d8ecadbc07908216ce992899",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigVideo-v1.0.0/BigVideo-1.0.0-win-x64.zip",
+                     "released":  "2026-12-05"
+                 },
     "BigVideoStream":  {
                            "version":  "1.0.0",
                            "zip":  "BigVideoStream-1.0.0-win-x64.zip",

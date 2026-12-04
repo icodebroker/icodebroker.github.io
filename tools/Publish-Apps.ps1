@@ -166,8 +166,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'FFmpeg n8.1.3 (avcodec, avformat, avutil, swresample; shared DLLs)'; license = 'LGPL-3.0-or-later'; url = 'https://ffmpeg.org' })
     }
 
-    # BigVideoStream도 같은 빌드에 avdevice·avfilter·swscale을 더 넣었다 (%LOCALAPPDATA%\BigVideoStream\FFMPEG).
-    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigVideoStream')
+    # BigVideoStream·BigVideo도 같은 빌드에 avdevice·avfilter·swscale을 더 넣었다 (%LOCALAPPDATA%\<앱>\FFMPEG).
+    if(@('BigVideoStream', 'BigVideo') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'FFmpeg n8.1.3 (avcodec, avdevice, avfilter, avformat, avutil, swresample, swscale; shared DLLs)'; license = 'LGPL-3.0-or-later'; url = 'https://ffmpeg.org' })
     }

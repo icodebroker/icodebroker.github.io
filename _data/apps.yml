@@ -1736,6 +1736,42 @@
     - path: '%LOCALAPPDATA%\BigVideoStream\FFMPEG\'
       text: { ko: "실행할 때 풀어 두는 FFmpeg DLL과 라이선스예요. 두 프로그램이 함께 쓰고, 지워도 다시 풀어요.", en: "FFmpeg DLLs and license unpacked at startup, shared by both apps. Safe to delete; they are unpacked again." }
 
+- name: BigVideo
+  category: media
+  summary: { ko: "동영상을 프레임 단위로 자르고 붙이고 전환을 넣는 편집기", en: "Cut, join and add transitions to videos, frame by frame" }
+  tagline: { ko: "자르고, 잇고, 58가지 전환으로 부드럽게 넘겨요", en: "Cut, join and blend clips with 58 transitions" }
+  intro: { ko: "BigVideo는 동영상·오디오·그림을 타임라인에 올려 프레임 단위로 자르고 이어 붙이는 편집기예요. 클립 사이에는 FFmpeg xfade와 같은 전환 58가지와 오디오 크로스페이드 곡선 23가지를 넣을 수 있고, xfade 식을 직접 써서 나만의 전환도 만들 수 있어요. MP4·WebM·MKV로 내보내고, 다시 인코딩하지 않는 무손실 잇기와 키프레임 사이만 다시 인코딩하는 스마트 컷도 지원해요. HDR10·HLG 영상은 HDR로 내보내거나 SDR로 톤 매핑해요. 전환·오디오 동기·무손실·스마트 컷 결과는 FFmpeg 명령줄 도구(ffmpeg·ffprobe)와 대조해 검증했어요.", en: "BigVideo is an editor that puts videos, audio and pictures on a timeline so you can cut and join them frame by frame. Between clips you can add 58 transitions that match FFmpeg xfade and 23 audio crossfade curves, or write your own xfade expression for a custom transition. Export to MP4, WebM or MKV, join clips losslessly without re-encoding, or use smart cut to re-encode only the parts between keyframes. HDR10 and HLG video can be exported as HDR or tone-mapped to SDR. Transitions, audio sync, lossless joins and smart cut were checked against the FFmpeg command-line tools (ffmpeg and ffprobe)." }
+  features:
+    - title: { ko: "프레임 단위 자르기·잇기", en: "Frame-accurate cutting and joining" }
+      text: { ko: "재생 헤드에서 분할(S)하고 시작점(I)·끝점(O)을 정하고, 클립 순서를 바꾸거나 지워요. ←/→로 한 프레임씩 움직이고, 실행 취소는 100단계까지 돼요. 그림은 5초 클립으로 들어가요.", en: "Split at the playhead (S), set in (I) and out (O) points, and reorder or delete clips. Left/Right moves one frame at a time, and undo goes back 100 steps. Pictures come in as 5-second clips." }
+    - title: { ko: "전환 58가지와 사용자 정의 식", en: "58 transitions and custom expressions" }
+      text: { ko: "페이드·닦기·밀기·원 열기·디졸브·픽셀화 등 FFmpeg xfade 전환을 길이(프레임)와 함께 고르고, 오디오는 선형·사인·로그 등 곡선 23가지로 겹쳐요. '사용자 정의'를 고르면 xfade custom 식을 직접 써요(예제 4개, 적용할 때 식 검사).", en: "Pick an FFmpeg xfade transition such as fade, wipe, slide, circle open, dissolve or pixelize along with its length in frames, and blend the audio with one of 23 curves such as linear, sine or log. Choose 'Custom' to write an xfade custom expression yourself (4 examples, checked when applied)." }
+    - title: { ko: "다섯 가지 내보내기 형식", en: "Five export formats" }
+      text: { ko: "MP4(H.264 + AAC, H.265 + AAC), WebM(VP9 + Opus), MKV(AV1 + Opus, FFV1 + FLAC 무손실 보관) 중에서 고르고 품질을 높음·보통·낮음으로 정해요. 진행률과 남은 시간을 보여 주고, 취소하거나 실패하면 출력 파일을 남기지 않아요.", en: "Choose MP4 (H.264 + AAC or H.265 + AAC), WebM (VP9 + Opus) or MKV (AV1 + Opus, or FFV1 + FLAC for lossless archiving), and set quality to high, medium or low. Progress and time remaining are shown, and no output file is left behind if you cancel or it fails." }
+    - title: { ko: "무손실 잇기와 스마트 컷", en: "Lossless joins and smart cut" }
+      text: { ko: "무손실 모드는 같은 코덱 클립을 다시 인코딩하지 않고 이어요(각 클립 시작은 직전 키프레임으로 당겨짐). 스마트 컷은 H.264·HEVC·VP9·AV1에서 키프레임이 아닌 앞뒤 구간만 같은 코덱으로 다시 인코딩해 프레임 단위로 정확히 잘라요.", en: "Lossless mode joins clips with the same codec without re-encoding (each clip starts at the keyframe before its in point). Smart cut re-encodes only the stretch before or after a keyframe with the same codec, for H.264, HEVC, VP9 and AV1, so cuts land on the exact frame." }
+    - title: { ko: "HDR10·HLG와 톤 매핑", en: "HDR10, HLG and tone mapping" }
+      text: { ko: "프로젝트 동적 범위를 SDR·HDR10·HLG 중에서 고르고, HDR 원본을 SDR로 내보낼 때는 Hable·Mobius·Reinhard·자르기 톤 매핑을 써요. HDR 내보내기는 10비트 인코더가 열리는 VP9·AV1·FFV1에서 돼요.", en: "Set the project's dynamic range to SDR, HDR10 or HLG, and tone-map HDR sources to SDR with Hable, Mobius, Reinhard or clip. HDR export works with VP9, AV1 and FFV1 when a 10-bit encoder is available." }
+    - title: { ko: "자동 저장·언어·테마·확대", en: "Autosave, language, theme, zoom" }
+      text: { ko: "30초마다 자동 저장해 강제로 꺼진 뒤 다시 열면 복구할지 물어요. 한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "The project is saved automatically every 30 seconds, and after a crash the app offers to recover it. Korean or English UI, light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "미디어 가져오기", en: "Import media" }
+      text: { ko: "동영상·오디오·그림 파일을 창으로 끌어 놓거나 '가져오기'(Ctrl+I)를 누르세요. 창에 끌어 놓은 파일은 타임라인 끝에 바로 붙고, '미디어' 목록에서 고른 파일은 '타임라인에 추가'로 올려요. 프로젝트 크기와 프레임률은 첫 비디오 클립에 맞춰지고 오른쪽 '프로젝트'에서 바꿀 수 있어요.", en: "Drag video, audio or picture files onto the window, or click 'Import' (Ctrl+I). Files dropped on the window go straight to the end of the timeline; for files in the 'Media' list, click 'Add to Timeline'. The project size and frame rate follow the first video clip and can be changed under 'Project' on the right." }
+    - title: { ko: "자르고 순서 정하기", en: "Cut and arrange" }
+      text: { ko: "타임라인에서 클립을 고르고 재생 헤드를 옮긴 뒤 '분할'(S), '시작점'(I), '끝점'(O)을 누르세요. '◀ 앞으로'·'뒤로 ▶'(Ctrl+←/→)로 순서를 바꾸고 Delete로 지워요. Ctrl + 휠로 타임라인을 확대해요.", en: "Select a clip on the timeline, move the playhead and click 'Split' (S), 'In' (I) or 'Out' (O). Use '◀ Earlier' and 'Later ▶' (Ctrl+Left/Right) to reorder and Delete to remove. Ctrl + mouse wheel zooms the timeline." }
+    - title: { ko: "전환 넣기", en: "Add a transition" }
+      text: { ko: "마지막이 아닌 클립을 고르고 오른쪽 '전환'에서 종류, 길이(프레임), 오디오 크로스페이드 곡선을 정한 뒤 '전환 적용'을 누르세요. 그 클립과 다음 클립이 겹쳐지며, '전환 없애기'로 다시 바로 이어 붙여요.", en: "Select any clip but the last, choose the type, length (frames) and audio crossfade curve under 'Transition' on the right, and click 'Apply Transition'. That clip and the next one overlap; 'Remove Transition' joins them directly again." }
+    - title: { ko: "내보내기", en: "Export" }
+      text: { ko: "'파일 → 동영상 내보내기'(Ctrl+E)에서 형식·품질·출력 파일을 고르고 '내보내기'를 누르세요. 다시 인코딩하지 않으려면 '무손실'을, 프레임 단위로 정확히 자르면서 화질을 지키려면 '스마트 컷'도 켜세요. 작업은 '파일 → 프로젝트 저장'(Ctrl+S)으로 .bvproj 파일에 남겨요.", en: "In 'File → Export Video' (Ctrl+E), choose the format, quality and output file and click 'Export'. Turn on 'Lossless' to avoid re-encoding, and also 'Smart cut' to cut on the exact frame while keeping quality. Save your work to a .bvproj file with 'File → Save Project' (Ctrl+S)." }
+  uses: { ko: ["찍은 영상에서 필요 없는 앞뒤를 화질 손실 없이 잘라 낼 때", "여러 클립을 전환 효과로 이어 짧은 영상을 만들 때", "HDR 영상을 일반 화면용 SDR로 바꿔 내보낼 때"], en: ["When you want to trim the start and end of a recording without losing quality", "When you want to join several clips with transitions into a short video", "When you want to convert HDR video to SDR for ordinary screens"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigVideo.json'
+      text: { ko: "창, 테마, 언어, 확대, 마지막 내보내기 형식·품질과 최근 폴더를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigVideo.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Window, theme, language, zoom, the last export format and quality, and the recent folder. Deleting it resets these settings. If the file is corrupted, it is moved to BigVideo.json.broken-time and the app starts with default settings." }
+    - path: '%LOCALAPPDATA%\BigVideo\AUTOSAVE\'
+      text: { ko: "30초마다 자동 저장하는 프로젝트(autosave.bvproj)와 원래 프로젝트 경로예요. 정상 종료하면 지워지고, 강제로 꺼진 뒤 실행하면 복구할지 물어요.", en: "The project autosaved every 30 seconds (autosave.bvproj) and the original project path. It is deleted on a normal exit; after a crash the app asks whether to recover it." }
+    - path: '%LOCALAPPDATA%\BigVideo\FFMPEG\'
+      text: { ko: "처음 실행할 때 풀어 두는 FFmpeg DLL과 라이선스예요. 지워도 다시 풀어요. exe 옆에 FFMPEG 폴더를 두면 그 안의 DLL(FFmpeg 8.x)을 대신 써요.", en: "FFmpeg DLLs and license unpacked on first run. Safe to delete; they are unpacked again. If you put an FFMPEG folder next to the exe, the DLLs in it (FFmpeg 8.x) are used instead." }
+
 - name: BigAudio
   category: media
   summary: { ko: "이퀄라이저와 A-B 반복이 있는 오디오 플레이어", en: "Audio player with equalizer and A-B repeat" }
