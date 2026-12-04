@@ -29,17 +29,27 @@
     empty.hidden = shown !== 0;
   }
 
+  function selectChip(chip) {
+    filter = chip.getAttribute('data-filter');
+    chips.forEach(function (c) {
+      var on = c === chip;
+      c.classList.toggle('is-on', on);
+      c.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
   chips.forEach(function (chip) {
     chip.addEventListener('click', function () {
-      filter = chip.getAttribute('data-filter');
-      chips.forEach(function (c) {
-        var on = c === chip;
-        c.classList.toggle('is-on', on);
-        c.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
+      selectChip(chip);
       apply();
     });
   });
 
-  search.addEventListener('input', apply);
+  // 검색어를 입력하면 분류와 상관없이 전체에서 찾는다 (입력 뒤 칩을 누르면 그 분류로 좁힌다).
+  search.addEventListener('input', function () {
+    if (search.value.trim() && filter !== 'all') {
+      selectChip(document.querySelector('.chip[data-filter="all"]'));
+    }
+    apply();
+  });
 })();
