@@ -20,7 +20,7 @@ Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $utilityRootPath       = 'D:\UTILITY'
-$excludeNameList       = @('BigChat')
+$excludeNameList       = @('BigChat', 'BigYoutubeSubtitle')
 # exe가 여러 개인 앱. 모두 같은 zip에 넣는다(나머지 앱은 publish\<앱>.exe 하나).
 $exeNameTable          = @{ 'BigVideoStream' = @('BigVideoStreamServer', 'BigVideoStreamClient') }
 # GPL 구성 요소(libmpv)가 들어 있어 실행 파일 전체가 GPL-2.0-or-later인 앱. README·릴리스 노트의 조건이 다르고 zip에 GPL 전문을 넣는다.

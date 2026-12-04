@@ -16,11 +16,13 @@
   var filter = 'all';
 
   function apply() {
-    var q = (search.value || '').trim().toLowerCase();
+    // 공백으로 나눈 단어가 모두 들어 있으면 보여 준다 ('big diff', '파일 비교').
+    var words = (search.value || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
     var shown = 0;
     cards.forEach(function (card) {
       var okCat = filter === 'all' || card.getAttribute('data-cat') === filter;
-      var okText = !q || card.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      var text = card.getAttribute('data-search').toLowerCase();
+      var okText = words.every(function (w) { return text.indexOf(w) !== -1; });
       card.hidden = !(okCat && okText);
       if (!card.hidden) { shown++; }
     });
