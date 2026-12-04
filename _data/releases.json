@@ -280,12 +280,12 @@
                             "released":  "2026-12-01"
                         },
     "BigImageView":  {
-                         "version":  "1.0.0",
-                         "zip":  "BigImageView-1.0.0-win-x64.zip",
-                         "size":  65717834,
-                         "sha256":  "d4894410799470da97297b1d9dbc4cffa47f06c13cfdca9844642fae5bd5b8ee",
-                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageView-v1.0.0/BigImageView-1.0.0-win-x64.zip",
-                         "released":  "2026-11-18"
+                         "version":  "1.0.1",
+                         "zip":  "BigImageView-1.0.1-win-x64.zip",
+                         "size":  65718020,
+                         "sha256":  "2355067c1086a6bdd4129db4d937bd1f97f7b38a632a341a961ee9211c4590c7",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageView-v1.0.1/BigImageView-1.0.1-win-x64.zip",
+                         "released":  "2026-12-04"
                      },
     "BigJSON":  {
                     "version":  "1.0.0",

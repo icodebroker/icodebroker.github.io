@@ -1086,11 +1086,6 @@
                              "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
                          },
                          {
-                             "name":  "SkiaSharp.NativeAssets.macOS",
-                             "license":  "MIT",
-                             "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
-                         },
-                         {
                              "name":  "SkiaSharp.NativeAssets.Win32",
                              "license":  "MIT",
                              "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
