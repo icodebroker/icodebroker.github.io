@@ -295,6 +295,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigJSON-v1.0.0/BigJSON-1.0.0-win-x64.zip",
                     "released":  "2026-11-18"
                 },
+    "BigJWT":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigJWT-1.0.0-win-x64.zip",
+                   "size":  68981467,
+                   "sha256":  "1d77ac3ab9720f80c6062b21013deb30fe75f1e5a10fb6f011ec335aaed57621",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigJWT-v1.0.0/BigJWT-1.0.0-win-x64.zip",
+                   "released":  "2026-12-04"
+               },
     "BigKeyboard":  {
                         "version":  "1.0.0",
                         "zip":  "BigKeyboard-1.0.0-win-x64.zip",

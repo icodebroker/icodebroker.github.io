@@ -1176,6 +1176,38 @@
     - path: '[exe]\CONFIGURATION\BigColor.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 마지막 색, 샘플 크기와 팔레트의 색을 저장해요. 지우면 처음 설정으로 돌아가고 팔레트가 비어요.", en: "Theme, language, zoom, window position, the last color, the sample size and the palette colors. Deleting it resets these settings and empties the palette." }
 
+- name: BigJWT
+  category: dev
+  summary: { ko: "JWT를 만들고 고치고 검증하는 JWS·JWE 도구", en: "Issue, edit and verify JWTs with JWS and JWE" }
+  tagline: { ko: "토큰이 왜 유효하고 왜 무효인지 항목마다 보여 줘요", en: "See exactly which check makes a token valid or invalid" }
+  intro: { ko: "BigJWT는 JWT(JSON Web Token)를 직접 만들고, 헤더와 페이로드를 고치고, 받은 토큰을 검증하는 프로그램이에요. 서명 토큰(JWS)의 서명 알고리즘 15가지와 암호화 토큰(JWE)의 모든 키 관리·내용 암호화 방식, JWS를 JWE로 감싼 중첩 토큰까지 다뤄요. 검증 결과는 형식·알고리즘·키·서명·복호화·만료·발행자 같은 확인 항목마다 통과·경고·실패로 보여 주고, 서명까지의 JOSE 판정과 클레임까지 본 JWT 판정을 따로 내려요. RFC 예제와 Wycheproof 시험 벡터, 다른 JWT 라이브러리 네 곳(jwcrypto·joserfc·PyJWT·jose)과 교차 대조해 검증했어요. 키와 토큰은 파일에 저장하지 않아요.", en: "BigJWT lets you issue JWTs (JSON Web Tokens), edit their header and payload, and verify tokens you receive. It covers 15 signature (JWS) algorithms, every key management and content encryption method for encrypted tokens (JWE), and nested tokens that wrap a JWS in a JWE. Verification shows pass, warning or fail for each check, such as format, algorithm, key, signature, decryption, expiration and issuer, and gives a JOSE verdict (up to the signature) separately from a JWT verdict (including claims). It was checked against the RFC examples, the Wycheproof test vectors and four other JWT libraries (jwcrypto, joserfc, PyJWT and jose). Keys and tokens are never written to a file." }
+  features:
+    - title: { ko: "JWS·JWE·중첩 토큰", en: "JWS, JWE and nested tokens" }
+      text: { ko: "HS·RS·PS·ES 계열과 EdDSA·Ed25519·Ed448 서명, RSA-OAEP·AES 키 래핑·ECDH-ES·PBES2·dir 키 관리와 AES-GCM·AES-CBC-HMAC 내용 암호화를 고를 수 있어요. JWS를 JWE로 감싼 중첩 JWT도 한 번에 발행해요.", en: "Choose HS, RS, PS and ES signatures plus EdDSA, Ed25519 and Ed448; RSA-OAEP, AES key wrap, ECDH-ES, PBES2 and dir key management; and AES-GCM or AES-CBC-HMAC content encryption. Nested JWTs (a JWS inside a JWE) are issued in one step." }
+    - title: { ko: "헤더·페이로드 편집기", en: "Header and payload editor" }
+      text: { ko: "JSON을 직접 고치면 옆 목록이 멤버마다 표준·IANA 등록·사용자 정의를 구분하고 근거 RFC를 보여 줘요. iat·nbf·exp·jti 버튼으로 시각과 ID를 한 번에 넣어요.", en: "As you edit the JSON, the list beside it labels each member as standard, IANA registered or custom and shows its RFC. The iat, nbf, exp and jti buttons fill in times and IDs in one click." }
+    - title: { ko: "확인 항목별 판정", en: "A verdict for each check" }
+      text: { ko: "엄격한 base64url, 중복 멤버, alg none·허용 목록, crit 헤더, 키 적합성, 서명, 복호화, exp·nbf·iat, 기대 iss·aud·typ를 하나씩 확인해 통과·경고·실패와 이유를 알려 줘요.", en: "Strict base64url, duplicate members, alg none and the allow list, crit headers, key fit, signature, decryption, exp, nbf and iat, and the expected iss, aud and typ are each checked, with pass, warning or fail and the reason." }
+    - title: { ko: "원문 바이트 그대로 서명 확인", en: "Signatures over the original bytes" }
+      text: { ko: "받은 토큰 문자열을 다시 만들지 않고 그대로 서명을 확인하고, 발행할 때도 편집기에 쓴 JSON 바이트를 그대로 서명해요. 토큰 안에 든 키(jwk·jku·x5c)는 믿지 않아요.", en: "Signatures are checked over the token string exactly as received, never a re-encoded copy, and issuing signs the JSON bytes exactly as written in the editor. Keys embedded in a token (jwk, jku, x5c) are never trusted." }
+    - title: { ko: "키 생성과 PEM ↔ JWK 변환", en: "Key generation and PEM ↔ JWK" }
+      text: { ko: "oct·RSA·EC(P-256·P-384·P-521)·OKP(Ed25519·Ed448·X25519·X448) 키를 만들고, PEM과 JWK를 서로 바꿔요. 짧은 HMAC 키, 2048비트 미만 RSA, ROCA 취약 키는 경고하거나 거부해요.", en: "Generate oct, RSA, EC (P-256, P-384, P-521) and OKP (Ed25519, Ed448, X25519, X448) keys and convert between PEM and JWK. Short HMAC keys, RSA under 2048 bits and ROCA-vulnerable keys are flagged or rejected." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Korean or English UI, light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "헤더와 페이로드 고치기", en: "Edit the header and payload" }
+      text: { ko: "'편집·발행' 탭의 '헤더'와 '페이로드' 칸에서 JSON을 직접 고치세요. 아래 '클레임 이름'과 '값'을 넣고 '설정'이나 '삭제'를 누르거나, 'iat = 지금'·'exp = 1시간 뒤' 같은 버튼을 써도 돼요. '정렬'은 JSON을 보기 좋게 들여 써요.", en: "Edit the JSON directly in the 'Header' and 'Payload' boxes on the 'Edit · Issue' tab. You can also type a 'Claim name' and 'Value' below and click 'Set' or 'Remove', or use buttons such as 'iat = now' and 'exp = in 1 hour'. 'Format' indents the JSON." }
+    - title: { ko: "토큰 발행하기", en: "Issue a token" }
+      text: { ko: "오른쪽 '발행'에서 종류(JWS·JWE·중첩 JWT)와 알고리즘을 고르고 키(PEM, JWK, JWKS 또는 비밀 문자열)를 넣은 뒤 '발행'(Ctrl+Enter)을 누르세요. '복사'로 클립보드에 넣거나 '검증으로 보내기'로 바로 검증해요.", en: "Under 'Issue' on the right, choose the kind (JWS, JWE or nested JWT) and algorithms, paste a key (PEM, JWK, JWKS or a secret string) and click 'Issue' (Ctrl+Enter). Use 'Copy' for the clipboard or 'Send to Verify' to check it right away." }
+    - title: { ko: "받은 토큰 검증하기", en: "Verify a token" }
+      text: { ko: "'검증' 탭에 토큰과 키를 넣고, 필요하면 허용 알고리즘·기대 iss·aud·typ·시계 오차를 적은 뒤 '검증'(F5)을 누르세요. 두 판정과 확인 항목 목록, 해독한 헤더·페이로드가 나와요. '편집기로 가져오기'로 고쳐서 다시 발행할 수 있어요.", en: "On the 'Verify' tab, paste the token and key, fill in allowed algorithms, the expected iss, aud and typ and the clock skew if needed, and click 'Verify' (F5). You get both verdicts, the list of checks and the decoded header and payload. 'Load into editor' lets you change it and issue it again." }
+    - title: { ko: "키 만들고 바꾸기", en: "Generate and convert keys" }
+      text: { ko: "'키' 탭에서 키 종류와 크기·곡선을 고르고 '생성'을 누르면 개인·공개 JWK와 PEM이 함께 나와요. '키 변환'에 PEM이나 JWK를 넣고 '변환'을 누르면 다른 형식으로 바꿔 줘요.", en: "On the 'Keys' tab, choose a key type and size or curve and click 'Generate' to get private and public JWK and PEM together. Paste a PEM or JWK under 'Convert key' and click 'Convert' to get the other format." }
+  uses: { ko: ["API가 받은 JWT가 왜 거부되는지 원인을 찾을 때", "개발·시험용 JWT를 원하는 클레임과 알고리즘으로 만들 때", "JWS·JWE와 키 형식을 공부하거나 가르칠 때"], en: ["When you need to find out why an API rejects a JWT", "When you need development or test JWTs with specific claims and algorithms", "When you are learning or teaching JWS, JWE and key formats"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigJWT.json'
+      text: { ko: "창, 테마, 언어, 확대, 마지막 탭과 발행 종류·알고리즘, 검증 옵션(허용 알고리즘·기대 iss·aud·typ·시계 오차)을 저장해요. 키·토큰·헤더·페이로드는 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigJWT.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Window, theme, language, zoom, the last tab, the issue kind and algorithms, and verify options (allowed algorithms, expected iss, aud and typ, clock skew). Keys, tokens, headers and payloads are never saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigJWT.json.broken-time and the app starts with default settings." }
+
 - name: BigPacket
   category: network
   summary: { ko: "계층별로 보는 패킷 모니터", en: "A packet monitor sorted by layer" }
