@@ -383,6 +383,38 @@
     - path: '[exe]\CONFIGURATION\JOURNAL'
       text: { ko: "저장하는 동안 옛 바이트나 임시 파일 위치를 기록해요. 저장이 끝나면 지워지고, 남아 있으면 다음 실행 때 읽어 파일을 저장 전이나 저장 후 상태로 맞춘 뒤 지워요. 길이가 바뀐 저장은 대상 파일과 같은 폴더에 .~BigHex-*.tmp 임시 파일을 잠시 만들어요.", en: "Records the old bytes or the temporary file location while saving. It is deleted when the save finishes; if it remains, the next run reads it, puts the file back to its state before or after the save, then deletes it. Saves that change the length briefly create a .~BigHex-*.tmp file in the same folder as the target file." }
 
+- name: BigLockingProcess
+  category: files
+  summary: { ko: "파일·폴더를 잠근 프로세스 찾기", en: "Find the processes locking a file or folder" }
+  tagline: { ko: "'다른 프로그램에서 사용 중'일 때, 누가 무엇을 막는지 바로", en: "When a file is 'in use by another program', see who is blocking what" }
+  intro: { ko: "BigLockingProcess는 파일이나 폴더를 쓰고 있어 이름 변경·삭제·쓰기를 막는 프로세스를 찾아 주는 프로그램이에요. 파일 사용 프로세스 조회(NtQueryInformationFile), 핸들 열거, 메모리 매핑 열거, 재시작 관리자를 함께 써서 열린 핸들, 실행 중인 exe·dll, 매핑된 파일을 원인별로 보여 줘요. 이름 변경·삭제·쓰기가 실제로 막히는지는 대상을 바꾸지 않는 열기로만 판정하고, 확인을 거쳐 그 프로세스를 끝낼 수도 있어요.", en: "BigLockingProcess finds the processes that are using a file or folder and keep you from renaming, deleting or writing to it. It combines the file-usage query (NtQueryInformationFile), handle enumeration, memory-mapping enumeration and the Restart Manager to show open handles, running exe and dll files and mapped files, grouped by cause. Whether renaming, deleting or writing is actually blocked is decided only by opening the target in ways that never change it, and after a confirmation you can end the process." }
+  features:
+    - title: { ko: "원인별 잠금 목록", en: "Locks by cause" }
+      text: { ko: "프로세스, PID, 원인(열린 핸들·실행 중인 모듈·메모리 매핑·하위 항목), 막는 작업, 관련 경로, 사용자, 세션, 서비스/앱 이름, 시작 시각, 실행 파일 경로를 한 표에 보여 줘요. svchost는 그 안에서 도는 서비스 이름을 함께 보여 줘요.", en: "One table shows the process, PID, cause (open handle, running module, memory mapping or a child item), the operations it blocks, the related path, user, session, service or app name, start time and executable path. For svchost, the names of the services running inside it are shown too." }
+    - title: { ko: "무엇이 막히는지 판정", en: "What is blocked" }
+      text: { ko: "이름 변경·이동, 삭제(폴더는 폴더 삭제), 쓰기가 가능한지 막혔는지를 위쪽에 표시해요. 앱은 대상을 실제로 지우거나 이름을 바꾸지 않고, 삭제·쓰기 권한으로 열어 보는 것만으로 판정해요.", en: "The top of the window shows whether rename/move, delete (folder delete for folders) and write are allowed or blocked. The app never actually deletes or renames the target; it decides only by trying to open it with delete and write access." }
+    - title: { ko: "폴더 기본·정밀 조회", en: "Basic and precise folder queries" }
+      text: { ko: "폴더는 폴더 자체와 하위 항목의 열린 핸들·매핑을 바로 찾고, '정밀 조회'(Ctrl+F5)는 하위 항목 전부를 하나씩 병렬로 조회해요. 진행률을 보여 주고 언제든 취소할 수 있어요.", en: "For a folder, open handles and mappings on the folder and its children are found right away, and 'Precise' (Ctrl+F5) queries every child item one by one in parallel, with progress and a cancel button." }
+    - title: { ko: "확인 후 프로세스 종료", en: "End a process after confirming" }
+      text: { ko: "고른 프로세스의 이름·PID·시작 시각·경로를 보여 주고 확인을 받은 뒤 끝내요. 끝내기 직전에 PID와 시작 시각을 다시 확인해 다른 프로세스를 끝내지 않고, 중요 시스템 프로세스와 자기 자신은 끝내지 않아요.", en: "The name, PID, start time and path of the selected process are shown and you confirm before it is ended. The PID and start time are checked again right before, so a different process is never ended, and critical system processes and the app itself are refused." }
+    - title: { ko: "솔직한 한계 안내", en: "Honest limits" }
+      text: { ko: "일반 권한에서 열 수 없는 프로세스 수, 응답하지 않아 건너뛴 핸들 수를 알려 주고 '관리자 권한으로 다시 시작'으로 같은 대상을 다시 조회할 수 있어요. 네트워크 경로는 원격 컴퓨터의 잠금을 확인할 수 없다고 표시해요.", en: "It tells you how many processes could not be opened with normal rights and how many unresponsive handles were skipped, and 'Restart as Administrator' queries the same target again. For network paths, it says that locks on the remote computer cannot be checked." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "대상 고르기", en: "Pick a target" }
+      text: { ko: "'파일'이나 '폴더'로 고르거나, 파일·폴더를 창에 끌어 놓거나, 경로를 입력하고 Enter를 누르세요. 조회 결과가 바로 목록에 나와요.", en: "Choose one with 'File' or 'Folder', drag a file or folder onto the window, or type a path and press Enter. The results appear in the list right away." }
+    - title: { ko: "결과 확인하기", en: "Read the results" }
+      text: { ko: "위쪽에서 이름 변경·삭제·쓰기가 막혔는지 보고, 목록에서 어느 프로세스가 어떤 경로를 어떤 방식으로 쓰는지 확인하세요. 폴더 안을 빠짐없이 보려면 '정밀 조회'를 누르세요.", en: "Check at the top whether rename, delete and write are blocked, then see in the list which process uses which path and how. To check everything inside a folder, press 'Precise'." }
+    - title: { ko: "관리자로 다시 조회하기", en: "Query again as administrator" }
+      text: { ko: "열 수 없는 프로세스가 있다는 안내가 나오면 '관리자 권한으로 다시 시작'을 누르고 UAC 창에서 '예'를 누르세요. 같은 대상을 관리자 권한으로 다시 조회해요.", en: "If a notice says some processes could not be opened, press 'Restart as Administrator' and choose 'Yes' in the UAC prompt. The same target is queried again with administrator rights." }
+    - title: { ko: "프로세스 끝내기", en: "End a process" }
+      text: { ko: "행을 고르고 '프로세스 종료'(Del)를 누른 뒤 확인 창에서 이름과 경로를 확인하세요. 저장하지 않은 작업은 사라지니, 가능하면 그 프로그램에서 먼저 파일을 닫으세요.", en: "Select a row, press 'Kill Process' (Del) and check the name and path in the confirmation. Unsaved work is lost, so close the file in that program first when you can." }
+  uses: { ko: ["'다른 프로그램에서 파일을 사용 중이라 작업을 완료할 수 없습니다'가 나와 파일을 지울 수 없을 때", "USB 드라이브를 꺼내거나 폴더 이름을 바꾸려는데 무엇이 잡고 있는지 모를 때", "빌드나 배포가 exe·dll 잠금으로 실패할 때 어떤 프로세스가 원인인지 찾을 때"], en: ["When a file cannot be deleted because 'the action can't be completed because the file is open in another program'", "When you want to eject a USB drive or rename a folder but don't know what is holding it", "When a build or deployment fails on a locked exe or dll and you need to find the process behind it"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigLockingProcess.json'
+      text: { ko: "테마, 언어, 확대, 열 너비·정렬, 창 위치를 저장해요. 조회한 경로나 결과는 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigLockingProcess.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, column widths and sort order, and window position. Queried paths and results are not saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigLockingProcess.json.broken-time and the app starts with default settings." }
+
 - name: BigFTP
   category: files
   summary: { ko: "쉽고 안전한 FTP/FTPS 파일 전송", en: "Easy and careful FTP/FTPS file transfer" }
