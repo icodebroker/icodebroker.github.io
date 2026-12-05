@@ -602,10 +602,10 @@
     "BigStock":  {
                      "version":  "1.0.0",
                      "zip":  "BigStock-1.0.0-win-x64.zip",
-                     "size":  69368728,
-                     "sha256":  "342c1ffa7d3b8c6580a4d536c5928d579e1408710a14f04d53f1a4107bf32b85",
+                     "size":  69368673,
+                     "sha256":  "1f0e51dc76e2d3e6d900c8f031bfb45bf68956acff9bc3bee368693c684bca86",
                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigStock-v1.0.0/BigStock-1.0.0-win-x64.zip",
-                     "released":  "2026-11-18"
+                     "released":  "2026-12-05"
                  },
     "BigSubtitle":  {
                         "version":  "1.0.0",

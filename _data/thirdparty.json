@@ -2431,11 +2431,6 @@
                          "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
                      },
                      {
-                         "name":  "HarfBuzzSharp.NativeAssets.macOS",
-                         "license":  "MIT",
-                         "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
-                     },
-                     {
                          "name":  "HarfBuzzSharp.NativeAssets.Win32",
                          "license":  "MIT",
                          "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
@@ -2477,7 +2472,7 @@
                      },
                      {
                          "name":  "OpenTK.GLWpfControl",
-                         "license":  "https://github.com/varon/GLWpfControl/blob/master/LICENSE.md",
+                         "license":  "MIT",
                          "url":  "https://www.opentk.net"
                      },
                      {
@@ -2497,7 +2492,7 @@
                      },
                      {
                          "name":  "OpenTK.redist.glfw",
-                         "license":  "https://aka.ms/deprecateLicenseUrl",
+                         "license":  "Zlib",
                          "url":  "https://www.glfw.org/"
                      },
                      {
@@ -2542,11 +2537,6 @@
                      },
                      {
                          "name":  "SkiaSharp.HarfBuzz",
-                         "license":  "MIT",
-                         "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
-                     },
-                     {
-                         "name":  "SkiaSharp.NativeAssets.macOS",
                          "license":  "MIT",
                          "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
                      },
