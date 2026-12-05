@@ -107,6 +107,8 @@ function Get-PackageLicense([string]$name, [string]$version)
         'SQLite'                     = 'Public domain'
         'Whisper.net'                = 'MIT'
         'Microsoft.Web.WebView2'     = 'BSD-3-Clause'
+        'OpenTK.GLWpfControl'        = 'MIT'
+        'OpenTK.redist.glfw'         = 'Zlib'
     }
 
     $license    = $null

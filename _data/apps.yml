@@ -1512,6 +1512,37 @@
     - path: '[exe]\CONFIGURATION\BigPort.json'
       text: { ko: "갱신 간격, TCP/UDP·IPv4/IPv6 표시, 열 너비·정렬, 테마, 언어, 확대, 창 위치를 저장해요. 포트 목록은 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigPort.json.broken-시각 이름으로 남겨 두고 처음 설정으로 시작해요.", en: "Refresh interval, TCP/UDP and IPv4/IPv6 display, column widths and sort order, theme, language, zoom and window position. The port list is not saved. Deleting it resets these settings. If the file is corrupted, it is kept as BigPort.json.broken-time and the app starts with default settings." }
 
+- name: BigPortPulse
+  category: network
+  summary: { ko: "프로세스별 포트와 초당 송수신 바이트를 실시간으로 보기", en: "See each process's ports and bytes sent and received per second, live" }
+  tagline: { ko: "어떤 프로그램이 지금 얼마나 주고받는지 초 단위로", en: "Which program is sending and receiving how much, second by second" }
+  intro: { ko: "BigPortPulse는 Windows ETW 커널 이벤트(Kernel-Network·Kernel-Process)로 프로세스마다 쓰는 TCP·UDP 포트와 초당 송수신 바이트를 보여 주는 모니터예요. 값은 머리글을 뺀 전송 계층 페이로드를 1초 단위로 그대로 센 것이라 평활화하지 않고, 늦게 도착하는 이벤트까지 모으려고 4초 늦게 보여 줘요. 고른 프로세스는 최근 5분 그래프로 볼 수 있고, TCP 진단 창에서 연결마다 ETW 합계를 Windows TCP 통계와 맞춰 볼 수 있어요. ETW 커널 세션을 만들어야 해서 관리자 권한으로 실행돼요.", en: "BigPortPulse uses Windows ETW kernel events (Kernel-Network and Kernel-Process) to show the TCP and UDP ports each process uses and the bytes it sends and receives per second. Values count the transport-layer payload without headers in plain one-second buckets with no smoothing, and are shown four seconds late so that late events are included. You can graph the last five minutes of the processes you pick, and the TCP diagnostics window compares the ETW totals for each connection with Windows' own TCP statistics. Because it creates an ETW kernel session, it runs with administrator rights." }
+  features:
+    - title: { ko: "프로세스별 초당 바이트", en: "Bytes per second for each process" }
+      text: { ko: "프로세스, PID, 송신 B/s, 수신 B/s, 포트, 서비스, 실행 파일 경로를 한 표에 보여 줘요. 열 머리글을 눌러 정렬하면 값이 바뀌어도 순서를 계속 맞춰요.", en: "One table shows the process, PID, sent B/s, received B/s, ports, services and executable path. Click a column header to sort, and the order keeps up as the values change." }
+    - title: { ko: "포트와 소켓 목록", en: "Ports and sockets" }
+      text: { ko: "포트 열에 TCP 수신 대기 포트, TCP 연결 수, UDP 포트를 요약하고, 행에 마우스를 올리면 그 프로세스의 소켓 목록이 나와요. svchost는 그 안에서 도는 서비스 이름을 함께 보여 줘요.", en: "The Ports column sums up listening TCP ports, the number of TCP connections and UDP ports, and hovering over a row lists that process's sockets. For svchost, the names of the services running inside it are shown too." }
+    - title: { ko: "정직한 숫자", en: "Honest numbers" }
+      text: { ko: "1초 단위 값을 평활화 없이 보여 주고, 루프백은 양쪽 프로세스에 모두 세요. 프로세스는 PID와 생성 시각으로 구분해 PID가 재사용돼도 섞이지 않고, 아래 상태 줄에 ETW 유실·늦은 이벤트·어느 프로세스에도 넣지 못한 바이트를 그대로 알려 줘요.", en: "One-second values are shown without smoothing, and loopback traffic counts for both processes. Processes are told apart by PID and creation time so a reused PID never mixes them up, and the status bar reports lost ETW events, late events and bytes that could not be assigned to any process." }
+    - title: { ko: "최근 5분 그래프", en: "Five-minute graphs" }
+      text: { ko: "목록에서 프로세스를 골라 '그래프 추가'를 누르거나 행을 두 번 누르면 송신·수신 B/s를 최근 300초 그래프로 그려요. 그래프는 여러 개 띄울 수 있어요.", en: "Pick a process and press 'Add graph', or double-click its row, to draw its sent and received B/s for the last 300 seconds. You can open several graphs at once." }
+    - title: { ko: "TCP 진단", en: "TCP diagnostics" }
+      text: { ko: "고른 프로세스의 TCP 연결마다 ETW로 센 송수신 합계를 Windows TCP 통계(EStats)의 확인 응답·수신 바이트와 나란히 보여 줘, 측정값을 직접 확인할 수 있어요.", en: "For each TCP connection of the selected process, the sent and received totals counted from ETW are shown next to the acknowledged and received bytes from Windows' TCP statistics (EStats), so you can check the measurements yourself." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "관리자로 실행하기", en: "Run as administrator" }
+      text: { ko: "BigPortPulse.exe를 실행하고 UAC 확인 창에서 '예'를 누르세요. 몇 초 뒤부터 트래픽이 있는 프로세스의 값이 목록에 나와요.", en: "Run BigPortPulse.exe and choose 'Yes' in the UAC prompt. After a few seconds, values for processes with traffic appear in the list." }
+    - title: { ko: "그래프 보기", en: "View a graph" }
+      text: { ko: "목록에서 프로세스를 고르고 '그래프 추가'(동작 메뉴에도 있어요)를 누르거나 행을 두 번 누르세요. 그래프 오른쪽 위 '닫기'로 닫아요. 목록과 그래프 사이 분할선을 끌어 높이를 바꿀 수 있어요.", en: "Select a process and press 'Add graph' (also in the Action menu), or double-click the row. Close a graph with 'Close' at its top right, and drag the splitter between the list and the graphs to change their heights." }
+    - title: { ko: "TCP 연결 확인하기", en: "Check TCP connections" }
+      text: { ko: "프로세스를 고르고 'TCP 진단'을 누르면 연결마다 ETW 합계와 Windows TCP 통계를 비교하는 창이 열려요. 트래픽이 멈춘 뒤에는 두 값이 같아야 해요.", en: "Select a process and press 'TCP diagnostics' to open a window that compares the ETW totals with Windows' TCP statistics for each connection. Once traffic stops, the two values should match." }
+  uses: { ko: ["네트워크가 느릴 때 어느 프로그램이 대역폭을 쓰고 있는지 찾을 때", "프로그램이 몰래 데이터를 보내고 있지 않은지 확인할 때", "개발 중인 서버나 클라이언트가 실제로 얼마나 주고받는지 볼 때"], en: ["Finding which program is using the bandwidth when the network is slow", "Checking that a program is not quietly sending data", "Seeing how much a server or client you are developing actually sends and receives"] }
+  screenshot_credit: { ko: "스크린샷의 curl.exe 트래픽: Cloudflare 속도 측정(speed.cloudflare.com) 내려받기를 1.5 MB/s로 제한해 만든 것.", en: "The curl.exe traffic in the screenshot is a Cloudflare speed test (speed.cloudflare.com) download limited to 1.5 MB/s." }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigPortPulse.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 목록·그래프 분할선 위치를 저장해요. 측정값은 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigPortPulse.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position and the position of the splitter between the list and graphs. Measurements are not saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigPortPulse.json.broken-time and the app starts with default settings." }
+
 - name: BigWiFi
   category: network
   summary: { ko: "주변 Wi-Fi 채널·신호·혼잡도 대시보드", en: "A dashboard of nearby Wi-Fi channels, signal and congestion" }

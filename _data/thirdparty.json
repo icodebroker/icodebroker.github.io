@@ -1661,6 +1661,148 @@
                         "url":  null
                     }
                 ],
+    "BigPortPulse":  [
+                         {
+                             "name":  ".NET Runtime / WPF",
+                             "license":  "MIT",
+                             "url":  "https://github.com/dotnet/runtime"
+                         },
+                         {
+                             "name":  "HarfBuzzSharp",
+                             "license":  "MIT",
+                             "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                         },
+                         {
+                             "name":  "HarfBuzzSharp.NativeAssets.Win32",
+                             "license":  "MIT",
+                             "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                         },
+                         {
+                             "name":  "Microsoft.Diagnostics.NETCore.Client",
+                             "license":  "MIT",
+                             "url":  "https://github.com/dotnet/diagnostics"
+                         },
+                         {
+                             "name":  "Microsoft.Diagnostics.Tracing.TraceEvent",
+                             "license":  "MIT",
+                             "url":  "https://github.com/Microsoft/perfview"
+                         },
+                         {
+                             "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                             "license":  "MIT",
+                             "url":  "https://dot.net/"
+                         },
+                         {
+                             "name":  "Microsoft.Extensions.Logging.Abstractions",
+                             "license":  "MIT",
+                             "url":  "https://dot.net/"
+                         },
+                         {
+                             "name":  "OpenTK",
+                             "license":  "MIT",
+                             "url":  "https://github.com/opentk/opentk"
+                         },
+                         {
+                             "name":  "OpenTK.Audio.OpenAL",
+                             "license":  "MIT",
+                             "url":  "https://github.com/opentk/opentk"
+                         },
+                         {
+                             "name":  "OpenTK.Compute",
+                             "license":  "MIT",
+                             "url":  "https://github.com/opentk/opentk"
+                         },
+                         {
+                             "name":  "OpenTK.Core",
+                             "license":  "MIT",
+                             "url":  "https://github.com/opentk/opentk"
+                         },
+                         {
+                             "name":  "OpenTK.GLWpfControl",
+                             "license":  "MIT",
+                             "url":  "https://www.opentk.net"
+                         },
+                         {
+                             "name":  "OpenTK.Graphics",
+                             "license":  "MIT",
+                             "url":  "https://github.com/opentk/opentk"
+                         },
+                         {
+                             "name":  "OpenTK.Input",
+                             "license":  "MIT",
+                             "url":  "https://github.com/opentk/opentk"
+                         },
+                         {
+                             "name":  "OpenTK.Mathematics",
+                             "license":  "MIT",
+                             "url":  "https://github.com/opentk/opentk"
+                         },
+                         {
+                             "name":  "OpenTK.redist.glfw",
+                             "license":  "Zlib",
+                             "url":  "https://www.glfw.org/"
+                         },
+                         {
+                             "name":  "OpenTK.Windowing.Common",
+                             "license":  "MIT",
+                             "url":  "https://github.com/opentk/opentk"
+                         },
+                         {
+                             "name":  "OpenTK.Windowing.Desktop",
+                             "license":  "MIT",
+                             "url":  "https://github.com/opentk/opentk"
+                         },
+                         {
+                             "name":  "OpenTK.Windowing.GraphicsLibraryFramework",
+                             "license":  "MIT",
+                             "url":  "https://github.com/opentk/opentk"
+                         },
+                         {
+                             "name":  "ScottPlot",
+                             "license":  "MIT",
+                             "url":  "https://scottplot.net/"
+                         },
+                         {
+                             "name":  "ScottPlot.WPF",
+                             "license":  "MIT",
+                             "url":  "https://scottplot.net/"
+                         },
+                         {
+                             "name":  "SkiaSharp",
+                             "license":  "MIT",
+                             "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                         },
+                         {
+                             "name":  "SkiaSharp.HarfBuzz",
+                             "license":  "MIT",
+                             "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                         },
+                         {
+                             "name":  "SkiaSharp.NativeAssets.Win32",
+                             "license":  "MIT",
+                             "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                         },
+                         {
+                             "name":  "SkiaSharp.Views.Desktop.Common",
+                             "license":  "MIT",
+                             "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                         },
+                         {
+                             "name":  "SkiaSharp.Views.WPF",
+                             "license":  "MIT",
+                             "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                         },
+                         {
+                             "name":  "System.Reflection.TypeExtensions",
+                             "license":  "MIT",
+                             "url":  "https://github.com/dotnet/corefx"
+                         },
+                         {
+                             "name":  "NanumGothicCoding",
+                             "license":  "SIL OFL 1.1",
+                             "url":  null
+                         }
+                     ],
     "BigQR":  [
                   {
                       "name":  ".NET Runtime / WPF",
