@@ -176,12 +176,12 @@
                     "released":  "2026-11-29"
                 },
     "BigExplorer":  {
-                        "version":  "1.0.6",
-                        "zip":  "BigExplorer-1.0.6-win-x64.zip",
-                        "size":  68108875,
-                        "sha256":  "b022349551d19fa47ea78a2f4cbb8b9c0c36b67ebc8f978614090b37105e935b",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigExplorer-v1.0.6/BigExplorer-1.0.6-win-x64.zip",
-                        "released":  "2026-12-02"
+                        "version":  "1.0.7",
+                        "zip":  "BigExplorer-1.0.7-win-x64.zip",
+                        "size":  68116595,
+                        "sha256":  "59251b5b04ae254ef132f112fdecf9e4f6731f2480eeee7a92e450794a7e7c0a",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigExplorer-v1.0.7/BigExplorer-1.0.7-win-x64.zip",
+                        "released":  "2026-12-05"
                     },
     "BigFolderBackup":  {
                             "version":  "1.0.0",
