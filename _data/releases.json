@@ -511,6 +511,14 @@
                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigS3-v1.0.1/BigS3-1.0.1-win-x64.zip",
                   "released":  "2026-11-28"
               },
+    "BigScraping":  {
+                        "version":  "1.0.0",
+                        "zip":  "BigScraping-1.0.0-win-x64.zip",
+                        "size":  67360097,
+                        "sha256":  "cb56b920cdf771794078046bbf828c96a7e4ace25709e431ab3ad24588881cee",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigScraping-v1.0.0/BigScraping-1.0.0-win-x64.zip",
+                        "released":  "2026-12-05"
+                    },
     "BigScribe":  {
                       "version":  "1.0.0",
                       "zip":  "BigScribe-1.0.0-win-x64.zip",

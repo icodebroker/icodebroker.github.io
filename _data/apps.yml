@@ -1542,6 +1542,47 @@
     - path: '[exe]\CONFIGURATION\BigWiFi.json'
       text: { ko: "테마, 언어, 확대, 스캔 간격, 선택한 대역, 창 위치를 저장해요. 스캔 결과는 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigWiFi.json.broken-시각 이름으로 남겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, scan interval, selected band and window position. Scan results are not saved. Deleting it resets these settings. If the file is corrupted, it is kept as BigWiFi.json.broken-time and the app starts with default settings." }
 
+- name: BigScraping
+  category: network
+  summary: { ko: "robots.txt를 지키며 웹 페이지에서 데이터를 뽑아 표로 모으는 스크래퍼", en: "A web scraper that follows robots.txt and collects data from web pages into a table" }
+  tagline: { ko: "코드 없이 선택자만 정하면 목록과 상세 페이지를 모아 CSV·XLSX로", en: "Pick selectors instead of writing code, and turn lists and detail pages into CSV or XLSX" }
+  intro: { ko: "BigScraping은 시작 URL에서 목록 페이지를 넘기고 상세 페이지 링크를 따라가며, CSS·XPath·정규식·JSON-LD·Microdata로 고른 값을 항목 표로 모으는 프로그램이에요. 브라우저 선택기에서 페이지의 요소를 클릭해 선택자를 만들 수 있고, 자동 설정 탭은 시작 URL을 분석해 따라갈 링크·항목·필드를 근거와 함께 제안해요. 자바스크립트로 그리는 페이지는 브라우저 렌더링(WebView2)으로 받아요. robots.txt는 끌 수 없이 항상 지키고, 같은 호스트에는 간격을 두고 요청하며, 차단·CAPTCHA 페이지를 만나면 우회하지 않고 그 호스트를 멈춰요. 받은 응답은 실행마다 WARC 파일로 남겨, 나중에 필드를 바꿔 다시 요청하지 않고 다시 추출할 수 있어요.", en: "BigScraping starts from the URLs you give it, pages through lists and follows links to detail pages, and collects the values you pick with CSS, XPath, regular expressions, JSON-LD or Microdata into a table of items. You can build selectors by clicking elements in the browser picker, and the Auto setup tab analyzes a start URL and suggests the links to follow, the items and the fields, each with its reasoning. Pages drawn by JavaScript are fetched with browser rendering (WebView2). robots.txt is always followed and cannot be turned off, requests to the same host are spaced out, and when it meets a block or CAPTCHA page it stops that host instead of getting around it. Every run keeps the responses it received in a WARC file, so you can change the fields later and extract again without sending new requests." }
+  features:
+    - title: { ko: "목록·상세 페이지 수집", en: "List and detail pages" }
+      text: { ko: "다음 페이지 선택자로 목록을 넘기고, 따라갈 링크 선택자로 상세 페이지에 들어가요. URL 포함·제외 정규식, 허용 호스트, 최대 깊이와 최대 페이지 수로 범위를 정해요.", en: "A next-page selector pages through lists and a follow-link selector goes into detail pages. Set the scope with include and exclude URL patterns, allowed hosts, maximum depth and maximum page count." }
+    - title: { ko: "다섯 가지 추출 방식", en: "Five ways to extract" }
+      text: { ko: "필드마다 CSS, XPath, 정규식, JSON-LD, Microdata 중 하나를 고르고 텍스트·HTML·속성·절대 URL로 출력해요. 항목 선택자로 한 페이지에서 여러 항목을 뽑고, 미리보기로 페이지 하나에 바로 시험해 볼 수 있어요.", en: "Each field uses CSS, XPath, a regular expression, JSON-LD or Microdata and outputs text, HTML, an attribute or an absolute URL. An item selector pulls many items from one page, and Preview tries the fields on a single page right away." }
+    - title: { ko: "브라우저 선택기", en: "Browser picker" }
+      text: { ko: "내장 브라우저에서 선택기를 켜고 요소를 클릭하면 고유 선택자와 비슷한 요소 선택자를 만들어 줘요. 항목·필드·다음 페이지·따라갈 링크로 바로 넣을 수 있고, 정적 HTML에도 같은 요소가 있는지 확인해 가져오는 방식을 고르게 도와줘요.", en: "Turn on the picker in the built-in browser and click an element to get a unique selector and a selector for similar elements. Send it straight to the item, a field, the next page or the follow link, and check whether the same element exists in the static HTML to choose how pages are fetched." }
+    - title: { ko: "자동 설정", en: "Auto setup" }
+      text: { ko: "시작 URL 하나를 분석해 가져오는 방식, 따라갈 링크, 다음 페이지, 항목 선택자, 필드 후보, 키 필드, 요청 간격을 값마다 근거와 함께 제안해요. 체크한 제안만 화면에 넣고, 분석도 robots.txt와 1초 이상 간격을 지키며 페이지 요청은 8건 이하예요.", en: "Analyzes a single start URL and suggests the fetch method, follow link, next page, item selector, candidate fields, key field and request delay, each with its reasoning. Only the suggestions you check are filled in, and the analysis itself follows robots.txt, waits at least a second between requests and makes no more than eight page requests." }
+    - title: { ko: "예절 지키는 요청", en: "Polite requests" }
+      text: { ko: "robots.txt와 Crawl-delay, Retry-After를 따르고 같은 호스트에는 최소 간격(250 ms 이상)을 둬요. 차단·CAPTCHA 페이지를 받으면 우회하지 않고 그 호스트를 멈춘 뒤 로그에 알려요.", en: "Follows robots.txt, Crawl-delay and Retry-After, and keeps a minimum delay (250 ms or more) between requests to the same host. When it gets a block or CAPTCHA page, it stops that host without trying to get around it and reports it in the log." }
+    - title: { ko: "WARC 기록과 변경 비교", en: "WARC archive and change tracking" }
+      text: { ko: "실행마다 받은 응답을 WARC 1.1 파일로 남기고, 'WARC에서 다시 추출'로 필드를 고친 뒤 요청 없이 다시 뽑아요. 다시 실행하면 바뀌지 않은 페이지(304)는 이전 응답을 쓰고, 키 필드로 이전 실행과 비교해 추가·삭제·변경 항목을 보여 줘요.", en: "Every run saves the responses it received in a WARC 1.1 file, and 'Re-extract from WARC' pulls the data again with edited fields without any requests. On later runs, unchanged pages (304) reuse the earlier response, and the key field is used to compare with the previous run and show added, removed and changed items." }
+    - title: { ko: "내보내기·예약 실행", en: "Export and scheduled runs" }
+      text: { ko: "항목을 CSV, JSON, JSONL, XLSX로 내보내요. 저장한 프로젝트는 프로그램이 켜 있는 동안 정한 간격(분)마다 다시 실행할 수 있어요.", en: "Export items to CSV, JSON, JSONL or XLSX. A saved project can run again at a set interval in minutes while the app is open." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "예제로 시작하기", en: "Start with the example" }
+      text: { ko: "처음 실행하면 스크래핑 연습용 사이트(quotes.toscrape.com) 예제 프로젝트가 열려요. 시작(F5)을 누르면 프로젝트 파일을 저장할 위치를 묻고, 실행 탭에 모은 항목이 나와요.", en: "On first run, an example project for a scraping practice site (quotes.toscrape.com) opens. Press Start (F5), choose where to save the project file, and the collected items appear on the Run tab." }
+    - title: { ko: "사이트 설정하기", en: "Set up a site" }
+      text: { ko: "파일 > 새 프로젝트(Ctrl+N)로 만들고 자동 설정 탭에서 시작 URL을 분석해 제안을 체크한 뒤 '선택 적용'을 누르세요. 프로젝트 탭과 필드 탭에서 값을 고치거나, 브라우저 선택기에서 요소를 클릭해 선택자를 넣을 수 있어요.", en: "Create one with File > New project (Ctrl+N), analyze the start URL on the Auto setup tab, check the suggestions and press 'Apply checked'. Adjust values on the Project and Fields tabs, or click elements in the Browser picker to fill in selectors." }
+    - title: { ko: "미리보고 실행하기", en: "Preview and run" }
+      text: { ko: "필드 탭의 미리보기로 페이지 하나에 시험해 본 뒤 시작(F5)을 누르세요. 진행 상황은 실행 탭에, 건너뛴 URL과 오류는 로그 탭에 나오고, 중지(Shift+F5)해도 그때까지 모은 항목은 남아요.", en: "Try the fields on one page with Preview on the Fields tab, then press Start (F5). Progress shows on the Run tab and skipped URLs and errors on the Log tab, and if you stop (Shift+F5), the items collected so far are kept." }
+    - title: { ko: "내보내기", en: "Export" }
+      text: { ko: "실행 탭 아래 CSV·JSON·JSONL·XLSX 버튼으로 저장하세요. '실행 폴더 열기'에서 WARC, items.jsonl, 로그 파일을 볼 수 있어요.", en: "Save with the CSV, JSON, JSONL or XLSX buttons at the bottom of the Run tab. 'Open run folder' shows the WARC, items.jsonl and log files." }
+  uses: { ko: ["쇼핑몰·게시판 목록을 표로 모아 비교할 때", "공개 페이지의 변화를 주기적으로 확인할 때", "선택자를 바꿔 가며 같은 페이지를 다시 요청하지 않고 데이터를 뽑을 때"], en: ["Collecting store or board listings into a table to compare", "Checking public pages for changes on a schedule", "Extracting data with different selectors without requesting the same pages again"] }
+  screenshot_credit: { ko: "스크린샷 데이터: 스크래핑 연습용 사이트 quotes.toscrape.com(Zyte)의 예제 프로젝트 실행 결과.", en: "Screenshot data: results of the example project on quotes.toscrape.com (Zyte), a site made for scraping practice." }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigScraping.json'
+      text: { ko: "테마, 언어, 확대, 창, 마지막 프로젝트 경로, 선택한 탭을 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigScraping.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window, last project path and selected tab. Deleting it resets these settings. If the file is corrupted, it is moved to BigScraping.json.broken-time and the app starts with default settings." }
+    - path: '*.scraping.json, *.runs\'
+      text: { ko: "프로젝트 파일은 저장한 위치에 생기고, 실행할 때마다 프로젝트 파일 옆 '이름.runs' 폴더에 실행 시각 폴더(crawl.warc.gz 받은 응답, items.jsonl 항목, log.txt)와 다음 실행 비교용 state.json이 쌓여요. 오래된 실행 폴더는 직접 지우세요.", en: "Project files are created where you save them, and every run adds a timestamped folder (crawl.warc.gz with the responses, items.jsonl with the items, log.txt) plus a state.json for comparing with the next run to the 'name.runs' folder next to the project file. Delete old run folders yourself." }
+    - path: '%LOCALAPPDATA%\BigScraping\WebView2\'
+      text: { ko: "브라우저 선택기와 브라우저 렌더링이 쓰는 WebView2 사용자 데이터(방문한 사이트의 쿠키·캐시)예요. 지워도 다음에 다시 만들어요.", en: "WebView2 user data (cookies and cache of the sites you visit) used by the browser picker and browser rendering. It is recreated if deleted." }
+
 - name: BigImageView
   category: media
   summary: { ko: "썸네일로 빠르게 훑는 이미지 뷰어", en: "An image viewer for browsing by thumbnail" }

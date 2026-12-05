@@ -106,6 +106,7 @@ function Get-PackageLicense([string]$name, [string]$version)
         'XmpCore'                    = 'BSD-3-Clause'
         'SQLite'                     = 'Public domain'
         'Whisper.net'                = 'MIT'
+        'Microsoft.Web.WebView2'     = 'BSD-3-Clause'
     }
 
     $license    = $null
@@ -243,6 +244,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigSequenceDiagram')
     {
         [void]$list.Add([ordered]@{ name = 'mermaid 12.3.0 (sequence diagram grammar, layout and shape code, theme values), Copyright (c) 2014 - 2022 Knut Sveidqvist'; license = 'MIT'; url = 'https://github.com/mermaid-js/mermaid' })
+    }
+
+    # BigScraping : 인코딩 레이블 표를 WHATWG Encoding 표준의 encodings.json에서 그대로 옮김
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigScraping')
+    {
+        [void]$list.Add([ordered]@{ name = 'WHATWG Encoding Standard (encoding label table, encodings.json), Copyright (c) WHATWG (Apple, Google, Mozilla, Microsoft)'; license = 'CC-BY-4.0'; url = 'https://encoding.spec.whatwg.org/' })
     }
 
     # BigDuplicate : pHash/dHash를 imagehash 4.3.2 정의로 구하고, 회색조(Convert.c L24)·LANCZOS 크기 조정(Resample.c)은 Pillow 코드를 C#으로 옮김

@@ -1977,6 +1977,38 @@
                       "url":  null
                   }
               ],
+    "BigScraping":  [
+                        {
+                            "name":  ".NET Runtime / WPF",
+                            "license":  "MIT",
+                            "url":  "https://github.com/dotnet/runtime"
+                        },
+                        {
+                            "name":  "WHATWG Encoding Standard (encoding label table, encodings.json), Copyright (c) WHATWG (Apple, Google, Mozilla, Microsoft)",
+                            "license":  "CC-BY-4.0",
+                            "url":  "https://encoding.spec.whatwg.org/"
+                        },
+                        {
+                            "name":  "AngleSharp",
+                            "license":  "MIT",
+                            "url":  "https://anglesharp.github.io/"
+                        },
+                        {
+                            "name":  "AngleSharp.XPath",
+                            "license":  "MIT",
+                            "url":  "https://anglesharp.github.io/"
+                        },
+                        {
+                            "name":  "Microsoft.Web.WebView2",
+                            "license":  "BSD-3-Clause",
+                            "url":  "https://aka.ms/webview"
+                        },
+                        {
+                            "name":  "NanumGothicCoding",
+                            "license":  "SIL OFL 1.1",
+                            "url":  null
+                        }
+                    ],
     "BigScribe":  [
                       {
                           "name":  ".NET Runtime / WPF",
