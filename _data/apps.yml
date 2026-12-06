@@ -812,6 +812,34 @@
     - path: '[exe]\CONFIGURATION\BigFont.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 마지막 탭과 고른 글꼴, 미리보기·비교 문장과 크기, 비교 글꼴 목록, 메트릭 종류를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigFont.json.broken-시각 이름으로 남겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the last tab and selected font, the preview and comparison text and sizes, the comparison font list and the metric type. Deleting it resets these settings. If the file is corrupted, it is kept as BigFont.json.broken-time and the app starts with default settings." }
 
+- name: BigDocumentConvert
+  category: docs
+  summary: { ko: "워드·한글·마크다운·RTF 문서 변환", en: "Convert Word, Hangul, Markdown and RTF documents" }
+  tagline: { ko: "DOCX·HWPX·HWP·MD·RTF를 서로, 무엇이 빠졌는지까지 알려 줘요", en: "Convert between DOCX, HWPX, HWP, MD and RTF, and see what was lost" }
+  intro: { ko: "BigDocumentConvert는 MS 워드(DOCX), 한글(HWPX, HWP 5.0), 마크다운, RTF 문서를 서로 바꿔 주는 프로그램이에요. 문서를 제목·문단·목록·표·그림·각주·하이퍼링크·글자 서식으로 된 중간 모델로 읽은 뒤 대상 형식으로 써요. 대상 형식이 표현하지 못하는 요소는 버리거나 근사하고, 그 내역을 파일마다 변환 보고서로 보여 줘요. HWP는 읽기만 하고 쓰지는 않아요.", en: "BigDocumentConvert converts between Microsoft Word (DOCX), Hangul (HWPX, HWP 5.0), Markdown and RTF documents. It reads a document into an intermediate model of headings, paragraphs, lists, tables, images, footnotes, hyperlinks and character formatting, then writes it in the target format. Anything the target cannot express is dropped or approximated, and a conversion report lists it for each file. HWP files are read only, never written." }
+  features:
+    - title: { ko: "다섯 형식 읽기, 네 형식 쓰기", en: "Read five formats, write four" }
+      text: { ko: "DOCX, HWPX, HWP 5.0, 마크다운(CommonMark + 표·취소선·각주), RTF를 읽고 DOCX, HWPX, 마크다운, RTF로 써요. DOC, HWP 3.x, 암호·배포용 HWP, 암호 HWPX는 받지 않아요.", en: "Reads DOCX, HWPX, HWP 5.0, Markdown (CommonMark plus tables, strikethrough and footnotes) and RTF, and writes DOCX, HWPX, Markdown and RTF. DOC, HWP 3.x, password-protected or distribution HWP and encrypted HWPX are not accepted." }
+    - title: { ko: "파일마다 변환 보고서", en: "A conversion report for every file" }
+      text: { ko: "밑줄, 글꼴·글자색, 정렬, 쪽 설정, 병합 셀, 메모, 변경 추적, 수식, 글상자처럼 대상 형식에서 버리거나 근사한 항목을 종류와 개수로 보여 줘요. 목록의 상태 칸에도 '완료 (손실 3종)'처럼 표시돼요.", en: "Items that were dropped or approximated in the target format, such as underline, fonts and colors, alignment, page setup, merged cells, comments, tracked changes, equations and text boxes, are listed by kind and count. The status column also shows it, as in 'Done (losses: 3)'." }
+    - title: { ko: "여러 파일 한꺼번에", en: "Many files at once" }
+      text: { ko: "파일이나 폴더(하위 폴더 포함)를 끌어 놓거나 골라 목록에 넣고 한 번에 변환해요. 하나씩 차례로 바꾸고 진행률을 보여 주며, 언제든 취소할 수 있어요.", en: "Drag in or pick files and folders (including subfolders) and convert them all at once. Files are converted one after another with a progress bar, and you can cancel at any time." }
+    - title: { ko: "원본은 그대로", en: "Sources stay untouched" }
+      text: { ko: "저장 위치를 비워 두면 원본과 같은 폴더에 저장해요. '같은 이름 파일 덮어쓰기'를 끄면 이름 뒤에 (2), (3)을 붙이고, 원본 파일은 어떤 경우에도 덮어쓰지 않아요. 마크다운의 그림은 '문서이름_files' 폴더에 따로 저장해요.", en: "With 'Save to' left empty, results go next to each source file. With 'Overwrite files with the same name' off, (2), (3) is appended to the name, and the source file is never overwritten. Images from Markdown output are saved in a separate 'name_files' folder." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "문서 넣기", en: "Add documents" }
+      text: { ko: "'파일 추가'나 '폴더 추가'를 누르거나 파일·폴더를 창에 끌어 놓으세요. 지원하지 않는 파일과 이미 있는 파일은 빼고 넣어요.", en: "Press 'Add Files' or 'Add Folder', or drag files and folders onto the window. Unsupported files and files already in the list are skipped." }
+    - title: { ko: "대상 형식과 저장 위치 고르기", en: "Pick the target format and location" }
+      text: { ko: "'대상 형식'에서 DOCX·HWPX·MD·RTF 중 하나를 고르세요. 다른 폴더에 저장하려면 '찾아보기'로 저장 위치를 고르고, 원본 폴더에 저장하려면 비워 두세요.", en: "Choose DOCX, HWPX, MD or RTF under 'Target format'. To save somewhere else, pick a folder with 'Browse'; leave it empty to save next to the sources." }
+    - title: { ko: "변환하고 보고서 보기", en: "Convert and read the report" }
+      text: { ko: "'변환'을 누르세요. 목록에서 파일을 고르면 오른쪽 '변환 보고서'에 저장 파일과 손실 내역이 나오고, '위치 열기'로 저장한 파일을 바로 볼 수 있어요.", en: "Press 'Convert'. Select a file in the list to see its output file and losses in the 'Conversion Report' on the right, and use 'Open Location' to go to the saved file." }
+  uses: { ko: ["한글(HWPX·HWP) 문서를 워드(DOCX)로 바꿔 한글이 없는 PC에서 열 때", "워드나 한글 문서를 마크다운으로 바꿔 위키·깃허브·블로그에 올릴 때", "여러 문서를 한꺼번에 바꾸면서 어떤 서식이 빠지는지 미리 확인하고 싶을 때"], en: ["When you need to open a Hangul (HWPX or HWP) document as Word (DOCX) on a PC without Hangul", "When you turn Word or Hangul documents into Markdown for a wiki, GitHub or a blog", "When you convert many documents at once and want to know which formatting gets lost"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigDocumentConvert.json'
+      text: { ko: "테마, 언어, 확대, 열 너비, 대상 형식, 저장 위치, 덮어쓰기 여부, 창 위치를 저장해요. 변환한 파일 목록은 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigDocumentConvert.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, column widths, target format, save location, the overwrite option and window position. The list of converted files is not saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigDocumentConvert.json.broken-time and the app starts with default settings." }
+
 - name: BigMindMap
   category: docs
   summary: { ko: "키보드로 빠르게 그리는 마인드맵", en: "A mind map you can build fast from the keyboard" }

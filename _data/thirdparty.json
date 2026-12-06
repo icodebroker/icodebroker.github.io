@@ -619,6 +619,43 @@
                           "url":  null
                       }
                   ],
+    "BigDocumentConvert":  [
+                               {
+                                   "name":  ".NET Runtime / WPF",
+                                   "license":  "MIT",
+                                   "url":  "https://github.com/dotnet/runtime"
+                               },
+                               {
+                                   "name":  "DocumentFormat.OpenXml",
+                                   "license":  "MIT",
+                                   "url":  "https://github.com/dotnet/Open-XML-SDK"
+                               },
+                               {
+                                   "name":  "DocumentFormat.OpenXml.Framework",
+                                   "license":  "MIT",
+                                   "url":  "https://github.com/dotnet/Open-XML-SDK"
+                               },
+                               {
+                                   "name":  "HwpLibSharp",
+                                   "license":  "Apache-2.0",
+                                   "url":  "https://github.com/rkttu/libhwpsharp"
+                               },
+                               {
+                                   "name":  "Markdig",
+                                   "license":  "BSD-2-Clause",
+                                   "url":  "https://xoofx.github.io/markdig"
+                               },
+                               {
+                                   "name":  "OpenMcdf",
+                                   "license":  "MPL-2.0",
+                                   "url":  "https://openmcdf.github.io/openmcdf/"
+                               },
+                               {
+                                   "name":  "NanumGothicCoding",
+                                   "license":  "SIL OFL 1.1",
+                                   "url":  null
+                               }
+                           ],
     "BigDuplicate":  [
                          {
                              "name":  ".NET Runtime / WPF",
