@@ -399,6 +399,14 @@
                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMindMap-v1.0.0/BigMindMap-1.0.0-win-x64.zip",
                        "released":  "2026-11-18"
                    },
+    "BigOCR":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigOCR-1.0.0-win-x64.zip",
+                   "size":  238931426,
+                   "sha256":  "ea41dcd646bf62d0abb21b92da070997f23f23989ca500abfef0c0a4eae31423",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigOCR-v1.0.0/BigOCR-1.0.0-win-x64.zip",
+                   "released":  "2026-12-07"
+               },
     "BigOpenCode":  {
                         "version":  "1.0.1",
                         "zip":  "BigOpenCode-1.0.1-win-x64.zip",

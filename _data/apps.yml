@@ -840,6 +840,38 @@
     - path: '[exe]\CONFIGURATION\BigDocumentConvert.json'
       text: { ko: "테마, 언어, 확대, 열 너비, 대상 형식, 저장 위치, 덮어쓰기 여부, 창 위치를 저장해요. 변환한 파일 목록은 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigDocumentConvert.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, column widths, target format, save location, the overwrite option and window position. The list of converted files is not saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigDocumentConvert.json.broken-time and the app starts with default settings." }
 
+- name: BigOCR
+  category: docs
+  summary: { ko: "이미지 속 한국어·영어 글자 인식(OCR)", en: "Recognize Korean and English text in images (OCR)" }
+  tagline: { ko: "사진이나 스캔한 문서에서 글자를 뽑아 줘요", en: "Pulls the text out of photos and scanned documents" }
+  intro: { ko: "BigOCR은 이미지 속 글자를 인식해 텍스트로 바꿔 주는 프로그램이에요. PaddleOCR의 PP-OCRv5 한국어 모델을 ONNX Runtime으로 PC 안에서 돌리고, 문서 방향 분류 → 문서 펴기 → 글자 검출 → 줄 방향 분류 → 글자 인식 순서로 처리해요. 인터넷 연결 없이 동작하고 이미지를 밖으로 보내지 않아요. 인식한 줄마다 위치 사각형과 신뢰도를 보여 주고, 결과는 텍스트·JSON·보정 이미지로 저장해요.", en: "BigOCR is a program that recognizes the text in images and turns it into plain text. It runs PaddleOCR's PP-OCRv5 Korean models on your PC with ONNX Runtime, going through document orientation, document unwarping, text detection, text line orientation and text recognition. It works without an internet connection and never sends images anywhere. Each recognized line comes with its box and a confidence score, and results are saved as text, JSON and a corrected image." }
+  features:
+    - title: { ko: "PP-OCRv5 한국어 모델 내장", en: "PP-OCRv5 Korean models built in" }
+      text: { ko: "글자 검출(PP-OCRv5_server_det), 한국어 인식(korean_PP-OCRv5_mobile_rec), 문서·줄 방향 분류, 문서 펴기(UVDoc) 모델 다섯 개가 exe 안에 들어 있어 따로 내려받을 것이 없어요. 한글과 영문·숫자를 함께 읽어요.", en: "Five models, text detection (PP-OCRv5_server_det), Korean recognition (korean_PP-OCRv5_mobile_rec), document and text line orientation, and document unwarping (UVDoc), are inside the exe, so there is nothing else to download. It reads Hangul together with Latin letters and digits." }
+    - title: { ko: "기울어지고 휜 문서 보정", en: "Fixes tilted and curved pages" }
+      text: { ko: "돌아간 문서는 방향을 찾아 바로 세우고, 휘어진 페이지는 펴서 인식해요. 거꾸로 된 줄도 줄마다 판정해 돌려요.", en: "Rotated documents are turned upright and curved pages are flattened before recognition. Upside-down lines are detected and turned one by one." }
+    - title: { ko: "사각형과 신뢰도로 확인", en: "Check with boxes and scores" }
+      text: { ko: "보정한 이미지 위에 줄마다 번호 붙은 사각형을 그리고, 사각형을 누르면 해당 텍스트를 골라 줘요. 신뢰도가 기준(기본 0.80)보다 낮은 줄은 빨간색으로 표시하고 '낮은 신뢰도만'으로 모아 볼 수 있어요.", en: "Numbered boxes are drawn on the corrected image for every line, and clicking a box selects its text. Lines scoring below the threshold (0.80 by default) are shown in red, and 'Low confidence only' lists just those." }
+    - title: { ko: "여러 이미지 한꺼번에", en: "Many images at once" }
+      text: { ko: "PNG, JPG, BMP, TIFF, WebP 파일이나 폴더(하위 폴더 포함)를 끌어 놓거나 골라 넣고 한 번에 인식해요. 파일마다 줄 수, 낮은 신뢰도 줄 수, 걸린 시간을 보여 주며 언제든 취소할 수 있어요.", en: "Drag in or pick PNG, JPG, BMP, TIFF and WebP files or folders (including subfolders) and recognize them all at once. Each file shows its line count, low-confidence lines and time taken, and you can cancel at any time." }
+    - title: { ko: "텍스트·JSON·보정 이미지 저장", en: "Saves text, JSON and the corrected image" }
+      text: { ko: "이미지가 scan.png라면 scan.png.txt(인식 텍스트), scan.png.json(줄별 사각형 좌표·신뢰도), scan.png.preprocessed.png(보정 이미지)를 원본 옆이나 고른 저장 위치에 만들어요. '텍스트 복사'로 클립보드에 바로 넣을 수도 있어요.", en: "For an image named scan.png it writes scan.png.txt (recognized text), scan.png.json (box coordinates and scores per line) and scan.png.preprocessed.png (corrected image) next to the source or in a chosen folder. 'Copy Text' puts the text straight on the clipboard." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "이미지 넣기", en: "Add images" }
+      text: { ko: "'이미지 추가'나 '폴더 추가'를 누르거나 이미지·폴더를 창에 끌어 놓으세요. 지원하지 않는 파일과 이미 있는 파일은 빼고 넣어요.", en: "Press 'Add Images' or 'Add Folder', or drag images and folders onto the window. Unsupported files and files already in the list are skipped." }
+    - title: { ko: "저장 위치 고르기", en: "Pick where to save" }
+      text: { ko: "결과를 다른 폴더에 저장하려면 '찾아보기'로 저장 위치를 고르고, 원본 옆에 저장하려면 비워 두세요. 같은 이름의 결과 파일이 있으면 덮어써요.", en: "To save results in another folder, choose it with 'Browse'; leave it empty to save next to the source images. Result files with the same name are overwritten." }
+    - title: { ko: "인식하고 결과 보기", en: "Recognize and review" }
+      text: { ko: "'인식'(F5)을 누르세요. 처음에는 모델을 불러오느라 몇 초 걸려요. 목록에서 파일을 고르면 가운데에 사각형이 그려진 이미지, 오른쪽에 줄별 텍스트와 신뢰도가 나와요.", en: "Press 'Recognize' (F5). Loading the models takes a few seconds the first time. Select a file in the list to see the image with its boxes in the middle and the text and scores per line on the right." }
+    - title: { ko: "텍스트 쓰기", en: "Use the text" }
+      text: { ko: "'텍스트 복사'로 클립보드에 넣거나, '위치 열기'로 저장한 .txt·.json 파일을 바로 열어 보세요.", en: "Use 'Copy Text' to put it on the clipboard, or 'Open Location' to go to the saved .txt and .json files." }
+  uses: { ko: ["스캔한 문서나 휴대폰으로 찍은 종이 문서를 텍스트로 옮길 때", "영수증·공지문·화면 캡처 속 글자를 복사해 쓰고 싶을 때", "이미지를 외부 서비스에 올리지 않고 PC 안에서만 OCR을 하고 싶을 때"], en: ["When you turn scanned or phone-photographed paper documents into text", "When you want to copy the text out of receipts, notices or screenshots", "When you want OCR that stays on your PC without uploading images to an online service"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigOCR.json'
+      text: { ko: "테마, 언어, 확대, 저장 위치, 낮은 신뢰도 기준, 패널 너비, 창 위치를 저장해요. 인식한 파일 목록과 텍스트는 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigOCR.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, save location, low-confidence threshold, panel widths and window position. The list of recognized files and their text is not saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigOCR.json.broken-time and the app starts with default settings." }
+
 - name: BigMindMap
   category: docs
   summary: { ko: "키보드로 빠르게 그리는 마인드맵", en: "A mind map you can build fast from the keyboard" }

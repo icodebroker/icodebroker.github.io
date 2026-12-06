@@ -35,6 +35,9 @@ $nugetPackageRootPath  = 'D:\NugetPackages'
 # BigImageConvert에 내장한 libvips(NetVips.Native.win-x64)는 LGPL이라 zip에 LGPL-3.0 전문과 패키지의 구성 요소 고지를 넣는다.
 $lgplLicenseFilePath   = Join-Path $PSScriptRoot 'licenses\LGPL-3.0-LICENSE.txt'
 $libvipsNoticeFilePath = Join-Path $nugetPackageRootPath 'netvips.native.win-x64\8.18.8\THIRD-PARTY-NOTICES.md'
+# BigOCR에 들어가는 OpenCvSharp4.runtime.win의 opencv_videoio_ffmpeg는 FFmpeg LGPL-2.1 빌드라 zip에 LGPL-2.1 전문을 넣고, ONNX Runtime 구성 요소 고지도 넣는다.
+$lgpl21LicenseFilePath = Join-Path $PSScriptRoot 'licenses\LGPL-2.1-LICENSE.txt'
+$onnxNoticeFilePath    = Join-Path $nugetPackageRootPath 'microsoft.ml.onnxruntime\1.32.0\ThirdPartyNotices.txt'
 $siteRootPath          = Split-Path -Parent $PSScriptRoot
 $releaseFilePath       = Join-Path $siteRootPath '_data\releases.json'
 $thirdPartyFilePath    = Join-Path $siteRootPath '_data\thirdparty.json'
@@ -99,16 +102,19 @@ function Write-JsonTable([string]$path, $table)
 function Get-PackageLicense([string]$name, [string]$version)
 {
     $overrideTable = @{
-        'Newtonsoft.Json'            = 'MIT'
-        'Interop.UIAutomationClient' = 'MIT'
-        'FFmpeg.AutoGen'             = 'MIT'
-        'BitMiracle.LibTiff.NET'     = 'BSD-3-Clause'
-        'XmpCore'                    = 'BSD-3-Clause'
-        'SQLite'                     = 'Public domain'
-        'Whisper.net'                = 'MIT'
-        'Microsoft.Web.WebView2'     = 'BSD-3-Clause'
-        'OpenTK.GLWpfControl'        = 'MIT'
-        'OpenTK.redist.glfw'         = 'Zlib'
+        'Newtonsoft.Json'                  = 'MIT'
+        'Interop.UIAutomationClient'       = 'MIT'
+        'FFmpeg.AutoGen'                   = 'MIT'
+        'BitMiracle.LibTiff.NET'           = 'BSD-3-Clause'
+        'XmpCore'                          = 'BSD-3-Clause'
+        'SQLite'                           = 'Public domain'
+        'Whisper.net'                      = 'MIT'
+        'Microsoft.Web.WebView2'           = 'BSD-3-Clause'
+        'OpenTK.GLWpfControl'              = 'MIT'
+        'OpenTK.redist.glfw'               = 'Zlib'
+        'Microsoft.ML.OnnxRuntime'         = 'MIT'
+        'Microsoft.ML.OnnxRuntime.Managed' = 'MIT'
+        'ParagonClipper'                   = 'BSL-1.0'
     }
 
     $license    = $null
@@ -246,6 +252,14 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigSequenceDiagram')
     {
         [void]$list.Add([ordered]@{ name = 'mermaid 12.3.0 (sequence diagram grammar, layout and shape code, theme values), Copyright (c) 2014 - 2022 Knut Sveidqvist'; license = 'MIT'; url = 'https://github.com/mermaid-js/mermaid' })
+    }
+
+    # BigOCR : exe에 내장한 PaddleOCR 모델(ONNX로 변환)과 OpenCvSharp4.runtime.win 네이티브 DLL에 들어 있는 OpenCV·FFmpeg
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigOCR')
+    {
+        [void]$list.Add([ordered]@{ name = 'PaddleOCR / PaddleX models (PP-OCRv5_server_det, korean_PP-OCRv5_mobile_rec and dictionary, PP-LCNet_x1_0_textline_ori, PP-LCNet_x1_0_doc_ori, UVDoc; converted to ONNX), Copyright (c) PaddlePaddle Authors'; license = 'Apache-2.0'; url = 'https://github.com/PaddlePaddle/PaddleOCR' })
+        [void]$list.Add([ordered]@{ name = 'OpenCV 4.10.0 (in OpenCvSharpExtern.dll)'; license = 'Apache-2.0'; url = 'https://opencv.org' })
+        [void]$list.Add([ordered]@{ name = 'FFmpeg (opencv_videoio_ffmpeg4100_64.dll, OpenCV build; shared DLL)'; license = 'LGPL-2.1-or-later'; url = 'https://ffmpeg.org' })
     }
 
     # BigScraping : 인코딩 레이블 표를 WHATWG Encoding 표준의 encodings.json에서 그대로 옮김
@@ -781,6 +795,13 @@ foreach($appDirectory in $appDirectoryList)
     {
         Copy-Item $lgplLicenseFilePath (Join-Path (Join-Path $stagePath 'LICENSES') 'libvips-LGPL-3.0-LICENSE.txt')
         Copy-Item $libvipsNoticeFilePath (Join-Path (Join-Path $stagePath 'LICENSES') 'libvips-THIRD-PARTY-NOTICES.txt')
+    }
+
+    # BigOCR : opencv_videoio_ffmpeg의 LGPL-2.1 전문과 ONNX Runtime 패키지의 구성 요소 고지
+    if($name -eq 'BigOCR')
+    {
+        Copy-Item $lgpl21LicenseFilePath (Join-Path (Join-Path $stagePath 'LICENSES') 'FFMPEG-LGPL-2.1-LICENSE.txt')
+        Copy-Item $onnxNoticeFilePath (Join-Path (Join-Path $stagePath 'LICENSES') 'onnxruntime-ThirdPartyNotices.txt')
     }
 
     if($name -eq 'BigRailway')

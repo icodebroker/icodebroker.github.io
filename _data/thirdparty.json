@@ -1419,6 +1419,63 @@
                            "url":  null
                        }
                    ],
+    "BigOCR":  [
+                   {
+                       "name":  ".NET Runtime / WPF",
+                       "license":  "MIT",
+                       "url":  "https://github.com/dotnet/runtime"
+                   },
+                   {
+                       "name":  "PaddleOCR / PaddleX models (PP-OCRv5_server_det, korean_PP-OCRv5_mobile_rec and dictionary, PP-LCNet_x1_0_textline_ori, PP-LCNet_x1_0_doc_ori, UVDoc; converted to ONNX), Copyright (c) PaddlePaddle Authors",
+                       "license":  "Apache-2.0",
+                       "url":  "https://github.com/PaddlePaddle/PaddleOCR"
+                   },
+                   {
+                       "name":  "OpenCV 4.10.0 (in OpenCvSharpExtern.dll)",
+                       "license":  "Apache-2.0",
+                       "url":  "https://opencv.org"
+                   },
+                   {
+                       "name":  "FFmpeg (opencv_videoio_ffmpeg4100_64.dll, OpenCV build; shared DLL)",
+                       "license":  "LGPL-2.1-or-later",
+                       "url":  "https://ffmpeg.org"
+                   },
+                   {
+                       "name":  "Microsoft.ML.OnnxRuntime",
+                       "license":  "MIT",
+                       "url":  "https://github.com/Microsoft/onnxruntime"
+                   },
+                   {
+                       "name":  "Microsoft.ML.OnnxRuntime.Managed",
+                       "license":  "MIT",
+                       "url":  "https://github.com/Microsoft/onnxruntime"
+                   },
+                   {
+                       "name":  "OpenCvSharp4",
+                       "license":  "Apache-2.0",
+                       "url":  "https://github.com/shimat/opencvsharp"
+                   },
+                   {
+                       "name":  "OpenCvSharp4.runtime.win",
+                       "license":  "Apache-2.0",
+                       "url":  "https://github.com/shimat/opencvsharp"
+                   },
+                   {
+                       "name":  "ParagonClipper",
+                       "license":  "BSL-1.0",
+                       "url":  "https://sourceforge.net/projects/polyclipping/"
+                   },
+                   {
+                       "name":  "System.Numerics.Tensors",
+                       "license":  "MIT",
+                       "url":  "https://dot.net/"
+                   },
+                   {
+                       "name":  "NanumGothicCoding",
+                       "license":  "SIL OFL 1.1",
+                       "url":  null
+                   }
+               ],
     "BigOpenCode":  [
                         {
                             "name":  ".NET Runtime / WPF",
