@@ -216,78 +216,78 @@
                                 "url":  null
                             }
                         ],
-    "BigClaude":  [
-                      {
-                          "name":  ".NET Runtime / WPF",
-                          "license":  "MIT",
-                          "url":  "https://github.com/dotnet/runtime"
-                      },
-                      {
-                          "name":  "Microsoft.Extensions.AI.Abstractions",
-                          "license":  "MIT",
-                          "url":  "https://dot.net/"
-                      },
-                      {
-                          "name":  "Microsoft.Extensions.Caching.Abstractions",
-                          "license":  "MIT",
-                          "url":  "https://dot.net/"
-                      },
-                      {
-                          "name":  "Microsoft.Extensions.Configuration.Abstractions",
-                          "license":  "MIT",
-                          "url":  "https://dot.net/"
-                      },
-                      {
-                          "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
-                          "license":  "MIT",
-                          "url":  "https://dot.net/"
-                      },
-                      {
-                          "name":  "Microsoft.Extensions.Diagnostics.Abstractions",
-                          "license":  "MIT",
-                          "url":  "https://dot.net/"
-                      },
-                      {
-                          "name":  "Microsoft.Extensions.FileProviders.Abstractions",
-                          "license":  "MIT",
-                          "url":  "https://dot.net/"
-                      },
-                      {
-                          "name":  "Microsoft.Extensions.Hosting.Abstractions",
-                          "license":  "MIT",
-                          "url":  "https://dot.net/"
-                      },
-                      {
-                          "name":  "Microsoft.Extensions.Logging.Abstractions",
-                          "license":  "MIT",
-                          "url":  "https://dot.net/"
-                      },
-                      {
-                          "name":  "Microsoft.Extensions.Options",
-                          "license":  "MIT",
-                          "url":  "https://dot.net/"
-                      },
-                      {
-                          "name":  "Microsoft.Extensions.Primitives",
-                          "license":  "MIT",
-                          "url":  "https://dot.net/"
-                      },
-                      {
-                          "name":  "ModelContextProtocol",
-                          "license":  "Apache-2.0",
-                          "url":  "https://csharp.sdk.modelcontextprotocol.io/"
-                      },
-                      {
-                          "name":  "ModelContextProtocol.Core",
-                          "license":  "Apache-2.0",
-                          "url":  "https://csharp.sdk.modelcontextprotocol.io/"
-                      },
-                      {
-                          "name":  "Newtonsoft.Json",
-                          "license":  "MIT",
-                          "url":  "https://www.newtonsoft.com/json"
-                      }
-                  ],
+    "BigClaudeAgent":  [
+                           {
+                               "name":  ".NET Runtime / WPF",
+                               "license":  "MIT",
+                               "url":  "https://github.com/dotnet/runtime"
+                           },
+                           {
+                               "name":  "Microsoft.Extensions.AI.Abstractions",
+                               "license":  "MIT",
+                               "url":  "https://dot.net/"
+                           },
+                           {
+                               "name":  "Microsoft.Extensions.Caching.Abstractions",
+                               "license":  "MIT",
+                               "url":  "https://dot.net/"
+                           },
+                           {
+                               "name":  "Microsoft.Extensions.Configuration.Abstractions",
+                               "license":  "MIT",
+                               "url":  "https://dot.net/"
+                           },
+                           {
+                               "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                               "license":  "MIT",
+                               "url":  "https://dot.net/"
+                           },
+                           {
+                               "name":  "Microsoft.Extensions.Diagnostics.Abstractions",
+                               "license":  "MIT",
+                               "url":  "https://dot.net/"
+                           },
+                           {
+                               "name":  "Microsoft.Extensions.FileProviders.Abstractions",
+                               "license":  "MIT",
+                               "url":  "https://dot.net/"
+                           },
+                           {
+                               "name":  "Microsoft.Extensions.Hosting.Abstractions",
+                               "license":  "MIT",
+                               "url":  "https://dot.net/"
+                           },
+                           {
+                               "name":  "Microsoft.Extensions.Logging.Abstractions",
+                               "license":  "MIT",
+                               "url":  "https://dot.net/"
+                           },
+                           {
+                               "name":  "Microsoft.Extensions.Options",
+                               "license":  "MIT",
+                               "url":  "https://dot.net/"
+                           },
+                           {
+                               "name":  "Microsoft.Extensions.Primitives",
+                               "license":  "MIT",
+                               "url":  "https://dot.net/"
+                           },
+                           {
+                               "name":  "ModelContextProtocol",
+                               "license":  "Apache-2.0",
+                               "url":  "https://csharp.sdk.modelcontextprotocol.io/"
+                           },
+                           {
+                               "name":  "ModelContextProtocol.Core",
+                               "license":  "Apache-2.0",
+                               "url":  "https://csharp.sdk.modelcontextprotocol.io/"
+                           },
+                           {
+                               "name":  "Newtonsoft.Json",
+                               "license":  "MIT",
+                               "url":  "https://www.newtonsoft.com/json"
+                           }
+                       ],
     "BigClipboard":  [
                          {
                              "name":  ".NET Runtime / WPF",

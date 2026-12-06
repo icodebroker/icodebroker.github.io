@@ -35,7 +35,7 @@
 | --- | --- | --- | --- |
 | files | 파일·디스크 | Files & Disks | BigExplorer, BigDiskSize, BigDisk, BigZIP, BigFTP, BigS3 |
 | docs | 편집·문서 | Editing & Docs | BigEdit, BigJSON, BigCSV, BigFormula, BigMindMap, BigMEMO |
-| dev | 개발·데이터베이스 | Dev & Database | BigSQL, BigMigration, BigCURL, BigDocker, BigOpenCode, BigClaude |
+| dev | 개발·데이터베이스 | Dev & Database | BigSQL, BigMigration, BigCURL, BigDocker, BigOpenCode, BigClaudeAgent |
 | network | 네트워크·보안 | Network & Security | BigPacket, BigDetection, BigRemote |
 | media | 미디어 | Media | BigImageView, BigPiano |
 | desktop | 데스크톱 도구 | Desktop Tools | BigCalculator, BigCloser, BigWatch, BigView, BigKeyboard, BigReader, BigStock |

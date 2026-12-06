@@ -1164,11 +1164,11 @@
     - path: '[exe]\CONFIGURATION\BigOpenCodeSecret.json'
       text: { ko: "opencode.json에서 옮긴 API 키와 MCP 환경 변수·헤더 값이에요. Windows 사용자 계정으로 암호화(DPAPI)하고, BigOpenCode가 opencode 서버를 시작할 때 환경 변수로 넘겨요. 실행 중에 새 키를 저장하면 서버를 자동으로 다시 시작해요. 다른 PC나 다른 계정에서는 풀 수 없어 다시 넣어야 하고, 지우면 그 키들이 사라져요.", en: "The API keys and MCP environment variable and header values moved out of opencode.json. They are encrypted with your Windows account (DPAPI) and passed as environment variables when BigOpenCode starts the opencode server. Saving a new key while it runs restarts the server automatically. They cannot be decrypted on another PC or account and must be entered again there; deleting this file removes those keys." }
 
-- name: BigClaude
+- name: BigClaudeAgent
   category: dev
   summary: { ko: "Claude CLI 여러 에이전트 지휘 도구", en: "Run a team of Claude CLI agents" }
   tagline: { ko: "Claude 에이전트 여럿이 함께 일하게 해요", en: "Let several Claude agents work together" }
-  intro: { ko: "BigClaude는 Claude CLI 에이전트 여러 개를 역할별로 띄워 하나의 요청을 나눠 처리하게 하는 도구예요. 오케스트레이터가 작업을 나눠 맡기고, 각 워커는 자기 git worktree에서 일한 뒤 결과를 기준 브랜치로 병합해요. Claude CLI와 git 저장소인 대상 폴더가 필요해요.", en: "BigClaude starts several Claude CLI agents with different roles to split up a single request. An orchestrator hands out tasks, each worker works in its own git worktree, and results are merged into the base branch. You need the Claude CLI and a target folder that is a git repository." }
+  intro: { ko: "BigClaude는 Claude CLI 에이전트 여러 개를 역할별로 띄워 하나의 요청을 나눠 처리하게 하는 도구예요. 오케스트레이터가 작업을 나눠 맡기고, 각 워커는 자기 git worktree에서 일한 뒤 결과를 기준 브랜치로 병합해요. Claude CLI와 git 저장소인 대상 폴더가 필요해요.", en: "BigClaudeAgent starts several Claude CLI agents with different roles to split up a single request. An orchestrator hands out tasks, each worker works in its own git worktree, and results are merged into the base branch. You need the Claude CLI and a target folder that is a git repository." }
   features:
     - title: { ko: "역할 집합 편집", en: "Role set editor" }
       text: { ko: "역할마다 허용 도구, 최대 턴, 예산, 색을 정해 역할 집합으로 저장·복제해요.", en: "Set allowed tools, max turns, budget and color per role, and save or duplicate role sets." }
@@ -1195,7 +1195,7 @@
       text: { ko: "'로그' 탭에서 역할과 이벤트 타입을 골라 원본 이벤트를 걸러 볼 수 있어요. 작업이 끝나면 '실행 / 모니터' 탭에서 '정지'를 누르세요.", en: "On the 'Log' tab, pick a role and event type to filter the raw events. When the work is done, click 'Stop' on the 'Run / Monitor' tab." }
   uses: { ko: ["큰 작업을 여러 에이전트에게 나눠 맡기고 싶을 때", "에이전트별 진행과 비용을 지켜보고 싶을 때", "에이전트 작업을 브랜치로 나눠 안전하게 병합하고 싶을 때"], en: ["When you want to split a big job across several agents", "When you want to watch each agent's progress and cost", "When you want agent work kept on branches and merged safely"] }
   data_files:
-    - path: '[exe]\CONFIGURATION\BigClaude.json'
+    - path: '[exe]\CONFIGURATION\BigClaudeAgent.json'
       text: { ko: "claude 경로, 마지막 역할 세트, 대상 폴더, 글꼴 크기, 테마, 언어, 창을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "claude path, last role set, target folder, font size, theme, language and window. Deleting it resets these settings." }
     - path: '[exe]\CONFIGURATION\ROLESET\'
       text: { ko: "만든 역할 세트(역할, 프롬프트, 도구)예요. 지우면 역할 세트가 사라져요.", en: "Your role sets (roles, prompts, tools). Deleting them removes the role sets." }

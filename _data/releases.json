@@ -47,14 +47,14 @@
                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClassDiagram-v1.0.1/BigClassDiagram-1.0.1-win-x64.zip",
                             "released":  "2026-12-05"
                         },
-    "BigClaude":  {
-                      "version":  "1.0.0",
-                      "zip":  "BigClaude-1.0.0-win-x64.zip",
-                      "size":  62034393,
-                      "sha256":  "e41dd4913d0cc6692303808b1283b3e43699c081d7cd49782c2b3033f51583e6",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClaude-v1.0.0/BigClaude-1.0.0-win-x64.zip",
-                      "released":  "2026-11-18"
-                  },
+    "BigClaudeAgent":  {
+                           "version":  "1.0.0",
+                           "zip":  "BigClaudeAgent-1.0.0-win-x64.zip",
+                           "size":  62034238,
+                           "sha256":  "1ced87bae040c5e4669803399fac12a0abfabbdd13aa1d5f0150a31521306535",
+                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClaudeAgent-v1.0.0/BigClaudeAgent-1.0.0-win-x64.zip",
+                           "released":  "2026-12-06"
+                       },
     "BigClipboard":  {
                          "version":  "1.0.0",
                          "zip":  "BigClipboard-1.0.0-win-x64.zip",
