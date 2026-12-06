@@ -1168,7 +1168,7 @@
   category: dev
   summary: { ko: "Claude CLI 여러 에이전트 지휘 도구", en: "Run a team of Claude CLI agents" }
   tagline: { ko: "Claude 에이전트 여럿이 함께 일하게 해요", en: "Let several Claude agents work together" }
-  intro: { ko: "BigClaude는 Claude CLI 에이전트 여러 개를 역할별로 띄워 하나의 요청을 나눠 처리하게 하는 도구예요. 오케스트레이터가 작업을 나눠 맡기고, 각 워커는 자기 git worktree에서 일한 뒤 결과를 기준 브랜치로 병합해요. Claude CLI와 git 저장소인 대상 폴더가 필요해요.", en: "BigClaudeAgent starts several Claude CLI agents with different roles to split up a single request. An orchestrator hands out tasks, each worker works in its own git worktree, and results are merged into the base branch. You need the Claude CLI and a target folder that is a git repository." }
+  intro: { ko: "BigClaudeAgent는 Claude CLI 에이전트 여러 개를 역할별로 띄워 하나의 요청을 나눠 처리하게 하는 도구예요. 오케스트레이터가 작업을 나눠 맡기고, 각 워커는 자기 git worktree에서 일한 뒤 결과를 기준 브랜치로 병합해요. Claude CLI와 git 저장소인 대상 폴더가 필요해요.", en: "BigClaudeAgent starts several Claude CLI agents with different roles to split up a single request. An orchestrator hands out tasks, each worker works in its own git worktree, and results are merged into the base branch. You need the Claude CLI and a target folder that is a git repository." }
   features:
     - title: { ko: "역할 집합 편집", en: "Role set editor" }
       text: { ko: "역할마다 허용 도구, 최대 턴, 예산, 색을 정해 역할 집합으로 저장·복제해요.", en: "Set allowed tools, max turns, budget and color per role, and save or duplicate role sets." }
