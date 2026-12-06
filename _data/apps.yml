@@ -1964,6 +1964,44 @@
     - path: '%LOCALAPPDATA%\BigVideo\FFMPEG\'
       text: { ko: "처음 실행할 때 풀어 두는 FFmpeg DLL과 라이선스예요. 지워도 다시 풀어요. exe 옆에 FFMPEG 폴더를 두면 그 안의 DLL(FFmpeg 8.x)을 대신 써요.", en: "FFmpeg DLLs and license unpacked on first run. Safe to delete; they are unpacked again. If you put an FFMPEG folder next to the exe, the DLLs in it (FFmpeg 8.x) are used instead." }
 
+- name: BigWebcam
+  category: media
+  summary: { ko: "이 PC의 웹캠을 등록한 PC에서만 암호화해 보는 서버와 클라이언트", en: "A server and client for watching this PC's webcams, encrypted, from registered PCs only" }
+  tagline: { ko: "허락한 PC만, 허락한 카메라만 봐요", en: "Only the PCs you allow, only the cameras you allow" }
+  intro: { ko: "BigWebcam은 서버(BigWebcamServer)와 클라이언트(BigWebcamClient) 두 프로그램으로 되어 있어요. 서버는 이 PC에 연결된 웹캠을 내보내고, 클라이언트는 등록한 서버들의 카메라를 격자로 모아 보거나 하나를 크게 봐요. 모든 연결은 상호 TLS로 암호화하고 서로의 인증서 지문을 고정해서 확인해요. 클라이언트는 서버가 만든 일회용 페어링 문자열로 등록하고, 서버 사용자가 승인하고 볼 수 있는 카메라를 골라야 등록돼요. 카메라는 누군가 보고 있을 때만 켜지고, 서버 창을 닫으면 서버도 끝나요.", en: "BigWebcam comes as two apps, a server (BigWebcamServer) and a client (BigWebcamClient). The server shares the webcams connected to this PC, and the client shows the cameras of your registered servers in a grid or one at a time in a large view. Every connection is encrypted with mutual TLS, and each side checks the other's pinned certificate fingerprint. A client registers with a one-time pairing string made by the server, and it is only registered after the person at the server approves it and picks the cameras it may watch. A camera is turned on only while someone is watching, and closing the server window stops the server." }
+  features:
+    - title: { ko: "일회용 페어링과 승인", en: "One-time pairing and approval" }
+      text: { ko: "'클라이언트 추가'를 누르면 10분 동안 한 번만 쓸 수 있는 페어링 문자열(128비트 코드와 서버 지문)이 나와요. 틀린 코드가 5번 오면 닫히고, 클라이언트가 연결하면 서버에서 이름·지문·주소를 보고 2분 안에 승인하거나 거부해요.", en: "Click 'Add Client' to get a pairing string (a 128-bit code and the server fingerprint) that can be used once within 10 minutes. It closes after 5 wrong codes, and when a client connects you see its name, fingerprint and address on the server and approve or reject it within 2 minutes." }
+    - title: { ko: "상호 TLS와 지문 고정", en: "Mutual TLS and pinned fingerprints" }
+      text: { ko: "서버와 클라이언트가 처음 실행할 때 만든 자체 인증서를 SHA-256 지문으로 서로 확인하고, TLS 1.2 GCM 암호 방식만 받아요. 등록하지 않은 인증서는 거부하고, 지문이 바뀌면 중간자 공격일 수 있다고 알려요.", en: "The server and client check each other's self-signed certificate, made on first run, by its SHA-256 fingerprint, and accept only TLS 1.2 GCM cipher suites. Unregistered certificates are rejected, and a changed fingerprint is reported as a possible man-in-the-middle attack." }
+    - title: { ko: "카메라별 허용", en: "Per-camera permission" }
+      text: { ko: "클라이언트마다 볼 수 있는 카메라를 고르고 나중에 '허용 카메라 편집'으로 바꿔요. '등록 취소'를 하면 보고 있던 클라이언트도 바로 끊기고, '카메라 일시 정지'는 연결을 둔 채 모든 카메라를 꺼요.", en: "Choose which cameras each client may watch and change it later with 'Edit Allowed Cameras'. 'Revoke' disconnects the client at once even while it is watching, and 'Pause Cameras' turns every camera off while keeping the connections." }
+    - title: { ko: "보고 있으면 알려 주는 서버", en: "A server that tells you when someone watches" }
+      text: { ko: "누군가 보기 시작하면 알림 풍선이 뜨고, 보는 동안 트레이 아이콘에 빨간 점과 창 제목에 '시청 중'이 보여요. 페어링·연결·시청 시작과 끝은 '감사 기록' 탭과 날짜별 로그 파일에 남아요.", en: "A notification appears when someone starts watching, and while they watch the tray icon shows a red dot and the window title says 'watching'. Pairing, connections and the start and end of viewing are kept in the 'Audit Log' tab and in a daily log file." }
+    - title: { ko: "격자 보기와 단일 보기", en: "Grid view and single view" }
+      text: { ko: "여러 서버의 카메라를 체크해 격자 타일(640x360, 15fps)로 모아 보고, 타일을 두 번 클릭하면 1280x720, 30fps로 크게 봐요. Esc로 돌아오고 F11은 전체 화면이에요. 끊기면 저절로 다시 연결해요.", en: "Check cameras from several servers to see them as grid tiles (640x360, 15 fps), and double-click a tile to watch it large at 1280x720, 30 fps. Esc goes back and F11 toggles full screen. The client reconnects on its own if a connection drops." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "두 프로그램 모두 한국어/영어, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Both apps switch between Korean and English and light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "서버 시작하기", en: "Start the server" }
+      text: { ko: "웹캠이 있는 PC에서 BigWebcamServer.exe를 실행하세요. 서버는 포트 47900에서 저절로 시작하고 '카메라' 탭에 연결된 카메라가 보여요. 처음 시작할 때 Windows 방화벽이 물어보면 허용해야 다른 PC에서 들어올 수 있어요.", en: "Run BigWebcamServer.exe on the PC with the webcam. The server starts on port 47900 by itself and the Cameras tab lists the connected cameras. If Windows Firewall asks the first time, allow it so other PCs can connect." }
+    - title: { ko: "페어링 문자열 만들기", en: "Make a pairing string" }
+      text: { ko: "서버에서 '클라이언트 추가'를 누르고 나온 문자열을 '복사'해 클라이언트 PC로 보내세요. 인터넷으로 쓰려면 주소를 공인 주소나 VPN 주소로 바꾸세요.", en: "On the server, click 'Add Client', then 'Copy' the string and send it to the client PC. To use it over the internet, change the address to a public or VPN address." }
+    - title: { ko: "클라이언트 등록하기", en: "Register the client" }
+      text: { ko: "BigWebcamClient.exe를 실행하고 '서버 추가'에 문자열을 붙여 넣은 뒤 '페어링'을 누르세요. 서버 PC에 승인 창이 뜨면 두 화면의 지문이 같은지 보고, 허용할 카메라를 골라 '승인'을 누르세요.", en: "Run BigWebcamClient.exe, paste the string into 'Add Server' and click 'Pair'. When the approval window appears on the server PC, check that the fingerprints on both screens match, pick the cameras to allow and click 'Approve'." }
+    - title: { ko: "카메라 보기", en: "Watch the cameras" }
+      text: { ko: "클라이언트 왼쪽 목록에서 볼 카메라를 체크하면 타일로 나와요. 타일을 두 번 클릭하면 크게 보고, Esc로 격자 보기로 돌아와요.", en: "Check the cameras you want in the list on the left of the client and they appear as tiles. Double-click a tile to watch it large, and press Esc to return to the grid." }
+  uses: { ko: ["집에 둔 PC의 웹캠으로 반려동물이나 방을 다른 PC에서 살펴볼 때", "작업장이나 사무실 카메라 여러 대를 한 화면에서 볼 때", "허락한 사람만 보게 하고 누가 언제 봤는지 기록을 남기고 싶을 때"], en: ["When you want to check on a pet or a room through a webcam on a PC at home", "When you want to watch several cameras in a workshop or office on one screen", "When only people you allow should watch, and you want a record of who watched and when"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigWebcamServer.json'
+      text: { ko: "서버 이름, 포트, 자동 시작, 등록한 클라이언트(이름·지문·허용 카메라·등록 시각), 테마, 언어, 확대와 창을 저장해요. 지우면 등록한 클라이언트도 사라져 다시 페어링해야 해요. 파일이 깨져 있으면 .broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Server name, port, auto start, registered clients (name, fingerprint, allowed cameras, registration time), theme, language, zoom and window. Deleting it also removes the registered clients, so they must pair again. If the file is corrupted, it is moved to a .broken-time name and the server starts with default settings." }
+    - path: '[exe]\CONFIGURATION\BigWebcamClient.json'
+      text: { ko: "이 컴퓨터 이름, 등록한 서버(이름·주소·포트·지문·고른 카메라), 테마, 언어, 확대와 창을 저장해요. 지우면 서버 목록이 사라져 다시 페어링해야 해요.", en: "This computer's name, registered servers (name, address, port, fingerprint, selected cameras), theme, language, zoom and window. Deleting it clears the server list, so you must pair again." }
+    - path: '[exe]\CONFIGURATION\BigWebcamServer.identity'
+      text: { ko: "서버와 클라이언트가 각각 처음 실행할 때 만드는 인증서와 개인 키예요(클라이언트는 BigWebcamClient.identity). Windows DPAPI로 암호화해 다른 Windows 계정에서는 열 수 없어요. 지우면 지문이 바뀌어 모든 상대와 다시 페어링해야 해요.", en: "The certificate and private key each app makes on first run (the client's is BigWebcamClient.identity). They are encrypted with Windows DPAPI and can't be opened from another Windows account. Deleting them changes the fingerprint, so every peer must pair again." }
+    - path: '[exe]\LOG\'
+      text: { ko: "서버가 날짜별로 남기는 감사 기록(BigWebcamServer-yyyyMMdd.log)이에요. 페어링·연결·시청과 클라이언트 주소가 들어 있어요. 저절로 지워지지 않으니 필요 없으면 지워도 돼요.", en: "Daily audit logs written by the server (BigWebcamServer-yyyyMMdd.log), with pairing, connections, viewing and client addresses. They are not deleted automatically; delete them whenever you like." }
+
 - name: BigAudio
   category: media
   summary: { ko: "이퀄라이저와 A-B 반복이 있는 오디오 플레이어", en: "Audio player with equalizer and A-B repeat" }
