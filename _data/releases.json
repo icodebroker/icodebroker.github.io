@@ -50,8 +50,8 @@
     "BigClaudeAgent":  {
                            "version":  "1.0.0",
                            "zip":  "BigClaudeAgent-1.0.0-win-x64.zip",
-                           "size":  62034238,
-                           "sha256":  "1ced87bae040c5e4669803399fac12a0abfabbdd13aa1d5f0150a31521306535",
+                           "size":  62034060,
+                           "sha256":  "0d8c6ee23d4beadd239c6a03cba46b243cac2d6d40191624fd5a8245fe14978c",
                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClaudeAgent-v1.0.0/BigClaudeAgent-1.0.0-win-x64.zip",
                            "released":  "2026-12-06"
                        },
