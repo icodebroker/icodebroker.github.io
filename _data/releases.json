@@ -48,11 +48,11 @@
                             "released":  "2026-12-05"
                         },
     "BigClaudeAgent":  {
-                           "version":  "1.0.0",
-                           "zip":  "BigClaudeAgent-1.0.0-win-x64.zip",
-                           "size":  62034060,
-                           "sha256":  "0d8c6ee23d4beadd239c6a03cba46b243cac2d6d40191624fd5a8245fe14978c",
-                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClaudeAgent-v1.0.0/BigClaudeAgent-1.0.0-win-x64.zip",
+                           "version":  "1.0.1",
+                           "zip":  "BigClaudeAgent-1.0.1-win-x64.zip",
+                           "size":  62034212,
+                           "sha256":  "68bc6861b06b3aef6d1a8ee29c879d8855a9864b5d0bc413b14e2b040f984e8f",
+                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClaudeAgent-v1.0.1/BigClaudeAgent-1.0.1-win-x64.zip",
                            "released":  "2026-12-06"
                        },
     "BigClipboard":  {
