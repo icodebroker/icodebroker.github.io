@@ -719,6 +719,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWave-v1.0.0/BigWave-1.0.0-win-x64.zip",
                     "released":  "2026-11-23"
                 },
+    "BigWeather":  {
+                       "version":  "1.0.0",
+                       "zip":  "BigWeather-1.0.0-win-x64.zip",
+                       "size":  66700224,
+                       "sha256":  "6522e541eb7fd7f1165f2a2f6dffefc9123d80956fe13235474203fbaa1e921e",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWeather-v1.0.0/BigWeather-1.0.0-win-x64.zip",
+                       "released":  "2026-12-08"
+                   },
     "BigWebcam":  {
                       "version":  "1.0.0",
                       "zip":  "BigWebcam-1.0.0-win-x64.zip",

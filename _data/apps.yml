@@ -3009,6 +3009,49 @@
     - path: 'HKCU\Software\Classes\AppUserModelId\BigLH'
       text: { ko: "Windows 알림 발신자 등록(이름과 아이콘 경로)이에요. 실행할 때마다 다시 쓰고, 프로그램을 지운 뒤 지워도 돼요.", en: "Registers the app as a Windows notification sender (name and icon path). It is rewritten at every start and is safe to delete after removing the app." }
 
+- name: BigWeather
+  category: desktop
+  summary: { ko: "기상청·에어코리아 공공데이터로 현재 날씨·예보·미세먼지 보기", en: "Current weather, forecasts and fine dust from KMA and AirKorea public data" }
+  tagline: { ko: "우리 동네 날씨와 미세먼지를 공공데이터 원본 그대로 봐요", en: "See your neighborhood's weather and fine dust straight from public data" }
+  intro: { ko: "BigWeather는 기상청 단기예보 조회서비스와 에어코리아 대기오염정보·측정소정보를 공공데이터포털(data.go.kr) API로 받아 고른 동네의 현재 날씨, 시간별·일별 예보, 미세먼지·초미세먼지를 한 화면에 보여 주는 프로그램이에요. 쓰기 전에 공공데이터포털에서 아래 세 API를 활용신청해 인증키를 받아야 해요. 새 발표가 나올 시각에만 API를 부르고, 받지 못하면 마지막으로 받은 자료와 경과 시간을 그대로 보여 줘요. 기상청·환경부 공식 프로그램이 아니에요.", en: "BigWeather fetches the KMA short-term forecast service and AirKorea's air pollution and station data through the data.go.kr API and shows the current weather, hourly and daily forecasts, and PM10 and PM2.5 for the neighborhood you choose on one screen. Before using it, apply for the three data.go.kr APIs below to get your own API key. It calls the APIs only when a new release is due, and when it cannot get data, it keeps showing the last data it received with how long ago that was. This is not an official KMA or Ministry of Environment program." }
+  features:
+    - title: { ko: "현재 날씨", en: "Current weather" }
+      text: { ko: "초단기실황으로 기온·하늘 상태·습도·바람(16방위)·1시간 강수량을 보여 주고, 관측 시각과 몇 분 전 자료인지 함께 표시해요.", en: "The ultra-short-term nowcast shows temperature, sky, humidity, wind (16 directions) and 1-hour rainfall, along with the observation time and how many minutes ago it was." }
+    - title: { ko: "미세먼지", en: "Fine dust" }
+      text: { ko: "가장 가까운 측정소의 PM10·PM2.5 1시간 값과 24시간 값을 환경부 등급(좋음·보통·나쁨·매우 나쁨)으로 보여 줘요. 측정소는 측정소 목록의 위경도로 고르고, 값이 없거나 1시간 넘게 늦은 측정소는 건너뛰고 그 이유를 알려 줘요.", en: "PM10 and PM2.5 1-hour and 24-hour values from the nearest station are shown with Ministry of Environment grades (Good, Moderate, Bad, Very bad). Stations are chosen by their latitude and longitude, and a station with no value or more than an hour behind is skipped with the reason shown." }
+    - title: { ko: "시간별·일별 예보", en: "Hourly and daily forecasts" }
+      text: { ko: "6시간 안은 초단기예보, 그 뒤는 단기예보로 시간별 하늘·기온·강수확률·강수량을 보여 주고, 오늘부터 며칠 뒤까지 오전·오후 날씨와 강수확률, 최저·최고 기온을 일별로 보여 줘요. 오전·오후 강수확률은 API에 없는 값이라 시간별 최댓값으로 구하고 툴팁에 밝혀 둬요.", en: "Hourly sky, temperature, chance of rain and rainfall come from the ultra-short-term forecast for the next 6 hours and the short-term forecast after that, and the daily list shows AM/PM weather, chance of rain and low/high temperatures from today onward. AM/PM chance of rain is not in the API, so it is the highest hourly value, as the tooltip explains." }
+    - title: { ko: "동네 고르기", en: "Choose a neighborhood" }
+      text: { ko: "시/도, 시/군/구, 읍/면/동 이름으로 찾아 고르면 기상청 격자 표의 격자 값을 그대로 써서 그 동네 예보를 받아요. 고른 위치의 격자와 위경도가 화면 위에 표시돼요.", en: "Search by province, city/district or town name and the KMA grid table's values for that neighborhood are used as is to fetch its forecast. The grid and coordinates of the chosen place are shown at the top." }
+    - title: { ko: "필요할 때만 호출", en: "Calls only when needed" }
+      text: { ko: "발표 시각에 맞춰 새 자료가 나올 때만 API를 불러 일일 호출 한도를 아끼고, 받은 자료는 저장해 두었다가 다음 실행 때 바로 보여 줘요. 키 오류·한도 초과·연결 실패는 출처별로 나눠 알려 줘요.", en: "The APIs are called only when new data is due according to release times, saving your daily quota, and received data is kept so it appears immediately on the next start. Key errors, quota limits and connection failures are reported per source." }
+    - title: { ko: "테마·언어", en: "Theme and language" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요. 지역 이름과 측정소 이름은 공공데이터 그대로 한국어로 보여 줘요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom are supported. Place and station names are shown in Korean, as in the public data." }
+  howto:
+    - title: { ko: "인증키 넣기", en: "Enter your API key" }
+      text: { ko: "파일 > 서비스 키...를 열고 공공데이터포털에서 받은 일반 인증키를 붙여 넣은 뒤 '확인 후 저장'을 누르세요. 초단기실황을 한 번 불러 키를 확인해요.", en: "Open File > Service Key..., paste the general API key you got from data.go.kr and press 'Test and save'. The key is checked with one nowcast request." }
+    - title: { ko: "동네 고르기", en: "Choose a neighborhood" }
+      text: { ko: "'위치 변경'을 누르고 동네 이름을 공백으로 나눠 입력해(예: 종로구 혜화동) 목록에서 고르세요. 처음에는 서울특별시로 시작해요.", en: "Click 'Location', type place names separated by spaces (for example 종로구 혜화동) and pick one from the list. It starts with Seoul (서울특별시)." }
+    - title: { ko: "날씨 보기", en: "Check the weather" }
+      text: { ko: "새 발표가 나오면 저절로 새로 고쳐요. 바로 다시 받으려면 '새로 고침'(F5)을 누르세요. 자료 출처와 이용 안내는 도움말 메뉴에 있어요.", en: "It refreshes on its own when new data is released. Click 'Refresh' (F5) to fetch again right away. Data sources and usage notes are in the Help menu." }
+  uses: { ko: ["광고 없이 우리 동네 날씨와 미세먼지를 바로 보고 싶을 때", "외출 전에 시간별 강수확률과 미세먼지 등급을 한 화면에서 확인할 때", "기상청·에어코리아 자료가 몇 시 발표인지, 어느 측정소 값인지까지 알고 싶을 때"], en: ["When you want your neighborhood's weather and fine dust right away, without ads", "When you want to check the hourly chance of rain and fine dust grade on one screen before going out", "When you want to know which release time and which station the KMA and AirKorea data comes from"] }
+  apis_note: { ko: "공공데이터포털(data.go.kr)에 회원가입·로그인한 뒤 아래 세 페이지에서 각각 [활용신청]을 눌러 승인받으세요. 인증키는 계정마다 하나라서 마이페이지의 일반 인증키(인코딩·디코딩 어느 쪽이든)를 BigWeather의 파일 > 서비스 키에 한 번만 넣으면 돼요. 날씨는 기상청 API, 미세먼지는 에어코리아 두 API가 승인돼야 보여요(승인 직후에는 반영까지 시간이 걸릴 수 있어요).", en: "Sign up and log in at data.go.kr, then press [활용신청] (Apply for use) on each of the three pages below and wait for approval. The key is one per account, so enter your general API key from My Page (either the Encoding or Decoding form) once in BigWeather under File > Service Key. Weather needs the KMA API and fine dust needs both AirKorea APIs (it can take a while after approval before the key works)." }
+  apis:
+    - name: { ko: "기상청_단기예보 조회서비스", en: "KMA short-term forecast service" }
+      url: https://www.data.go.kr/data/15084084/openapi.do
+      use: { ko: "현재 날씨·시간별·일별 예보 (초단기실황·초단기예보·단기예보)", en: "Current weather, hourly and daily forecasts (nowcast, ultra-short-term and short-term forecasts)" }
+    - name: { ko: "한국환경공단_에어코리아_대기오염정보", en: "AirKorea air pollution information" }
+      url: https://www.data.go.kr/data/15073861/openapi.do
+      use: { ko: "측정소별 미세먼지·초미세먼지 값", en: "PM10 and PM2.5 values by station" }
+    - name: { ko: "한국환경공단_에어코리아_측정소정보", en: "AirKorea station information" }
+      url: https://www.data.go.kr/data/15073877/openapi.do
+      use: { ko: "측정소 목록과 위치 (가장 가까운 측정소 찾기)", en: "Station list and locations (finding the nearest station)" }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigWeather.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 고른 위치와 서비스 키를 저장해요. 서비스 키는 Windows 사용자 계정으로 암호화(DPAPI)해서 다른 PC나 계정에서는 다시 넣어야 해요. 파일이 깨져 있으면 BigWeather.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the chosen place and the service key. The key is encrypted with your Windows account (DPAPI), so it must be entered again on another PC or account. If the file is corrupted, it is moved to BigWeather.json.broken-time and the app starts with default settings." }
+    - path: '[exe]\CONFIGURATION\BigWeather.cache.json'
+      text: { ko: "마지막으로 받은 날씨·미세먼지 자료와 측정소 목록이에요. 다음 실행 때 바로 보여 주고 API 호출을 줄이는 데 써요. 지우면 다음 새로 고침에서 다시 받아요.", en: "The last weather and fine dust data received and the station list, used to show data immediately on the next start and to reduce API calls. Deleting it makes the next refresh fetch everything again." }
+
 - name: BigMaze
   category: algo
   summary: { ko: "미로를 만들고 푸는 과정 보기", en: "Watch mazes being built and solved" }

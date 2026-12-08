@@ -275,6 +275,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'ImageHash 4.3.2 (pHash/dHash definitions), Copyright (c) 2013-2022 Johannes Buchner'; license = 'BSD-2-Clause'; url = 'https://github.com/JohannesBuchner/imagehash' })
     }
 
+    # BigWeather : 기상청 단기예보 조회서비스 활용가이드의 격자 위경도 표(kma-grid-2610.csv)를 exe에 내장 (공공누리 제1유형, 출처표시)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigWeather')
+    {
+        [void]$list.Add([ordered]@{ name = '기상청 단기예보 조회서비스 활용가이드 격자 위경도 표 / KMA short-term forecast service grid coordinate table (data.go.kr 15084084), 기상청 (Korea Meteorological Administration)'; license = 'KOGL Type 1 (공공누리 제1유형, 출처표시)'; url = 'https://www.data.go.kr/data/15084084/openapi.do' })
+    }
+
     # BigRailway : 내장 노선 데이터 (railway-data.json은 OSM 파생 데이터베이스라 zip의 DATA 폴더에 ODbL로 함께 넣는다)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigRailway')
     {
