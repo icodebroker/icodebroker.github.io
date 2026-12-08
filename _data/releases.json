@@ -487,6 +487,14 @@
                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPortPulse-v1.0.0/BigPortPulse-1.0.0-win-x64.zip",
                          "released":  "2026-12-05"
                      },
+    "BigProcess":  {
+                       "version":  "1.0.0",
+                       "zip":  "BigProcess-1.0.0-win-x64.zip",
+                       "size":  66295864,
+                       "sha256":  "66da947251786d00ebba8f99c2ed9cfeeebc0eed9fb011b83882cc85e7081ae6",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigProcess-v1.0.0/BigProcess-1.0.0-win-x64.zip",
+                       "released":  "2026-12-08"
+                   },
     "BigQR":  {
                   "version":  "1.0.0",
                   "zip":  "BigQR-1.0.0-win-x64.zip",
