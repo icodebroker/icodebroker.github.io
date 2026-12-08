@@ -2138,6 +2138,36 @@
     - path: '%LOCALAPPDATA%\BigWave\CACHE\'
       text: { ko: "연 파일을 디코딩한 임시 오디오(.pcm)예요. 클 수 있지만 파일을 닫거나 프로그램이 끝나면 Windows가 지워요.", en: "Temporary decoded audio (.pcm) of the open file. It can be large, but Windows deletes it when the file is closed or the app ends." }
 
+- name: BigVolume
+  category: media
+  summary: { ko: "출력 장치별 앱 볼륨 조절과 기본 출력 장치 전환", en: "Per-app volume for every output device, plus default device switching" }
+  tagline: { ko: "모든 출력 장치의 앱 볼륨을 한 창에서 조절해요", en: "Adjust app volumes on every output device from one window" }
+  intro: { ko: "BigVolume은 PC에 연결된 모든 출력 장치와 그 장치에서 소리를 내는 앱을 한 창에 모아 보여 주는 볼륨 믹서예요. 장치 볼륨과 앱별 볼륨·음소거를 조절하고, 버튼 하나로 시스템 기본 출력 장치를 바꿀 수 있어요. Windows 볼륨 믹서나 다른 프로그램에서 바꾼 값, 장치를 꽂거나 뺀 변화도 바로 반영해요. 앱별 볼륨과 음소거는 Windows가 저장하므로 이 프로그램은 따로 저장하지 않아요. 인터넷에 연결하지 않는 오프라인 프로그램이에요.", en: "BigVolume is a volume mixer that shows every output device on your PC, and the apps playing sound on each, in one window. Adjust device volume and per-app volume and mute, and switch the system default output device with one click. Changes made in the Windows volume mixer or other apps, and devices being plugged in or removed, show up right away. Windows itself remembers per-app volume and mute, so this app does not store them. It is an offline app that never connects to the internet." }
+  features:
+    - title: { ko: "모든 장치를 한 화면에", en: "Every device on one screen" }
+      text: { ko: "활성 출력 장치마다 카드를 만들어 장치 볼륨과 그 장치에서 소리를 내는 앱을 함께 보여 줘요. 이름이 같은 장치는 번호를 붙여 구별해요.", en: "Each active output device gets a card showing its device volume and the apps playing on it. Devices with the same name are numbered to tell them apart." }
+    - title: { ko: "앱별 볼륨·음소거", en: "Per-app volume and mute" }
+      text: { ko: "앱마다 볼륨 슬라이더와 음소거 버튼이 있고, 같은 앱의 세션 여러 개는 하나로 묶어 함께 조절해요. 시스템 사운드도 따로 조절할 수 있어요.", en: "Each app has a volume slider and mute button, and multiple sessions of the same app are grouped and adjusted together. System sounds can be adjusted separately too." }
+    - title: { ko: "기본 출력 장치 전환", en: "Switch the default output device" }
+      text: { ko: "위쪽 장치 버튼이나 카드의 '기본 장치로'를 누르면 시스템 기본 출력 장치가 바뀌어요. 통신 장치도 함께 바꿀지는 장치 메뉴에서 골라요.", en: "Click a device button at the top or 'Set as default' on a card to change the system default output device. Whether to switch the communications device too is chosen in the Device menu." }
+    - title: { ko: "실시간 레벨 미터", en: "Live level meters" }
+      text: { ko: "장치와 앱마다 지금 나오는 소리 크기를 막대로 보여 줘서 어느 앱이 소리를 내는지 바로 알 수 있어요.", en: "A bar under each device and app shows the current sound level, so you can see at a glance which app is making sound." }
+    - title: { ko: "바깥 변화 바로 반영", en: "Follows outside changes" }
+      text: { ko: "Windows 볼륨 믹서나 다른 프로그램에서 바꾼 볼륨, 새로 소리를 내기 시작한 앱, 꽂거나 뺀 장치를 알림으로 받아 바로 화면에 반영해요.", en: "Volume changed in the Windows volume mixer or other apps, apps that start playing, and devices plugged in or removed are picked up from notifications and shown right away." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요. 처음에는 Windows 테마와 언어를 따라가요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom are supported. At first it follows the Windows theme and language." }
+  howto:
+    - title: { ko: "앱 볼륨 조절하기", en: "Adjust app volume" }
+      text: { ko: "장치 카드에서 앱의 슬라이더를 움직이거나 스피커 버튼을 눌러 음소거하세요. 맨 위 '장치 볼륨'은 그 장치 전체의 볼륨이에요.", en: "Move an app's slider on a device card, or click its speaker button to mute it. 'Device volume' at the top of a card is the volume of the whole device." }
+    - title: { ko: "기본 출력 장치 바꾸기", en: "Change the default output device" }
+      text: { ko: "'기본 출력 장치'에서 장치 버튼을 누르세요. 체크 표시가 붙은 장치가 지금의 기본 장치예요. 통화 앱 소리도 같이 옮기려면 장치 > 통신 장치도 함께 전환을 켜세요.", en: "Click a device button under 'Default output device'. The device with the check mark is the current default. To move call apps along with it, turn on Device > Also switch communications device." }
+    - title: { ko: "화면 맞추기", en: "Fit the view" }
+      text: { ko: "Ctrl + '+'/'−'로 확대·축소하고 Ctrl+0으로 원래 크기로 돌아가요. 보기 메뉴에서 테마와 언어를 바꿀 수 있어요.", en: "Zoom in and out with Ctrl + '+'/'−' and go back with Ctrl+0. The View menu changes the theme and language." }
+  uses: { ko: ["스피커와 헤드폰, 모니터 스피커를 오가며 기본 출력 장치를 자주 바꿀 때", "음악은 작게, 통화 앱은 크게처럼 앱마다 볼륨을 따로 맞출 때", "어느 앱이 어느 장치로 소리를 내고 있는지 한눈에 확인할 때"], en: ["When you often switch the default output between speakers, headphones and monitor speakers", "When you want different volumes per app, such as quiet music and a loud call app", "When you want to see at a glance which app is playing on which device"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigVolume.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 통신 장치 함께 전환 여부를 저장해요. 앱별 볼륨은 Windows가 저장하므로 여기에 없어요. 파일이 깨져 있으면 BigVolume.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position and whether to also switch the communications device. Per-app volume is stored by Windows, not here. If the file is corrupted, it is moved to BigVolume.json.broken-time and the app starts with default settings." }
+
 - name: BigScribe
   category: media
   summary: { ko: "마이크와 음원 파일의 음성을 인터넷 없이 받아쓰기", en: "Transcribes speech from a microphone or audio file, offline" }
