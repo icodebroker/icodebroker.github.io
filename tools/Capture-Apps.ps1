@@ -76,6 +76,7 @@ public static class WindowCapture
     [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr hWnd, int command);
     [DllImport("user32.dll")] public static extern bool IsZoomed(IntPtr hWnd);
     [DllImport("dwmapi.dll")] private static extern int DwmGetWindowAttribute(IntPtr hWnd, int attribute, out RECT value, int size);
+    [DllImport("user32.dll")] public static extern IntPtr SetThreadDpiAwarenessContext(IntPtr context);
 
     public static List<IntPtr> GetVisibleWindows(int[] processIdArray)
     {
@@ -190,7 +191,8 @@ $keepAspectAppList = @('BigWatch', 'BigKeyboard')
 $targetWidth       = 1280
 $targetHeight      = 800
 $workRootPath      = Join-Path $env:TEMP 'IcodebrokerCapture'
-$screenLeft        = 3840 + 240
+# 두 번째 모니터는 배율 125%라 100% 화면이 안 나오므로 배율 100%인 첫 번째 모니터에 띄운다.
+$screenLeft        = 240
 $screenTop         = 240
 $SWP_NOZORDER      = 0x0004
 $SWP_NOACTIVATE    = 0x0010
@@ -198,13 +200,8 @@ $WS_THICKFRAME     = 0x00040000
 
 $isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 
-Add-Type -AssemblyName System.Windows.Forms
-
-# 두 번째 모니터가 없으면 첫 번째 모니터 왼쪽 위에 띄운다.
-if(-not ([System.Windows.Forms.Screen]::AllScreens | Where-Object { $_.Bounds.Left -ge 3840 }))
-{
-    $screenLeft = 240
-}
+# 좌표를 물리 픽셀로 다룬다. (DPI 비인식이면 GetWindowRect는 가상 좌표, DWM 테두리는 물리 좌표라 잘라 내는 위치가 어긋난다)
+[void][WindowCapture]::SetThreadDpiAwarenessContext([IntPtr](-4))
 
 function Get-ProcessTreeIdList([int]$rootId)
 {

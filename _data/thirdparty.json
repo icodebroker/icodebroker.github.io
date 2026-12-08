@@ -2768,6 +2768,23 @@
                        "url":  null
                    }
                ],
+    "BigTrace":  [
+                     {
+                         "name":  ".NET Runtime / WPF",
+                         "license":  "MIT",
+                         "url":  "https://github.com/dotnet/runtime"
+                     },
+                     {
+                         "name":  "Newtonsoft.Json",
+                         "license":  "MIT",
+                         "url":  "https://www.newtonsoft.com/json"
+                     },
+                     {
+                         "name":  "NanumGothicCoding",
+                         "license":  "SIL OFL 1.1",
+                         "url":  null
+                     }
+                 ],
     "BigVideo":  [
                      {
                          "name":  ".NET Runtime / WPF",
