@@ -2646,6 +2646,36 @@
     - path: '[exe]\CONFIGURATION\BigStartup.history.json'
       text: { ko: "바꾼 항목과 원래 값을 기록해 실행 취소에 써요. 최근 200개만 남겨요. 지우면 변경 기록과 실행 취소할 내용이 사라져요.", en: "Changed items and their original values, used for undo. Only the latest 200 are kept. Deleting it clears the change history and anything left to undo." }
 
+- name: BigEventLog
+  category: desktop
+  summary: { ko: "이벤트 로그로 충돌·블루스크린·갑작스러운 재부팅 원인 찾기", en: "Find the cause of crashes, blue screens and sudden reboots in the event log" }
+  tagline: { ko: "PC가 왜 꺼졌는지, 근거 레코드와 함께 판정해 줘요", en: "Tells you why the PC went down, with the records to prove it" }
+  intro: { ko: "BigEventLog는 Windows 이벤트 로그(System·Application)를 읽어 PC가 왜 꺼지고 다시 켜졌는지, 어떤 앱이 자꾸 충돌하는지 판정해 주는 읽기 전용 분석 프로그램이에요. 부팅마다 구간을 나눠 정상 종료·계획된 재시작·블루스크린·전원 버튼 강제 종료·절전 중 실패·전원 끊김이나 멈춤 가운데 어떻게 끝났는지 보여 주고, 판정마다 근거가 된 레코드와 원본 XML을 함께 보여 줘요. 판정에는 공급자·이벤트 ID·EventData 필드만 쓰고 언어마다 다른 메시지 글자는 쓰지 않아서, 다른 PC에서 가져온 .evtx 파일도 같은 기준으로 분석해요. 로그만으로 알 수 없는 것은 추측하지 않고 '판정 불가'로 둬요.", en: "BigEventLog is a read-only analyzer that reads the Windows event logs (System and Application) to tell you why the PC shut down and restarted, and which apps keep crashing. It splits the log into boot sessions and shows how each one ended: clean shutdown, planned restart, blue screen, forced power-button shutdown, failure during sleep, or power loss or hang. Every verdict comes with the records it is based on and their original XML. Verdicts use only the provider, event ID and EventData fields, never message text that changes with the language, so .evtx files from another PC are judged the same way. What the log cannot tell, it leaves as 'Undeterminable' instead of guessing." }
+  features:
+    - title: { ko: "부팅 구간과 끝난 방식", en: "Boot sessions and how they ended" }
+      text: { ko: "부팅마다 시작·끝·가동 시간과 끝난 방식을 표로 보여 줘요. 버그체크(1001, Kernel-Power 41 코드), 41의 전원 버튼·절전 표시, 41/6008, 정상 종료(13)·종료 요청(1074) 순서로 판정하고, 종료를 요청했는데 끝나지 못한 경우도 따로 알려 줘요. 구간은 시각이 아닌 레코드 순서로 나눠 시각이 어긋나도 틀리지 않아요. 정상 종료 구간은 숨길 수 있어요.", en: "Each boot is listed with its start, end, uptime and how it ended. Verdicts follow a fixed order: bugcheck (1001 or the Kernel-Power 41 code), the power-button and sleep markers in 41, 41/6008, then clean shutdown (13) and shutdown requests (1074), and a shutdown that was requested but never completed is called out separately. Sessions are split by record order rather than time, so skewed clocks do not throw them off. Clean sessions can be hidden." }
+    - title: { ko: "블루스크린과 덤프 확인", en: "Blue screens and dump check" }
+      text: { ko: "버그체크 코드와 매개변수를 하드웨어·메모리·저장 장치·드라이버·그래픽 같은 분류로 풀어 보여 주고, 덤프 파일이 남아 있으면 헤더를 읽어 이벤트의 버그체크 코드와 같은지 확인해요. 다르면 덤프가 다른 충돌로 덮어써졌을 수 있다고 알려 줘요.", en: "Bugcheck codes and parameters are explained and sorted into categories such as hardware, memory, storage, driver and graphics. If a dump file is still there, its header is read to check that its bugcheck code matches the event, and you are warned if it does not, since the dump may have been overwritten by another crash." }
+    - title: { ko: "앱 충돌 묶기", en: "Grouped app crashes" }
+      text: { ko: "네이티브 충돌·.NET 충돌·응답 없음을 앱과 오류 모듈·예외 코드로 묶어 횟수와 처음·마지막 시각을 보여 줘요. .NET 충돌은 늘 같은 모듈·코드로 기록되므로 .NET Runtime 1026의 예외 형식으로 묶고, WER 보고서 위치도 함께 보여 줘요.", en: "Native crashes, .NET crashes and hangs are grouped by app, faulting module and exception code, with counts and first and last times. .NET crashes always log the same module and code, so they are grouped by the exception type from .NET Runtime 1026 instead, and the WER report location is shown too." }
+    - title: { ko: "하드웨어 신호와 앞선 변경", en: "Hardware signals and preceding changes" }
+      text: { ko: "WHEA 하드웨어 오류, 디스크·파일 시스템 오류, 디스플레이 드라이버 재설정(TDR), 덤프 저장 실패를 모으고, 업데이트·프로그램·드라이버 설치 같은 변경도 보여 줘요. 비정상 종료나 첫 충돌 전 72시간 안의 변경은 '앞선 변경'으로 함께 보여 주지만 원인이라고 하지는 않아요.", en: "WHEA hardware errors, disk and file system errors, display driver resets (TDR) and failed dump writes are collected, along with changes such as updates, program installs and driver installs. Changes in the 72 hours before an abnormal shutdown or a first crash are listed as preceding changes, but never called the cause." }
+    - title: { ko: "증거 범위", en: "Evidence coverage" }
+      text: { ko: "로그가 언제부터 남아 있는지, 지워진 적이 있는지, 시스템 시각이 크게 바뀌었는지, 읽지 못한 로그가 있는지를 보여 줘서 판정이 어디까지 믿을 만한지 알 수 있어요.", en: "Shows how far back the logs go, whether they were cleared, whether the system clock jumped, and whether any log could not be read, so you know how far the verdicts can be trusted." }
+    - title: { ko: "다른 PC 로그·보고서·테마", en: "Other PCs' logs, reports, theme" }
+      text: { ko: "다른 PC에서 내보낸 .evtx 파일을 여러 개 함께 열어 분석하고, 결과를 Markdown 보고서로 저장해요. 다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요.", en: "Open several .evtx files exported from another PC and analyze them together, then save the results as a Markdown report. Dark/light mode, Korean/English UI and Ctrl +/− zoom are supported." }
+  howto:
+    - title: { ko: "분석하기", en: "Analyze" }
+      text: { ko: "실행하면 이 PC의 로그를 바로 분석해요. 다시 분석하려면 '이 PC 분석'(F5)을, 다른 PC의 로그를 보려면 '.evtx 열기'(Ctrl+O)를 누르세요. 일반 권한으로도 System·Application 로그를 읽을 수 있어요.", en: "When it starts it analyzes this PC's logs right away. Click 'Analyze this PC' (F5) to run it again, or 'Open .evtx' (Ctrl+O) to look at logs from another PC. System and Application logs can be read without administrator rights." }
+    - title: { ko: "판정 보기", en: "Read the verdicts" }
+      text: { ko: "'부팅 구간'·'앱 충돌'·'하드웨어 신호·변경'·'증거 범위' 탭에서 항목을 고르면 아래에 판정 설명, 근거 레코드, 로그에서 다시 읽은 원본 XML이 나와요. 판정 기준은 '도움말 → 판정 규칙'에서 볼 수 있어요.", en: "Select an item on the 'Boot sessions', 'App crashes', 'Hardware signals and changes' or 'Evidence coverage' tab to see the verdict, the evidence records and their original XML re-read from the log below. 'Help → Verdict rules' shows the rules used." }
+    - title: { ko: "보고서 저장하기", en: "Save a report" }
+      text: { ko: "'보고서 저장'(Ctrl+S)으로 요약·증거 범위·비정상 구간·앱 충돌·하드웨어 신호를 Markdown 파일로 남겨요.", en: "'Save report' (Ctrl+S) writes the summary, evidence coverage, abnormal sessions, app crashes and hardware signals to a Markdown file." }
+  uses: { ko: ["PC가 갑자기 꺼지거나 다시 켜졌는데 블루스크린인지 전원 문제인지 알고 싶을 때", "같은 프로그램이 자꾸 꺼져서 어떤 오류로 몇 번 충돌했는지 확인할 때", "다른 사람 PC의 .evtx 파일을 받아 원인을 찾아 줄 때"], en: ["When the PC suddenly shut down or restarted and you want to know whether it was a blue screen or a power problem", "When the same program keeps closing and you want to see how often and with what error it crashed", "When you get .evtx files from someone else's PC and want to find the cause for them"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigEventLog.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 정상 종료 숨기기 여부, 마지막으로 연 탭을 저장해요. 분석 결과는 저장하지 않으니 남기려면 보고서로 저장하세요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigEventLog.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, whether clean shutdowns are hidden, and the last tab. Analysis results are not saved, so save a report to keep them. Deleting it resets these settings. If the file is corrupted, it is moved to BigEventLog.json.broken-time and the app starts with default settings." }
+
 - name: BigTop
   category: desktop
   summary: { ko: "다른 프로그램 창을 항상 위에 두고 투명도와 배치를 바꾸기", en: "Keep other programs' windows on top, change their opacity and save their layout" }
