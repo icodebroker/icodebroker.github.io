@@ -281,6 +281,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = '기상청 단기예보 조회서비스 활용가이드 격자 위경도 표 / KMA short-term forecast service grid coordinate table (data.go.kr 15084084), 기상청 (Korea Meteorological Administration)'; license = 'KOGL Type 1 (공공누리 제1유형, 출처표시)'; url = 'https://www.data.go.kr/data/15084084/openapi.do' })
     }
 
+    # BigLAN : 제조사 표(oui.txt.gz)를 Wireshark manuf(IEEE 등록 목록에서 생성, 라이선스 표기 없음)의 MAC 블록·정식 이름 열로 만들어 exe에 내장
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigLAN')
+    {
+        [void]$list.Add([ordered]@{ name = 'IEEE Registration Authority MAC address block assignments (MA-L, MA-M, MA-S), via Wireshark manuf (2026-12-09 snapshot)'; license = 'Public registry listing (no license stated)'; url = 'https://www.wireshark.org/download/automated/data/manuf' })
+    }
+
     # BigRailway : 내장 노선 데이터 (railway-data.json은 OSM 파생 데이터베이스라 zip의 DATA 폴더에 ODbL로 함께 넣는다)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigRailway')
     {

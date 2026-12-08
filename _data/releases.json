@@ -335,6 +335,14 @@
                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigKeyboard-v1.0.0/BigKeyboard-1.0.0-win-x64.zip",
                         "released":  "2026-11-18"
                     },
+    "BigLAN":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigLAN-1.0.0-win-x64.zip",
+                   "size":  66896726,
+                   "sha256":  "254438694a137475ba869ab5f272ecf19094641fe19ba86552c5c7dd7e5bb64a",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLAN-v1.0.0/BigLAN-1.0.0-win-x64.zip",
+                   "released":  "2026-12-09"
+               },
     "BigLauncher":  {
                         "version":  "1.0.4",
                         "zip":  "BigLauncher-1.0.4-win-x64.zip",

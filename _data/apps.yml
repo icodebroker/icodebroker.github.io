@@ -1697,6 +1697,36 @@
     - path: '[exe]\CONFIGURATION\BigWiFi.json'
       text: { ko: "테마, 언어, 확대, 스캔 간격, 선택한 대역, 창 위치를 저장해요. 스캔 결과는 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigWiFi.json.broken-시각 이름으로 남겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, scan interval, selected band and window position. Scan results are not saved. Deleting it resets these settings. If the file is corrupted, it is kept as BigWiFi.json.broken-time and the app starts with default settings." }
 
+- name: BigLAN
+  category: network
+  summary: { ko: "내 네트워크 기기 찾기와 Wake-on-LAN 깨우기", en: "Finds devices on your network and wakes them with Wake-on-LAN" }
+  tagline: { ko: "같은 네트워크에 어떤 기기가 있는지 찾고 꺼진 PC를 깨우세요", en: "Find what is on your network and wake sleeping PCs" }
+  intro: { ko: "BigLAN은 내 PC와 같은 네트워크(서브넷)에 있는 기기를 찾아 IP 주소, MAC 주소, 제조사, 이름을 보여 주고, Wake-on-LAN 매직 패킷으로 꺼진 PC를 깨우는 프로그램이에요. ping으로 훑은 뒤 Windows ARP 표를 직접 읽고, ping에 답하지 않는 주소는 ARP로 다시 확인하므로 ping을 막아 둔 기기도 찾아요. 이름은 DNS·mDNS·NetBIOS로, 제조사는 프로그램에 들어 있는 IEEE 등록부 표로 알아내요. 관리자 권한 없이 실행되고, 제작자에게 아무것도 보내지 않아요.", en: "BigLAN finds the devices on the same network (subnet) as your PC and shows their IP address, MAC address, vendor and name, and it wakes sleeping PCs with a Wake-on-LAN magic packet. After a ping sweep it reads the Windows ARP table directly and checks addresses that did not answer ping again through ARP, so it finds devices that block ping too. Names come from DNS, mDNS and NetBIOS, and vendors from the IEEE registry table built into the app. It runs without administrator rights and sends nothing to the developer." }
+  features:
+    - title: { ko: "ping과 ARP로 기기 찾기", en: "Find devices with ping and ARP" }
+      text: { ko: "고른 어댑터의 서브넷 전체에 ping을 보낸 뒤 ARP 표를 읽고, 답하지 않은 주소는 ARP로 직접 확인해요. '찾은 근거' 열에 ping 응답·ARP·이름 응답 중 무엇으로 찾았는지, 'ARP 상태' 열에 표의 상태를 보여 줘요.", en: "It pings every address in the selected adapter's subnet, reads the ARP table, and checks addresses that did not answer directly through ARP. The 'Evidence' column shows whether a device was found by ping reply, ARP or a name reply, and the 'ARP state' column shows its state in the table." }
+    - title: { ko: "제조사와 이름", en: "Vendor and name" }
+      text: { ko: "MAC 주소 앞자리로 IEEE 등록부(MA-L·MA-M·MA-S)에서 제조사를 찾고, 마우스를 올리면 등록 블록과 접두사가 보여요. 무작위(로컬) MAC은 따로 표시해요. 이름은 DNS·mDNS·NetBIOS로 조회하고 어디서 얻었는지 함께 적어요.", en: "Vendors are looked up in the IEEE registry (MA-L, MA-M, MA-S) by the MAC prefix, and hovering shows the registry block and prefix. Random (locally administered) MACs are marked as such. Names are looked up through DNS, mDNS and NetBIOS, with the source shown next to each name." }
+    - title: { ko: "Wake-on-LAN", en: "Wake-on-LAN" }
+      text: { ko: "MAC 주소로 매직 패킷을 브로드캐스트로 보내고, SecureOn 비밀번호와 UDP 포트도 정할 수 있어요. 보낸 뒤에는 마지막 IP 주소가 ping에 답할 때까지 기다려 깨어났는지 확인해요(5~600초).", en: "It broadcasts a magic packet to a MAC address, with an optional SecureOn password and UDP port. After sending, it waits until the last known IP address answers ping to confirm the device woke up (5 to 600 seconds)." }
+    - title: { ko: "알려진 기기 목록", en: "Known device list" }
+      text: { ko: "스캔에서 찾은 기기는 MAC 주소별로 마지막 IP, 처음·마지막으로 본 시각과 함께 목록에 남아서, 꺼져 있을 때도 목록에서 골라 깨울 수 있어요. MAC 주소를 직접 넣어 추가할 수도 있어요.", en: "Devices found in a scan stay in a list by MAC address, with their last IP and first and last seen times, so you can pick one and wake it even while it is off. You can also add a MAC address by hand." }
+    - title: { ko: "넓은 서브넷 확인", en: "Confirmation for wide subnets" }
+      text: { ko: "/23보다 넓은 서브넷은 스캔 전에 호스트 수를 알려 주고 계속할지 물어요. 진행 막대와 상태 줄로 단계별 진행을 보여 주고, Esc로 언제든 멈출 수 있어요.", en: "For subnets wider than /23 it shows the host count and asks before scanning. A progress bar and the status bar show each stage, and Esc stops it at any time." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요. 처음에는 Windows 테마와 언어를 따라가요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom are supported. At first it follows the Windows theme and language." }
+  howto:
+    - title: { ko: "기기 찾기", en: "Find devices" }
+      text: { ko: "'어댑터'에서 네트워크를 고르고 '스캔'(F5)을 누르세요. 끝나면 '내 네트워크 기기' 탭에 찾은 기기가 나오고, 내 PC와 게이트웨이는 '비고' 열에 표시돼요.", en: "Choose a network under 'Adapter' and click 'Scan' (F5). When it finishes, the 'Devices' tab lists what was found, with your PC and the gateway marked in the 'Note' column." }
+    - title: { ko: "PC 깨우기", en: "Wake a PC" }
+      text: { ko: "기기를 고르고 '선택 기기 깨우기'를 누르거나, 'Wake-on-LAN' 탭에서 MAC 주소를 넣고 '깨우기'를 누르세요. 깨울 PC의 BIOS와 네트워크 어댑터에서 Wake-on-LAN이 켜져 있어야 해요.", en: "Select a device and click 'Wake selected', or enter a MAC address on the 'Wake-on-LAN' tab and click 'Wake'. Wake-on-LAN must be enabled in the target PC's BIOS and network adapter." }
+    - title: { ko: "기기 목록 정리하기", en: "Manage the device list" }
+      text: { ko: "'Wake-on-LAN' 탭의 '목록에 추가'·'목록에서 삭제'로 알려진 기기를 정리하세요. 보기 메뉴에서 테마와 언어를 바꿀 수 있어요.", en: "Use 'Add to list' and 'Remove from list' on the 'Wake-on-LAN' tab to manage known devices. The View menu changes the theme and language." }
+  uses: { ko: ["공유기에 어떤 기기가 붙어 있는지, 모르는 기기가 없는지 확인할 때", "프린터나 NAS의 IP 주소를 찾을 때", "다른 방에 있는 PC를 켜러 가지 않고 네트워크로 깨울 때"], en: ["When you want to see which devices are on your router and check for unknown ones", "When you need to find the IP address of a printer or NAS", "When you want to wake a PC in another room over the network instead of walking over"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigLAN.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 고른 어댑터와 탭, Wake-on-LAN 포트·확인 대기 시간, 알려진 기기 목록(MAC 주소, 마지막 IP, 이름, 처음·마지막으로 본 시각)을 저장해요. SecureOn 비밀번호는 저장하지 않아요. 파일이 깨져 있으면 BigLAN.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, selected adapter and tab, Wake-on-LAN port and wait time, and the known device list (MAC address, last IP, name, first and last seen times). The SecureOn password is not saved. If the file is corrupted, it is moved to BigLAN.json.broken-time and the app starts with default settings." }
+
 - name: BigScraping
   category: network
   summary: { ko: "robots.txt를 지키며 웹 페이지에서 데이터를 뽑아 표로 모으는 스크래퍼", en: "A web scraper that follows robots.txt and collects data from web pages into a table" }

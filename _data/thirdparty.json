@@ -1218,6 +1218,23 @@
                             "url":  null
                         }
                     ],
+    "BigLAN":  [
+                   {
+                       "name":  ".NET Runtime / WPF",
+                       "license":  "MIT",
+                       "url":  "https://github.com/dotnet/runtime"
+                   },
+                   {
+                       "name":  "IEEE Registration Authority MAC address block assignments (MA-L, MA-M, MA-S), via Wireshark manuf (2026-12-09 snapshot)",
+                       "license":  "Public registry listing (no license stated)",
+                       "url":  "https://www.wireshark.org/download/automated/data/manuf"
+                   },
+                   {
+                       "name":  "NanumGothicCoding",
+                       "license":  "SIL OFL 1.1",
+                       "url":  null
+                   }
+               ],
     "BigLauncher":  [
                         {
                             "name":  ".NET Runtime / WPF",
