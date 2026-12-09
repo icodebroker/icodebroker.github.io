@@ -108,6 +108,7 @@ function Get-PackageLicense([string]$name, [string]$version)
         'BitMiracle.LibTiff.NET'           = 'BSD-3-Clause'
         'XmpCore'                          = 'BSD-3-Clause'
         'SQLite'                           = 'Public domain'
+        'RtfPipe'                          = 'MIT'
         'Whisper.net'                      = 'MIT'
         'Microsoft.Web.WebView2'           = 'BSD-3-Clause'
         'OpenTK.GLWpfControl'              = 'MIT'

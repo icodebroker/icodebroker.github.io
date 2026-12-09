@@ -695,6 +695,103 @@
                         "url":  null
                     }
                 ],
+    "BigEML":  [
+                   {
+                       "name":  ".NET Runtime / WPF",
+                       "license":  "MIT",
+                       "url":  "https://github.com/dotnet/runtime"
+                   },
+                   {
+                       "name":  "AngleSharp",
+                       "license":  "MIT",
+                       "url":  "https://anglesharp.github.io/"
+                   },
+                   {
+                       "name":  "BouncyCastle.Cryptography",
+                       "license":  "MIT",
+                       "url":  "https://www.bouncycastle.org/stable/nuget/csharp/website"
+                   },
+                   {
+                       "name":  "HtmlRenderer.Core",
+                       "license":  "BSD-3-Clause",
+                       "url":  "https://codeplexarchive.org/project/HtmlRenderer"
+                   },
+                   {
+                       "name":  "HtmlRenderer.PdfSharp",
+                       "license":  "BSD-3-Clause",
+                       "url":  "https://codeplexarchive.org/project/HtmlRenderer"
+                   },
+                   {
+                       "name":  "HtmlRenderer.WPF",
+                       "license":  "BSD-3-Clause",
+                       "url":  "https://codeplexarchive.org/project/HtmlRenderer"
+                   },
+                   {
+                       "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                       "license":  "MIT",
+                       "url":  "https://dot.net/"
+                   },
+                   {
+                       "name":  "Microsoft.Extensions.Logging.Abstractions",
+                       "license":  "MIT",
+                       "url":  "https://dot.net/"
+                   },
+                   {
+                       "name":  "Microsoft.IO.RecyclableMemoryStream",
+                       "license":  "MIT",
+                       "url":  "https://github.com/Microsoft/Microsoft.IO.RecyclableMemoryStream"
+                   },
+                   {
+                       "name":  "Microsoft.Maui.Graphics",
+                       "license":  "MIT",
+                       "url":  "https://github.com/dotnet/maui"
+                   },
+                   {
+                       "name":  "MimeKit",
+                       "license":  "MIT",
+                       "url":  "https://www.mimekit.net/"
+                   },
+                   {
+                       "name":  "MimeKit.Core",
+                       "license":  "MIT",
+                       "url":  "https://www.mimekit.net/"
+                   },
+                   {
+                       "name":  "MimeKit.Cryptography",
+                       "license":  "MIT",
+                       "url":  "https://www.mimekit.net/"
+                   },
+                   {
+                       "name":  "MsgReader",
+                       "license":  "MIT",
+                       "url":  "https://github.com/Sicos1977/MSGReader"
+                   },
+                   {
+                       "name":  "OpenMcdf",
+                       "license":  "MPL-2.0",
+                       "url":  "https://openmcdf.github.io/openmcdf/"
+                   },
+                   {
+                       "name":  "PDFsharp",
+                       "license":  "MIT",
+                       "url":  "https://docs.pdfsharp.net/"
+                   },
+                   {
+                       "name":  "RtfPipe",
+                       "license":  "MIT",
+                       "url":  "https://github.com/erdomke/RtfPipe"
+                   },
+                   {
+                       "name":  "UTF.Unknown",
+                       "license":  "MPL-1.1",
+                       "url":  "https://github.com/CharsetDetector/UTF-unknown"
+                   },
+                   {
+                       "name":  "NanumGothicCoding",
+                       "license":  "SIL OFL 1.1",
+                       "url":  null
+                   }
+               ],
     "BigEventLog":  [
                         {
                             "name":  ".NET Runtime / WPF",

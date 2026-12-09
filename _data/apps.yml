@@ -976,6 +976,40 @@
     - path: '[exe]\CONFIGURATION\BigPDF.json'
       text: { ko: "테마, 언어, 확대, 마지막으로 쓴 작업, DPI·이미지 형식·페이지 크기, 창 위치를 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, the last task used, DPI, image format, page size and window position. Deleting it resets these settings." }
 
+- name: BigEML
+  category: docs
+  summary: { ko: "Outlook 없이 .eml·.msg 메일 열기, 첨부 저장, PDF 저장", en: "Open .eml and .msg mail without Outlook, save attachments and save as PDF" }
+  tagline: { ko: "받은 메일 파일, Outlook 없이 안전하게 열어 보세요", en: "Open saved mail files safely, no Outlook needed" }
+  intro: { ko: "BigEML은 메일 파일(.eml, .msg)을 Outlook 없이 열어 보낸 사람·받는 사람·날짜와 본문을 보여 주고, 첨부를 저장하거나 메일을 PDF로 저장하는 프로그램이에요. 본문의 원격 이미지는 기본으로 막아 메일을 열었다는 사실이 보낸 쪽에 알려지지 않게 하고, 스크립트는 실행하지 않으며, 링크는 주소를 확인한 뒤에만 브라우저로 열어요. 원격 이미지는 [이미지 표시]를 눌렀을 때만 메일에 적힌 서버에서 받아 오고, 제작자에게는 아무것도 보내지 않아요. euc-kr·ks_c_5601-1987 같은 한국어 문자 집합과 Outlook의 winmail.dat도 풀어서 보여 줘요.", en: "BigEML opens mail files (.eml, .msg) without Outlook and shows the sender, recipients, date and body, and lets you save attachments or save the message as a PDF. Remote images in the body are blocked by default so the sender cannot tell that you opened the message, scripts never run, and links open in your browser only after you confirm the address. Remote images are fetched from the servers named in the mail only when you click [Show Images], and nothing is sent to the developer. Korean character sets such as euc-kr and ks_c_5601-1987 and Outlook's winmail.dat are decoded too." }
+  features:
+    - title: { ko: ".eml·.msg 열기", en: "Open .eml and .msg" }
+      text: { ko: "MIME 메일(.eml)과 Outlook 메일(.msg)을 열어 제목, 보낸 사람, 받는 사람, 참조, 숨은 참조, 날짜와 HTML·텍스트·RTF 본문을 보여 줘요. 본문에 넣은 그림(cid)도 함께 그려요.", en: "Opens MIME mail (.eml) and Outlook mail (.msg) and shows the subject, From, To, Cc, Bcc, date and the HTML, text or RTF body. Images embedded in the body (cid) are drawn too." }
+    - title: { ko: "원격 이미지 차단·안전한 링크", en: "Remote image blocking and safe links" }
+      text: { ko: "외부 서버의 이미지는 막고 몇 개를 막았는지 위쪽 띠에 알려 줘요. 보낸 사람을 믿을 수 있으면 [이미지 표시]로 그 메일만 불러와요. 링크를 누르면 실제 주소를 보여 주고 확인을 받은 뒤 기본 브라우저로 열어요.", en: "Images on outside servers are blocked, and a bar at the top shows how many were blocked. If you trust the sender, [Show Images] loads them for that message only. Clicking a link shows the real address and opens it in your default browser only after you confirm." }
+    - title: { ko: "첨부 저장과 실행 파일 경고", en: "Saving attachments with executable warnings" }
+      text: { ko: "고른 첨부를 저장하거나 모든 첨부를 한 폴더에 한 번에 저장해요. 모두 저장할 때 이름이 겹치면 번호를 붙여 덮어쓰지 않고, .exe 같은 실행 파일일 수 있는 첨부에는 경고 표시를 달고 저장 전에 한 번 더 물어요.", en: "Saves the selected attachments, or all of them into one folder at once. When saving all, clashing names get a number instead of being overwritten, and attachments that may be executables such as .exe are marked with a warning and ask once more before saving." }
+    - title: { ko: "첨부된 메일 열기", en: "Open attached messages" }
+      text: { ko: "메일에 첨부된 메일은 두 번 클릭하거나 Enter로 그 자리에서 열고, [← 상위 메일](Alt+←)로 원래 메일에 돌아와요. 위쪽에 지금 몇 단계 안쪽 메일인지 보여 줘요.", en: "A message attached to a message opens in place with a double-click or Enter, and [← Parent] (Alt+←) takes you back. The top of the window shows how many levels deep you are." }
+    - title: { ko: "PDF로 저장", en: "Save as PDF" }
+      text: { ko: "머리글(제목·보낸 사람·받는 사람·날짜)과 본문을 PDF 한 파일로 저장해요. 한글은 프로그램에 들어 있는 나눔고딕코딩으로 넣어, 글꼴이 없는 PC에서도 깨지지 않아요.", en: "Saves the headers (subject, From, To, date) and the body into one PDF file. Korean text is embedded with the NanumGothicCoding font built into the app, so it displays correctly even on PCs without that font." }
+    - title: { ko: "원본 보기와 서명 확인", en: "Source view and signature check" }
+      text: { ko: "'원본 보기'(Ctrl+U)에서 전송 머리글 전체와 메일의 MIME 구조를 트리로 볼 수 있어요. S/MIME 서명 메일은 서명이 맞는지 알려 주고, 암호화 메일은 Windows 인증서 저장소에 개인 키가 있으면 풀어서 보여 줘요.", en: "'View Source' (Ctrl+U) shows all transport headers and the message's MIME structure as a tree. For S/MIME signed mail it tells you whether the signature is valid, and encrypted mail is decrypted when the private key is in your Windows certificate store." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요. 처음에는 Windows 테마와 언어를 따라가요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom are supported. At first it follows the Windows theme and language." }
+  howto:
+    - title: { ko: "메일 열기", en: "Open a message" }
+      text: { ko: ".eml이나 .msg 파일을 창에 끌어다 놓거나 [열기](Ctrl+O)를 눌러 고르세요. 머리글과 본문, 아래쪽에 첨부 목록이 나와요.", en: "Drag an .eml or .msg file onto the window, or click [Open] (Ctrl+O) and pick one. The headers and body appear, with the attachment list at the bottom." }
+    - title: { ko: "첨부 저장하기", en: "Save attachments" }
+      text: { ko: "첨부를 골라 [첨부 저장](Ctrl+S)을 누르거나, [모두 저장](Ctrl+Shift+S)으로 폴더 하나에 모두 저장하세요. 첨부를 두 번 클릭해도 저장해요.", en: "Select attachments and click [Save Attachment] (Ctrl+S), or use [Save All] (Ctrl+Shift+S) to save everything into one folder. Double-clicking an attachment saves it too." }
+    - title: { ko: "PDF로 저장하기", en: "Save as PDF" }
+      text: { ko: "[PDF 저장](Ctrl+P)을 누르고 저장할 파일 이름을 고르세요. 원격 이미지를 표시한 상태라면 그 이미지도 PDF에 들어가요.", en: "Click [Save PDF] (Ctrl+P) and choose a file name. If remote images are shown, they go into the PDF as well." }
+  uses: { ko: ["Outlook이 없는 PC에서 받은 .msg 파일을 열어 볼 때", "메일 파일에 든 첨부만 꺼내 저장할 때", "보관하거나 제출하려고 메일을 PDF로 남길 때", "의심스러운 메일을 원격 이미지와 스크립트 없이 안전하게 확인할 때"], en: ["When you need to open a .msg file on a PC without Outlook", "When you just want to pull the attachments out of a mail file", "When you want to keep or submit a message as a PDF", "When you want to look at a suspicious message safely without remote images or scripts"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigEML.json'
+      text: { ko: "테마, 언어, 확대, 창 위치를 저장해요. 파일이 깨져 있으면 BigEML.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom and window position. If the file is corrupted, it is moved to BigEML.json.broken-time and the app starts with default settings." }
+    - path: '%TEMP%\BigEML\FONT'
+      text: { ko: "PDF로 저장할 때 프로그램에 든 나눔고딕코딩 글꼴을 여기에 풀어 두고 써요. 지워도 다음에 PDF로 저장할 때 다시 만들어요.", en: "When saving as PDF, the NanumGothicCoding font built into the app is unpacked here and used. If you delete it, it is created again the next time you save a PDF." }
+
 - name: BigSQL
   category: dev
   summary: { ko: "PostgreSQL 전용 가벼운 쿼리 도구", en: "A light query tool made just for PostgreSQL" }

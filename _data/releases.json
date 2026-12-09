@@ -183,6 +183,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigEdit-v1.0.1/BigEdit-1.0.1-win-x64.zip",
                     "released":  "2026-11-29"
                 },
+    "BigEML":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigEML-1.0.0-win-x64.zip",
+                   "size":  65897556,
+                   "sha256":  "9fcae420a744262f0f6aac0ede37b272e84e7fea2f42ea345dd9f201da1b43c0",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigEML-v1.0.0/BigEML-1.0.0-win-x64.zip",
+                   "released":  "2026-12-09"
+               },
     "BigEventLog":  {
                         "version":  "1.0.0",
                         "zip":  "BigEventLog-1.0.0-win-x64.zip",
