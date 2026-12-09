@@ -792,6 +792,18 @@
                        "url":  null
                    }
                ],
+    "BigEnv":  [
+                   {
+                       "name":  ".NET Runtime / WPF",
+                       "license":  "MIT",
+                       "url":  "https://github.com/dotnet/runtime"
+                   },
+                   {
+                       "name":  "NanumGothicCoding",
+                       "license":  "SIL OFL 1.1",
+                       "url":  null
+                   }
+               ],
     "BigEventLog":  [
                         {
                             "name":  ".NET Runtime / WPF",
