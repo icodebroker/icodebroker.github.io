@@ -31,6 +31,14 @@
                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCapture-v1.0.0/BigCapture-1.0.0-win-x64.zip",
                        "released":  "2026-11-27"
                    },
+    "BigCert":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigCert-1.0.0-win-x64.zip",
+                    "size":  66342866,
+                    "sha256":  "87f8136b58f5e3f376e7443d7572c8db134a67bbb746e89819a671ecfe2444a2",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCert-v1.0.0/BigCert-1.0.0-win-x64.zip",
+                    "released":  "2026-12-10"
+                },
     "BigCipher":  {
                       "version":  "1.0.0",
                       "zip":  "BigCipher-1.0.0-win-x64.zip",
