@@ -2676,6 +2676,43 @@
                           "url":  null
                       }
                   ],
+    "BigSSH":  [
+                   {
+                       "name":  ".NET Runtime / WPF",
+                       "license":  "MIT",
+                       "url":  "https://github.com/dotnet/runtime"
+                   },
+                   {
+                       "name":  "BouncyCastle.Cryptography",
+                       "license":  "MIT",
+                       "url":  "https://www.bouncycastle.org/stable/nuget/csharp/website"
+                   },
+                   {
+                       "name":  "CI.Microsoft.Terminal.Wpf",
+                       "license":  "MIT",
+                       "url":  "https://www.nuget.org/packages/CI.Microsoft.Terminal.Wpf"
+                   },
+                   {
+                       "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                       "license":  "MIT",
+                       "url":  "https://dot.net/"
+                   },
+                   {
+                       "name":  "Microsoft.Extensions.Logging.Abstractions",
+                       "license":  "MIT",
+                       "url":  "https://dot.net/"
+                   },
+                   {
+                       "name":  "SSH.NET",
+                       "license":  "MIT",
+                       "url":  "https://www.nuget.org/packages/SSH.NET"
+                   },
+                   {
+                       "name":  "NanumGothicCoding",
+                       "license":  "SIL OFL 1.1",
+                       "url":  null
+                   }
+               ],
     "BigStartup":  [
                        {
                            "name":  ".NET Runtime / WPF",

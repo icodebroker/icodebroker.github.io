@@ -1512,6 +1512,40 @@
     - path: '%APPDATA%\FreeRDP\server\'
       text: { ko: "FreeRDP가 처음 접속할 때 신뢰한 서버 인증서예요. 지우면 다음 접속 때 인증서를 다시 확인해요.", en: "Server certificates FreeRDP trusted on first connection. Deleting them means you confirm the certificate again at the next connection." }
 
+- name: BigSSH
+  category: network
+  summary: { ko: "여러 서버를 탭으로 여는 SSH 터미널과 SFTP 파일 전송", en: "SSH terminal with tabs for several servers, plus SFTP file transfer" }
+  tagline: { ko: "Windows Terminal 엔진으로 쓰는 SSH, 옆에서 바로 파일을 주고받아요", en: "SSH on the Windows Terminal engine, with files one panel away" }
+  intro: { ko: "BigSSH는 SSH 서버에 접속해 터미널을 쓰고, 같은 화면의 SFTP 패널로 파일을 주고받는 프로그램이에요. 터미널 화면은 Windows Terminal의 WPF 컨트롤로 그려서 색과 커서 이동, 한글 2칸 정렬과 한글 입력이 그대로 보여요. 서버 목록을 저장해 두고 여러 서버를 탭으로 열어 오갈 수 있고, 처음 접속하는 서버는 호스트 키 지문을 보여 주고 확인을 받은 뒤에 연결해요. 네트워크는 사용자가 등록한 서버에만 접속해요.", en: "BigSSH connects to SSH servers for a terminal and moves files through an SFTP panel on the same screen. The terminal is drawn by the Windows Terminal WPF control, so colors, cursor movement, double-width Korean characters and Korean input show as they should. Save a list of servers and open several of them in tabs to switch between, and a server you connect to for the first time shows its host key fingerprint and waits for your confirmation. The network is used only for the servers you add." }
+  features:
+    - title: { ko: "Windows Terminal 터미널", en: "Windows Terminal control" }
+      text: { ko: "Windows Terminal의 WPF 컨트롤과 내장 나눔고딕코딩 글꼴로 vim·top 같은 전체 화면 프로그램도 그대로 보여요. 창 모드에서 확대하면 행·열 수는 그대로 두고 창이 커지며, 최대화·전체 화면(F11)이나 창 크기를 직접 바꿀 때만 서버에 새 크기를 알려요.", en: "The Windows Terminal WPF control and the built-in NanumGothicCoding font show full-screen programs such as vim and top as they are. Zooming in window mode keeps the rows and columns and grows the window; the new size is sent to the server only when you maximize, go full screen (F11) or resize the window yourself." }
+    - title: { ko: "탭으로 여러 서버", en: "Several servers in tabs" }
+      text: { ko: "서버마다 탭을 열어 Ctrl+Tab으로 오가요. 다시 실행하면 열려 있던 탭을 끊긴 상태로 되살리고, 자동으로 접속하지는 않아요. 탭 닫기는 bash의 Ctrl+W와 겹치지 않게 Ctrl+Shift+W예요.", en: "Open a tab per server and switch with Ctrl+Tab. On the next start the tabs that were open come back disconnected, without connecting by themselves. Closing a tab is Ctrl+Shift+W so it does not clash with Ctrl+W in bash." }
+    - title: { ko: "서버 관리와 인증", en: "Server manager and authentication" }
+      text: { ko: "서버마다 호스트·포트·사용자·개인 키·인코딩(UTF-8 또는 CP949)·SFTP 시작 폴더를 저장하고, ~/.ssh/config에서 서버를 가져올 수 있어요. 비밀번호, 개인 키(키 암호), 키보드 대화형 인증을 지원하고, 비밀번호와 키 암호는 저장을 고를 때만 이 컴퓨터 계정으로 암호화(DPAPI)해 저장해요. 오래된 서버를 위한 SHA-1 알고리즘(ssh-rsa 등)은 서버별로 켤 때만 써요.", en: "Each server keeps its host, port, user, private key, encoding (UTF-8 or CP949) and SFTP start folder, and servers can be imported from ~/.ssh/config. Password, private key (with passphrase) and keyboard-interactive authentication are supported, and passwords and passphrases are saved only if you choose to, encrypted for this Windows account (DPAPI). SHA-1 algorithms for old servers (ssh-rsa etc.) are used only when you turn them on for that server." }
+    - title: { ko: "호스트 키 확인", en: "Host key verification" }
+      text: { ko: "OpenSSH처럼 known_hosts로 서버를 확인해요. 앱 전용 파일과 ~/.ssh/known_hosts(읽기만 함)를 함께 보고, 처음 보는 서버는 지문을 보여 주며, 키가 바뀌었으면 가로채기 경고를 띄우고, @revoked로 폐기된 키는 연결하지 않아요.", en: "Servers are verified with known_hosts like OpenSSH. Both the app's own file and ~/.ssh/known_hosts (read only) are checked; a new server shows its fingerprint, a changed key brings up an interception warning, and keys marked @revoked are refused." }
+    - title: { ko: "SFTP 패널", en: "SFTP panel" }
+      text: { ko: "터미널 옆 패널에서 서버 폴더를 보며 올리기(끌어 놓기 가능), 받기, 새 폴더, 이름 바꾸기, 삭제를 해요. '이어 받기'는 받다 만 파일을 이어서 받고, 다 받은 파일은 건너뛰어요. Windows에서 쓸 수 없는 이름의 파일은 받지 않고 알려 줘요.", en: "The panel beside the terminal shows server folders for upload (drag and drop works), download, new folder, rename and delete. 'Resume' continues partly downloaded files and skips finished ones. Files whose names Windows cannot use are not downloaded and are reported." }
+    - title: { ko: "한/영·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대를 지원해요. 복사·붙여넣기는 Ctrl+Shift+C·V예요.", en: "Korean or English UI, dark or light theme and Ctrl +/− zoom. Copy and paste are Ctrl+Shift+C and V." }
+  howto:
+    - title: { ko: "서버 등록하기", en: "Add a server" }
+      text: { ko: "'서버 관리'를 누르고 '새 서버'로 이름·호스트·포트·사용자를 넣은 뒤 '저장'을 누르세요. 키로 접속한다면 '개인 키'에서 '찾아보기'로 키 파일을 고르고, 이미 ~/.ssh/config를 쓰고 있다면 '~/.ssh/config 가져오기'로 한 번에 불러와요.", en: "Click 'Servers', then 'New server', enter the name, host, port and user, and click 'Save'. To sign in with a key, pick the key file with 'Browse' under 'Private key'; if you already use ~/.ssh/config, bring its servers in at once with 'Import ~/.ssh/config'." }
+    - title: { ko: "연결하기", en: "Connect" }
+      text: { ko: "서버 관리에서 서버를 고르고 '연결'을 누르면 새 탭이 열려요. 처음 접속하는 서버는 지문이 서버 관리자가 알려 준 값과 같은지 확인하고 '신뢰하고 연결'을 누르세요. 비밀번호를 저장하지 않았다면 이때 물어봐요.", en: "Select a server in the server manager and click 'Connect' to open a new tab. For a first connection, check that the fingerprint matches the one from the server administrator, then click 'Trust and connect'. If you did not save the password, you are asked for it now." }
+    - title: { ko: "터미널 쓰기", en: "Use the terminal" }
+      text: { ko: "탭에서 명령을 입력하세요. 글자를 선택하고 Ctrl+Shift+C로 복사, Ctrl+Shift+V로 붙여 넣어요. 다른 서버 탭으로는 Ctrl+Tab으로 옮기고, 다 쓴 연결은 '끊기'로 끊고, 탭은 Ctrl+Shift+W로 닫아요.", en: "Type commands in the tab. Select text and copy with Ctrl+Shift+C, paste with Ctrl+Shift+V. Move to another server's tab with Ctrl+Tab, and end a connection with 'Disconnect' and close its tab with Ctrl+Shift+W." }
+    - title: { ko: "파일 주고받기", en: "Transfer files" }
+      text: { ko: "'SFTP'를 눌러 패널을 열고 'SFTP 연결'을 누르세요. 파일을 패널로 끌어 놓거나 '올리기'로 올리고, 고른 항목은 '받기'로 받을 폴더를 골라 받아요. 받다가 끊겼다면 같은 폴더로 '이어 받기'를 누르세요.", en: "Click 'SFTP' to open the panel and click 'Connect SFTP'. Drag files onto the panel or use 'Upload', and download selected items with 'Download' after choosing a folder. If a download was cut off, click 'Resume' with the same folder." }
+  uses: { ko: ["리눅스 서버나 NAS에 접속해 명령을 실행하고 설정 파일을 주고받을 때", "여러 서버를 탭으로 띄워 두고 오가며 관리하고 싶을 때", "한글 파일 이름이나 한글 출력이 깨지지 않는 SSH 터미널이 필요할 때"], en: ["When you sign in to a Linux server or NAS to run commands and move configuration files", "When you want several servers open in tabs to manage them side by side", "When you need an SSH terminal that shows Korean file names and output correctly"] }
+  data_files:
+    - path: '%APPDATA%\BigSSH\BigSSH.json'
+      text: { ko: "서버 목록(비밀번호·키 암호는 저장을 고른 것만 DPAPI로 암호화), 열린 탭, 테마, 언어, 확대, 창 위치, SFTP 패널 상태를 저장해요. 파일이 깨져 있으면 BigSSH.json.broken-시각 사본을 남기고 처음 설정으로 시작해요.", en: "The server list (passwords and passphrases only if you chose to save them, encrypted with DPAPI), open tabs, theme, language, zoom, window position and SFTP panel state. If the file is corrupted, a BigSSH.json.broken-time copy is kept and the app starts with default settings." }
+    - path: '%APPDATA%\BigSSH\known_hosts'
+      text: { ko: "'신뢰하고 연결'로 승인한 서버의 호스트 키를 OpenSSH 형식으로 저장해요. ~/.ssh/known_hosts는 읽기만 하고 바꾸지 않아요.", en: "Host keys of servers you approved with 'Trust and connect', in OpenSSH format. ~/.ssh/known_hosts is only read, never changed." }
+
 - name: BigCipher
   category: network
   summary: { ko: "텍스트와 파일을 대칭키·공개 키로 암호화하고 복호화", en: "Encrypt and decrypt text and files with symmetric or public keys" }

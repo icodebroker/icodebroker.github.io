@@ -116,6 +116,7 @@ function Get-PackageLicense([string]$name, [string]$version)
         'Microsoft.ML.OnnxRuntime'         = 'MIT'
         'Microsoft.ML.OnnxRuntime.Managed' = 'MIT'
         'ParagonClipper'                   = 'BSL-1.0'
+        'CI.Microsoft.Terminal.Wpf'        = 'MIT'
     }
 
     $license    = $null
