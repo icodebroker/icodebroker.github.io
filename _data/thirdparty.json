@@ -1000,9 +1000,29 @@
                        "url":  "https://github.com/dotnet/runtime"
                    },
                    {
+                       "name":  "BouncyCastle.Cryptography",
+                       "license":  "MIT",
+                       "url":  "https://www.bouncycastle.org/stable/nuget/csharp/website"
+                   },
+                   {
                        "name":  "FluentFTP",
                        "license":  "MIT",
                        "url":  "https://github.com/robinrodricks/FluentFTP"
+                   },
+                   {
+                       "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                       "license":  "MIT",
+                       "url":  "https://dot.net/"
+                   },
+                   {
+                       "name":  "Microsoft.Extensions.Logging.Abstractions",
+                       "license":  "MIT",
+                       "url":  "https://dot.net/"
+                   },
+                   {
+                       "name":  "SSH.NET",
+                       "license":  "MIT",
+                       "url":  "https://www.nuget.org/packages/SSH.NET"
                    },
                    {
                        "name":  "NanumGothicCoding",

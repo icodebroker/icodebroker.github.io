@@ -256,12 +256,12 @@
                        "released":  "2026-11-22"
                    },
     "BigFTP":  {
-                   "version":  "1.0.0",
-                   "zip":  "BigFTP-1.0.0-win-x64.zip",
-                   "size":  60410683,
-                   "sha256":  "8d1399b352ad89a39f3d580983184d972a4cca628aa47ebd8d689177119a7557",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFTP-v1.0.0/BigFTP-1.0.0-win-x64.zip",
-                   "released":  "2026-11-18"
+                   "version":  "1.0.1",
+                   "zip":  "BigFTP-1.0.1-win-x64.zip",
+                   "size":  63289102,
+                   "sha256":  "28f4b30f1555d6bbe4c74c29d4ba2105f4b7c2de3e24193dbe2c397082367f2f",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFTP-v1.0.1/BigFTP-1.0.1-win-x64.zip",
+                   "released":  "2026-12-10"
                },
     "BigGraph":  {
                      "version":  "1.0.0",

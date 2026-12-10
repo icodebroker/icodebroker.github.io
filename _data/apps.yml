@@ -417,9 +417,9 @@
 
 - name: BigFTP
   category: files
-  summary: { ko: "쉽고 안전한 FTP/FTPS 파일 전송", en: "Easy and careful FTP/FTPS file transfer" }
+  summary: { ko: "쉽고 안전한 FTP/FTPS/SFTP 파일 전송", en: "Easy and careful FTP/FTPS/SFTP file transfer" }
   tagline: { ko: "내 PC와 서버 사이, 파일을 편하게 주고받으세요", en: "Move files between your PC and a server with ease" }
-  intro: { ko: "BigFTP는 FTP와 FTPS 서버에 접속해 파일을 올리고 내려받는 프로그램이에요. 왼쪽에는 내 PC, 오른쪽에는 서버가 보여서 끌어다 놓기만 하면 전송돼요. 전송이 끝나면 해시나 크기로 파일이 제대로 왔는지 확인해 줘요.", en: "BigFTP connects to FTP and FTPS servers so you can upload and download files. Your PC is on the left and the server on the right, so a simple drag and drop starts a transfer. When a transfer finishes, it checks the file by hash or size." }
+  intro: { ko: "BigFTP는 FTP, FTPS, SFTP 서버에 접속해 파일을 올리고 내려받는 프로그램이에요. 왼쪽에는 내 PC, 오른쪽에는 서버가 보여서 끌어다 놓기만 하면 전송돼요. 전송이 끝나면 해시나 크기로 파일이 제대로 왔는지 확인해 줘요.", en: "BigFTP connects to FTP, FTPS and SFTP servers so you can upload and download files. Your PC is on the left and the server on the right, so a simple drag and drop starts a transfer. When a transfer finishes, it checks the file by hash or size." }
   features:
     - title: { ko: "두 창 전송 화면", en: "Two-pane view" }
       text: { ko: "내 PC와 서버를 나란히 보고, 끌어다 놓거나 버튼으로 올리고 내려받을 수 있어요.", en: "See your PC and the server side by side, and upload or download by drag and drop or with a button." }
@@ -427,6 +427,8 @@
       text: { ko: "자주 쓰는 서버를 저장해 두고, 비밀번호는 Windows 암호화(DPAPI)로 보관해요.", en: "Save the servers you use often; passwords are kept with Windows encryption (DPAPI)." }
     - title: { ko: "TLS 암호화 연결", en: "TLS encryption" }
       text: { ko: "명시적·암시적 TLS를 지원하고, 처음 보는 인증서는 지문을 보여 주고 확인을 받아요.", en: "Supports explicit and implicit TLS, and asks you to confirm the fingerprint of any new certificate." }
+    - title: { ko: "SFTP(SSH) 접속", en: "SFTP (SSH)" }
+      text: { ko: "비밀번호나 개인 키(OpenSSH·PuTTY 형식)로 SFTP 서버에 접속해요. 처음 보는 호스트 키는 지문을 보여 주고, 키가 바뀌면 경고해요.", en: "Connect to SFTP servers with a password or a private key (OpenSSH or PuTTY format). New host keys show their fingerprint for you to confirm, and a changed key triggers a warning." }
     - title: { ko: "전송 목록과 검증", en: "Transfer queue" }
       text: { ko: "여러 파일을 동시에 보내고, 끝나면 해시나 크기로 제대로 왔는지 확인해요.", en: "Sends several files in parallel and verifies each one by hash or size when it is done." }
     - title: { ko: "한글 파일 이름", en: "Korean file names" }
@@ -435,9 +437,9 @@
       text: { ko: "한국어/영어, 밝은/어두운 테마, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Switch between Korean and English and light or dark themes, and zoom with Ctrl +/−." }
   howto:
     - title: { ko: "서버 등록하기", en: "Add a server" }
-      text: { ko: "위쪽 [서버 관리]를 눌러 [새 서버]를 고르고 이름, 호스트, 포트, 사용자, 비밀번호, 암호화 방식을 입력한 뒤 [저장]을 누르세요. 다 했으면 [닫기]로 창을 닫아요.", en: "Click [Servers] at the top, choose [New], fill in the name, host, port, user, password and encryption, and click [Save]. Click [Close] when you are done." }
+      text: { ko: "위쪽 [서버 관리]를 눌러 [새 서버]를 고르고 이름, 호스트, 포트, 프로토콜(FTP / FTPS 또는 SFTP), 사용자, 비밀번호를 입력하세요. FTP는 암호화 방식을, SFTP는 필요하면 개인 키 파일과 키 암호를 정한 뒤 [저장]을 누르세요. 다 했으면 [닫기]로 창을 닫아요.", en: "Click [Servers] at the top, choose [New], and fill in the name, host, port, protocol (FTP / FTPS or SFTP), user and password. For FTP choose the encryption; for SFTP add a private key file and its passphrase if needed. Then click [Save], and click [Close] when you are done." }
     - title: { ko: "연결하기", en: "Connect" }
-      text: { ko: "왼쪽 위 목록에서 서버를 고르고 [연결]을 누르세요. TLS 서버에 처음 접속하면 인증서 지문이 나오니, 서버 관리자가 알려 준 지문과 같은지 보고 [신뢰하고 접속]을 누르세요.", en: "Pick the server from the list at the top left and click [Connect]. The first time you reach a TLS server, compare the certificate fingerprint with the one from the server administrator and click [Trust and connect]." }
+      text: { ko: "왼쪽 위 목록에서 서버를 고르고 [연결]을 누르세요. TLS 서버나 SFTP 서버에 처음 접속하면 인증서나 호스트 키의 지문이 나오니, 서버 관리자가 알려 준 지문과 같은지 보고 [신뢰하고 접속]을 누르세요.", en: "Pick the server from the list at the top left and click [Connect]. The first time you reach a TLS or SFTP server, compare the certificate or host key fingerprint with the one from the server administrator and click [Trust and connect]." }
     - title: { ko: "폴더 찾아가기", en: "Browse folders" }
       text: { ko: "왼쪽 '로컬'은 내 PC, 오른쪽 '원격'은 서버예요. 폴더를 두 번 클릭해 들어가고, 상위 디렉토리 버튼으로 올라가요. 경로 칸에 직접 입력하고 Enter를 눌러도 돼요.", en: "'Local' on the left is your PC and 'Remote' on the right is the server. Double-click a folder to open it and use the Parent directory button to go up, or type a path in the path box and press Enter." }
     - title: { ko: "올리고 내려받기", en: "Upload and download" }
@@ -447,7 +449,7 @@
   uses: { ko: ["웹사이트 파일을 서버에 올릴 때", "회사나 집의 NAS에서 파일을 받아 올 때", "같은 파일이 덮어쓰이지 않도록 조심해서 보낼 때"], en: ["When you upload website files to a server", "When you fetch files from a NAS at home or work", "When you want to send files without overwriting by accident"] }
   data_files:
     - path: '%APPDATA%\BigFTP\BigFTP.json'
-      text: { ko: "서버 목록(호스트, 포트, 사용자 이름, 암호, TLS 설정, 신뢰한 인증서 지문)과 마지막 서버·로컬 폴더, 테마, 언어, 창을 저장해요. 암호는 Windows 사용자 계정으로 암호화(DPAPI)해서 다른 PC나 다른 계정에서는 풀 수 없어요. 지우면 저장한 서버가 모두 사라져요.", en: "The server list (host, port, user name, password, TLS settings, trusted certificate thumbprints), the last server and local folder, theme, language and window. Passwords are encrypted with your Windows account (DPAPI) and cannot be decrypted on another PC or account. Deleting it removes all saved servers." }
+      text: { ko: "서버 목록(호스트, 포트, 프로토콜, 사용자 이름, 암호, TLS 설정, 개인 키 파일 경로와 키 암호, 신뢰한 인증서·호스트 키 지문)과 마지막 서버·로컬 폴더, 테마, 언어, 창을 저장해요. 암호와 키 암호는 Windows 사용자 계정으로 암호화(DPAPI)해서 다른 PC나 다른 계정에서는 풀 수 없어요. 지우면 저장한 서버가 모두 사라져요.", en: "The server list (host, port, protocol, user name, password, TLS settings, private key file path and passphrase, trusted certificate and host key fingerprints), the last server and local folder, theme, language and window. Passwords and passphrases are encrypted with your Windows account (DPAPI) and cannot be decrypted on another PC or account. Deleting it removes all saved servers." }
     - path: '*.winftp-part'
       text: { ko: "받는 폴더에 생기는 내려받는 중인 파일이에요. 끝나면 이름이 바뀌고 실패하면 지워지지만, 강제 종료되면 남을 수 있어요. 지워도 돼요.", en: "A partial download in the destination folder. It is renamed when finished and deleted on failure, but can stay behind after a crash. Safe to delete." }
 
