@@ -2970,6 +2970,36 @@
     - path: '%LOCALAPPDATA%\BigView\BigView.json'
       text: { ko: "창, 다크 모드, 언어, 확대, 돋보기 켜기, 배율을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Window, dark mode, language, zoom, magnifier on/off and scale. Deleting it resets these settings." }
 
+- name: BigBrightness
+  category: desktop
+  summary: { ko: "외장 모니터 밝기를 DDC/CI로 한 번에 또는 따로 조절", en: "Adjust external monitor brightness over DDC/CI, all at once or one by one" }
+  tagline: { ko: "모니터 버튼을 누르지 않고 슬라이더로 밝기를 바꿔요", en: "Change brightness with a slider instead of the monitor's buttons" }
+  intro: { ko: "BigBrightness는 외장 모니터의 밝기를 DDC/CI로 직접 바꾸는 프로그램이에요. 모니터마다 슬라이더가 있고, '모든 모니터' 슬라이더로 여러 대를 같은 밝기로 한 번에 맞출 수 있어요. 값을 쓴 뒤 모니터에서 다시 읽어 실제로 바뀌었는지 확인해 보여 주고, 같은 기종 모니터가 여러 대여도 EDID 일련번호로 구분해요. 밝기는 모니터가 직접 기억하므로 프로그램은 밝기 값을 따로 저장하지 않고, 인터넷에 접속하지 않아요.", en: "BigBrightness changes the brightness of external monitors directly over DDC/CI. Each monitor has its own slider, and the 'All Monitors' slider sets several monitors to the same brightness at once. After writing a value it reads it back from the monitor to show whether it really changed, and monitors of the same model are told apart by their EDID serial numbers. The monitor itself remembers the brightness, so the program does not store brightness values, and it never connects to the internet." }
+  features:
+    - title: { ko: "모니터별 밝기", en: "Brightness per monitor" }
+      text: { ko: "연결된 모니터마다 이름, 주 모니터 표시, DISPLAY 번호, 일련번호와 밝기 슬라이더를 카드로 보여 줘요. 슬라이더는 마우스 휠로 5%씩, 방향 키로 1%씩, Page Up/Down으로 10%씩 움직여요.", en: "Each connected monitor gets a card with its name, a primary badge, the DISPLAY number, the serial number and a brightness slider. The slider moves 5% per mouse wheel notch, 1% with the arrow keys and 10% with Page Up/Down." }
+    - title: { ko: "모든 모니터 한 번에", en: "All monitors at once" }
+      text: { ko: "'모든 모니터' 슬라이더는 '일괄 조절에 포함'을 켠 모니터에 같은 밝기 값을 써요. 빼고 싶은 모니터는 체크를 끄면 되고, 이 선택은 EDID 키로 기억해 재부팅해도 같은 모니터에 그대로 남아요.", en: "The 'All Monitors' slider writes the same brightness value to every monitor with 'Include in all' turned on. Uncheck a monitor to leave it out; the choice is remembered by EDID key, so it stays with the same monitor after a restart." }
+    - title: { ko: "다시 읽어 확인", en: "Read-back verification" }
+      text: { ko: "밝기를 쓴 뒤 모니터에서 값을 다시 읽어 '확인됨'을 보여 주고, 모니터가 값을 바꾸지 않았거나 쓰기·읽기에 실패하면 이유와 오류 코드를 카드에 표시해요. DDC/CI를 지원하지 않는 모니터는 OSD에서 DDC/CI를 켜라는 안내가 나와요.", en: "After writing, the value is read back from the monitor and shown as 'Verified'. If the monitor did not change the value, or a write or read failed, the card shows why along with the error code. Monitors without DDC/CI get a hint to turn DDC/CI on in the monitor's OSD." }
+    - title: { ko: "알림 영역 창", en: "Tray panel" }
+      text: { ko: "알림 영역 아이콘을 누르면 작업 표시줄 위에 '모든 모니터' 조절 창이 떠요. 창 안 아무 곳에서나 휠을 돌려 밝기를 바꾸고, 다른 곳을 누르거나 Esc를 누르면 숨어요.", en: "Clicking the notification area icon opens an 'All Monitors' panel above the taskbar. Turn the wheel anywhere in it to change brightness, and click elsewhere or press Esc to hide it." }
+    - title: { ko: "모니터 변화 자동 감지", en: "Follows display changes" }
+      text: { ko: "모니터를 꽂거나 빼거나 배치를 바꾸면, 그리고 절전에서 돌아오면 모니터를 자동으로 다시 찾아요. '모니터 다시 찾기'로 직접 찾을 수도 있어요.", en: "Plugging or unplugging a monitor, changing the layout and waking from sleep make the program look for monitors again by itself. 'Rescan Monitors' does the same on demand." }
+    - title: { ko: "한/영·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대를 지원해요. 처음에는 Windows 표시 언어와 앱 모드를 따라요.", en: "Korean or English UI, dark or light theme and Ctrl +/− zoom. At first it follows the Windows display language and app mode." }
+  howto:
+    - title: { ko: "모니터 확인하기", en: "Check your monitors" }
+      text: { ko: "BigBrightness.exe를 실행하면 연결된 모니터를 찾아 카드로 보여 줘요. 카드에 DDC/CI 안내가 나오면 모니터 OSD 메뉴에서 DDC/CI를 켜고 '모니터 다시 찾기'를 누르세요. 독, DisplayLink, KVM, 일부 TV는 DDC/CI를 전달하지 않아요.", en: "Run BigBrightness.exe and it finds the connected monitors and shows them as cards. If a card shows a DDC/CI hint, turn DDC/CI on in the monitor's OSD menu and click 'Rescan Monitors'. Docks, DisplayLink, KVMs and some TVs do not pass DDC/CI through." }
+    - title: { ko: "밝기 바꾸기", en: "Change brightness" }
+      text: { ko: "모니터 카드의 슬라이더를 끌거나 휠을 돌려 그 모니터만 바꾸고, 맨 위 '모든 모니터' 슬라이더로 '일괄 조절에 포함'이 켜진 모니터를 한 번에 같은 값으로 맞춰요.", en: "Drag a monitor card's slider or turn the wheel over it to change only that monitor, or use the 'All Monitors' slider at the top to set every monitor with 'Include in all' to the same value." }
+    - title: { ko: "알림 영역에서 조절하기", en: "Adjust from the tray" }
+      text: { ko: "작업 표시줄 알림 영역의 BigBrightness 아이콘을 누르고 휠이나 슬라이더로 밝기를 바꾸세요. '창 열기'로 주 창을 열고, '끝내기'로 프로그램을 끝내요. 주 창을 닫아도 프로그램이 끝나요.", en: "Click the BigBrightness icon in the taskbar notification area and change brightness with the wheel or the slider. 'Open Window' brings up the main window and 'Exit' quits. Closing the main window also quits the program." }
+  uses: { ko: ["밤낮으로 모니터 밝기를 자주 바꾸는데 OSD 버튼이 불편할 때", "모니터 두세 대의 밝기를 같은 값으로 맞추고 싶을 때", "같은 기종 모니터 여러 대를 따로 조절하고 싶을 때"], en: ["When you change monitor brightness often between day and night and the OSD buttons are a hassle", "When you want two or three monitors at the same brightness", "When you want to adjust several monitors of the same model separately"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigBrightness.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 일괄 조절에서 뺀 모니터(EDID 키)를 저장해요. 밝기 값은 모니터가 기억하므로 저장하지 않아요. 파일이 깨져 있으면 BigBrightness.json.broken-시각 사본을 남기고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position and the monitors left out of 'All Monitors' (EDID keys). Brightness values are kept by the monitors, so they are not saved. If the file is corrupted, a BigBrightness.json.broken-time copy is kept and the app starts with default settings." }
+
 - name: BigKeyboard
   category: desktop
   summary: { ko: "마우스로 누르는 화상 키보드", en: "An on-screen keyboard you click" }

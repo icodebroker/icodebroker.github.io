@@ -7,6 +7,14 @@
                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigAudio-v1.0.0/BigAudio-1.0.0-win-x64.zip",
                      "released":  "2026-11-21"
                  },
+    "BigBrightness":  {
+                          "version":  "1.0.0",
+                          "zip":  "BigBrightness-1.0.0-win-x64.zip",
+                          "size":  76739804,
+                          "sha256":  "63154c067d2ebf88cddf046a28d88470d00caf37a42d22bb20cfb0213e306b32",
+                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigBrightness-v1.0.0/BigBrightness-1.0.0-win-x64.zip",
+                          "released":  "2026-12-11"
+                      },
     "BigCalculator":  {
                           "version":  "1.0.2",
                           "zip":  "BigCalculator-1.0.2-win-x64.zip",
