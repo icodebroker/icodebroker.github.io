@@ -1874,7 +1874,7 @@
   category: media
   summary: { ko: "썸네일로 빠르게 훑는 이미지 뷰어", en: "An image viewer for browsing by thumbnail" }
   tagline: { ko: "사진 폴더를 시원하게 넘겨 보세요", en: "Flip through your photo folders with ease" }
-  intro: { ko: "BigImageView는 폴더 속 사진을 썸네일이나 자세히 보기로 둘러보는 이미지 뷰어예요. 사진을 열면 전체 화면으로 크게 볼 수 있고, 여러 파일의 이름을 규칙대로 한 번에 바꿀 수도 있어요.", en: "BigImageView lets you browse the photos in a folder as thumbnails or a detailed list. Open a photo to see it full screen, and rename many files at once by a pattern." }
+  intro: { ko: "BigImageView는 폴더 속 사진을 썸네일이나 자세히 보기로 둘러보는 이미지 뷰어예요. 사진을 열면 전체 화면으로 크게 볼 수 있고, 여러 파일의 이름을 규칙대로 한 번에 바꿀 수도 있어요. 사진의 EXIF·XMP 메타데이터를 보고, 화질 손실 없이 고치거나 위치 정보를 지울 수 있어요.", en: "BigImageView lets you browse the photos in a folder as thumbnails or a detailed list. Open a photo to see it full screen, and rename many files at once by a pattern. You can also view a photo's EXIF and XMP metadata, and edit it or remove location data without touching image quality." }
   features:
     - title: { ko: "썸네일·자세히 보기", en: "Thumbnails or details" }
       text: { ko: "큰 썸네일이나 해상도·크기·형식이 보이는 목록으로 사진을 둘러볼 수 있어요.", en: "Browse photos as large thumbnails or as a list showing resolution, size and format." }
@@ -1882,6 +1882,8 @@
       text: { ko: "화면에 맞추기나 원래 크기로 보고, 키보드로 다음 사진으로 넘기거나 확대해요.", en: "View fit to screen or at original size, and use the keyboard to move to the next photo or zoom." }
     - title: { ko: "여러 형식 지원", en: "Many formats" }
       text: { ko: "JPG, PNG, WebP, GIF, TIFF를 열고, 움직이는 GIF와 여러 쪽 TIFF도 볼 수 있어요.", en: "Opens JPG, PNG, WebP, GIF and TIFF, including animated GIFs and multi-page TIFFs." }
+    - title: { ko: "메타데이터 보기·편집", en: "View and edit metadata" }
+      text: { ko: "'메타데이터' 버튼으로 EXIF·XMP·IPTC 정보를 보고, JPG·PNG·WebP는 설명·작성자·저작권·촬영 일시나 항목 하나를 다시 압축하지 않고 고쳐요. 여러 장의 GPS 위치 정보나 메타데이터를 한꺼번에 지울 수도 있어요.", en: "Use the 'Metadata' button to view EXIF, XMP and IPTC data. For JPG, PNG and WebP, edit the description, author, copyright, date taken or a single entry without re-encoding the image, and remove GPS location or all metadata from many photos at once." }
     - title: { ko: "이름 한꺼번에 바꾸기", en: "Batch rename" }
       text: { ko: "\"20261109-####\" 같은 규칙으로 번호를 붙이고, 마지막 이름 바꾸기는 되돌릴 수 있어요.", en: "Number files with a pattern like \"20261109-####\", and undo the last rename if needed." }
     - title: { ko: "파일 정리", en: "File tidy-up" }

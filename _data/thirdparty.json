@@ -1300,6 +1300,11 @@
                              "url":  "https://github.com/dotnet/runtime"
                          },
                          {
+                             "name":  "MetadataExtractor",
+                             "license":  "Apache-2.0",
+                             "url":  "https://github.com/drewnoakes/metadata-extractor-dotnet"
+                         },
+                         {
                              "name":  "SkiaSharp",
                              "license":  "MIT",
                              "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
@@ -1313,6 +1318,11 @@
                              "name":  "VirtualizingWrapPanel",
                              "license":  "MIT",
                              "url":  "https://sbaeumlisberger.github.io/VirtualizingWrapPanel/docs/getting-started.html"
+                         },
+                         {
+                             "name":  "XmpCore",
+                             "license":  "BSD-3-Clause",
+                             "url":  "https://github.com/drewnoakes/xmp-core-dotnet/"
                          },
                          {
                              "name":  "NanumGothicCoding",
