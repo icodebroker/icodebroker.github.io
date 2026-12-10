@@ -489,7 +489,7 @@
   category: docs
   summary: { ko: "탭과 분할 화면을 갖춘 텍스트 편집기", en: "A text editor with tabs and split views" }
   tagline: { ko: "메모장보다 한 걸음 더, 가볍게 쓰는 편집기예요", en: "One step beyond Notepad, still light and simple" }
-  intro: { ko: "여러 파일을 탭으로 열고, 화면을 좌우나 위아래로 나눠 함께 볼 수 있어요. 큰 파일도 줄을 색인하면서 열고, 인코딩을 바꿔 다시 열거나 저장할 수 있어요. 마크다운 미리 보기와 16진수 보기도 들어 있어요.", en: "Open many files in tabs and split the screen side by side or top and bottom. Large files open while lines are indexed, and you can reopen or save a file in a different encoding. Markdown preview and a hex view are built in." }
+  intro: { ko: "여러 파일을 탭으로 열고, 화면을 좌우나 위아래로 나눠 함께 볼 수 있어요. 큰 파일도 줄을 색인하면서 열고, 인코딩을 바꿔 다시 열거나 저장할 수 있어요. 마크다운 미리 보기와 16진수 보기도 들어 있어요. 줄 바꿈을 켜면 긴 한글 줄도 창 폭에 맞춰 접히고, 끄면 2KB까지의 줄은 한 줄로 보여요.", en: "Open many files in tabs and split the screen side by side or top and bottom. Large files open while lines are indexed, and you can reopen or save a file in a different encoding. Markdown preview and a hex view are built in. With word wrap on, long Korean lines wrap to the window width; with it off, lines up to 2 KB stay on one line." }
   features:
     - title: { ko: "탭과 화면 분할", en: "Tabs and split view" }
       text: { ko: "여러 문서를 탭으로 열고 좌우·위아래로 나눠 나란히 볼 수 있어요. 이미 실행 중일 때 탐색기에서 파일을 열면 새 창을 띄우지 않고 열려 있는 창의 탭으로 열어요.", en: "Open documents in tabs and view them side by side or stacked. If BigEdit is already running, files opened from Explorer open as tabs in that window instead of a new one." }
