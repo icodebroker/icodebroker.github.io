@@ -336,11 +336,17 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'Microsoft Visual C++ Runtime (vcruntime140.dll, vcruntime140_1.dll; shipped with the Python embeddable package)'; license = 'Microsoft Distributable Code'; url = $null })
     }
 
-    # BigQR : ZXingCpp 패키지의 네이티브 ZXing.dll(zxing-cpp 3.2.0)에 들어 있는 libzueci (전문은 zip의 LICENSES\BigQR-THIRD-PARTY-LICENSES.txt)
-    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigQR')
+    # BigQR·BigOTP : ZXingCpp 패키지의 네이티브 ZXing.dll(zxing-cpp 3.2.0)에 들어 있는 libzueci (전문은 zip의 LICENSES\BigQR-THIRD-PARTY-LICENSES.txt 또는 ZXingCpp-THIRD-PARTY-LICENSES.txt)
+    if(@('BigQR', 'BigOTP') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'zxing-cpp 3.2.0 (native core, ZXing.dll), Copyright 2016 ZXing authors, 2016 Nu-book Inc., 2017-2026 Axel Waggershauser'; license = 'Apache-2.0'; url = 'https://github.com/zxing-cpp/zxing-cpp' })
         [void]$list.Add([ordered]@{ name = 'libzueci 1.0.1 (in ZXing.dll), Copyright (C) 2022 gitlost'; license = 'BSD-3-Clause'; url = 'https://github.com/gitlost/libzueci' })
+    }
+
+    # BigOTP : 단어 조합 비밀번호용 EFF Large Wordlist(7,776단어)를 exe에 내장
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigOTP')
+    {
+        [void]$list.Add([ordered]@{ name = 'EFF Large Wordlist for passphrases (eff_large_wordlist.txt), Electronic Frontier Foundation'; license = 'CC-BY-3.0-US'; url = 'https://www.eff.org/dice' })
     }
 
     # BigScribe : whisper.cpp 런타임(cpu·vulkan·cuda)마다 함께 풀어 쓰는 VC++ 런타임 (whisper.cpp·Silero VAD·Whisper 가중치는 LICENSE 폴더 파일로 들어감)
@@ -792,6 +798,12 @@ foreach($appDirectory in $appDirectoryList)
     if($name -eq 'BigQR')
     {
         Copy-Item (Join-Path $appDirectory.FullName 'BigQR\RESOURCE\THIRD-PARTY-NOTICES.txt') (Join-Path (Join-Path $stagePath 'LICENSES') 'BigQR-THIRD-PARTY-LICENSES.txt')
+    }
+
+    # BigOTP는 BigQR과 같은 ZXingCpp 0.5.4를 써서 libzueci BSD-3-Clause 조건 전문과 Apache-2.0 전문을 넣는다 (BigQR 내장 고지에서 ZXing 부분만 옮긴 파일).
+    if($name -eq 'BigOTP')
+    {
+        Copy-Item (Join-Path $PSScriptRoot 'licenses\ZXingCpp-THIRD-PARTY-LICENSES.txt') (Join-Path $stagePath 'LICENSES')
     }
 
     # BigRegex는 내장한 Python 런타임 zip의 LICENSE.txt(PSF 라이선스와 함께 든 구성 요소·Microsoft 배포 조건)를 그대로 넣는다.

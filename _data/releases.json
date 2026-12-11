@@ -471,6 +471,14 @@
                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigOpenCode-v1.0.1/BigOpenCode-1.0.1-win-x64.zip",
                         "released":  "2026-11-28"
                     },
+    "BigOTP":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigOTP-1.0.0-win-x64.zip",
+                   "size":  67622199,
+                   "sha256":  "4e5a4a95b9f304e76ef02f14355ef450dbdbbac4c57598e45e3413130ae78771",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigOTP-v1.0.0/BigOTP-1.0.0-win-x64.zip",
+                   "released":  "2026-12-12"
+               },
     "BigPacket":  {
                       "version":  "1.0.0",
                       "zip":  "BigPacket-1.0.0-win-x64.zip",
