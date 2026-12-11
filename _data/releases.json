@@ -399,6 +399,14 @@
                               "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLockingProcess-v1.0.0/BigLockingProcess-1.0.0-win-x64.zip",
                               "released":  "2026-12-06"
                           },
+    "BigLog":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigLog-1.0.0-win-x64.zip",
+                   "size":  66270176,
+                   "sha256":  "64a20aff4c8e209a6fc42bcde34bb5fcc756eff3753577a86b14c66758f1622f",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLog-v1.0.0/BigLog-1.0.0-win-x64.zip",
+                   "released":  "2026-12-11"
+               },
     "BigMarkdown":  {
                         "version":  "1.0.0",
                         "zip":  "BigMarkdown-1.0.0-win-x64.zip",
