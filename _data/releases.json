@@ -136,12 +136,12 @@
                    "released":  "2026-11-18"
                },
     "BigCURL":  {
-                    "version":  "1.0.1",
-                    "zip":  "BigCURL-1.0.1-win-x64.zip",
-                    "size":  65552108,
-                    "sha256":  "3fc4264fef79c0cb842f37c3f990f2468a0e89f4ff65af943233b4bc9bab5215",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCURL-v1.0.1/BigCURL-1.0.1-win-x64.zip",
-                    "released":  "2026-11-28"
+                    "version":  "1.0.2",
+                    "zip":  "BigCURL-1.0.2-win-x64.zip",
+                    "size":  65562199,
+                    "sha256":  "1b2bff0fd0adf2e7410ed78b95bfdbb2623221199654f13830a2ceb103f9d128",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCURL-v1.0.2/BigCURL-1.0.2-win-x64.zip",
+                    "released":  "2026-12-13"
                 },
     "BigDetection":  {
                          "version":  "1.0.0",
