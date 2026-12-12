@@ -103,6 +103,38 @@
     - path: '[exe]\CONFIGURATION\BigDiskSize.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 폴더 목록 비율을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window position and folder list ratio. Deleting it resets these settings." }
 
+- name: BigCleaner
+  category: files
+  summary: { ko: "임시 파일·캐시를 먼저 검사하고 확인한 것만 지우는 정리 도구", en: "Clean temporary files and caches: scan first, then delete only what you confirmed" }
+  tagline: { ko: "무엇을 지울지 먼저 보여 주고, 확인한 목록에 있는 파일만 지워요", en: "See exactly what will be deleted first, and only the confirmed list is cleaned" }
+  intro: { ko: "BigCleaner는 Windows 임시 파일, 썸네일·셰이더 캐시, 오류 보고서, 브라우저와 앱 캐시를 정리하는 프로그램이에요. '검사'는 파일을 읽기만 하고 항목마다 지울 파일과 건너뛸 파일 목록을 만들어요. '정리 실행'은 확인 창에서 다시 확인한 뒤 그 목록에 있는 파일만 지우고, 검사 뒤에 바뀐 파일, 사용 중인 파일, 정션·링크 너머의 파일은 건드리지 않아요. 지금 쓰는 임시 폴더를 지우지 않도록 사용자 임시 파일은 24시간 안에 바뀐 것이 하나도 없는 항목만 지워요. 레지스트리는 정리하지 않고, 인터넷에 접속하지 않아요.", en: "BigCleaner cleans Windows temporary files, thumbnail and shader caches, error reports, and browser and app caches. Scan only reads files and builds, for each item, a list of files to delete and files to skip. Clean asks you to confirm once more and then deletes only the files in that list, leaving alone files that changed after the scan, files in use and anything behind a junction or link. To avoid deleting temporary folders that are still in use, user temporary files are removed only when nothing inside changed in the last 24 hours. It does not clean the registry and does not connect to the internet." }
+  features:
+    - title: { ko: "정리 항목 28가지", en: "28 cleanup items" }
+      text: { ko: "시스템(사용자·Windows 임시 파일, 썸네일 캐시, DirectX·NVIDIA·AMD 셰이더 캐시, 오류 보고서, 충돌 덤프, Windows 로그, Windows 업데이트 다운로드, WinSxS 구성 요소 저장소, 휴지통), 브라우저(Chrome·Edge·네이버 웨일·Brave·Firefox 캐시와 쿠키·방문 기록), 앱(Visual Studio Code·Discord 캐시)을 나눠 보여 줘요. 항목을 고르면 지울 파일, 지운 파일, 건너뛴 파일과 그 이유를 볼 수 있어요.", en: "Items are grouped into System (user and Windows temporary files, thumbnail cache, DirectX, NVIDIA and AMD shader caches, error reports, crash dumps, Windows logs, Windows Update downloads, the WinSxS component store, Recycle Bin), Browser (Chrome, Edge, Naver Whale, Brave and Firefox caches, cookies and history) and Application (Visual Studio Code and Discord caches). Select an item to see the files to delete, the files deleted, and the files skipped with the reason." }
+    - title: { ko: "안전한 기본 선택", en: "Safe defaults" }
+      text: { ko: "항목마다 위험 수준을 표시하고, 기본으로는 다시 만들어지는 캐시와 임시 파일만 골라요. 로그아웃되는 쿠키, 방문 기록, 휴지통, 원인 조사에 필요할 수 있는 덤프는 직접 골라야 해요. Firefox 방문 기록은 북마크와 같은 파일에 있어서 아예 제공하지 않아요.", en: "Each item shows its risk level, and by default only caches and temporary files that are rebuilt are selected. Cookies (which sign you out), history, the Recycle Bin and dumps that may be needed to investigate a crash must be selected by hand. Firefox history shares a file with bookmarks, so it is not offered at all." }
+    - title: { ko: "확인한 파일만 지우기", en: "Deletes only what was confirmed" }
+      text: { ko: "지우기 직전에 파일의 실제 위치가 대상 폴더 안인지, 수정 시각이 검사 때와 같은지 다시 확인해요. 정션·링크는 따라가지 않고, 클라우드 파일·사용 중인 파일·실행 중인 브라우저와 앱의 캐시는 건너뛰어요. 한 번 실행한 계획은 버리므로 다시 정리하려면 다시 검사해요.", en: "Right before deleting, it checks again that the file's real location is inside the target folder and that its modified time matches the scan. Junctions and links are not followed, and cloud files, files in use and caches of browsers or apps that are running are skipped. A plan is discarded once run, so scan again to clean again." }
+    - title: { ko: "관리자 항목", en: "Administrator items" }
+      text: { ko: "Windows 임시 파일, 시스템 오류 보고서·덤프, Windows 로그, 업데이트 다운로드, 구성 요소 저장소는 관리자 권한이 필요해요. '관리자로 다시 시작'으로 바로 전환할 수 있어요. 업데이트 다운로드는 Windows Update 서비스를 잠시 멈췄다가 원래 상태로 되돌리고, WinSxS는 직접 지우지 않고 DISM의 구성 요소 정리를 실행해요.", en: "Windows temporary files, system error reports and dumps, Windows logs, update downloads and the component store need administrator rights, and Restart as admin switches right away. Update downloads stop the Windows Update service briefly and restore it afterwards, and WinSxS is never deleted directly; DISM's component cleanup is run instead." }
+    - title: { ko: "진행 상황과 정리 로그", en: "Progress and cleanup log" }
+      text: { ko: "검사와 정리는 진행 창에서 단계별 진행을 보여 주고 언제든 취소할 수 있어요. 휴지통은 드라이브마다 비워 그 사이에도 멈출 수 있어요. 끝나면 확보한 크기와 실제 여유 공간 변화를 함께 보여 주고, 지운 파일과 건너뛴 파일 전체 목록을 로그 파일로 남겨요.", en: "Scanning and cleaning show stage-by-stage progress in a progress window and can be cancelled at any time. The Recycle Bin is emptied drive by drive, so it can stop in between. When done it shows the space reclaimed alongside the actual change in free space, and writes the full list of deleted and skipped files to a log file." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/− 확대를 지원하고, 처음에는 Windows 테마와 언어를 따라요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom are supported, and at first it follows the Windows theme and language." }
+  howto:
+    - title: { ko: "항목 고르기", en: "Choose items" }
+      text: { ko: "BigCleaner.exe를 실행하고 왼쪽에서 정리할 항목을 고르세요. '기본 선택'은 안전한 항목만 다시 골라요. 관리자 항목까지 정리하려면 '관리자로 다시 시작'을 누르세요.", en: "Run BigCleaner.exe and choose the items to clean on the left. Defaults selects only the safe items again. To include administrator items, click Restart as admin." }
+    - title: { ko: "검사하기", en: "Scan" }
+      text: { ko: "'검사'(F5)를 누르면 파일을 읽기만 하고 항목마다 지울 파일 수와 크기를 보여 줘요. 항목을 고르면 오른쪽에서 지울 파일과 건너뛴 이유를 확인할 수 있어요.", en: "Click Scan (F5). It only reads files and shows the number and size of files to delete for each item. Select an item to check the files to delete and the reasons files were skipped on the right." }
+    - title: { ko: "정리 실행", en: "Clean" }
+      text: { ko: "'정리 실행'을 누르고 확인 창에서 항목과 크기를 확인한 뒤 진행하세요. 끝나면 확보한 크기가 나오고, 전체 목록은 '파일 → 로그 폴더 열기'에서 볼 수 있어요.", en: "Click Clean, check the items and sizes in the confirmation window and continue. When done the reclaimed space is shown, and the full list can be found under File → Open log folder." }
+  uses: { ko: ["디스크 공간이 모자라 임시 파일과 캐시를 안전하게 정리하고 싶을 때", "무엇이 지워지는지 미리 확인한 뒤 정리하고 싶을 때", "브라우저나 앱 캐시를 프로필별로 한 번에 비우고 싶을 때"], en: ["When disk space is low and you want to clean temporary files and caches safely", "When you want to see what will be deleted before cleaning", "When you want to empty browser and app caches across all profiles at once"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigCleaner.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 항목별 선택 여부를 저장해요. 검사 결과는 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigCleaner.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position and which items are selected. Scan results are not saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigCleaner.json.broken-time and the app starts with default settings." }
+    - path: '[exe]\LOG\BigCleaner-*.log'
+      text: { ko: "정리를 실행할 때마다 지운 파일과 건너뛴 파일 전체 목록, 확보한 크기를 남겨요. 저절로 지워지지 않으니 필요 없으면 직접 지우세요.", en: "Each cleanup run records the full list of deleted and skipped files and the space reclaimed. These are not removed automatically, so delete them yourself when no longer needed." }
+
 - name: BigDisk
   category: files
   summary: { ko: "디스크 건강과 불량 섹터 진단", en: "Check disk health and bad sectors" }

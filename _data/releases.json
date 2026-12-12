@@ -71,6 +71,14 @@
                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClaudeAgent-v1.0.1/BigClaudeAgent-1.0.1-win-x64.zip",
                            "released":  "2026-12-06"
                        },
+    "BigCleaner":  {
+                       "version":  "1.0.0",
+                       "zip":  "BigCleaner-1.0.0-win-x64.zip",
+                       "size":  66363759,
+                       "sha256":  "59c6973569ad689922dc71e66c7897b8085aecaf56c82e3beb2461ce07a404a2",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCleaner-v1.0.0/BigCleaner-1.0.0-win-x64.zip",
+                       "released":  "2026-12-12"
+                   },
     "BigClipboard":  {
                          "version":  "1.0.0",
                          "zip":  "BigClipboard-1.0.0-win-x64.zip",

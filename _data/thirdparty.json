@@ -312,6 +312,23 @@
                                "url":  "https://www.newtonsoft.com/json"
                            }
                        ],
+    "BigCleaner":  [
+                       {
+                           "name":  ".NET Runtime / WPF",
+                           "license":  "MIT",
+                           "url":  "https://github.com/dotnet/runtime"
+                       },
+                       {
+                           "name":  "System.ServiceProcess.ServiceController",
+                           "license":  "MIT",
+                           "url":  "https://dot.net/"
+                       },
+                       {
+                           "name":  "NanumGothicCoding",
+                           "license":  "SIL OFL 1.1",
+                           "url":  null
+                       }
+                   ],
     "BigClipboard":  [
                          {
                              "name":  ".NET Runtime / WPF",
