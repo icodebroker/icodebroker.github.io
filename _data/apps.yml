@@ -135,6 +135,38 @@
     - path: '[exe]\LOG\BigCleaner-*.log'
       text: { ko: "정리를 실행할 때마다 지운 파일과 건너뛴 파일 전체 목록, 확보한 크기를 남겨요. 저절로 지워지지 않으니 필요 없으면 직접 지우세요.", en: "Each cleanup run records the full list of deleted and skipped files and the space reclaimed. These are not removed automatically, so delete them yourself when no longer needed." }
 
+- name: BigRecover
+  category: files
+  summary: { ko: "NTFS에서 지운 파일을 찾아 덮어쓴 정도를 판정하고 복구", en: "Find deleted files on NTFS, judge how much was overwritten, and recover them" }
+  tagline: { ko: "지운 파일을 찾을 뿐 아니라, 내용이 정말 남아 있는지 클러스터 단위로 알려 줘요", en: "It not only finds deleted files but tells you, cluster by cluster, whether the content is really still there" }
+  intro: { ko: "BigRecover는 NTFS 드라이브나 디스크 이미지의 MFT(마스터 파일 테이블)를 읽어 지운 파일을 찾고 복구하는 프로그램이에요. 파일마다 차지했던 클러스터가 지금 다른 파일에 쓰이는지, 나중에 지운 다른 파일이 그 자리에 썼는지, 내용이 0으로만 읽히는지를 확인해 '온전', '일부 덮어씀', '0으로 읽힘' 같은 상태로 나눠 보여 줘요. 내용이 이미 바뀐 파일을 '온전'으로 보여 주지 않는 것을 가장 중요하게 여겨요. 원본은 읽기만 하고, 복구한 파일은 원본과 다른 드라이브에만 저장해요. MFT 정보로 복구하며, 파일 서명으로 조각을 찾는 카빙은 하지 않아요. 인터넷에 접속하지 않아요.", en: "BigRecover finds and recovers deleted files by reading the MFT (Master File Table) of an NTFS drive or disk image. For each file it checks whether the clusters it used are now in use by another file, whether another file deleted later wrote over them, and whether they read back as all zeros, then sorts files into states such as Intact, Partially overwritten and Zeroed. Never showing a file whose content has already changed as Intact is what it cares about most. The source is only read, and recovered files are saved only to a different drive from the source. It recovers from MFT information and does not carve fragments by file signature. It does not connect to the internet." }
+  features:
+    - title: { ko: "드라이브와 디스크 이미지", en: "Drives and disk images" }
+      text: { ko: "NTFS 드라이브를 직접 읽거나, raw(dd·img) 이미지와 고정 VHD를 열어 그 안의 NTFS 파티션을 검사해요. 드라이브를 직접 읽으려면 관리자 권한이 필요해서 검사할 때 관리자로 다시 시작할지 물어요. 이미지 파일은 읽기만 해요.", en: "It reads an NTFS drive directly, or opens a raw (dd, img) image or a fixed VHD and scans the NTFS partitions inside. Reading a drive directly needs administrator rights, so it asks whether to restart as administrator when you scan. Image files are only read." }
+    - title: { ko: "상태 8가지", en: "Eight states" }
+      text: { ko: "온전, 상주(데이터가 MFT 레코드 안에 있음), 0으로 읽힘(SSD TRIM 등), 충돌, 일부 덮어씀, 전부 덮어씀, 불완전(위치 정보 없음), 암호화(EFS)로 나눠요. 같은 클러스터를 가리키는 삭제 파일이 여럿이면 삭제 순서(LSN)를 비교해 나중에 지운 파일의 내용으로 판정해요.", en: "Files are sorted into Intact, Resident (data inside the MFT record), Zeroed (SSD TRIM and similar), Conflict, Partially overwritten, Overwritten, Incomplete (no location information) and Encrypted (EFS). When several deleted files point to the same clusters, the deletion order (LSN) is compared and the content is credited to the file deleted last." }
+    - title: { ko: "판정 근거 보기", en: "See why" }
+      text: { ko: "파일을 고르면 MFT 레코드·시퀀스·LSN, 클러스터 수, 덮어쓴 클러스터, 나중에 지운 파일이 쓴 클러스터, 조각 수, 스트림을 보여 줘요. 이름·경로로 찾고 '복구 가능', '문제 있음'으로 거를 수 있어요.", en: "Select a file to see its MFT record, sequence and LSN, cluster count, overwritten clusters, clusters written by a file deleted later, fragment count and streams. You can search by name or path and filter by Recoverable or Problem." }
+    - title: { ko: "안전한 복구", en: "Safe recovery" }
+      text: { ko: "대상 폴더가 원본 드라이브와 같은 볼륨이면 지운 파일 자리를 덮어쓸 수 있어 거부해요. 원래 폴더 구조대로 만들고 대체 데이터 스트림(ADS)과 만든·수정한 날짜도 되살려요. 온전하지 않은 파일을 고르면 한 번 더 확인하고, 원래 폴더를 알 수 없는 파일은 _ORPHAN 폴더에 둬요.", en: "If the destination folder is on the same volume as the source drive, it is refused because it could overwrite deleted data. Files are recreated in their original folder structure along with alternate data streams (ADS) and created and modified dates. Choosing files that are not intact asks for confirmation once more, and files whose original folder is unknown go into an _ORPHAN folder." }
+    - title: { ko: "복구 로그", en: "Recovery log" }
+      text: { ko: "복구할 때마다 대상 폴더에 CSV 로그를 남겨요. 파일마다 원래 경로, 저장 경로, 크기, 상태, 덮어쓴 클러스터 수, SHA-256, 0으로만 된 내용인지와 오류를 적어요.", en: "Each recovery leaves a CSV log in the destination folder, listing for every file its original path, saved path, size, state, overwritten clusters, SHA-256, whether the content was all zeros, and any error." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/− 확대를 지원하고, 처음에는 Windows 테마와 언어를 따라요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom are supported, and at first it follows the Windows theme and language." }
+  howto:
+    - title: { ko: "원본 고르기", en: "Choose the source" }
+      text: { ko: "BigRecover.exe를 실행하고 '원본'에서 드라이브를 고르거나 '이미지 열기'로 디스크 이미지를 여세요. 파일을 지운 드라이브에는 아무것도 쓰지 않는 것이 좋아요.", en: "Run BigRecover.exe and choose a drive under Source, or open a disk image with Open Image. It is best not to write anything to the drive the files were deleted from." }
+    - title: { ko: "검사하기", en: "Scan" }
+      text: { ko: "'검사'를 누르면 MFT를 읽어 지운 파일 목록과 상태를 보여 줘요. 드라이브라면 관리자로 다시 시작하라고 물어요. 파일을 고르면 아래에 판정 근거가 나와요.", en: "Click Scan to read the MFT and list deleted files with their states. For a drive, it asks you to restart as administrator. Select a file to see why it was judged that way below." }
+    - title: { ko: "복구하기", en: "Recover" }
+      text: { ko: "복구할 파일을 체크하고 '복구'를 누른 뒤 다른 드라이브의 폴더를 고르세요. 끝나면 그 폴더에 파일과 CSV 로그가 생겨요.", en: "Check the files to recover, click Recover and choose a folder on another drive. When done, the files and a CSV log appear in that folder." }
+  uses: { ko: ["실수로 지운 파일을 되살리고 싶을 때", "지운 파일의 내용이 아직 남아 있는지 먼저 확인하고 싶을 때", "디스크 이미지에서 지운 파일을 찾아보고 싶을 때"], en: ["When you want to bring back files deleted by mistake", "When you want to check first whether a deleted file's content is still there", "When you want to look for deleted files in a disk image"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigRecover.json'
+      text: { ko: "테마, 언어, 확대, 창 위치를 저장해요. 검사 결과는 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigRecover.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom and window position. Scan results are not saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigRecover.json.broken-time and the app starts with default settings." }
+    - path: 'BigRecover-*.csv'
+      text: { ko: "복구할 때마다 복구한 파일을 저장한 폴더에 남는 결과 로그예요. 필요 없으면 직접 지우세요.", en: "A result log left in the folder you saved recovered files to, after each recovery. Delete it yourself when no longer needed." }
+
 - name: BigDisk
   category: files
   summary: { ko: "디스크 건강과 불량 섹터 진단", en: "Check disk health and bad sectors" }

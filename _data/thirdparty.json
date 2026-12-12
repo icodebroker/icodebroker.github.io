@@ -2377,6 +2377,18 @@
                           "url":  null
                       }
                   ],
+    "BigRecover":  [
+                       {
+                           "name":  ".NET Runtime / WPF",
+                           "license":  "MIT",
+                           "url":  "https://github.com/dotnet/runtime"
+                       },
+                       {
+                           "name":  "NanumGothicCoding",
+                           "license":  "SIL OFL 1.1",
+                           "url":  null
+                       }
+                   ],
     "BigRegex":  [
                      {
                          "name":  ".NET Runtime / WPF",
