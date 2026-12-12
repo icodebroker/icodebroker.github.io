@@ -1,11 +1,11 @@
 {
     "BigAudio":  {
-                     "version":  "1.0.0",
-                     "zip":  "BigAudio-1.0.0-win-x64.zip",
-                     "size":  110173301,
-                     "sha256":  "ce06d8245a904a227d59bd5b51e927ec2223ac74310d4e535612ff53964beaf0",
-                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigAudio-v1.0.0/BigAudio-1.0.0-win-x64.zip",
-                     "released":  "2026-11-21"
+                     "version":  "1.0.1",
+                     "zip":  "BigAudio-1.0.1-win-x64.zip",
+                     "size":  110181308,
+                     "sha256":  "65dcabceb446fef698bb2948d71594d243220c94d25e487f8831f897712ac549",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigAudio-v1.0.1/BigAudio-1.0.1-win-x64.zip",
+                     "released":  "2026-12-12"
                  },
     "BigBrightness":  {
                           "version":  "1.0.0",
