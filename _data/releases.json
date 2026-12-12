@@ -632,12 +632,12 @@
                   "released":  "2026-12-12"
               },
     "BigScraping":  {
-                        "version":  "1.0.0",
-                        "zip":  "BigScraping-1.0.0-win-x64.zip",
-                        "size":  67360097,
-                        "sha256":  "cb56b920cdf771794078046bbf828c96a7e4ace25709e431ab3ad24588881cee",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigScraping-v1.0.0/BigScraping-1.0.0-win-x64.zip",
-                        "released":  "2026-12-05"
+                        "version":  "1.0.1",
+                        "zip":  "BigScraping-1.0.1-win-x64.zip",
+                        "size":  67369907,
+                        "sha256":  "16023ab4a0d70ce8c14db530d96d3626d58614556b52d7cafadbd607bf3fa24b",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigScraping-v1.0.1/BigScraping-1.0.1-win-x64.zip",
+                        "released":  "2026-12-13"
                     },
     "BigScribe":  {
                       "version":  "1.0.0",
