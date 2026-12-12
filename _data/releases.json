@@ -760,12 +760,12 @@
                      "released":  "2026-12-08"
                  },
     "BigVideo":  {
-                     "version":  "1.0.0",
-                     "zip":  "BigVideo-1.0.0-win-x64.zip",
-                     "size":  135830431,
-                     "sha256":  "f024f5096b4eb4cfbf9fe058ee57b8937945ce25d8ecadbc07908216ce992899",
-                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigVideo-v1.0.0/BigVideo-1.0.0-win-x64.zip",
-                     "released":  "2026-12-05"
+                     "version":  "1.0.1",
+                     "zip":  "BigVideo-1.0.1-win-x64.zip",
+                     "size":  135841205,
+                     "sha256":  "4511dce34e3e53320edfb20ebf357de90eb71a651412ca080619975344f3142b",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigVideo-v1.0.1/BigVideo-1.0.1-win-x64.zip",
+                     "released":  "2026-12-12"
                  },
     "BigVideoStream":  {
                            "version":  "1.0.0",
