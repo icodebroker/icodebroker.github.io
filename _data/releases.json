@@ -752,12 +752,12 @@
                    "released":  "2026-11-30"
                },
     "BigTrace":  {
-                     "version":  "1.0.0",
-                     "zip":  "BigTrace-1.0.0-win-x64.zip",
-                     "size":  66651875,
-                     "sha256":  "9c9738f930a4cf8fe3563eaef55cafac98b534d26d832fd14c61190038c60bc7",
-                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTrace-v1.0.0/BigTrace-1.0.0-win-x64.zip",
-                     "released":  "2026-12-08"
+                     "version":  "1.0.1",
+                     "zip":  "BigTrace-1.0.1-win-x64.zip",
+                     "size":  66661031,
+                     "sha256":  "f65b98f815e89aa4062a535bafb6bd4307895460506ad524f661c197a0e168d3",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTrace-v1.0.1/BigTrace-1.0.1-win-x64.zip",
+                     "released":  "2026-12-13"
                  },
     "BigVideo":  {
                      "version":  "1.0.1",
