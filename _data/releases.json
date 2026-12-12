@@ -192,12 +192,12 @@
                                "released":  "2026-12-06"
                            },
     "BigDuplicate":  {
-                         "version":  "1.0.0",
-                         "zip":  "BigDuplicate-1.0.0-win-x64.zip",
-                         "size":  66315486,
-                         "sha256":  "d9b5a564431c80745f9b09bbf49217bde36571c1ecbab2b0d08860bf61bda3ed",
-                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDuplicate-v1.0.0/BigDuplicate-1.0.0-win-x64.zip",
-                         "released":  "2026-11-28"
+                         "version":  "1.0.1",
+                         "zip":  "BigDuplicate-1.0.1-win-x64.zip",
+                         "size":  66325071,
+                         "sha256":  "2796067ec017ed8982737bcbbb43f349afe5bb1087e9dba116e0501a606dbb39",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDuplicate-v1.0.1/BigDuplicate-1.0.1-win-x64.zip",
+                         "released":  "2026-12-12"
                      },
     "BigEdit":  {
                     "version":  "1.0.3",
