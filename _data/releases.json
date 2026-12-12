@@ -768,12 +768,12 @@
                      "released":  "2026-12-12"
                  },
     "BigVideoStream":  {
-                           "version":  "1.0.0",
-                           "zip":  "BigVideoStream-1.0.0-win-x64.zip",
-                           "size":  304988913,
-                           "sha256":  "36a2404a08b1ec15a9603f1ce99daa8df87015264e3935a300bbdc820a52882b",
-                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigVideoStream-v1.0.0/BigVideoStream-1.0.0-win-x64.zip",
-                           "released":  "2026-11-30"
+                           "version":  "1.0.1",
+                           "zip":  "BigVideoStream-1.0.1-win-x64.zip",
+                           "size":  305020102,
+                           "sha256":  "51affb032b30787564c09907b983b2f5518856d6694d3be26cd01e457d22da52",
+                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigVideoStream-v1.0.1/BigVideoStream-1.0.1-win-x64.zip",
+                           "released":  "2026-12-13"
                        },
     "BigView":  {
                     "version":  "1.0.0",
