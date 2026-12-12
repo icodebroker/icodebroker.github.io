@@ -624,12 +624,12 @@
                       "released":  "2026-11-28"
                   },
     "BigS3":  {
-                  "version":  "1.0.1",
-                  "zip":  "BigS3-1.0.1-win-x64.zip",
-                  "size":  57827455,
-                  "sha256":  "c390b2bcbcd76055ba5a03c4d75b19efc03281cf70b91b333e9c66ba13b72046",
-                  "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigS3-v1.0.1/BigS3-1.0.1-win-x64.zip",
-                  "released":  "2026-11-28"
+                  "version":  "1.0.2",
+                  "zip":  "BigS3-1.0.2-win-x64.zip",
+                  "size":  57837871,
+                  "sha256":  "4caff9e9926abfd911a297d652761ceaeb9b11cb6e6ee02ccf09083de3bba394",
+                  "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigS3-v1.0.2/BigS3-1.0.2-win-x64.zip",
+                  "released":  "2026-12-12"
               },
     "BigScraping":  {
                         "version":  "1.0.0",
