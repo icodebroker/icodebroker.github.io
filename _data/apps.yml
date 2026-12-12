@@ -2910,6 +2910,36 @@
     - path: '%TEMP%\BigEnv\'
       text: { ko: "시스템 변수를 저장할 때 관리자 권한으로 실행한 BigEnv에 넘길 요청·결과 파일을 잠시 만들고, 끝나면 지워요.", en: "When saving system variables, request and result files for the elevated BigEnv are created here briefly and deleted afterwards." }
 
+- name: BigRegistry
+  category: desktop
+  summary: { ko: "레지스트리 스냅숏을 찍어 설치·설정 변경 전후를 비교하는 도구", en: "Capture registry snapshots and compare what changed before and after an install or setting change" }
+  tagline: { ko: "프로그램을 설치하거나 설정을 바꾸기 전후로 찍어, 레지스트리에서 무엇이 바뀌었는지 정확히 보세요", en: "Capture before and after installing a program or changing a setting, and see exactly what changed in the registry" }
+  intro: { ko: "BigRegistry는 레지스트리 스냅숏을 찍어 두 시점을 비교하는 프로그램이에요. 이전 스냅숏을 찍고, 프로그램 설치나 설정 변경을 한 뒤, 이후 스냅숏을 찍으면 추가·삭제·수정된 키와 값을 목록으로 보여 줘요. 값은 원본 바이트 그대로 비교하고 키 이름은 Windows 레지스트리와 같은 대소문자 규칙으로 맞춰 봐서, 바뀌지 않은 것을 바뀌었다고 하거나 바뀐 것을 놓치지 않게 했어요. 레지스트리는 읽기만 하고, 되돌리기·다시 적용 .reg 파일은 만들기만 할 뿐 가져오지 않아요. 인터넷에 접속하지 않아요.", en: "BigRegistry captures registry snapshots and compares two points in time. Capture a before snapshot, install a program or change a setting, then capture an after snapshot, and it lists the keys and values that were added, deleted or modified. Values are compared as raw bytes and key names are matched with the same case rules as the Windows registry, so nothing unchanged is reported as changed and no change is missed. The registry is only read, and the undo and redo .reg files are only created, never imported. It does not connect to the internet." }
+  features:
+    - title: { ko: "스냅숏 찍기", en: "Snapshots" }
+      text: { ko: "기본 범위는 HKEY_LOCAL_MACHINE과 HKEY_USERS 전체이고, HKLM·HKU·HKCU 아래 원하는 경로를 ; 로 나눠 넣을 수도 있어요. 다른 키를 합친 보기인 HKCR·HKCC와 서로 겹치는 범위는 같은 키를 두 번 읽게 되니 받지 않아요. 찍는 동안 진행 상황을 보여 주고 취소할 수 있으며, 일반 권한으로 읽지 못한 키는 개수로 알려 줘요.", en: "The default scope is all of HKEY_LOCAL_MACHINE and HKEY_USERS, and you can also enter paths under HKLM, HKU or HKCU separated by ;. HKCR and HKCC, which are merged views of other keys, and overlapping scopes are refused because they would read the same keys twice. Progress is shown while capturing and it can be cancelled, and keys that a standard user cannot read are counted." }
+    - title: { ko: "정확한 비교", en: "Accurate comparison" }
+      text: { ko: "키 추가·삭제, 값 추가·삭제·수정, 키 이름 대소문자 변경을 찾아요. 값은 형식과 원본 바이트까지 비교하고, 한쪽에서만 읽지 못했거나 읽지 못한 이유가 달라진 키는 '확인 불가'로 따로 보여 줘요. 전체 레지스트리(약 60만 키)도 몇십 초 안에 찍고 비교해요.", en: "It finds added and deleted keys, added, deleted and modified values, and key name case changes. Values are compared by type and raw bytes, and keys that could be read on only one side, or failed for a different reason, are shown separately as Unverifiable. Even the whole registry (about 600,000 keys) is captured and compared within tens of seconds." }
+    - title: { ko: "제외 패턴과 검색", en: "Exclude patterns and search" }
+      text: { ko: "아무 작업을 하지 않아도 저절로 바뀌는 키(시간 동기화, Defender 상태 등)를 기본으로 제외해요. 제외 패턴은 줄마다 하나씩 * ? 로 쓰고 비교할 때 적용돼서, 패턴을 바꿔도 다시 찍을 필요가 없어요. 종류별 필터와 키 경로·값 이름 검색으로 목록을 좁힐 수 있어요.", en: "Keys that change by themselves even when nothing is done (time sync, Defender status and so on) are excluded by default. Exclude patterns are written one per line with * and ?, and are applied when comparing, so changing them does not require a new capture. Filters by kind and a search on key paths and value names narrow the list." }
+    - title: { ko: "상세 보기", en: "Details" }
+      text: { ko: "변경을 고르면 이전·이후 값의 형식, 크기, 읽기 쉬운 값과 16진수 바이트를 나란히 보여 줘요. 문자열, 확장 문자열, 여러 줄 문자열, DWORD·QWORD, 이진 값을 모두 다뤄요.", en: "Selecting a change shows the type, size, readable value and hex bytes of the before and after values side by side. Strings, expandable strings, multi-strings, DWORD and QWORD, and binary values are all handled." }
+    - title: { ko: "되돌리기·다시 적용 .reg와 보고서", en: "Undo and redo .reg files and reports" }
+      text: { ko: "이후 상태를 이전으로 되돌리는 .reg와 같은 변경을 다시 적용하는 .reg를 만들어요. .reg로 나타낼 수 없는 변경은 SKIPPED 주석으로 남기고, 파일은 만들기만 하니 검토한 뒤 직접 가져오세요. 변경 목록은 텍스트 보고서로도 내보내요.", en: "It creates a .reg file that rolls the after state back to before, and one that applies the same changes again. Changes that cannot be expressed in .reg are left as SKIPPED comments, and the files are only created, so review them and import them yourself. The change list can also be exported as a text report." }
+    - title: { ko: "스냅숏 파일·테마·언어·확대", en: "Snapshot files, theme, language, zoom" }
+      text: { ko: "스냅숏은 압축하고 SHA-256으로 검사하는 .brsnap 파일로 저장하고 열 수 있고, 다시 시작하면 저장하거나 연 스냅숏을 다시 읽어 비교해요. 다크/라이트 모드, 한국어/English 화면, Ctrl +/− 확대를 지원하고, 처음에는 Windows 테마와 언어를 따라요.", en: "Snapshots can be saved to and opened from compressed .brsnap files checked with SHA-256, and after a restart the snapshots you saved or opened are read again and compared. Dark/light mode, Korean/English UI and Ctrl +/− zoom are supported, and at first it follows the Windows theme and language." }
+  howto:
+    - title: { ko: "이전 스냅숏 찍기", en: "Capture before" }
+      text: { ko: "BigRegistry.exe를 실행하고 '이전'의 '찍기'(Ctrl+1)를 누르세요. HKLM의 일부 키까지 확인하려면 관리자 권한으로 실행하세요. 다시 시작한 뒤에도 쓰려면 '저장'으로 .brsnap 파일에 남겨 두세요.", en: "Run BigRegistry.exe and click Capture under Before (Ctrl+1). To check the HKLM keys that need it too, run it as administrator. To keep it across restarts, save it to a .brsnap file with Save." }
+    - title: { ko: "바꾸고 이후 스냅숏 찍기", en: "Make the change and capture after" }
+      text: { ko: "프로그램 설치나 설정 변경을 한 뒤 '이후'의 '찍기'(Ctrl+2)를 누르세요. 이전과 같은 범위, 같은 권한으로 찍어야 정확하게 비교돼요.", en: "Install the program or change the setting, then click Capture under After (Ctrl+2). Capture with the same scope and the same privileges as before for an accurate comparison." }
+    - title: { ko: "비교하고 되돌리기", en: "Compare and roll back" }
+      text: { ko: "'비교'(F5)를 누르고 목록에서 변경을 골라 상세를 보세요. 되돌리고 싶으면 '되돌리기 .reg'로 파일을 만들어 내용을 검토한 뒤 직접 가져오세요.", en: "Click Compare (F5) and select a change in the list to see its details. To roll back, create a file with Undo .reg, review it and import it yourself." }
+  uses: { ko: ["프로그램을 설치하거나 지운 뒤 레지스트리에 무엇이 남았는지 알고 싶을 때", "Windows 설정이나 정책을 바꾸면 어떤 레지스트리 값이 바뀌는지 찾고 싶을 때", "변경 내용을 되돌리는 .reg 파일을 만들어 두고 싶을 때"], en: ["When you want to know what an install or uninstall left in the registry", "When you want to find which registry values a Windows setting or policy change touches", "When you want a .reg file that rolls a change back"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigRegistry.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 루트 키, 제외 패턴, 저장하거나 연 스냅숏 파일 경로를 저장해요. 찍기만 하고 저장하지 않은 스냅숏은 다시 시작하면 사라져요. 파일이 깨져 있으면 BigRegistry.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, root keys, exclude patterns and the paths of snapshot files you saved or opened. Snapshots that were captured but not saved are gone after a restart. If the file is corrupted, it is moved to BigRegistry.json.broken-time and the app starts with default settings." }
+
 - name: BigEventLog
   category: desktop
   summary: { ko: "이벤트 로그로 충돌·블루스크린·갑작스러운 재부팅 원인 찾기", en: "Find the cause of crashes, blue screens and sudden reboots in the event log" }
