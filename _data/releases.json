@@ -304,12 +304,12 @@
                         "released":  "2026-11-19"
                     },
     "BigHash":  {
-                    "version":  "1.0.0",
-                    "zip":  "BigHash-1.0.0-win-x64.zip",
-                    "size":  66337393,
-                    "sha256":  "157b817b94de26bb27412e84022d13180a61c0df6ae49defa047ac0ffdc63bd3",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHash-v1.0.0/BigHash-1.0.0-win-x64.zip",
-                    "released":  "2026-11-28"
+                    "version":  "1.0.1",
+                    "zip":  "BigHash-1.0.1-win-x64.zip",
+                    "size":  66347011,
+                    "sha256":  "11a9425bf49b433967c3a49b51a8595909282b767b1474922009c06bbba6cc68",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHash-v1.0.1/BigHash-1.0.1-win-x64.zip",
+                    "released":  "2026-12-12"
                 },
     "BigHex":  {
                    "version":  "1.0.0",
