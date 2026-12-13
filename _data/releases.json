@@ -40,12 +40,12 @@
                        "released":  "2026-11-27"
                    },
     "BigCert":  {
-                    "version":  "1.0.0",
-                    "zip":  "BigCert-1.0.0-win-x64.zip",
-                    "size":  66342866,
-                    "sha256":  "87f8136b58f5e3f376e7443d7572c8db134a67bbb746e89819a671ecfe2444a2",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCert-v1.0.0/BigCert-1.0.0-win-x64.zip",
-                    "released":  "2026-12-10"
+                    "version":  "1.0.1",
+                    "zip":  "BigCert-1.0.1-win-x64.zip",
+                    "size":  66353544,
+                    "sha256":  "4ed62e32cfeb9dad288f323de2378b476d137ae3a36de291b154fe8a7219cd32",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCert-v1.0.1/BigCert-1.0.1-win-x64.zip",
+                    "released":  "2026-12-13"
                 },
     "BigCipher":  {
                       "version":  "1.0.1",
