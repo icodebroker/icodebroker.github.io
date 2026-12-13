@@ -352,11 +352,11 @@
                        "released":  "2026-11-18"
                    },
     "BigImageConvert":  {
-                            "version":  "1.0.1",
-                            "zip":  "BigImageConvert-1.0.1-win-x64.zip",
-                            "size":  74499467,
-                            "sha256":  "ef9e49536d6c12e853999f182f30f8d186545922c4830519438a35622ffc4f29",
-                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageConvert-v1.0.1/BigImageConvert-1.0.1-win-x64.zip",
+                            "version":  "1.0.2",
+                            "zip":  "BigImageConvert-1.0.2-win-x64.zip",
+                            "size":  74499113,
+                            "sha256":  "323edf02f79c3c050a6ac283958f9b8a9efef39e1fb9e59e54a6fea7de1a2c22",
+                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageConvert-v1.0.2/BigImageConvert-1.0.2-win-x64.zip",
                             "released":  "2026-12-13"
                         },
     "BigImageView":  {
