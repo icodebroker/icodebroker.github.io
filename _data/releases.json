@@ -448,12 +448,12 @@
                     "released":  "2026-11-18"
                 },
     "BigMEMO":  {
-                    "version":  "1.0.0",
-                    "zip":  "BigMEMO-1.0.0-win-x64.zip",
-                    "size":  58187110,
-                    "sha256":  "1206d5720f6ecd9f20386466cf6118eec4909cb5bcdb409aa73188b8632df1c3",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMEMO-v1.0.0/BigMEMO-1.0.0-win-x64.zip",
-                    "released":  "2026-11-18"
+                    "version":  "1.0.1",
+                    "zip":  "BigMEMO-1.0.1-win-x64.zip",
+                    "size":  58204314,
+                    "sha256":  "d6763064c619ae2db2bfd49342ae0d3bfe80e7971fa376d299852ef2a55b8a12",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMEMO-v1.0.1/BigMEMO-1.0.1-win-x64.zip",
+                    "released":  "2026-12-13"
                 },
     "BigMermaid":  {
                        "version":  "1.0.1",
