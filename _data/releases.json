@@ -56,12 +56,12 @@
                       "released":  "2026-12-13"
                   },
     "BigClassDiagram":  {
-                            "version":  "1.0.1",
-                            "zip":  "BigClassDiagram-1.0.1-win-x64.zip",
-                            "size":  67984228,
-                            "sha256":  "57a41669688e1f2ff83b4c6f87409582170d27539db36250930990fb979d7740",
-                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClassDiagram-v1.0.1/BigClassDiagram-1.0.1-win-x64.zip",
-                            "released":  "2026-12-05"
+                            "version":  "1.0.2",
+                            "zip":  "BigClassDiagram-1.0.2-win-x64.zip",
+                            "size":  67995265,
+                            "sha256":  "75c5072f59bc71c46bd212af31b4da92b048dda2e5a3691c5bd58ecb887bf337",
+                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClassDiagram-v1.0.2/BigClassDiagram-1.0.2-win-x64.zip",
+                            "released":  "2026-12-14"
                         },
     "BigClaudeAgent":  {
                            "version":  "1.0.1",
@@ -200,12 +200,12 @@
                       "released":  "2026-11-18"
                   },
     "BigDocumentConvert":  {
-                               "version":  "1.0.0",
-                               "zip":  "BigDocumentConvert-1.0.0-win-x64.zip",
-                               "size":  68785054,
-                               "sha256":  "7eda5759110a2a534da26770ce44987e59e86f15bba636713b8f173ce385987e",
-                               "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDocumentConvert-v1.0.0/BigDocumentConvert-1.0.0-win-x64.zip",
-                               "released":  "2026-12-06"
+                               "version":  "1.0.1",
+                               "zip":  "BigDocumentConvert-1.0.1-win-x64.zip",
+                               "size":  68799391,
+                               "sha256":  "24e9eca240502b89cc7d396d5afe6a2033613958987d54bf971ba519bbff6c87",
+                               "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDocumentConvert-v1.0.1/BigDocumentConvert-1.0.1-win-x64.zip",
+                               "released":  "2026-12-14"
                            },
     "BigDuplicate":  {
                          "version":  "1.0.2",
@@ -224,12 +224,12 @@
                     "released":  "2026-12-13"
                 },
     "BigEML":  {
-                   "version":  "1.0.0",
-                   "zip":  "BigEML-1.0.0-win-x64.zip",
-                   "size":  65897556,
-                   "sha256":  "9fcae420a744262f0f6aac0ede37b272e84e7fea2f42ea345dd9f201da1b43c0",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigEML-v1.0.0/BigEML-1.0.0-win-x64.zip",
-                   "released":  "2026-12-09"
+                   "version":  "1.0.1",
+                   "zip":  "BigEML-1.0.1-win-x64.zip",
+                   "size":  65907550,
+                   "sha256":  "9d23ff7aa0770f0bd0d21b6427ea61d2a175c48fb481b201b6b1af0fb18e6232",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigEML-v1.0.1/BigEML-1.0.1-win-x64.zip",
+                   "released":  "2026-12-14"
                },
     "BigEnv":  {
                    "version":  "1.0.0",
@@ -264,20 +264,20 @@
                             "released":  "2026-12-13"
                         },
     "BigFont":  {
-                    "version":  "1.0.0",
-                    "zip":  "BigFont-1.0.0-win-x64.zip",
-                    "size":  66725296,
-                    "sha256":  "a1a4ca251913bfd73469ac013a0b9b5ab65f01b5366e7fe8fbd78a78557b4f19",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFont-v1.0.0/BigFont-1.0.0-win-x64.zip",
-                    "released":  "2026-12-03"
+                    "version":  "1.0.1",
+                    "zip":  "BigFont-1.0.1-win-x64.zip",
+                    "size":  66735599,
+                    "sha256":  "7effa12c8f103bec7e2cd1ab5ed79431473de9e1848eae16180b0b0873d63c14",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFont-v1.0.1/BigFont-1.0.1-win-x64.zip",
+                    "released":  "2026-12-14"
                 },
     "BigFormula":  {
-                       "version":  "1.0.0",
-                       "zip":  "BigFormula-1.0.0-win-x64.zip",
-                       "size":  60795662,
-                       "sha256":  "ea6296522cc38ede41a2bef91df213bba35f2afa7b2f8b54dcee7ffd8dd8150f",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFormula-v1.0.0/BigFormula-1.0.0-win-x64.zip",
-                       "released":  "2026-11-18"
+                       "version":  "1.0.1",
+                       "zip":  "BigFormula-1.0.1-win-x64.zip",
+                       "size":  60806325,
+                       "sha256":  "b94bab1337a88c334dc5cc73e40957eb27c1f24eae986f79ebd035a65fa17a8b",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFormula-v1.0.1/BigFormula-1.0.1-win-x64.zip",
+                       "released":  "2026-12-14"
                    },
     "BigFractal":  {
                        "version":  "1.0.0",
@@ -680,12 +680,12 @@
                       "released":  "2026-12-03"
                   },
     "BigSequenceDiagram":  {
-                               "version":  "1.0.0",
-                               "zip":  "BigSequenceDiagram-1.0.0-win-x64.zip",
-                               "size":  67988597,
-                               "sha256":  "e3367719cda35bfd425f12ecc9e4b30e140c1dfa0cf50befdcadf7d04b5494d8",
-                               "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSequenceDiagram-v1.0.0/BigSequenceDiagram-1.0.0-win-x64.zip",
-                               "released":  "2026-12-05"
+                               "version":  "1.0.1",
+                               "zip":  "BigSequenceDiagram-1.0.1-win-x64.zip",
+                               "size":  68000109,
+                               "sha256":  "62dc43e883351e4c9168f54dfa5820d41b5f3b761759c60a77eead8e70f25251",
+                               "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSequenceDiagram-v1.0.1/BigSequenceDiagram-1.0.1-win-x64.zip",
+                               "released":  "2026-12-14"
                            },
     "BigSort":  {
                     "version":  "1.0.0",
