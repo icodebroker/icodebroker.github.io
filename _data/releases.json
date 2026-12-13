@@ -72,11 +72,11 @@
                            "released":  "2026-12-06"
                        },
     "BigClaudeDesktop":  {
-                             "version":  "1.0.2",
-                             "zip":  "BigClaudeDesktop-1.0.2-win-x64.zip",
-                             "size":  88010937,
-                             "sha256":  "b983940c3d98187e91f97630db4fa63be99a81ee3641072f615b9a411bd35d11",
-                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClaudeDesktop-v1.0.2/BigClaudeDesktop-1.0.2-win-x64.zip",
+                             "version":  "1.0.3",
+                             "zip":  "BigClaudeDesktop-1.0.3-win-x64.zip",
+                             "size":  88010474,
+                             "sha256":  "da12c1732b2cd60efd28255c8b6fc56e89b3fe0e10c72a41f2bba4ae2b7cebb7",
+                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClaudeDesktop-v1.0.3/BigClaudeDesktop-1.0.3-win-x64.zip",
                              "released":  "2026-12-13"
                          },
     "BigCleaner":  {
