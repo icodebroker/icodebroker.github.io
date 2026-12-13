@@ -536,12 +536,12 @@
                      "released":  "2026-11-18"
                  },
     "BigPing":  {
-                    "version":  "1.0.0",
-                    "zip":  "BigPing-1.0.0-win-x64.zip",
-                    "size":  66316170,
-                    "sha256":  "b75f9af6c5ba55515950d87b7566004138d77c792841cad1af9a098f3602b694",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPing-v1.0.0/BigPing-1.0.0-win-x64.zip",
-                    "released":  "2026-11-30"
+                    "version":  "1.0.1",
+                    "zip":  "BigPing-1.0.1-win-x64.zip",
+                    "size":  66328466,
+                    "sha256":  "d8c626f5d9a25924df2256f4ec23bec751ecb3275e4ec80320aa6cbcd1667439",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPing-v1.0.1/BigPing-1.0.1-win-x64.zip",
+                    "released":  "2026-12-13"
                 },
     "BigPlayer":  {
                       "version":  "1.0.2",
