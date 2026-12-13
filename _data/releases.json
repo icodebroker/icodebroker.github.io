@@ -336,11 +336,11 @@
                    "released":  "2026-11-30"
                },
     "BigHosts":  {
-                     "version":  "1.0.1",
-                     "zip":  "BigHosts-1.0.1-win-x64.zip",
-                     "size":  66365829,
-                     "sha256":  "cb6535d53b0e3f524d40905aa39d332a2a32ee56944890c7d1560108f0e37eda",
-                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHosts-v1.0.1/BigHosts-1.0.1-win-x64.zip",
+                     "version":  "1.0.2",
+                     "zip":  "BigHosts-1.0.2-win-x64.zip",
+                     "size":  66365908,
+                     "sha256":  "1c0a205c3f3362788746501d2d9f781dbdc12b53eeade1a4054ea68a6452cfe1",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHosts-v1.0.2/BigHosts-1.0.2-win-x64.zip",
                      "released":  "2026-12-13"
                  },
     "BigHuffman":  {
