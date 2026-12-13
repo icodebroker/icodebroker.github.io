@@ -3671,3 +3671,36 @@
   data_files:
     - path: '[exe]\CONFIGURATION\BigSort.json'
       text: { ko: "창, 테마, 언어, 확대와 마지막으로 고른 알고리즘·입력 분포·개수·시드·속도·비교 목록을 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigSort.json.broken-시각 이름으로 남겨 두고 처음 설정으로 시작해요.", en: "Window, theme, language, zoom and the last chosen algorithm, input pattern, count, seed, speed and comparison list. Deleting it resets these settings. If the file is corrupted, it is kept as BigSort.json.broken-time and the app starts with default settings." }
+- name: BigDataStructure
+  category: algo
+  summary: { ko: "B-트리·레드블랙 트리·힙의 연산 과정을 단계별로 시각화", en: "Visualize B-tree, red-black tree and heap operations step by step" }
+  tagline: { ko: "분할·회전·색 바꿈을 한 단계씩 되짚으며 자료 구조를 봐요", en: "Step through every split, rotation and recolor" }
+  intro: { ko: "BigDataStructure는 B-트리, 레드블랙 트리, d-진 힙에 키를 넣고 지우고 찾는 과정을 한 단계씩 그림으로 보여 주는 프로그램이에요. B-트리는 CLRS(최소 차수 t)와 Knuth(차수 m), 레드블랙 트리는 CLRS와 좌편향(LLRB) 방식을 골라 같은 명령 목록으로 모양이 어떻게 달라지는지 비교할 수 있어요. 단계마다 불변식을 검사하고, 비교·회전·분할 같은 횟수를 이론 상한과 대조해요. 레드블랙 트리는 Java TreeMap과 Linux rbtree, 힙은 CPython heapq와 .NET PriorityQueue 실물과 같은 결과인지 검증했어요.", en: "BigDataStructure shows, step by step, how keys are inserted into, deleted from and searched for in B-trees, red-black trees and d-ary heaps. Choose CLRS (minimum degree t) or Knuth (order m) B-trees and CLRS or left-leaning (LLRB) red-black trees, and replay the same command list to see how the shapes differ. Invariants are checked at every step, and counts such as comparisons, rotations and splits are compared with theoretical bounds. Red-black trees were verified against the real Java TreeMap and Linux rbtree, and heaps against CPython heapq and .NET PriorityQueue." }
+  features:
+    - title: { ko: "자료 구조 5가지와 변형", en: "Five structures and variants" }
+      text: { ko: "B-트리(CLRS·Knuth), 레드블랙 트리(CLRS·LLRB), 2진·4진 같은 d-진 힙(최소·최대)을 골라요. 구조를 바꾸면 같은 명령 목록을 새 구조에 다시 실행해요.", en: "Pick a B-tree (CLRS or Knuth), a red-black tree (CLRS or LLRB) or a d-ary heap such as binary or 4-ary (min or max). Switching structures replays the same command list on the new one." }
+    - title: { ko: "단계별 설명과 재생", en: "Explained steps and replay" }
+      text: { ko: "연산마다 내려가기·분할·병합·빌리기·회전·색 바꿈을 단계로 기록하고 문장으로 설명해요. 재생·한 단계 앞뒤·이전/다음 연산으로 자유롭게 오가요.", en: "Each operation is recorded as steps such as descending, splitting, merging, borrowing, rotating and recoloring, each explained in a sentence. Play, step forward or back, or jump between operations." }
+    - title: { ko: "불변식 검사", en: "Invariant checks" }
+      text: { ko: "탐색 순서, 루트 검정, 빨강 연속 없음, 검정 높이, 리프 깊이, 노드 키 수, 힙 순서를 단계마다 검사하고 연산 중에 잠시 허용된 위반은 따로 표시해요.", en: "Search order, black root, no red-red, black height, leaf depth, keys per node and heap order are checked at every step, and violations allowed in the middle of an operation are marked separately." }
+    - title: { ko: "횟수와 이론 상한", en: "Counts and theory bounds" }
+      text: { ko: "비교·노드 읽기/쓰기·분할·병합·빌리기·회전·색 바꿈·교환을 세고, 높이와 회전 수 같은 이론 상한과 측정값을 나란히 보여 줘요. 힙은 Floyd 만들기와 삽입으로 만들기의 비교 횟수도 비교해요.", en: "Comparisons, node reads and writes, splits, merges, borrows, rotations, recolors and swaps are counted and shown next to theoretical bounds such as height and rotation limits. For heaps, Floyd's build and build-by-insertion compare counts are compared too." }
+    - title: { ko: "2-3-4 보기", en: "2-3-4 view" }
+      text: { ko: "레드블랙 트리의 빨간 노드를 검은 부모에 합쳐 대응하는 2-3-4 트리(B-트리)로 바꿔 보여 줘요.", en: "Merge the red nodes of a red-black tree into their black parents to see the equivalent 2-3-4 tree (B-tree)." }
+    - title: { ko: "키 생성과 스크립트", en: "Key generation and scripts" }
+      text: { ko: "무작위·오름차순·내림차순·양끝 교대 순서로 키를 1~1000개 만들고, 같은 시드면 언제나 같은 키예요. 명령 목록은 텍스트 스크립트로 저장하고 다시 열 수 있어요.", en: "Generate 1 to 1000 keys in random, ascending, descending or alternating order; the same seed always gives the same keys. Save the command list as a text script and open it again later." }
+    - title: { ko: "한/영·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대, 화면 맞춤과 전체 화면(F11)을 지원해요.", en: "Korean or English UI, dark or light theme, Ctrl +/− zoom, fit to view and full screen (F11)." }
+  howto:
+    - title: { ko: "자료 구조 고르기", en: "Choose a structure" }
+      text: { ko: "왼쪽 위 목록에서 자료 구조를 고르세요. B-트리는 t 또는 m, 힙은 d와 최소/최대를 옆에서 정해요.", en: "Choose a data structure from the list at the top left. For B-trees set t or m next to it, and for heaps set d and min or max." }
+    - title: { ko: "키 넣기", en: "Add keys" }
+      text: { ko: "키 칸에 0~9999 정수를 공백이나 쉼표로 나눠 입력하고 '삽입'(Enter)·'삭제'·'검색'을 누르세요. 힙은 '꺼내기'·'만들기'·'삽입으로 만들기'를 써요. 순서·개수·시드를 정하고 '생성'을 누르면 키를 한꺼번에 만들어요.", en: "Type integers from 0 to 9999 in the key box, separated by spaces or commas, and click 'Insert' (Enter), 'Delete' or 'Search'. For heaps use 'Pop', 'Build' or 'Build by insertion'. Set the order, count and seed and click 'Generate' to create many keys at once." }
+    - title: { ko: "단계 따라가기", en: "Follow the steps" }
+      text: { ko: "아래쪽 '재생'(Space)으로 연산을 처음부터 재생하거나 ←/→로 한 단계씩 움직여요. 왼쪽 '단계' 목록이 지금 무슨 일이 일어나는지 설명해요.", en: "Click 'Play' (Space) at the bottom to replay the operations, or use ←/→ to move one step at a time. The 'Steps' list on the left explains what is happening." }
+    - title: { ko: "횟수와 불변식 확인하기", en: "Check counts and invariants" }
+      text: { ko: "오른쪽에서 이 단계까지의 횟수, 연산 전체의 이론 상한, 이 단계의 불변식을 봐요. 레드블랙 트리는 '2-3-4 보기'를 켜서 대응하는 B-트리와 비교해 보세요.", en: "On the right, see the counts up to this step, the theory bounds for the whole operation and the invariants at this step. For red-black trees, turn on '2-3-4 view' to compare with the equivalent B-tree." }
+  uses: { ko: ["B-트리나 레드블랙 트리의 분할·회전이 어떻게 일어나는지 눈으로 보고 싶을 때", "자료 구조 수업에서 균형 트리와 힙을 가르치거나 배울 때", "CLRS와 Knuth, CLRS와 LLRB처럼 변형마다 모양이 어떻게 달라지는지 비교할 때"], en: ["When you want to see how B-tree splits and red-black tree rotations actually happen", "When teaching or learning balanced trees and heaps in a data structures class", "When comparing how variants such as CLRS vs. Knuth or CLRS vs. LLRB shape the same input"] }
+  data_files:
+    - path: '%APPDATA%\BigDataStructure\BigDataStructure.json'
+      text: { ko: "창, 테마, 언어, 확대와 마지막으로 고른 자료 구조·명령 목록·재생 위치·속도·키 생성 설정·2-3-4 보기를 저장해요. 지우면 처음 설정으로 돌아가요. 파일을 읽을 수 없으면 처음 설정으로 시작해요.", en: "Window, theme, language, zoom and the last chosen structure, command list, playback position, speed, key generation settings and 2-3-4 view. Deleting it resets these settings. If the file cannot be read, the app starts with default settings." }

@@ -179,6 +179,7 @@ $settingFileTable = @{
     'BigDocker'     = 'APPDATA\BigDocker\BigDocker.json'
     'BigCalendar'   = 'APPDATA\BigCalendar\BigCalendar.json'
     'BigSSH'        = 'APPDATA\BigSSH\BigSSH.json'
+    'BigDataStructure' = 'APPDATA\BigDataStructure\BigDataStructure.json'
     'BigExplorer'   = 'LOCALAPPDATA\BigExplorer\settings.json'
     'BigCalculator' = 'LOCALAPPDATA\BigCalculator\BigCalculator.json'
     'BigCloser'     = 'LOCALAPPDATA\BigCloser\BigCloser.json'

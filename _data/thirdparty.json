@@ -585,6 +585,18 @@
                         "url":  null
                     }
                 ],
+    "BigDataStructure":  [
+                             {
+                                 "name":  ".NET Runtime / WPF",
+                                 "license":  "MIT",
+                                 "url":  "https://github.com/dotnet/runtime"
+                             },
+                             {
+                                 "name":  "NanumGothicCoding",
+                                 "license":  "SIL OFL 1.1",
+                                 "url":  null
+                             }
+                         ],
     "BigDetection":  [
                          {
                              "name":  ".NET Runtime / WPF",
