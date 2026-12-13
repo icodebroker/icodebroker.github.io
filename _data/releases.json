@@ -255,6 +255,14 @@
                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigExplorer-v1.0.7/BigExplorer-1.0.7-win-x64.zip",
                         "released":  "2026-12-05"
                     },
+    "BigFirewall":  {
+                        "version":  "1.0.0",
+                        "zip":  "BigFirewall-1.0.0-win-x64.zip",
+                        "size":  76785536,
+                        "sha256":  "562ac41f477687ec5de946b8708f47fe94470c449eff706b4a8c19895256b3fb",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFirewall-v1.0.0/BigFirewall-1.0.0-win-x64.zip",
+                        "released":  "2026-12-14"
+                    },
     "BigFolderBackup":  {
                             "version":  "1.0.2",
                             "zip":  "BigFolderBackup-1.0.2-win-x64.zip",

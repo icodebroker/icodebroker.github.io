@@ -1616,6 +1616,46 @@
     - path: '%LOCALAPPDATA%\ToastNotificationManagerCompat\Apps\'
       text: { ko: "같은 때 알림 라이브러리가 저장하는 알림 아이콘이에요. 지워도 돼요.", en: "The notification icon saved by the notification library at the same time. Safe to delete." }
 
+- name: BigFirewall
+  category: network
+  summary: { ko: "프로그램·서비스·앱별로 인터넷 연결을 막거나 허용하는 방화벽", en: "A firewall that blocks or allows internet access per program, service or app" }
+  tagline: { ko: "막을 것만 골라 막고, 15초 시험 뒤에 확정해요", en: "Block only what you choose, and confirm after a 15-second trial" }
+  intro: { ko: "BigFirewall은 프로그램(exe), 서비스, 스토어 앱마다 인터넷 연결을 막거나 허용하는 방화벽이에요. Windows 필터링 플랫폼(WFP)에 필터를 직접 걸고, Windows Defender 방화벽 규칙은 읽지도 바꾸지도 않아요. 차단 규칙에 넣은 대상만 막는 블랙리스트와, 허용한 것만 나갈 수 있는 화이트리스트 중에서 고를 수 있어요. 새 규칙은 먼저 시험으로 걸고, 15초 안에 '유지'를 누르지 않으면 이전 정책으로 저절로 되돌아가서 인터넷이 끊겨도 안전해요. 관리자 권한으로 실행되고, 인터넷에 접속하지 않아요.", en: "BigFirewall blocks or allows internet access for each program (exe), service or Store app. It puts filters directly into the Windows Filtering Platform (WFP) and never reads or changes Windows Defender Firewall rules. Choose a blacklist, which blocks only the targets you add as block rules, or a whitelist, where only what you allow can go out. New rules are applied as a trial first, and if you don't click Keep within 15 seconds the previous policy comes back by itself, so a rule that cuts you off is safe. It runs as administrator and does not connect to the internet." }
+  features:
+    - title: { ko: "프로그램·서비스·앱 규칙", en: "Program, service and app rules" }
+      text: { ko: "실행 중인 프로그램 목록이나 파일 찾아보기로 exe를 고르고, 서비스는 서비스 SID로, 스토어 앱은 패키지 SID로 막아요. 방향은 나가는 연결, 들어오는 연결, 양방향 중에서 골라요.", en: "Pick an exe from the running programs or by browsing, block services by their service SID and Store apps by their package SID. Choose outbound, inbound or both directions." }
+    - title: { ko: "블랙리스트·화이트리스트", en: "Blacklist and whitelist" }
+      text: { ko: "블랙리스트는 차단 규칙 대상만 막고, 화이트리스트는 허용 규칙과 필수 허용만 나가게 하고 나머지 나가는 연결을 모두 막아요. 같은 대상에 차단과 허용이 함께 있으면 차단이 이겨요.", en: "The blacklist blocks only block-rule targets; the whitelist lets out only allow rules and essential traffic and blocks every other outbound connection. When a target has both a block and an allow rule, the block wins." }
+    - title: { ko: "15초 시험 적용", en: "15-second trial" }
+      text: { ko: "'적용'을 누르면 새 정책을 시험으로 걸고, 인터넷과 필요한 프로그램을 확인한 뒤 '유지'를 눌러야 확정돼요. 누르지 않거나 시험 도중 앱이 끝나면 이전 정책으로 돌아가요. 확정한 필터는 앱을 끝내도, 재부팅해도 계속 동작해요.", en: "Apply puts the new policy in as a trial, and it becomes permanent only after you check the internet and your programs and click Keep. If you don't, or the app ends during the trial, the previous policy comes back. Confirmed filters keep working after the app closes and across restarts." }
+    - title: { ko: "필수 허용", en: "Essential traffic" }
+      text: { ko: "루프백, System 프로세스, DNS, DHCP, ICMP는 모드와 상관없이 늘 허용해요. 화이트리스트에서는 인터넷 연결 확인, 시간 동기화, Windows 업데이트, Defender 서명 갱신도 기본으로 허용하고 항목별로 끌 수 있어요.", en: "Loopback, the System process, DNS, DHCP and ICMP are always allowed in either mode. In whitelist mode, connectivity checks, time sync, Windows Update and Defender signature updates are allowed by default and can be turned off one by one." }
+    - title: { ko: "차단 기록과 알림", en: "Block log and alerts" }
+      text: { ko: "BigFirewall 필터가 막은 연결을 시각, 프로그램, 원격 주소, 포트, 프로토콜, 막은 필터로 보여 줘요. 처음 막힌 프로그램은 작은 알림 창으로 알려 주고, 거기서 바로 허용 규칙을 추가할 수 있어요. 창을 닫아도 알림 영역에서 계속 기록해요.", en: "Connections blocked by BigFirewall filters are listed with time, program, remote address, port, protocol and the filter that blocked them. The first block of a program shows a small alert where you can add an allow rule right away. Closing the window keeps it recording from the notification area." }
+    - title: { ko: "공유 서비스 경고", en: "Shared service warning" }
+      text: { ko: "여러 서비스가 한 svchost 프로세스에서 실행되면 하나를 막을 때 같은 프로세스의 다른 서비스도 함께 막혀서, 규칙을 만들 때 함께 영향받는 서비스를 알려 줘요.", en: "When several services share one svchost process, blocking one also blocks the others in it, so the rule window lists the services that would be affected too." }
+    - title: { ko: "정책 관리와 화면 설정", en: "Policy tools and display" }
+      text: { ko: "정책을 JSON 파일로 내보내고 가져오고, WFP에 걸린 필터가 저장된 정책과 다르면 '정책대로 다시 적용'으로 맞춰요. '모든 필터 제거'로 BigFirewall이 건 것을 한 번에 지울 수 있어요. 한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대를 지원해요.", en: "Export and import policies as JSON files, and use Reapply saved policy when the filters in WFP differ from the saved policy. Remove all filters takes out everything BigFirewall added in one step. Korean or English UI, dark or light theme and Ctrl +/− zoom are supported." }
+  howto:
+    - title: { ko: "실행하기", en: "Start it" }
+      text: { ko: "BigFirewall.exe를 실행하고 UAC 확인 창에서 허용하세요. 처음에는 규칙이 없어 아무것도 막지 않아요.", en: "Run BigFirewall.exe and allow the UAC prompt. With no rules at first, it blocks nothing." }
+    - title: { ko: "규칙 추가", en: "Add a rule" }
+      text: { ko: "'규칙 추가'에서 대상 종류(프로그램, 서비스, 앱 패키지)를 고르고 대상을 찾은 뒤 동작(차단·허용)과 방향을 정하세요.", en: "In Add rule, choose the target type (program, service or app package), find the target, then set the action (block or allow) and direction." }
+    - title: { ko: "적용하고 유지", en: "Apply and keep" }
+      text: { ko: "'적용'을 누르면 시험 창이 떠요. 인터넷과 필요한 프로그램이 정상이면 15초 안에 '유지'를, 아니면 '되돌리기'를 누르세요.", en: "Click Apply and the trial window opens. If the internet and the programs you need still work, click Keep within 15 seconds; otherwise click Revert." }
+    - title: { ko: "차단 기록 확인", en: "Check the block log" }
+      text: { ko: "'차단 기록' 탭에서 막힌 연결을 보고, 필요하면 '이 프로그램 허용 규칙 추가'를 누른 뒤 다시 적용하세요.", en: "See blocked connections on the Block log tab, and if needed click Add allow rule for this program and apply again." }
+  uses: { ko: ["특정 프로그램이 인터넷에 접속하지 못하게 하고 싶을 때", "허용한 프로그램만 인터넷을 쓰게 하고 싶을 때", "어떤 프로그램이 어디로 연결하려다 막혔는지 확인하고 싶을 때"], en: ["When you want to keep a particular program off the internet", "When you want only the programs you allow to use the internet", "When you want to see which program tried to connect where and was blocked"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigFirewall.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 차단 알림 창 표시 여부를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigFirewall.json.broken-시각 이름으로 남겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position and whether to show block alerts. Deleting it resets these settings. If the file is corrupted, it is kept as BigFirewall.json.broken-time and the app starts with default settings." }
+    - path: '[exe]\CONFIGURATION\Policy.json'
+      text: { ko: "모드, 규칙, 필수 허용 설정을 저장한 정책 파일이에요. 지우면 규칙 목록이 비지만 이미 건 WFP 필터는 남아 있어요. 깨져 있으면 .broken-시각 이름으로 남겨 두고 빈 정책으로 시작해요.", en: "The policy file with the mode, rules and essential-traffic settings. Deleting it empties the rule list, but WFP filters already in place stay. If it is corrupted, it is kept with a .broken-time suffix and the app starts with an empty policy." }
+    - path: '[exe]\CONFIGURATION\Trial.json'
+      text: { ko: "시험 적용 중에만 있는 표시 파일이에요. 시험 도중 앱이 끝났을 때 다음 실행에서 이전 정책을 다시 걸지 묻는 데 써요.", en: "A marker that exists only during a trial. If the app ends mid-trial, the next start uses it to ask whether to put the previous policy back." }
+    - path: 'WFP 필터·제공자·하위 계층 (BigFirewall)'
+      text: { ko: "확정한 필터는 Windows에 영구로 저장되어 프로그램 파일을 지워도 계속 동작해요. 프로그램을 지우기 전에 '방화벽' 메뉴의 '모든 필터 제거'를 먼저 누르세요.", en: "Confirmed filters are stored permanently in Windows and keep working even after the program files are deleted. Before removing the program, use Remove all filters in the Firewall menu." }
+
 - name: BigRemote
   category: network
   summary: { ko: "탭으로 쓰는 원격 데스크톱", en: "Remote desktop with tabs" }
