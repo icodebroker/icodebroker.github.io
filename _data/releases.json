@@ -152,11 +152,11 @@
                     "released":  "2026-12-13"
                 },
     "BigDataStructure":  {
-                             "version":  "1.0.0",
-                             "zip":  "BigDataStructure-1.0.0-win-x64.zip",
-                             "size":  60261156,
-                             "sha256":  "6bfc478af12a7830e3a01ed0aa5e71b49001eee8bcb4572e42b4bfa8ad9f0dfc",
-                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDataStructure-v1.0.0/BigDataStructure-1.0.0-win-x64.zip",
+                             "version":  "1.0.1",
+                             "zip":  "BigDataStructure-1.0.1-win-x64.zip",
+                             "size":  60261707,
+                             "sha256":  "82b7bbaecefeca55cc9f6e142857d1b3fb060402015bcff8cb08858fbaa247e2",
+                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDataStructure-v1.0.1/BigDataStructure-1.0.1-win-x64.zip",
                              "released":  "2026-12-13"
                          },
     "BigDetection":  {
