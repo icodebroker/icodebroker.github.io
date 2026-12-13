@@ -704,11 +704,11 @@
                    "released":  "2026-11-30"
                },
     "BigSQLite":  {
-                      "version":  "1.0.1",
-                      "zip":  "BigSQLite-1.0.1-win-x64.zip",
-                      "size":  72181092,
-                      "sha256":  "a776bb1f6762dd9196b7d5cbb3b7f74f4d9b43beb7e516bc99a106c2bf987813",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSQLite-v1.0.1/BigSQLite-1.0.1-win-x64.zip",
+                      "version":  "1.0.2",
+                      "zip":  "BigSQLite-1.0.2-win-x64.zip",
+                      "size":  72181419,
+                      "sha256":  "658441579cc2e4676ad3e479deaae798b085d7a4647035806b9e19d15c5c1444",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSQLite-v1.0.2/BigSQLite-1.0.2-win-x64.zip",
                       "released":  "2026-12-13"
                   },
     "BigSSH":  {
