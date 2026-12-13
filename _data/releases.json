@@ -480,11 +480,11 @@
                        "released":  "2026-12-13"
                    },
     "BigOCR":  {
-                   "version":  "1.0.1",
-                   "zip":  "BigOCR-1.0.1-win-x64.zip",
-                   "size":  238942434,
-                   "sha256":  "798677c04593777524ec5a1dffbba2bb1b53c361ddb3831c01dc72917fd4c826",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigOCR-v1.0.1/BigOCR-1.0.1-win-x64.zip",
+                   "version":  "1.0.2",
+                   "zip":  "BigOCR-1.0.2-win-x64.zip",
+                   "size":  238942717,
+                   "sha256":  "136a385b75660f671f184131ebc5496e6525c87bda6ba3e112a4b892c54fd81d",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigOCR-v1.0.2/BigOCR-1.0.2-win-x64.zip",
                    "released":  "2026-12-13"
                },
     "BigOpenCode":  {
