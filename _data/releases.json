@@ -472,12 +472,12 @@
                          "released":  "2026-11-18"
                      },
     "BigMindMap":  {
-                       "version":  "1.0.0",
-                       "zip":  "BigMindMap-1.0.0-win-x64.zip",
-                       "size":  57086561,
-                       "sha256":  "8455a793df9ae07c327a1f59529efdd3cee3b96f920c4d0a3f29efdac6c9645c",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMindMap-v1.0.0/BigMindMap-1.0.0-win-x64.zip",
-                       "released":  "2026-11-18"
+                       "version":  "1.0.1",
+                       "zip":  "BigMindMap-1.0.1-win-x64.zip",
+                       "size":  57094646,
+                       "sha256":  "6cec8e13a94a4cc76505a955b6d02ed489382fa661a5d948812a3904f37375e9",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMindMap-v1.0.1/BigMindMap-1.0.1-win-x64.zip",
+                       "released":  "2026-12-13"
                    },
     "BigOCR":  {
                    "version":  "1.0.1",
