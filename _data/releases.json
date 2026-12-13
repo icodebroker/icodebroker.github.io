@@ -664,11 +664,11 @@
                         "released":  "2026-12-13"
                     },
     "BigScribe":  {
-                      "version":  "1.0.1",
-                      "zip":  "BigScribe-1.0.1-win-x64.zip",
-                      "size":  278220263,
-                      "sha256":  "8d58032b22d0e4204612e284ed901c60369477fc8f97773fbaa72cd0b7e22151",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigScribe-v1.0.1/BigScribe-1.0.1-win-x64.zip",
+                      "version":  "1.0.2",
+                      "zip":  "BigScribe-1.0.2-win-x64.zip",
+                      "size":  278189566,
+                      "sha256":  "ff657ce3693a8ac64e0238a29343870661723e472f2fb3173055f96d48a0a172",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigScribe-v1.0.2/BigScribe-1.0.2-win-x64.zip",
                       "released":  "2026-12-13"
                   },
     "BigSearch":  {
