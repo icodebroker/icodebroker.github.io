@@ -32,12 +32,12 @@
                         "released":  "2026-11-22"
                     },
     "BigCapture":  {
-                       "version":  "1.0.0",
-                       "zip":  "BigCapture-1.0.0-win-x64.zip",
-                       "size":  66997202,
-                       "sha256":  "131d38d263e8a6dd01421a84da49e8eb2aef87e980620d99ea497267ca30653c",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCapture-v1.0.0/BigCapture-1.0.0-win-x64.zip",
-                       "released":  "2026-11-27"
+                       "version":  "1.0.2",
+                       "zip":  "BigCapture-1.0.2-win-x64.zip",
+                       "size":  67009044,
+                       "sha256":  "d4fec49f6ec470981d2ff84faaf103017d6679c094a39475059cb58c4273cd85",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCapture-v1.0.2/BigCapture-1.0.2-win-x64.zip",
+                       "released":  "2026-12-14"
                    },
     "BigCert":  {
                     "version":  "1.0.2",
@@ -728,20 +728,20 @@
                        "released":  "2026-11-29"
                    },
     "BigSteganography":  {
-                             "version":  "1.0.0",
-                             "zip":  "BigSteganography-1.0.0-win-x64.zip",
-                             "size":  60258908,
-                             "sha256":  "24097a0fac7635b797de611920cc8642d24c7a1fd7e90fc4bccb528e2488a4b7",
-                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSteganography-v1.0.0/BigSteganography-1.0.0-win-x64.zip",
-                             "released":  "2026-11-21"
+                             "version":  "1.0.1",
+                             "zip":  "BigSteganography-1.0.1-win-x64.zip",
+                             "size":  60271372,
+                             "sha256":  "0a6f48db4f228524f5ad1b5c85541accd91866f3b32e7d1f802501d51c2b7835",
+                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSteganography-v1.0.1/BigSteganography-1.0.1-win-x64.zip",
+                             "released":  "2026-12-14"
                          },
     "BigStereogram":  {
-                          "version":  "1.0.0",
-                          "zip":  "BigStereogram-1.0.0-win-x64.zip",
-                          "size":  60328114,
-                          "sha256":  "0dc800e838dbfc8c421d0650a7ca4b1bd379003803f09ab0f9c18e86240fe309",
-                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigStereogram-v1.0.0/BigStereogram-1.0.0-win-x64.zip",
-                          "released":  "2026-11-21"
+                          "version":  "1.0.1",
+                          "zip":  "BigStereogram-1.0.1-win-x64.zip",
+                          "size":  60340688,
+                          "sha256":  "b51bc060b293dfd42279d4eaeaed423533544a5efc16a3955281365da8cda2b6",
+                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigStereogram-v1.0.1/BigStereogram-1.0.1-win-x64.zip",
+                          "released":  "2026-12-14"
                       },
     "BigStock":  {
                      "version":  "1.0.0",
