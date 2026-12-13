@@ -424,11 +424,11 @@
                               "released":  "2026-12-06"
                           },
     "BigLog":  {
-                   "version":  "1.0.1",
-                   "zip":  "BigLog-1.0.1-win-x64.zip",
-                   "size":  66282470,
-                   "sha256":  "df9b99ffd0ff662d518ff4c58150b9e8191e5c587674ec07c907abb1d94f6de8",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLog-v1.0.1/BigLog-1.0.1-win-x64.zip",
+                   "version":  "1.0.2",
+                   "zip":  "BigLog-1.0.2-win-x64.zip",
+                   "size":  66282432,
+                   "sha256":  "7c65a1d87dc7aa1491683c0c791b10239d525c52256aa4d4e753a7055a376238",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLog-v1.0.2/BigLog-1.0.2-win-x64.zip",
                    "released":  "2026-12-13"
                },
     "BigMarkdown":  {
