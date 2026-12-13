@@ -432,12 +432,12 @@
                    "released":  "2026-12-13"
                },
     "BigMarkdown":  {
-                        "version":  "1.0.0",
-                        "zip":  "BigMarkdown-1.0.0-win-x64.zip",
-                        "size":  71508634,
-                        "sha256":  "171629c2bebdce756b7e775677d713eaac30acd2a52b3abfbba7d13257ff5110",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMarkdown-v1.0.0/BigMarkdown-1.0.0-win-x64.zip",
-                        "released":  "2026-12-03"
+                        "version":  "1.0.1",
+                        "zip":  "BigMarkdown-1.0.1-win-x64.zip",
+                        "size":  71521330,
+                        "sha256":  "cd17da4c8bdcf7199259c161b3001fd51515c1f6fe2baea4523262f0800f966a",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMarkdown-v1.0.1/BigMarkdown-1.0.1-win-x64.zip",
+                        "released":  "2026-12-13"
                     },
     "BigMaze":  {
                     "version":  "1.0.0",
