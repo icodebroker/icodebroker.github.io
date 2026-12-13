@@ -368,11 +368,11 @@
                          "released":  "2026-12-11"
                      },
     "BigJSON":  {
-                    "version":  "1.0.1",
-                    "zip":  "BigJSON-1.0.1-win-x64.zip",
-                    "size":  73005822,
-                    "sha256":  "32117fdcb471b9be05d43de51cf3cbe8a2fe619d2b2a67bc4c8e32a98c3280fb",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigJSON-v1.0.1/BigJSON-1.0.1-win-x64.zip",
+                    "version":  "1.0.2",
+                    "zip":  "BigJSON-1.0.2-win-x64.zip",
+                    "size":  73006008,
+                    "sha256":  "fd4204c27d1bfbad7dad9bcfef2d0a44862587e05c9a9f08e2ac41c804806abe",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigJSON-v1.0.2/BigJSON-1.0.2-win-x64.zip",
                     "released":  "2026-12-13"
                 },
     "BigJWT":  {
