@@ -832,12 +832,12 @@
                      "released":  "2026-11-28"
                  },
     "BigWave":  {
-                    "version":  "1.0.1",
-                    "zip":  "BigWave-1.0.1-win-x64.zip",
-                    "size":  110204099,
-                    "sha256":  "b0adacf30a8cb89532ef1c4dbfb88cb2af4b475b1f776ff1d8e24b406a28ca0f",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWave-v1.0.1/BigWave-1.0.1-win-x64.zip",
-                    "released":  "2026-12-12"
+                    "version":  "1.0.2",
+                    "zip":  "BigWave-1.0.2-win-x64.zip",
+                    "size":  110203734,
+                    "sha256":  "0622bbdbb6a04d0c74d1ccee0363401abf38dbe059d9354f6d99a2a31542bb14",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWave-v1.0.2/BigWave-1.0.2-win-x64.zip",
+                    "released":  "2026-12-13"
                 },
     "BigWeather":  {
                        "version":  "1.0.0",
