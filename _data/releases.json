@@ -456,12 +456,12 @@
                     "released":  "2026-11-18"
                 },
     "BigMermaid":  {
-                       "version":  "1.0.0",
-                       "zip":  "BigMermaid-1.0.0-win-x64.zip",
-                       "size":  71275890,
-                       "sha256":  "b11f70a87120a562ef54064585f2b0c5b44e52d3ee6b877eee96ca31cf7d236f",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMermaid-v1.0.0/BigMermaid-1.0.0-win-x64.zip",
-                       "released":  "2026-11-23"
+                       "version":  "1.0.1",
+                       "zip":  "BigMermaid-1.0.1-win-x64.zip",
+                       "size":  71287754,
+                       "sha256":  "5f60c286daffae4133b41dc493faf7c155bc1a3b072f83df13acb7d850aef505",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMermaid-v1.0.1/BigMermaid-1.0.1-win-x64.zip",
+                       "released":  "2026-12-13"
                    },
     "BigMigration":  {
                          "version":  "1.0.0",
