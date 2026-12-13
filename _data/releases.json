@@ -872,11 +872,11 @@
                           "released":  "2026-11-19"
                       },
     "BigZIP":  {
-                   "version":  "1.0.3",
-                   "zip":  "BigZIP-1.0.3-win-x64.zip",
-                   "size":  57092858,
-                   "sha256":  "bc1f0e2c6f79f36ac2900241448f822c337de265a061ac91e42af7e845d1a1c3",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigZIP-v1.0.3/BigZIP-1.0.3-win-x64.zip",
-                   "released":  "2026-12-12"
+                   "version":  "1.0.4",
+                   "zip":  "BigZIP-1.0.4-win-x64.zip",
+                   "size":  57093106,
+                   "sha256":  "988f0f0d4f6404c88c75701a50c8225f6b00d5524d65beeea4d0dd9c9a73dd04",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigZIP-v1.0.4/BigZIP-1.0.4-win-x64.zip",
+                   "released":  "2026-12-13"
                }
 }
