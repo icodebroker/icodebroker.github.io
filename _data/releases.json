@@ -48,11 +48,11 @@
                     "released":  "2026-12-13"
                 },
     "BigCipher":  {
-                      "version":  "1.0.1",
-                      "zip":  "BigCipher-1.0.1-win-x64.zip",
-                      "size":  60267128,
-                      "sha256":  "7f9ee1cbf7a9b7dab1dde3ed5c750e09140470e2594fe0e9cc01c2ed0339f828",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCipher-v1.0.1/BigCipher-1.0.1-win-x64.zip",
+                      "version":  "1.0.2",
+                      "zip":  "BigCipher-1.0.2-win-x64.zip",
+                      "size":  60267517,
+                      "sha256":  "aecfe8165a38e2284bd2228361362075c03cd83d4f08a8131f6b0446de562956",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCipher-v1.0.2/BigCipher-1.0.2-win-x64.zip",
                       "released":  "2026-12-13"
                   },
     "BigClassDiagram":  {
