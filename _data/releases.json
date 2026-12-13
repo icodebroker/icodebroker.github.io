@@ -520,11 +520,11 @@
                        "released":  "2026-12-13"
                    },
     "BigPDF":  {
-                   "version":  "1.0.1",
-                   "zip":  "BigPDF-1.0.1-win-x64.zip",
-                   "size":  71090029,
-                   "sha256":  "bc09cf604adf512a6314d48ecab73b8b018ae780a2e620823c47d6d622915019",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPDF-v1.0.1/BigPDF-1.0.1-win-x64.zip",
+                   "version":  "1.0.2",
+                   "zip":  "BigPDF-1.0.2-win-x64.zip",
+                   "size":  71089730,
+                   "sha256":  "65de08ee09050a22e3f0f670bb812c168c388473246010a0b0f3591e08ad04d0",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPDF-v1.0.2/BigPDF-1.0.2-win-x64.zip",
                    "released":  "2026-12-13"
                },
     "BigPiano":  {
