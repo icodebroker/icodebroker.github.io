@@ -1364,6 +1364,58 @@
     - path: '.claude\worktrees\'
       text: { ko: "고른 Git 저장소 안에 역할마다 만드는 작업 트리예요. worktree-역할 이름 브랜치와 병합할 때 만든 커밋도 저장소에 남아요. 프로그램이 지우지 않으니 필요 없으면 git worktree remove, git branch -d로 정리하세요. Claude CLI의 대화 기록은 Claude CLI가 자기 폴더에 저장해요.", en: "Worktrees created for each role inside the Git repository you choose. The worktree-role branches and the commits made when merging also stay in the repository. The app does not remove them, so clean up with git worktree remove and git branch -d when no longer needed. Claude CLI keeps its own chat history in its own folder." }
 
+- name: BigClaudeDesktop
+  category: dev
+  summary: { ko: "내 API 키로 쓰는 Claude 채팅·코딩 데스크톱 앱", en: "A Claude chat and coding desktop app that runs on your own API key" }
+  tagline: { ko: "Claude 채팅과 로컬 MCP 도구를 내 API 키로 써요", en: "Use Claude chat and local MCP tools with your own API key" }
+  intro: { ko: "BigClaudeDesktop은 내 Anthropic API 키(또는 Messages API 호환 서버)로 Claude와 대화하고, 내 PC의 MCP 서버를 도구로 붙여 쓰는 데스크톱 앱이에요. 웹 검색, 코드 실행, 메모리, 아티팩트, 프로젝트를 지원하고, 코드 탭에서는 설치된 Claude Code 또는 OpenCode를 폴더별 세션으로 띄워 함께 코딩할 수 있어요. 대화는 내 PC에만 저장되고 API 키는 Windows 사용자 계정으로 암호화해 둬요. 시작할 때 WebView2, Node.js, Python, uv, Git이 설치돼 있는지 확인해요.", en: "BigClaudeDesktop is a desktop app for chatting with Claude on your own Anthropic API key (or a Messages API compatible server) and plugging MCP servers on your PC in as tools. It supports web search, code execution, memory, artifacts and projects, and its Code tab runs an installed Claude Code or OpenCode as per-folder sessions so you can code together. Conversations stay on your PC, and the API key is encrypted with your Windows user account. At startup it checks that WebView2, Node.js, Python, uv and Git are installed." }
+  features:
+    - title: { ko: "채팅과 서버 도구", en: "Chat with server tools" }
+      text: { ko: "모델·스타일·추론 노력을 대화마다 고르고, 웹 검색·웹 가져오기·코드 실행·리서치 모드를 켤 수 있어요. 코드 실행이 만든 파일은 바로 내려받아요.", en: "Pick model, style and reasoning effort per conversation, and turn on web search, web fetch, code execution and research mode. Files made by code execution can be downloaded right away." }
+    - title: { ko: "MCP 서버 연결", en: "MCP servers" }
+      text: { ko: "claude_desktop_config.json 형식의 로컬 MCP 서버, OAuth 원격 MCP 서버, .mcpb 확장을 붙이고, 도구의 읽기·쓰기·파괴적 등급에 따라 허용과 승인을 정해요.", en: "Connect local MCP servers in claude_desktop_config.json format, OAuth remote MCP servers and .mcpb extensions, and set allow or approve by each tool's read, write or destructive level." }
+    - title: { ko: "아티팩트", en: "Artifacts" }
+      text: { ko: "Claude가 만든 HTML·React·SVG·mermaid 아티팩트를 격리된 창에서 바로 실행해 보고, 공유용 HTML 파일로 내보낼 수 있어요.", en: "Run HTML, React, SVG and mermaid artifacts made by Claude in an isolated pane, and export them as standalone HTML files for sharing." }
+    - title: { ko: "대화 관리", en: "Conversation management" }
+      text: { ko: "프로젝트로 묶고, 메시지를 고치거나 다시 생성해 분기를 오가고, 여러 대화를 동시에 돌리고, Markdown·JSON으로 내보내요. 지난 대화 검색과 메모리도 쓸 수 있어요.", en: "Group conversations into projects, edit or regenerate messages and move between branches, run several conversations at once, and export to Markdown or JSON. Past chat search and memory are available too." }
+    - title: { ko: "코드 탭", en: "Code tab" }
+      text: { ko: "설치된 Claude Code나 OpenCode를 폴더별 세션으로 실행하고, 도구 권한·질문에 창으로 답하며, 이미지 첨부·슬래시 명령·되돌리기·워크트리를 지원해요.", en: "Run an installed Claude Code or OpenCode as per-folder sessions, answer tool permission requests and questions in a window, and use image attachments, slash commands, rewind and worktrees." }
+    - title: { ko: "여러 연결과 보기 설정", en: "Connections & view" }
+      text: { ko: "Anthropic 외에 vLLM·LiteLLM 같은 Messages API 호환 서버를 연결로 추가할 수 있어요. 한국어/영어 화면, 다크/라이트 모드, 화면 확대, 음성 입력(Ctrl+M)을 지원해요.", en: "Besides Anthropic, add Messages API compatible servers such as vLLM or LiteLLM as connections. Korean or English UI, dark or light mode, zoom and voice input (Ctrl+M)." }
+  howto:
+    - title: { ko: "필수 구성 요소 설치", en: "Install prerequisites" }
+      text: { ko: "시작할 때 WebView2, Node.js, Python, uv, Git 중 없는 항목과 용도를 알려 줘요. 설치한 뒤 다시 실행하세요. 코드 탭은 Claude Code나 OpenCode가 있을 때만 켜져요.", en: "At startup the app lists any of WebView2, Node.js, Python, uv and Git that are missing and what they are for. Install them and start the app again. The Code tab is enabled only when Claude Code or OpenCode is installed." }
+    - title: { ko: "API 키 넣기", en: "Enter your API key" }
+      text: { ko: "설정의 '연결' 탭에서 Anthropic API 키를 넣으세요. 호환 서버를 쓰려면 연결을 추가하고 주소와 모델을 적으면 돼요.", en: "Enter your Anthropic API key on the 'Connections' tab in Settings. To use a compatible server, add a connection with its address and models." }
+    - title: { ko: "대화하기", en: "Start chatting" }
+      text: { ko: "'새 대화'를 누르고 모델을 고른 뒤 메시지를 보내세요. 파일·이미지·화면 캡처를 붙일 수 있고, 도구 호출은 펼쳐서 입력과 결과를 볼 수 있어요.", en: "Click 'New Chat', pick a model and send a message. You can attach files, images and screen captures, and expand tool calls to see their input and result." }
+    - title: { ko: "MCP 서버 붙이기", en: "Add MCP servers" }
+      text: { ko: "설정의 'MCP 서버' 탭에서 서버를 추가하거나 'Claude Desktop 구성 가져오기'로 기존 설정을 가져오세요. 상태 점으로 연결 여부를 확인할 수 있어요.", en: "Add servers on the 'MCP Servers' tab in Settings, or bring in existing ones with 'Import Claude Desktop config'. A status dot shows whether each server is connected." }
+    - title: { ko: "코드 탭 쓰기", en: "Use the Code tab" }
+      text: { ko: "위쪽 '코드' 단추(Ctrl+2)를 누르고 새 세션에서 엔진과 작업 폴더를 고른 뒤 할 일을 적으세요. 파일 수정 같은 권한 요청은 창으로 물어봐요.", en: "Click the 'Code' button at the top (Ctrl+2), choose an engine and working folder in a new session, and type the task. Permission requests such as file edits are asked in a window." }
+  uses: { ko: ["구독 대신 내 API 키로 Claude를 쓰고 싶을 때", "내 PC의 MCP 서버를 Claude 채팅에 붙여 쓰고 싶을 때", "Claude Code·OpenCode 세션을 창 하나에서 돌리고 싶을 때"], en: ["When you want to use Claude with your own API key instead of a subscription", "When you want to plug MCP servers on your PC into Claude chat", "When you want to run Claude Code or OpenCode sessions in one window"] }
+  data_files:
+    - path: '%LOCALAPPDATA%\BigClaudeDesktop\BigClaudeDesktop.json'
+      text: { ko: "연결(암호화한 API 키 포함), 모델, 테마, 언어, 창, 도구 권한 설정을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Connections (including the encrypted API key), models, theme, language, window and tool permission settings. Deleting it resets these settings." }
+    - path: '%LOCALAPPDATA%\BigClaudeDesktop\BigClaudeDesktop.db'
+      text: { ko: "대화, 프로젝트, 코드 세션 목록, 아티팩트 저장소를 담은 SQLite 데이터베이스예요. 지우면 대화 기록이 모두 사라져요.", en: "SQLite database with conversations, projects, the code session list and artifact storage. Deleting it removes all chat history." }
+    - path: '%LOCALAPPDATA%\BigClaudeDesktop\claude_desktop_config.json'
+      text: { ko: "MCP 서버 목록이에요. 지우면 붙인 서버가 사라져요.", en: "The MCP server list. Deleting it removes the servers you added." }
+    - path: '%LOCALAPPDATA%\BigClaudeDesktop\MCPAUTH\'
+      text: { ko: "원격 MCP 서버의 OAuth 토큰을 Windows 사용자 계정으로 암호화해 둬요. 지우면 다시 로그인해야 해요.", en: "OAuth tokens for remote MCP servers, encrypted with your Windows user account. Deleting them means signing in again." }
+    - path: '%LOCALAPPDATA%\BigClaudeDesktop\EXTENSIONS\'
+      text: { ko: "설치한 .mcpb 확장이에요.", en: "Installed .mcpb extensions." }
+    - path: '%LOCALAPPDATA%\BigClaudeDesktop\MEMORY\'
+      text: { ko: "메모리 기능을 켜면 Claude가 기억하는 내용을 파일로 저장해요.", en: "When memory is on, what Claude remembers is saved here as files." }
+    - path: '%LOCALAPPDATA%\BigClaudeDesktop\RUNTIME\'
+      text: { ko: "필요할 때 nodejs.org에서 받은 앱 전용 Node.js 런타임이에요. 지워도 다시 받을 수 있어요.", en: "An app-only Node.js runtime downloaded from nodejs.org when needed. It can be downloaded again if deleted." }
+    - path: '%LOCALAPPDATA%\BigClaudeDesktop\SKILLOUTPUT\'
+      text: { ko: "채팅에서 실행한 스킬이 만든 파일을 대화별로 둬요.", en: "Files made by skills run from chat, kept per conversation." }
+    - path: '%LOCALAPPDATA%\BigClaudeDesktop\WebView2\'
+      text: { ko: "대화·아티팩트 화면을 그리는 WebView2의 캐시예요. 지워도 돼요.", en: "Cache for WebView2, which draws the chat and artifact views. Safe to delete." }
+    - path: '%LOCALAPPDATA%\BigClaudeDesktop\LOG\'
+      text: { ko: "오류와 동작 기록이에요. 지워도 돼요.", en: "Error and activity logs. Safe to delete." }
+
 - name: BigRegex
   category: dev
   summary: { ko: ".NET과 Python 정규식을 실제로 실행해 비교하는 테스트 도구", en: "A regex tester that really runs .NET and Python and compares them" }

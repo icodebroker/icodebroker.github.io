@@ -312,6 +312,218 @@
                                "url":  "https://www.newtonsoft.com/json"
                            }
                        ],
+    "BigClaudeDesktop":  [
+                             {
+                                 "name":  ".NET Runtime / WPF",
+                                 "license":  "MIT",
+                                 "url":  "https://github.com/dotnet/runtime"
+                             },
+                             {
+                                 "name":  "SQLite (e_sqlite3)",
+                                 "license":  "Public domain",
+                                 "url":  "https://sqlite.org/copyright.html"
+                             },
+                             {
+                                 "name":  "Anthropic",
+                                 "license":  "Apache-2.0",
+                                 "url":  "https://docs.anthropic.com/claude/reference/"
+                             },
+                             {
+                                 "name":  "Markdig",
+                                 "license":  "BSD-2-Clause",
+                                 "url":  "https://xoofx.github.io/markdig"
+                             },
+                             {
+                                 "name":  "Microsoft.Data.Sqlite",
+                                 "license":  "MIT",
+                                 "url":  "https://docs.microsoft.com/dotnet/standard/data/sqlite/"
+                             },
+                             {
+                                 "name":  "Microsoft.Data.Sqlite.Core",
+                                 "license":  "MIT",
+                                 "url":  "https://docs.microsoft.com/dotnet/standard/data/sqlite/"
+                             },
+                             {
+                                 "name":  "Microsoft.Extensions.AI",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "Microsoft.Extensions.AI.Abstractions",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "Microsoft.Extensions.Caching.Abstractions",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "Microsoft.Extensions.Configuration.Abstractions",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "Microsoft.Extensions.Diagnostics.Abstractions",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "Microsoft.Extensions.FileProviders.Abstractions",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "Microsoft.Extensions.Hosting.Abstractions",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "Microsoft.Extensions.Logging.Abstractions",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "Microsoft.Extensions.Options",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "Microsoft.Extensions.Primitives",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "Microsoft.Web.WebView2",
+                                 "license":  "BSD-3-Clause",
+                                 "url":  "https://aka.ms/webview"
+                             },
+                             {
+                                 "name":  "ModelContextProtocol",
+                                 "license":  "Apache-2.0",
+                                 "url":  "https://csharp.sdk.modelcontextprotocol.io/"
+                             },
+                             {
+                                 "name":  "ModelContextProtocol.Core",
+                                 "license":  "Apache-2.0",
+                                 "url":  "https://csharp.sdk.modelcontextprotocol.io/"
+                             },
+                             {
+                                 "name":  "SQLite",
+                                 "license":  "Public domain",
+                                 "url":  "https://sqlite.org/"
+                             },
+                             {
+                                 "name":  "SQLitePCLRaw.bundle_e_sqlite3",
+                                 "license":  "Apache-2.0",
+                                 "url":  "https://www.nuget.org/packages/SQLitePCLRaw.bundle_e_sqlite3"
+                             },
+                             {
+                                 "name":  "SQLitePCLRaw.config.e_sqlite3",
+                                 "license":  "Apache-2.0",
+                                 "url":  "https://www.nuget.org/packages/SQLitePCLRaw.config.e_sqlite3"
+                             },
+                             {
+                                 "name":  "SQLitePCLRaw.core",
+                                 "license":  "Apache-2.0",
+                                 "url":  "https://www.nuget.org/packages/SQLitePCLRaw.core"
+                             },
+                             {
+                                 "name":  "SQLitePCLRaw.provider.e_sqlite3",
+                                 "license":  "Apache-2.0",
+                                 "url":  "https://www.nuget.org/packages/SQLitePCLRaw.provider.e_sqlite3"
+                             },
+                             {
+                                 "name":  "System.Diagnostics.DiagnosticSource",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "System.Numerics.Tensors",
+                                 "license":  "MIT",
+                                 "url":  "https://dot.net/"
+                             },
+                             {
+                                 "name":  "chartjs",
+                                 "license":  "MIT",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "d3",
+                                 "license":  "Apache-2.0",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "highlight",
+                                 "license":  "See file",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "katex",
+                                 "license":  "MIT",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "lodash",
+                                 "license":  "See file",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "lucide-react",
+                                 "license":  "MIT",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "mathjs",
+                                 "license":  "Apache-2.0",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "mermaid",
+                                 "license":  "MIT",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "NanumGothicCoding",
+                                 "license":  "SIL OFL 1.1",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "papaparse",
+                                 "license":  "MIT",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "react",
+                                 "license":  "MIT",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "recharts",
+                                 "license":  "MIT",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "sucrase",
+                                 "license":  "Apache-2.0",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "tailwind",
+                                 "license":  "MIT",
+                                 "url":  null
+                             },
+                             {
+                                 "name":  "three",
+                                 "license":  "MIT",
+                                 "url":  null
+                             }
+                         ],
     "BigCleaner":  [
                        {
                            "name":  ".NET Runtime / WPF",
