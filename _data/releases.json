@@ -687,6 +687,14 @@
                                "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSequenceDiagram-v1.0.1/BigSequenceDiagram-1.0.1-win-x64.zip",
                                "released":  "2026-12-14"
                            },
+    "BigService":  {
+                       "version":  "1.0.0",
+                       "zip":  "BigService-1.0.0-win-x64.zip",
+                       "size":  66362647,
+                       "sha256":  "ac39fb54b3c45660e0ca2f2d89aadf7c34fd6ba28ac518519391d556fe23b682",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigService-v1.0.0/BigService-1.0.0-win-x64.zip",
+                       "released":  "2026-12-14"
+                   },
     "BigSort":  {
                     "version":  "1.0.0",
                     "zip":  "BigSort-1.0.0-win-x64.zip",

@@ -3025,6 +3025,42 @@
     - path: '%ProgramData%\BigUninstall\BACKUP'
       text: { ko: "정리할 때 지운 파일·폴더와 레지스트리 백업을 정리마다 한 폴더(manifest.json 포함)에 보관해요. '백업·복원'에서 폴더를 바꿀 수 있어요. 지우면 그 정리는 되돌릴 수 없어요. '백업·복원'의 '백업 삭제'로 지우는 것이 안전해요.", en: "Files, folders and registry backups removed during each cleanup, one folder per cleanup (with manifest.json). The folder can be changed in 'Backup / restore'. Deleting it makes those cleanups impossible to undo; use 'Delete backup' in 'Backup / restore' instead." }
 
+- name: BigService
+  category: desktop
+  summary: { ko: "Windows 서비스·드라이버를 살펴보고 영향을 확인한 뒤 바꾸고 되돌리기", en: "Inspect Windows services and drivers, see the impact before changing them, and undo changes" }
+  tagline: { ko: "바꾸기 전에 영향을 보여 주고, 바꾼 것은 기록해 되돌려요", en: "Shows the impact before a change, and records every change so it can be undone" }
+  intro: { ko: "BigService는 Windows 서비스와 드라이버를 한 목록에서 보고 시작·중지하거나 시작 유형을 바꾸는 프로그램이에요. 서비스 제어 관리자(SCM)와 레지스트리에서 구성, 트리거, 실패 동작, 의존 관계, 실행 파일 서명까지 읽어 보여 줘요. 시작 유형을 바꾸기 전에 이 서비스를 필요로 하는 서비스와 트리거로 저절로 시작될 수 있는지를 알려 주고, 부팅·시스템 드라이버처럼 잘못 바꾸면 Windows가 부팅하지 못할 수 있는 항목은 이름을 직접 입력해야 바꿀 수 있어요. 앱이 바꾼 것은 모두 일지에 남아 원래 값으로 되돌릴 수 있어요. 관리자 권한으로 실행되고, 인터넷에 접속하지 않아요.", en: "BigService lists Windows services and drivers in one place and lets you start, stop or change their start mode. It reads configuration, triggers, failure actions, dependencies and binary signatures from the Service Control Manager (SCM) and the registry. Before a start mode change it shows which services need this one and whether a trigger can still start it by itself, and items such as boot or system drivers, where a wrong change can leave Windows unable to boot, can only be changed after typing the name exactly. Every change the app makes is recorded in a journal and can be set back to its original value. It runs as administrator and does not connect to the internet." }
+  features:
+    - title: { ko: "서비스·드라이버 목록", en: "Services and drivers" }
+      text: { ko: "서비스와 드라이버를 이름·표시 이름·종류·시작 유형·상태·점검 결과로 보여 줘요. 이름이나 실행 경로 일부로 찾고, '서비스만', '드라이버만', '점검 문제 있음', '위험 항목'으로 거를 수 있어요. 사용자별 서비스 템플릿과 인스턴스도 구분해 보여 줘요.", en: "Services and drivers are shown with name, display name, kind, start mode, state and findings. Search by part of a name or image path, and filter by Services only, Drivers only, With findings or Risky items. Per-user service templates and instances are shown separately." }
+    - title: { ko: "자세한 구성", en: "Full configuration" }
+      text: { ko: "항목을 고르면 실행 계정, 실행 경로, 서비스 DLL, 서명, 오류 제어, 로드 순서 그룹, 보호 수준, 서비스 SID, 필요 권한, 트리거, 실패 동작, 의존 관계(직접·간접), 보안 설명자(DACL)를 보여 줘요.", en: "Select an item to see its account, image path, service DLL, signature, error control, load order group, protection level, service SID, required privileges, triggers, failure actions, dependencies (direct and indirect) and security descriptor (DACL)." }
+    - title: { ko: "점검", en: "Findings" }
+      text: { ko: "따옴표 없는 공백 경로, 실행 파일 없음, 서명 없음·서명 무효, 실패 시 명령 실행을 찾아 표시해요. 서명은 파일과 카탈로그 서명을 모두 확인하고, 폐기 확인을 위해 인터넷에 접속하지 않아요.", en: "Unquoted paths with spaces, missing binaries, unsigned or invalid signatures and run-a-command failure actions are flagged. Both file and catalog signatures are checked, without going online for revocation." }
+    - title: { ko: "바꾸기 전 영향 미리 보기", en: "Impact preview" }
+      text: { ko: "시작 유형을 바꿀 때 이 서비스를 필요로 하는 서비스 목록과, 사용 안 함으로 바꾸면 시작하지 못하는 서비스 수, 시작 트리거가 있는지를 먼저 보여 줘요. 부팅·시스템 시작 드라이버나 오류 제어가 '치명적'인 항목은 강한 경고와 함께 이름을 그대로 입력해야 바뀌어요.", en: "When changing a start mode, it first shows the services that need this one, how many would fail to start if it were disabled, and whether it has a start trigger. Boot- or system-start drivers and items whose error control is Critical show a strong warning and change only after you type the name exactly." }
+    - title: { ko: "변경 일지와 되돌리기", en: "Change journal and undo" }
+      text: { ko: "앱이 바꾼 시작 유형과 지연된 시작 설정을 일지에 남기고, '이력'에서 골라 원래 값으로 되돌려요. 그 뒤에 다른 곳에서 다시 바뀌었으면 지금 값을 덮어쓰지 않아요.", en: "Start mode and delayed-start changes made by the app are recorded in a journal, and you can pick one in History to set it back. If the value was changed again elsewhere since then, the current value is not overwritten." }
+    - title: { ko: "Windows 이벤트 이력", en: "Windows event history" }
+      text: { ko: "'이력'에서 앱 변경과 함께 SCM 이벤트(시작 유형 변경, 서비스 설치, 예기치 않은 종료, 시작 실패)를 최근 7·30·90일이나 전체 기간으로 보여 줘요. 다른 프로그램이 바꾼 것도 확인할 수 있어요.", en: "History shows SCM events (start mode changes, service installs, unexpected terminations and start failures) together with the app's own changes, for the last 7, 30 or 90 days or all time, so changes made by other programs show up too." }
+    - title: { ko: "CSV 내보내기와 화면 설정", en: "CSV export and display" }
+      text: { ko: "지금 목록을 CSV 파일로 저장해요. 한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대를 지원해요.", en: "Save the current list as a CSV file. Korean or English UI, dark or light theme and Ctrl +/− zoom are supported." }
+  howto:
+    - title: { ko: "실행하기", en: "Start it" }
+      text: { ko: "BigService.exe를 실행하고 UAC 확인 창에서 허용하세요. 목록을 읽은 뒤 실행 파일 서명을 확인해요.", en: "Run BigService.exe and allow the UAC prompt. It reads the list and then checks binary signatures." }
+    - title: { ko: "살펴보기", en: "Look around" }
+      text: { ko: "'찾기' 칸이나 보기 목록으로 좁히고, 항목을 고르면 오른쪽에 구성·트리거·실패 동작·의존 관계가 나와요.", en: "Narrow the list with Search or the view list, and select an item to see its configuration, triggers, failure actions and dependencies on the right." }
+    - title: { ko: "바꾸기", en: "Change" }
+      text: { ko: "'시작'·'중지'로 제어하거나 '시작 유형 변경'(Ctrl+M)에서 영향을 확인한 뒤 새 시작 유형을 고르고 '변경'을 누르세요.", en: "Use Start and Stop, or open Change start mode (Ctrl+M), check the impact, pick the new start mode and click Change." }
+    - title: { ko: "되돌리기", en: "Undo" }
+      text: { ko: "'이력'(Ctrl+H)에서 앱 변경 항목을 골라 '되돌리기'를 누르면 원래 시작 유형으로 돌아가요.", en: "In History (Ctrl+H), select an app change and click Undo to restore the original start mode." }
+  uses: { ko: ["어떤 서비스를 꺼도 되는지 영향을 먼저 확인하고 싶을 때", "서명 없는 드라이버나 따옴표 없는 경로 같은 문제를 찾고 싶을 때", "누가 언제 서비스 시작 유형을 바꿨는지 확인하고, 바꾼 것을 되돌리고 싶을 때"], en: ["When you want to check the impact before turning a service off", "When you want to find problems such as unsigned drivers or unquoted paths", "When you want to see who changed a service's start mode and when, and undo it"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigService.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 이력 기간을 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigService.json.broken-시각 이름으로 남겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position and history period. Deleting it resets these settings. If the file is corrupted, it is kept as BigService.json.broken-time and the app starts with default settings." }
+    - path: '[exe]\CONFIGURATION\BigServiceJournal.json'
+      text: { ko: "앱이 바꾼 시작 유형의 원래 값과 새 값을 기록한 변경 일지예요. 지우면 그 변경은 되돌릴 수 없어요.", en: "The change journal with the original and new start modes of every change the app made. Deleting it makes those changes impossible to undo." }
+
 - name: BigEnv
   category: desktop
   summary: { ko: "Windows 환경 변수와 PATH를 진단하며 고치는 편집기", en: "An editor that diagnoses and edits Windows environment variables and PATH" }
