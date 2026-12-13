@@ -136,11 +136,11 @@
                           "released":  "2026-12-13"
                       },
     "BigCSV":  {
-                   "version":  "1.0.1",
-                   "zip":  "BigCSV-1.0.1-win-x64.zip",
-                   "size":  59871289,
-                   "sha256":  "5d6e8110cbe075e78bcf8f51480c17f6e0f6ad71fc534e75e9c9928273f8f093",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCSV-v1.0.1/BigCSV-1.0.1-win-x64.zip",
+                   "version":  "1.0.2",
+                   "zip":  "BigCSV-1.0.2-win-x64.zip",
+                   "size":  59872292,
+                   "sha256":  "84a67fa5832787fa54b3852b11ef85beaf2a672a8d5ea6e436037cef6cad9dd2",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCSV-v1.0.2/BigCSV-1.0.2-win-x64.zip",
                    "released":  "2026-12-13"
                },
     "BigCURL":  {
