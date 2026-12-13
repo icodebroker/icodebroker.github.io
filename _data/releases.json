@@ -544,12 +544,12 @@
                     "released":  "2026-12-13"
                 },
     "BigPlayer":  {
-                      "version":  "1.0.2",
-                      "zip":  "BigPlayer-1.0.2-win-x64.zip",
-                      "size":  107214455,
-                      "sha256":  "481b634dda2290efb4c2c1218b73fad02cf540e30e7097eda50200dea0133544",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPlayer-v1.0.2/BigPlayer-1.0.2-win-x64.zip",
-                      "released":  "2026-12-12"
+                      "version":  "1.0.3",
+                      "zip":  "BigPlayer-1.0.3-win-x64.zip",
+                      "size":  107215125,
+                      "sha256":  "68c21eefc91a89e99a6933aef97032145dacca3af6c89a09d071a25dc61b7df2",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPlayer-v1.0.3/BigPlayer-1.0.3-win-x64.zip",
+                      "released":  "2026-12-13"
                   },
     "BigPort":  {
                     "version":  "1.0.0",
