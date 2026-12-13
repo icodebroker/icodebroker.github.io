@@ -128,11 +128,11 @@
                      "released":  "2026-11-29"
                  },
     "BigContourMap":  {
-                          "version":  "1.0.1",
-                          "zip":  "BigContourMap-1.0.1-win-x64.zip",
-                          "size":  61855996,
-                          "sha256":  "85dbac22b547d9239b90cb85e5f4a00b6a0ba11e7e8befdbb9585649015eac11",
-                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigContourMap-v1.0.1/BigContourMap-1.0.1-win-x64.zip",
+                          "version":  "1.0.2",
+                          "zip":  "BigContourMap-1.0.2-win-x64.zip",
+                          "size":  61855970,
+                          "sha256":  "05f7c4046d74a881e313f874894605a95eced7f2e8f9ee4488695ad35385e711",
+                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigContourMap-v1.0.2/BigContourMap-1.0.2-win-x64.zip",
                           "released":  "2026-12-13"
                       },
     "BigCSV":  {
