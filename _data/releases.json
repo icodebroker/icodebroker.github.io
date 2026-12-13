@@ -256,11 +256,11 @@
                         "released":  "2026-12-05"
                     },
     "BigFolderBackup":  {
-                            "version":  "1.0.1",
-                            "zip":  "BigFolderBackup-1.0.1-win-x64.zip",
-                            "size":  60213898,
-                            "sha256":  "404cbf756877e851dfc9d76eac29212e5f1499910b831dee9b39bd9d47463db0",
-                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFolderBackup-v1.0.1/BigFolderBackup-1.0.1-win-x64.zip",
+                            "version":  "1.0.2",
+                            "zip":  "BigFolderBackup-1.0.2-win-x64.zip",
+                            "size":  60214041,
+                            "sha256":  "be13527b7d65f9dbdf346dd4636482c2009f09ff8d66faf537eda1c586341c55",
+                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFolderBackup-v1.0.2/BigFolderBackup-1.0.2-win-x64.zip",
                             "released":  "2026-12-13"
                         },
     "BigFont":  {
