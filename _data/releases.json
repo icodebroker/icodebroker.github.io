@@ -776,11 +776,11 @@
                    "released":  "2026-11-30"
                },
     "BigTrace":  {
-                     "version":  "1.0.1",
-                     "zip":  "BigTrace-1.0.1-win-x64.zip",
-                     "size":  66661031,
-                     "sha256":  "f65b98f815e89aa4062a535bafb6bd4307895460506ad524f661c197a0e168d3",
-                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTrace-v1.0.1/BigTrace-1.0.1-win-x64.zip",
+                     "version":  "1.0.2",
+                     "zip":  "BigTrace-1.0.2-win-x64.zip",
+                     "size":  66661226,
+                     "sha256":  "3f7cbe7f7ce912cd781cfb25acb17f3953d6b178d793d66ad8d537dcd58b0f8b",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTrace-v1.0.2/BigTrace-1.0.2-win-x64.zip",
                      "released":  "2026-12-13"
                  },
     "BigUninstall":  {
