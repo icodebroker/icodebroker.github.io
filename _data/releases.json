@@ -752,12 +752,12 @@
                      "released":  "2026-12-05"
                  },
     "BigSubtitle":  {
-                        "version":  "1.0.1",
-                        "zip":  "BigSubtitle-1.0.1-win-x64.zip",
-                        "size":  113372898,
-                        "sha256":  "346c4b4d2d0a0ec5faac486c5e2cac161e4c6ce3224d17916838b0cd7a3d9682",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSubtitle-v1.0.1/BigSubtitle-1.0.1-win-x64.zip",
-                        "released":  "2026-12-12"
+                        "version":  "1.0.2",
+                        "zip":  "BigSubtitle-1.0.2-win-x64.zip",
+                        "size":  113373164,
+                        "sha256":  "4c3fb14c0d39e2d05e0220de2f4276d935237367a2f520fb399765bae2d1ff20",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSubtitle-v1.0.2/BigSubtitle-1.0.2-win-x64.zip",
+                        "released":  "2026-12-13"
                     },
     "BigTextReader":  {
                           "version":  "1.0.0",
