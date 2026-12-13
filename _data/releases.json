@@ -784,11 +784,11 @@
                      "released":  "2026-12-13"
                  },
     "BigUninstall":  {
-                         "version":  "1.0.0",
-                         "zip":  "BigUninstall-1.0.0-win-x64.zip",
-                         "size":  66332765,
-                         "sha256":  "b3aa427402a1d2e0bc4ec75b6d9a8f94365c54193e3e5ac5126389ec81c8193a",
-                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigUninstall-v1.0.0/BigUninstall-1.0.0-win-x64.zip",
+                         "version":  "1.0.1",
+                         "zip":  "BigUninstall-1.0.1-win-x64.zip",
+                         "size":  66332919,
+                         "sha256":  "6fd556cde599f89398f23dedeb41fc49d9c571d4032a9e2ba1c6be378f079153",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigUninstall-v1.0.1/BigUninstall-1.0.1-win-x64.zip",
                          "released":  "2026-12-13"
                      },
     "BigVideo":  {
