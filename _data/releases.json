@@ -504,11 +504,11 @@
                    "released":  "2026-12-12"
                },
     "BigPacket":  {
-                      "version":  "1.0.1",
-                      "zip":  "BigPacket-1.0.1-win-x64.zip",
-                      "size":  62364855,
-                      "sha256":  "926302a9edfe75c52d1c98345fa3753aaac442c16c6cb66809585001fec958e2",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPacket-v1.0.1/BigPacket-1.0.1-win-x64.zip",
+                      "version":  "1.0.2",
+                      "zip":  "BigPacket-1.0.2-win-x64.zip",
+                      "size":  62365183,
+                      "sha256":  "ef9a1e4c62b79a28b8aac7233bb317b62d2f93b150dd6bb1ddc5228f3e5c140e",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPacket-v1.0.2/BigPacket-1.0.2-win-x64.zip",
                       "released":  "2026-12-13"
                   },
     "BigPainter":  {
