@@ -624,12 +624,12 @@
                      "released":  "2026-11-29"
                  },
     "BigRegistry":  {
-                        "version":  "1.0.1",
-                        "zip":  "BigRegistry-1.0.1-win-x64.zip",
-                        "size":  66338279,
-                        "sha256":  "89f12e2562d01316c0985b2cd6a8427d7b99063d216d8d8a59cf867da37b7447",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRegistry-v1.0.1/BigRegistry-1.0.1-win-x64.zip",
-                        "released":  "2026-12-12"
+                        "version":  "1.0.2",
+                        "zip":  "BigRegistry-1.0.2-win-x64.zip",
+                        "size":  66338406,
+                        "sha256":  "2d52e2826df7b165031768af3f4c705fe5073b4f0cdf410c1073ff349cdc62a5",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRegistry-v1.0.2/BigRegistry-1.0.2-win-x64.zip",
+                        "released":  "2026-12-13"
                     },
     "BigRemote":  {
                       "version":  "1.0.0",
