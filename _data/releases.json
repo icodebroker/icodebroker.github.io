@@ -168,12 +168,12 @@
                          "released":  "2026-11-18"
                      },
     "BigDiff":  {
-                    "version":  "1.0.2",
-                    "zip":  "BigDiff-1.0.2-win-x64.zip",
-                    "size":  66306018,
-                    "sha256":  "042547252fd8ad020709468c7c57a9e6b3801e68f1fe1d90c7a26c5198c4fc32",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDiff-v1.0.2/BigDiff-1.0.2-win-x64.zip",
-                    "released":  "2026-12-12"
+                    "version":  "1.0.3",
+                    "zip":  "BigDiff-1.0.3-win-x64.zip",
+                    "size":  66306211,
+                    "sha256":  "e21b8616d5e5df451779ef45d47fd5830c8f45f13cb4d54b491ad89dd5698670",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDiff-v1.0.3/BigDiff-1.0.3-win-x64.zip",
+                    "released":  "2026-12-13"
                 },
     "BigDisk":  {
                     "version":  "1.0.0",
