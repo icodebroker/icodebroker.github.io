@@ -640,12 +640,12 @@
                       "released":  "2026-11-18"
                   },
     "BigRename":  {
-                      "version":  "1.0.1",
-                      "zip":  "BigRename-1.0.1-win-x64.zip",
-                      "size":  66638351,
-                      "sha256":  "3c9947c3566137eed7f2c61a82b2f9410063b67681ac87247fdfcf7fd35e6572",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRename-v1.0.1/BigRename-1.0.1-win-x64.zip",
-                      "released":  "2026-12-12"
+                      "version":  "1.0.2",
+                      "zip":  "BigRename-1.0.2-win-x64.zip",
+                      "size":  66638736,
+                      "sha256":  "b94c3555e0a963a5568b58d1ccd7122d9a869485df14ff5573ccda5f0dd67984",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRename-v1.0.2/BigRename-1.0.2-win-x64.zip",
+                      "released":  "2026-12-13"
                   },
     "BigS3":  {
                   "version":  "1.0.2",
