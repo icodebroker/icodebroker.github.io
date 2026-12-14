@@ -117,6 +117,19 @@ function Get-PackageLicense([string]$name, [string]$version)
         'Microsoft.ML.OnnxRuntime.Managed' = 'MIT'
         'ParagonClipper'                   = 'BSL-1.0'
         'CI.Microsoft.Terminal.Wpf'        = 'MIT'
+        # 아래 둘은 nuspec이 license type="file"이라 licenseUrl이 aka.ms/deprecateLicenseUrl로만 나온다 (패키지의 license.txt·LICENSE).
+        'BruTile'                          = 'Apache-2.0'
+        'GeographicLib.NET'                = 'MIT'
+        # OpenTK 4.3.0 하위 패키지는 nuspec에 라이선스가 없다 (같은 버전 OpenTK 메타패키지는 MIT).
+        'OpenTK.Core'                      = 'MIT'
+        'OpenTK.Compute'                   = 'MIT'
+        'OpenTK.Graphics'                  = 'MIT'
+        'OpenTK.Input'                     = 'MIT'
+        'OpenTK.Mathematics'               = 'MIT'
+        'OpenTK.OpenAL'                    = 'MIT'
+        'OpenTK.Windowing.Common'          = 'MIT'
+        'OpenTK.Windowing.Desktop'         = 'MIT'
+        'OpenTK.Windowing.GraphicsLibraryFramework' = 'MIT'
     }
 
     $license    = $null

@@ -303,6 +303,14 @@
                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFTP-v1.0.1/BigFTP-1.0.1-win-x64.zip",
                    "released":  "2026-12-10"
                },
+    "BigGPSTracking":  {
+                           "version":  "1.0.0",
+                           "zip":  "BigGPSTracking-1.0.0-win-x64.zip",
+                           "size":  75076782,
+                           "sha256":  "bfcdcdbae9d50865618379e8f463f28a59426bad89bd6e4c7d7e610c3f34a983",
+                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGPSTracking-v1.0.0/BigGPSTracking-1.0.0-win-x64.zip",
+                           "released":  "2026-12-14"
+                       },
     "BigGraph":  {
                      "version":  "1.0.0",
                      "zip":  "BigGraph-1.0.0-win-x64.zip",

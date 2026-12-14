@@ -1295,6 +1295,193 @@
                        "url":  null
                    }
                ],
+    "BigGPSTracking":  [
+                           {
+                               "name":  ".NET Runtime / WPF",
+                               "license":  "MIT",
+                               "url":  "https://github.com/dotnet/runtime"
+                           },
+                           {
+                               "name":  "BruTile",
+                               "license":  "Apache-2.0",
+                               "url":  "https://github.com/BruTile/BruTile"
+                           },
+                           {
+                               "name":  "ExCSS",
+                               "license":  "MIT",
+                               "url":  "https://github.com/TylerBrinks/ExCSS"
+                           },
+                           {
+                               "name":  "GeographicLib.NET",
+                               "license":  "MIT",
+                               "url":  "https://github.com/noelex/GeographicLib.NET"
+                           },
+                           {
+                               "name":  "HarfBuzzSharp",
+                               "license":  "MIT",
+                               "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                           },
+                           {
+                               "name":  "HarfBuzzSharp.NativeAssets.Win32",
+                               "license":  "MIT",
+                               "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                           },
+                           {
+                               "name":  "Mapsui",
+                               "license":  "MIT",
+                               "url":  "https://github.com/Mapsui/Mapsui"
+                           },
+                           {
+                               "name":  "Mapsui.Nts",
+                               "license":  "MIT",
+                               "url":  "https://github.com/Mapsui/Mapsui"
+                           },
+                           {
+                               "name":  "Mapsui.Rendering.Skia",
+                               "license":  "MIT",
+                               "url":  "https://github.com/Mapsui/Mapsui"
+                           },
+                           {
+                               "name":  "Mapsui.Tiling",
+                               "license":  "MIT",
+                               "url":  "https://github.com/Mapsui/Mapsui"
+                           },
+                           {
+                               "name":  "Mapsui.Wpf",
+                               "license":  "MIT",
+                               "url":  "https://github.com/Mapsui/Mapsui"
+                           },
+                           {
+                               "name":  "NetTopologySuite",
+                               "license":  "BSD-3-Clause",
+                               "url":  "https://www.nuget.org/packages/NetTopologySuite"
+                           },
+                           {
+                               "name":  "NetTopologySuite.Features",
+                               "license":  "BSD-3-Clause",
+                               "url":  "https://www.nuget.org/packages/NetTopologySuite.Features"
+                           },
+                           {
+                               "name":  "NetTopologySuite.IO.GeoJSON4STJ",
+                               "license":  "BSD-3-Clause",
+                               "url":  "https://www.nuget.org/packages/NetTopologySuite.IO.GeoJSON4STJ"
+                           },
+                           {
+                               "name":  "OpenTK",
+                               "license":  "MIT",
+                               "url":  "https://github.com/opentk/opentk"
+                           },
+                           {
+                               "name":  "OpenTK.Compute",
+                               "license":  "MIT",
+                               "url":  "https://www.nuget.org/packages/OpenTK.Compute"
+                           },
+                           {
+                               "name":  "OpenTK.Core",
+                               "license":  "MIT",
+                               "url":  "https://www.nuget.org/packages/OpenTK.Core"
+                           },
+                           {
+                               "name":  "OpenTK.GLWpfControl",
+                               "license":  "MIT",
+                               "url":  "https://www.opentk.net"
+                           },
+                           {
+                               "name":  "OpenTK.Graphics",
+                               "license":  "MIT",
+                               "url":  "https://www.nuget.org/packages/OpenTK.Graphics"
+                           },
+                           {
+                               "name":  "OpenTK.Input",
+                               "license":  "MIT",
+                               "url":  "https://www.nuget.org/packages/OpenTK.Input"
+                           },
+                           {
+                               "name":  "OpenTK.Mathematics",
+                               "license":  "MIT",
+                               "url":  "https://www.nuget.org/packages/OpenTK.Mathematics"
+                           },
+                           {
+                               "name":  "OpenTK.OpenAL",
+                               "license":  "MIT",
+                               "url":  "https://www.nuget.org/packages/OpenTK.OpenAL"
+                           },
+                           {
+                               "name":  "OpenTK.redist.glfw",
+                               "license":  "Zlib",
+                               "url":  "https://www.glfw.org/"
+                           },
+                           {
+                               "name":  "OpenTK.Windowing.Common",
+                               "license":  "MIT",
+                               "url":  "https://www.nuget.org/packages/OpenTK.Windowing.Common"
+                           },
+                           {
+                               "name":  "OpenTK.Windowing.Desktop",
+                               "license":  "MIT",
+                               "url":  "https://www.nuget.org/packages/OpenTK.Windowing.Desktop"
+                           },
+                           {
+                               "name":  "OpenTK.Windowing.GraphicsLibraryFramework",
+                               "license":  "MIT",
+                               "url":  "https://www.nuget.org/packages/OpenTK.Windowing.GraphicsLibraryFramework"
+                           },
+                           {
+                               "name":  "ShimSkiaSharp",
+                               "license":  "MIT",
+                               "url":  "https://github.com/wieslawsoltes/Svg.Skia"
+                           },
+                           {
+                               "name":  "SkiaSharp",
+                               "license":  "MIT",
+                               "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                           },
+                           {
+                               "name":  "SkiaSharp.HarfBuzz",
+                               "license":  "MIT",
+                               "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                           },
+                           {
+                               "name":  "SkiaSharp.NativeAssets.Win32",
+                               "license":  "MIT",
+                               "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                           },
+                           {
+                               "name":  "SkiaSharp.Views.Desktop.Common",
+                               "license":  "MIT",
+                               "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                           },
+                           {
+                               "name":  "SkiaSharp.Views.WPF",
+                               "license":  "MIT",
+                               "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                           },
+                           {
+                               "name":  "Svg.Custom",
+                               "license":  "MS-PL",
+                               "url":  "https://github.com/wieslawsoltes/Svg.Skia"
+                           },
+                           {
+                               "name":  "Svg.Model",
+                               "license":  "MIT",
+                               "url":  "https://github.com/wieslawsoltes/Svg.Skia"
+                           },
+                           {
+                               "name":  "Svg.Skia",
+                               "license":  "MIT",
+                               "url":  "https://github.com/wieslawsoltes/Svg.Skia"
+                           },
+                           {
+                               "name":  "Topten.RichTextKit",
+                               "license":  "Apache-2.0",
+                               "url":  "https://github.com/toptensoftware/richtextkit"
+                           },
+                           {
+                               "name":  "NanumGothicCoding",
+                               "license":  "SIL OFL 1.1",
+                               "url":  null
+                           }
+                       ],
     "BigGraph":  [
                      {
                          "name":  ".NET Runtime / WPF",

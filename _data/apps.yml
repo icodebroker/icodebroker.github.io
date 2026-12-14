@@ -3507,6 +3507,44 @@
       text: { ko: "'데이터 갱신 확인'으로 받은 역 목록이에요. 지워도 다음에 확인할 때 다시 받아요.", en: "Station lists downloaded by 'Check for Data Updates'. Safe to delete; they are downloaded again at the next check." }
   screenshot_credit: { ko: "노선도 데이터: 역 좌표·영문명·노선 색 © OpenStreetMap contributors (ODbL 1.0), 역 순서·운행 노선 국토교통부 도시철도 노선별 경유역 정보(공공데이터포털).", en: "Map data: station coordinates, English names and line colors © OpenStreetMap contributors (ODbL 1.0); station order and services from the MOLIT urban railway route station data (data.go.kr)." }
 
+- name: BigGPSTracking
+  category: desktop
+  summary: { ko: "GPX·NMEA·KML/KMZ·FIT 궤적을 브이월드 지도에 그려 보는 GPS 궤적 뷰어", en: "A GPS track viewer that draws GPX, NMEA, KML/KMZ and FIT tracks on VWorld maps" }
+  tagline: { ko: "여러 기록을 한 지도에 겹쳐 보고, 튀는 점과 머문 곳까지 찾아요", en: "Overlay many recordings on one map and find outliers and stays" }
+  intro: { ko: "BigGPSTracking은 휴대폰 앱, GPS 수신기, 스포츠 시계가 남긴 GPX, NMEA, KML/KMZ, FIT 파일을 열어 궤적을 브이월드 지도 위에 그려 주는 프로그램이에요. 파일마다 그룹 색으로 나누거나, 시간대(한국 표준시)나 경과 시간에 따라 색을 입혀 볼 수 있어요. 기록이 끊긴 곳, 터무니없이 튀는 점, 오래 머문 곳을 찾아 보정 보기로 보여 주고, 원본 파일은 바꾸지 않아요. 배경 지도는 브이월드 오픈 API 인증키를 넣어야 보이고, 키가 없어도 궤적은 볼 수 있어요. 지도 타일 말고는 인터넷에 접속하지 않아요.", en: "BigGPSTracking opens GPX, NMEA, KML/KMZ and FIT files from phone apps, GPS receivers and sports watches and draws the tracks on VWorld maps. Color them by group (one per file), by time of day (Korea Standard Time) or by elapsed time. It finds gaps, implausible jumps and places where you stayed, and shows them in a corrected view without changing the original files. The base map needs a VWorld Open API key; without one you can still see the tracks. It connects to the internet only for map tiles." }
+  features:
+    - title: { ko: "네 가지 형식", en: "Four formats" }
+      text: { ko: "GPX 1.0/1.1, NMEA(RMC·GGA), KML/KMZ(gx:Track 포함), FIT를 읽어요. 여러 파일을 한 번에 열거나 창에 끌어다 놓을 수 있고, 체크섬 불일치·측위 안 됨·시간대 없는 시각처럼 건너뛴 입력은 이유별 개수로 알려 줘요.", en: "Reads GPX 1.0/1.1, NMEA (RMC and GGA), KML/KMZ (including gx:Track) and FIT. Open several files at once or drag them onto the window, and skipped input such as checksum mismatches, no fix or times without a time zone is counted by reason." }
+    - title: { ko: "브이월드 배경 지도", en: "VWorld base maps" }
+      text: { ko: "기본 지도, 흰색 지도, 야간 지도, 위성 영상 중에서 골라요. 궤적을 다 보이게 맞추는 '전체 보기'와 마우스 휠 확대·축소를 지원해요.", en: "Choose the standard, white, night or satellite map. Fit shows every track at once, and the mouse wheel zooms in and out." }
+    - title: { ko: "그룹·시간대·경과 시간 색", en: "Group, time-of-day and elapsed-time colors" }
+      text: { ko: "파일마다 그룹 색을 정하거나(색각 이상에서도 구분되는 Okabe-Ito 색 먼저), 한국 표준시 기준 시간대나 그룹마다의 경과 시간으로 선 색을 바꿔요. 시각이 없는 구간은 점선으로 그려요.", en: "Give each file a group color (Okabe-Ito colors, distinguishable with color vision deficiency, come first), or color the line by time of day in Korea Standard Time or by elapsed time per group. Sections without time are drawn as dashed lines." }
+    - title: { ko: "끊김·튀는 점·머문 곳", en: "Gaps, outliers and stays" }
+      text: { ko: "기록이 5분 넘게 없거나 1km 넘게 뛰면 선을 끊고, 350km/h보다 빠른 점은 튀는 점으로 빼고, 반경 200m 안에 20분 넘게 있던 곳은 머문 곳 한 점으로 묶어요(Li·Zheng 2008). 기준은 설정에서 바꿀 수 있어요.", en: "Lines are split where there is no record for over 5 minutes or a jump of over 1 km, points faster than 350 km/h are removed as outliers, and places within a 200 m radius for over 20 minutes become a single stay point (Li and Zheng 2008). The thresholds can be changed in Settings." }
+    - title: { ko: "그룹 요약", en: "Group summary" }
+      text: { ko: "그룹마다 점 개수, 거리, 구간과 끊김 수, 기록 기간(KST), 뺀 튀는 점과 머문 곳 수를 보여 주고, 그룹별로 숨기거나 닫을 수 있어요.", en: "Each group shows its point count, distance, segments and gaps, recording period (KST) and the numbers of removed outliers and stays, and can be hidden or closed on its own." }
+    - title: { ko: "화면 설정", en: "Display" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대를 지원해요.", en: "Korean or English UI, dark or light theme and Ctrl +/− zoom are supported." }
+  howto:
+    - title: { ko: "API 키 넣기", en: "Enter the API key" }
+      text: { ko: "브이월드 오픈 API에서 인증키를 받아 '설정 > API 키·품질 임계값'에 넣으세요. 키가 없으면 배경 지도 없이 궤적만 보여요.", en: "Get a key from the VWorld Open API and enter it in Settings > API key and quality thresholds. Without a key, tracks are shown without a base map." }
+    - title: { ko: "파일 열기", en: "Open files" }
+      text: { ko: "'파일 열기'를 누르거나 GPS 파일을 창에 끌어다 놓으세요. 파일마다 그룹이 하나씩 생겨요.", en: "Click Open files or drag GPS files onto the window. Each file becomes a group." }
+    - title: { ko: "색 기준 고르기", en: "Choose the coloring" }
+      text: { ko: "'색 기준'에서 그룹(파일), 시간대(KST), 경과 시간 중 하나를 고르세요. 그룹 색 칸을 누르면 색을 바꿀 수 있어요.", en: "Under Color by, choose group (file), time of day (KST) or elapsed time. Click a group's color box to change its color." }
+    - title: { ko: "보정 보기", en: "Corrected view" }
+      text: { ko: "'보정 보기'를 켜면 튀는 점을 빼고 머문 곳을 동그라미로 보여 줘요. 끄면 원본 점을 그대로 보여요.", en: "Turn on Corrected view to remove outliers and show stays as circles. Turn it off to see the original points." }
+  uses: { ko: ["여러 날의 산책·자전거·운전 기록을 한 지도에 겹쳐 보고 싶을 때", "GPS 기록에서 튀는 점이나 끊긴 곳을 찾고 싶을 때", "어디에 얼마나 오래 머물렀는지 확인하고 싶을 때"], en: ["When you want to overlay walks, rides or drives from several days on one map", "When you want to find jumps and gaps in GPS recordings", "When you want to see where you stayed and for how long"] }
+  apis_note: { ko: "브이월드(www.vworld.kr)에 회원가입·로그인한 뒤 오픈 API 인증키를 발급받아 BigGPSTracking의 '설정 > API 키·품질 임계값'에 넣으세요. 인증키 없이도 궤적은 볼 수 있어요.", en: "Sign up and log in at VWorld (www.vworld.kr), get an Open API key and enter it in BigGPSTracking under Settings > API key and quality thresholds. Tracks are shown even without a key." }
+  apis:
+    - name: { ko: "브이월드 오픈 API (WMTS 배경지도)", en: "VWorld Open API (WMTS base maps)" }
+      url: https://www.vworld.kr
+      use: { ko: "기본·흰색·야간 지도와 위성 영상 타일", en: "Standard, white and night map tiles and satellite imagery" }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigGPSTracking.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 배경 지도, 색 기준, 보정 보기, 품질 임계값과 브이월드 API 키를 저장해요. API 키는 암호화하지 않고 이 파일에만 저장해요. 파일이 깨져 있으면 BigGPSTracking.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, base map, coloring, corrected view, quality thresholds and the VWorld API key. The API key is stored unencrypted, only in this file. If the file is corrupted, it is moved to BigGPSTracking.json.broken-time and the app starts with default settings." }
+  screenshot_credit: { ko: "스크린샷 궤적: 한강 남쪽 둔치를 따라 만든 합성 GPX(실제 기록 아님). 배경 지도 © 브이월드(국토교통부).", en: "Screenshot track: a synthetic GPX made along the south bank of the Han River (not a real recording). Base map © VWorld (MOLIT, Korea)." }
+
 - name: BigLH
   category: desktop
   summary: { ko: "LH 분양·임대 공고 알리미", en: "LH sale and rental notice alerts" }
