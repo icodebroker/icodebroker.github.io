@@ -3939,3 +3939,39 @@
   data_files:
     - path: '[exe]\CONFIGURATION\BigLife.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 마지막으로 고른 탭과 파일 대화 상자의 마지막 폴더를 저장해요. 파일이 깨져 있으면 BigLife.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the last selected tab and the last folder of the file dialog. If the file is corrupted, it is moved to BigLife.json.broken-time and the app starts with default settings." }
+
+- name: BigNeural
+  category: algo
+  summary: { ko: "작은 신경망이 배우는 과정을 결정 경계와 역전파로 보여 주는 시각화 도구", en: "A visualizer that shows a small neural network learning through its decision boundary and backpropagation" }
+  tagline: { ko: "더 크게가 아니라 더 깊게, 작은 신경망의 학습을 한 단계씩 들여다봐요", en: "Not bigger but deeper: look into a small network's training one step at a time" }
+  intro: { ko: "BigNeural은 2차원 점을 두 부류로 나누는 작은 다층 퍼셉트론(MLP)이 학습하는 모습을 보여 주는 프로그램이에요. 신경망은 float64로 직접 구현했고, 같은 설정과 시드면 언제나 같은 결과가 나와요. 결정 경계와 구조도, 손실·층별 기울기 노름·활성값 분포 그래프를 보며 학습을 되감을 수 있고, 점 하나의 순전파와 역전파를 층마다 숫자로 펼쳐 보거나, 한 항목만 바꾼 두 신경망을 나란히 학습시킬 수 있어요. 계산은 PyTorch·scikit-learn 결과, 수치 미분 기울기 검사와 대조했어요. 인터넷에 접속하지 않아요.", en: "BigNeural shows a small multilayer perceptron (MLP) learning to split 2D points into two classes. The network is implemented directly in float64, and the same settings and seed always give the same result. Watch the decision boundary, the network diagram and charts of loss, per-layer gradient norms and activations, rewind training, unfold one point's forward and backward pass layer by layer in numbers, or train two networks that differ in one setting side by side. The math was checked against PyTorch and scikit-learn results and numerical gradient checks. It does not connect to the internet." }
+  features:
+    - title: { ko: "데이터와 신경망 구성", en: "Data and network setup" }
+      text: { ko: "XOR(사분면), 동심원, 나선, 가우시안 두 군집 데이터를 점 수·잡음·검증 비율·시드로 만들거나, 결정 경계에 마우스로 점을 직접 찍어요. 은닉층은 '8, 8'처럼 뉴런 수를 쉼표로 적고, 활성 함수(tanh·ReLU·시그모이드·선형), 손실(교차 엔트로피·평균 제곱 오차), 초기화(Xavier·He), 최적화기(SGD·모멘텀·Adam), 학습률, 배치 크기를 골라요.", en: "Generate XOR (quadrants), circles, spiral or two Gaussians data by point count, noise, validation ratio and seed, or draw your own points on the decision boundary with the mouse. Write hidden layers as comma-separated neuron counts like '8, 8', and pick the activation (tanh, ReLU, sigmoid, linear), loss (cross-entropy, mean squared error), initialization (Xavier, He), optimizer (SGD, momentum, Adam), learning rate and batch size." }
+    - title: { ko: "결정 경계와 구조도", en: "Decision boundary and diagram" }
+      text: { ko: "학습하는 동안 출력의 결정 경계가 바뀌는 모습을 보고, 구조도에서는 가중치의 부호를 색으로, 크기를 굵기로 보여 줘요. 은닉 뉴런을 누르면 그 뉴런의 활성 지도를 봐요.", en: "Watch the output's decision boundary change during training; the diagram shows each weight's sign by color and its size by thickness. Click a hidden neuron to see its activation map." }
+    - title: { ko: "진단 그래프와 경고", en: "Diagnostic charts and warnings" }
+      text: { ko: "학습·검증 손실, 층별 기울기 노름(log10), 층별 활성값 분포를 그려요. 발산, 기울기 소실·폭발, 죽은 ReLU를 알아채면 경고를 띄우고, 손실이 NaN이 되면 학습을 자동으로 멈춰요.", en: "Plots training and validation loss, per-layer gradient norms (log10) and per-layer activation histograms. Warns about divergence, vanishing or exploding gradients and dead ReLUs, and pauses automatically when the loss becomes NaN." }
+    - title: { ko: "타임라인 되감기", en: "Timeline rewind" }
+      text: { ko: "타임라인을 끌어 지난 단계의 경계와 그래프로 되돌아가 보고, '실시간'을 누르면 다시 최신 단계를 따라가요.", en: "Drag the timeline back to see the boundary and charts of an earlier step, and click Live to follow the latest step again." }
+    - title: { ko: "한 단계 해부와 기울기 검사", en: "Step anatomy and gradient check" }
+      text: { ko: "학습 점 하나를 골라 층마다 z = Wa + b, a = f(z), 손실, δ, ∂L/∂W가 차례로 나타나게 해요. '기울기 검사'는 그 점의 역전파 기울기를 5점 중심 차분과 대조해요.", en: "Pick one training point and reveal z = Wa + b, a = f(z), the loss, δ and ∂L/∂W layer by layer. Gradient check compares that point's backpropagated gradients with five-point central differences." }
+    - title: { ko: "나란히 비교", en: "Side-by-side comparison" }
+      text: { ko: "학습률, 최적화기, 활성 함수, 초기화, 배치 크기 중 한 항목만 다른 두 신경망을 같은 데이터와 시드로 함께 학습시켜 경계와 손실 곡선을 비교해요.", en: "Train two networks that differ in only one of learning rate, optimizer, activation, initialization or batch size, on the same data and seed, and compare their boundaries and loss curves." }
+    - title: { ko: "파일과 대조 기록", en: "Files and reference trace" }
+      text: { ko: "데이터를 CSV(x,y,label)로 열고 저장해요. 대조 기록을 JSON으로 내보내면 처음부터 다시 돌려 파라미터 해시가 화면과 같은지 확인하고, PyTorch와 대조할 수 있는 형태로 저장해요.", en: "Open and save data as CSV (x,y,label). Exporting a reference trace as JSON reruns training from the start, checks that the parameter hash matches the screen, and saves it in a form that can be compared with PyTorch." }
+    - title: { ko: "화면 설정", en: "Display" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대를 지원해요.", en: "Korean or English UI, dark or light theme and Ctrl +/− zoom are supported." }
+  howto:
+    - title: { ko: "데이터 만들기", en: "Make data" }
+      text: { ko: "학습 탭에서 데이터셋과 점 수·잡음을 정하고 '만들기'를 누르세요. 직접 찍으려면 '점 지우기'를 누른 뒤 결정 경계에서 왼쪽 클릭(파랑)·오른쪽 클릭(주황)으로 점을 찍어요.", en: "On the Train tab, choose a dataset, point count and noise and click Generate. To draw your own, click Clear points and then left-click (blue) or right-click (orange) on the decision boundary." }
+    - title: { ko: "신경망 정하기", en: "Set up the network" }
+      text: { ko: "은닉층, 활성 함수, 손실, 초기화, 최적화기, 학습률, 배치 크기를 정하고 '새로 만들기'를 누르세요.", en: "Set the hidden layers, activation, loss, initialization, optimizer, learning rate and batch size, then click Rebuild." }
+    - title: { ko: "학습하기", en: "Train" }
+      text: { ko: "'실행'으로 계속 학습하거나 '한 단계'로 한 걸음씩 진행해요. 속도를 바꾸고, 타임라인을 끌어 지난 단계를 다시 봐요.", en: "Click Run to keep training or One step to advance once. Change the speed and drag the timeline to revisit earlier steps." }
+    - title: { ko: "해부하고 비교하기", en: "Dissect and compare" }
+      text: { ko: "단계 해부 탭에서 학습 점 번호를 고르고 '다음'으로 계산을 한 줄씩 펼쳐 보세요. 비교 탭에서는 바꿀 항목과 A·B 값을 정하고 '새로 만들기'와 '실행'을 눌러요.", en: "On the Step anatomy tab, pick a training point and click Next to unfold the calculation line by line. On the Compare tab, choose what to change and the A and B values, then click Rebuild and Run." }
+  uses: { ko: ["역전파가 실제로 어떤 숫자를 계산하는지 한 단계씩 확인하고 싶을 때", "학습률·최적화기·활성 함수가 학습에 주는 차이를 직접 비교하고 싶을 때", "기울기 소실이나 죽은 ReLU 같은 학습 문제를 수업에서 보여 주고 싶을 때"], en: ["When you want to check, step by step, the actual numbers backpropagation computes", "When you want to compare how the learning rate, optimizer or activation changes training", "When you want to show training problems such as vanishing gradients or dead ReLUs in class"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigNeural.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 마지막으로 고른 탭과 파일 대화 상자의 마지막 폴더를 저장해요. 파일이 깨져 있으면 BigNeural.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the last selected tab and the last folder of the file dialog. If the file is corrupted, it is moved to BigNeural.json.broken-time and the app starts with default settings." }
