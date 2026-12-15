@@ -191,6 +191,14 @@
                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDiskSize-v1.0.0/BigDiskSize-1.0.0-win-x64.zip",
                         "released":  "2026-11-18"
                     },
+    "BigDNS":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigDNS-1.0.0-win-x64.zip",
+                   "size":  61391533,
+                   "sha256":  "59bef228f3257f140586a3710c5bab4d1302fa919565d7f5e6a6966c4e7fea8b",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDNS-v1.0.0/BigDNS-1.0.0-win-x64.zip",
+                   "released":  "2026-12-15"
+               },
     "BigDocker":  {
                       "version":  "1.0.0",
                       "zip":  "BigDocker-1.0.0-win-x64.zip",
