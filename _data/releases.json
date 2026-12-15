@@ -735,6 +735,14 @@
                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigService-v1.0.0/BigService-1.0.0-win-x64.zip",
                        "released":  "2026-12-14"
                    },
+    "BigSnap":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigSnap-1.0.0-win-x64.zip",
+                    "size":  71393403,
+                    "sha256":  "a3cb61be5e59d6650b036e1b619e98b3ed9f400952fd3d3e25ecf5f83aad314c",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSnap-v1.0.0/BigSnap-1.0.0-win-x64.zip",
+                    "released":  "2026-12-15"
+                },
     "BigSort":  {
                     "version":  "1.0.0",
                     "zip":  "BigSort-1.0.0-win-x64.zip",

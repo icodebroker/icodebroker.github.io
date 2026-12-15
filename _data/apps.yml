@@ -3339,6 +3339,44 @@
     - path: '[exe]\CONFIGURATION\BigTop.journal.json'
       text: { ko: "BigTop이 바꾼 창의 원래 상태를 바꾸기 전에 기록해요. 되돌릴 창이 없으면 지워지고, 남아 있으면 다음 실행 때 읽어 창을 원래대로 되돌려요.", en: "Records the original state of windows before BigTop changes them. It is deleted when nothing is left to restore; if it remains, the next run reads it and restores the windows." }
 
+- name: BigSnap
+  category: desktop
+  summary: { ko: "구역 프리셋으로 여러 창을 모니터별로 한 번에 배치하고, Shift+끌기로 구역에 붙이는 창 배치 도구", en: "A window layout tool that arranges many windows across monitors at once with zone presets and snaps them to zones with Shift+drag" }
+  tagline: { ko: "창을 더 크게가 아니라 더 가지런히 놓아요", en: "Lay out your windows neater, not just bigger" }
+  intro: { ko: "BigSnap은 모니터마다 화면을 구역으로 나눈 프리셋을 만들어 두고, 지금 열린 창들을 한 번에 그 구역에 배치하는 프로그램이에요. 프로세스 이름이나 제목으로 정한 규칙에 맞는 창을 먼저 제자리에 놓고 남은 구역은 앞에 있는 창부터 채우며, Shift를 누른 채 창을 끌면 구역이 나타나 원하는 칸에 붙일 수 있어요. 눈에 보이는 창 테두리를 기준으로 맞추고, 배율이 다른 모니터 사이에서도 정확히 놓이도록 두 번 배치한 뒤 실제 위치를 다시 읽어 결과를 알려 줘요. 창을 닫으면 알림 영역에 남아 계속 동작하고, 인터넷에 접속하지 않아요.", en: "BigSnap lets you build presets that divide each monitor into zones and then places all your open windows into those zones in one go. Windows matching rules you set by process name or title go to their zones first, and the remaining zones are filled front to back. Hold Shift while dragging a window to show the zones and drop it into the one you want. Windows are aligned by their visible frame, placed twice when they move between monitors with different scaling so they land exactly, and then read back to report the result. Closing the window keeps it running in the notification area, and it never connects to the internet." }
+  features:
+    - title: { ko: "구역 프리셋 편집기", en: "Zone preset editor" }
+      text: { ko: "좌우 2분할·3분할·위아래 2분할·4분할·6분할·주 화면 + 보조 2·가운데 집중 형식에서 시작해, 구역을 좌우·위아래로 나누거나 여러 구역을 합치고 경계를 끌어 크기를 바꿔요. 구역 사이와 화면 가장자리 간격(0~64픽셀)을 정하고, 프리셋을 여러 개 만들어 복제·이름 바꾸기·삭제하며 파일로 내보내고 가져올 수 있어요.", en: "Start from 2 columns, 3 columns, 2 rows, 4 grid, 6 grid, main + 2 side or center focus, then split zones left/right or top/bottom, merge several zones and drag borders to resize them. Set the spacing between zones and at the screen edges (0 to 64 pixels), keep several presets to copy, rename or delete, and export or import them as files." }
+    - title: { ko: "모니터별 배치", en: "Per-monitor layouts" }
+      text: { ko: "모니터를 장치 ID로 구분해 기억하고, 프리셋 안에서 모니터마다 따로 구역을 정할 수 있어요. 배율이 다른 모니터(예: 100%와 125%)가 섞여 있어도 각 모니터 기준으로 정확히 배치해요.", en: "Monitors are remembered by device ID, and each monitor can have its own zones within a preset. Windows are placed accurately on each monitor even when monitors with different scaling (for example 100% and 125%) are mixed." }
+    - title: { ko: "규칙과 한 번에 적용", en: "Rules and one-click apply" }
+      text: { ko: "'chrome은 1번 모니터 1번 구역'처럼 프로세스 이름이나 제목에 들어간 글자로 규칙을 정해요. 적용(Ctrl+Enter)하면 규칙에 맞는 창을 먼저 놓고 남은 구역은 앞에 있는 창부터 채우며, 되돌리기(Ctrl+Z)로 적용 전 위치로 돌아가요. 열린 창 목록에서 창을 골라 선택 구역에 바로 놓거나 규칙으로 고정할 수도 있어요.", en: "Set rules like 'chrome goes to zone 1 on monitor 1' by process name or by text in the title. Apply (Ctrl+Enter) places matching windows first and fills the remaining zones front to back, and Undo (Ctrl+Z) returns windows to where they were. You can also pick a window from the open windows list and place it in the selected zone right away or pin it there with a rule." }
+    - title: { ko: "Shift+끌어서 붙이기", en: "Shift+drag snapping" }
+      text: { ko: "창을 끌 때 Shift를 누르고 있으면 끌기 프리셋의 구역이 화면에 나타나고, 놓은 구역에 맞춰 창이 붙어요. Shift를 누르지 않으면 Windows 기본 스냅이 그대로 동작해요. 붙인 창을 다시 끌어내면 원래 크기로 돌아가게 할 수 있어요.", en: "Hold Shift while dragging a window to show the zones of the drag preset, and the window snaps to the zone you drop it in. Without Shift, the built-in Windows Snap works as usual. A snapped window can return to its original size when you drag it out again." }
+    - title: { ko: "정확한 배치와 결과 확인", en: "Exact placement and results" }
+      text: { ko: "보이지 않는 테두리를 빼고 눈에 보이는 창 테두리를 구역에 맞추고, 최대화된 창은 먼저 복원해요. 배치한 뒤 위치를 다시 읽어 창마다 정확·앱 최소 크기로 제한·고정 크기라 가운데·권한 부족·응답 없음 등 결과를 목표 좌표와 함께 보여 줘요. 숨겨진 창·도구 창·팝업은 건드리지 않아요.", en: "Aligns each window's visible frame, not its invisible border, to the zone, and restores maximized windows first. After placing, it reads the positions back and shows each window's result, such as exact, limited by the app's minimum size, centered because of a fixed size, access denied or not responding, along with the target coordinates. Hidden windows, tool windows and popups are left alone." }
+    - title: { ko: "관리자 권한 창", en: "Administrator windows" }
+      text: { ko: "관리자 권한으로 실행 중인 창은 일반 권한으로 옮길 수 없어요. 그런 창이 있으면 알려 주고, 확인하면 BigSnap을 관리자로 다시 실행해 같은 프리셋을 다시 적용해요.", en: "Windows running as administrator cannot be moved with standard rights. BigSnap tells you when it finds one and, if you agree, restarts itself as administrator and applies the same preset again." }
+    - title: { ko: "알림 영역 상주", en: "Notification area" }
+      text: { ko: "창을 닫으면 알림 영역에 남아 Shift+끌어서 붙이기가 계속 동작해요. 알림 영역 메뉴에서 열기·프리셋 적용·되돌리기·Shift+끌기 켜고 끄기·끝내기를 할 수 있어요. --apply-preset \"이름\" 인수로 실행하면 그 프리셋을 바로 적용하고, --tray로 실행하면 알림 영역에서 시작해요.", en: "Closing the window keeps BigSnap in the notification area so Shift+drag snapping keeps working. Its menu lets you open the window, apply a preset, undo, turn Shift+drag on or off and exit. Run it with --apply-preset \"name\" to apply that preset right away, or with --tray to start in the notification area." }
+    - title: { ko: "화면 설정", en: "Display" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대를 지원해요.", en: "Korean or English UI, dark or light theme and Ctrl +/− zoom are supported." }
+  howto:
+    - title: { ko: "프리셋 고르기", en: "Pick a preset" }
+      text: { ko: "왼쪽에서 프리셋을 고르고, 가운데 형식 단추나 나누기·합치기로 구역을 다듬으세요. 모니터마다 다르게 하려면 모니터를 고르고 '이 모니터만 따로 배치'를 켜세요.", en: "Pick a preset on the left and shape its zones with the layout buttons or split and merge. To use a different layout on a monitor, select it and turn on 'Separate layout for this monitor'." }
+    - title: { ko: "규칙 정하기", en: "Set rules" }
+      text: { ko: "구역을 고른 뒤 오른쪽 규칙 탭의 '규칙 추가...'로 프로세스 이름을 적거나, 열린 창 탭에서 창을 골라 선택 구역에 고정하세요. 규칙이 없으면 앞에 있는 창부터 구역을 채워요.", en: "Select a zone, then enter a process name with 'Add rule...' on the Rules tab, or pick a window on the Open windows tab and pin it to the selected zone. Without rules, zones are filled with windows front to back." }
+    - title: { ko: "적용하기", en: "Apply" }
+      text: { ko: "적용(Ctrl+Enter)을 누르면 열린 창이 구역에 놓이고 결과 탭에 창마다 결과가 나와요. 마음에 들지 않으면 되돌리기(Ctrl+Z)를 누르세요.", en: "Press Apply (Ctrl+Enter) to place your open windows, and see each window's result on the Results tab. If you don't like it, press Undo (Ctrl+Z)." }
+    - title: { ko: "끌어서 붙이기", en: "Drag to snap" }
+      text: { ko: "위쪽에서 끌기 프리셋을 고르고 창을 끌면서 Shift를 누르면 구역이 나타나요. 원하는 구역 위에서 마우스를 놓으세요.", en: "Choose the drag preset at the top, then hold Shift while dragging a window to show the zones. Release the mouse over the zone you want." }
+  uses: { ko: ["큰 모니터 하나에 브라우저·편집기·터미널을 늘 같은 자리에 나란히 놓고 싶을 때", "모니터 두 대에 업무용 창들을 매일 아침 한 번에 정리하고 싶을 때", "Windows 기본 스냅보다 더 촘촘하거나 간격이 있는 구역에 창을 붙이고 싶을 때"], en: ["When you want your browser, editor and terminal always side by side in the same places on one big monitor", "When you want to arrange your work windows across two monitors in one go every morning", "When you want to snap windows into finer zones, or zones with gaps, than the built-in Windows Snap offers"] }
+  data_files:
+    - path: '%APPDATA%\BigSnap\settings.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 프리셋(구역·간격·규칙), 끌기 프리셋, Shift+끌기·원래 크기로 되돌리기 여부, 마지막으로 쓴 폴더를 저장해요. 지우면 처음 설정으로 돌아가고 만든 프리셋이 사라지니, 남기려면 프리셋을 내보내 두세요. 파일이 깨져 있으면 settings.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, presets (zones, spacing and rules), the drag preset, and whether Shift+drag and restoring the original size are on, plus the last folder used. Deleting it resets these settings and removes your presets, so export them first if you want to keep them. If the file is corrupted, it is moved to settings.json.broken-time and the app starts with default settings." }
+    - path: '%LOCALAPPDATA%\BigSnap\log\BigSnap.log'
+      text: { ko: "예기치 않은 오류 기록이에요. 1MB를 넘으면 BigSnap.log.old로 바꾸고 새로 써요.", en: "Log of unexpected errors. When it passes 1 MB, it is renamed to BigSnap.log.old and a new one is started." }
+
 - name: BigView
   category: desktop
   summary: { ko: "마우스 주변을 크게 보여 주는 돋보기", en: "A magnifier that follows your mouse" }

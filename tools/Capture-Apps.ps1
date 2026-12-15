@@ -182,6 +182,7 @@ $settingFileTable = @{
     'BigDataStructure' = 'APPDATA\BigDataStructure\BigDataStructure.json'
     'BigDNS'        = 'APPDATA\BigDNS\settings.json'
     'BigSystem'     = 'APPDATA\BigSystem\settings.json'
+    'BigSnap'       = 'APPDATA\BigSnap\settings.json'
     'BigExplorer'   = 'LOCALAPPDATA\BigExplorer\settings.json'
     'BigCalculator' = 'LOCALAPPDATA\BigCalculator\BigCalculator.json'
     'BigCloser'     = 'LOCALAPPDATA\BigCloser\BigCloser.json'
