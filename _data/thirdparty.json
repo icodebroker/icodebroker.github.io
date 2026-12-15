@@ -3526,6 +3526,23 @@
                             "url":  null
                         }
                     ],
+    "BigSystem":  [
+                      {
+                          "name":  ".NET Runtime / WPF",
+                          "license":  "MIT",
+                          "url":  "https://github.com/dotnet/runtime"
+                      },
+                      {
+                          "name":  "System.Management",
+                          "license":  "MIT",
+                          "url":  "https://dot.net/"
+                      },
+                      {
+                          "name":  "NanumGothicCoding",
+                          "license":  "SIL OFL 1.1",
+                          "url":  null
+                      }
+                  ],
     "BigTextReader":  [
                           {
                               "name":  ".NET Runtime / WPF",

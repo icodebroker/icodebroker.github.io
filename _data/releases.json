@@ -807,6 +807,14 @@
                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSubtitle-v1.0.2/BigSubtitle-1.0.2-win-x64.zip",
                         "released":  "2026-12-13"
                     },
+    "BigSystem":  {
+                      "version":  "1.0.0",
+                      "zip":  "BigSystem-1.0.0-win-x64.zip",
+                      "size":  61096134,
+                      "sha256":  "c54088daeff81a45f0bc8db990027d3941599b01d11d675429cb40d86bf365d3",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSystem-v1.0.0/BigSystem-1.0.0-win-x64.zip",
+                      "released":  "2026-12-15"
+                  },
     "BigTextReader":  {
                           "version":  "1.0.0",
                           "zip":  "BigTextReader-1.0.0-win-x64.zip",

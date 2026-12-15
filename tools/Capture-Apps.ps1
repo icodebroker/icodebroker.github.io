@@ -181,6 +181,7 @@ $settingFileTable = @{
     'BigSSH'        = 'APPDATA\BigSSH\BigSSH.json'
     'BigDataStructure' = 'APPDATA\BigDataStructure\BigDataStructure.json'
     'BigDNS'        = 'APPDATA\BigDNS\settings.json'
+    'BigSystem'     = 'APPDATA\BigSystem\settings.json'
     'BigExplorer'   = 'LOCALAPPDATA\BigExplorer\settings.json'
     'BigCalculator' = 'LOCALAPPDATA\BigCalculator\BigCalculator.json'
     'BigCloser'     = 'LOCALAPPDATA\BigCloser\BigCloser.json'

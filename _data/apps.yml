@@ -3271,6 +3271,42 @@
     - path: '[exe]\CONFIGURATION\BigProcess.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 아래 DLL·핸들 영역 높이, 마지막으로 연 탭을 저장해요. 프로세스 목록은 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigProcess.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the height of the DLL and handle area, and the last tab. The process list is not saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigProcess.json.broken-time and the app starts with default settings." }
 
+- name: BigSystem
+  category: desktop
+  summary: { ko: "CPU·메모리·SMBIOS·배터리 정보를 원시 자료에서 직접 해석해 보여 주는 시스템 정보 도구", en: "A system information tool that decodes CPU, memory, SMBIOS and battery data straight from the raw sources" }
+  tagline: { ko: "시스템 정보를 더 크게가 아니라 더 깊게 읽어요", en: "Read your system information deeper, not just bigger" }
+  intro: { ko: "BigSystem은 WMI 요약에 기대지 않고 펌웨어의 원시 SMBIOS 표를 DMTF 규격(DSP0134)대로 직접 해석하고, CPU는 CPUID 명령을 직접 실행해 읽는 시스템 정보 프로그램이에요. CPU·메인보드·BIOS·메모리 모듈 정보를 보여 주고, 같은 값을 CPUID·Windows API·SMBIOS·레지스트리 등 여러 출처에서 읽어 서로 맞는지 교차 확인하며, SMBIOS 표가 규격을 지키는지도 검사해요. 일련번호·UUID는 기본으로 가리고, 보고서와 dmidecode·cpuid 형식 덤프로 저장할 수 있어요. 관리자 권한이 필요 없고, 드라이버를 설치하지 않으며, 인터넷에 접속하지 않아요.", en: "BigSystem is a system information tool that, instead of relying on WMI summaries, decodes the firmware's raw SMBIOS table itself according to the DMTF specification (DSP0134) and reads the CPU by executing the CPUID instruction directly. It shows CPU, baseboard, BIOS and memory module details, reads the same values from several sources such as CPUID, Windows APIs, SMBIOS and the registry to cross-check that they agree, and checks whether the SMBIOS table follows the specification. Serial numbers and UUIDs are masked by default, and you can save reports and dmidecode- and cpuid-format dumps. It needs no administrator rights, installs no driver and never connects to the internet." }
+  features:
+    - title: { ko: "요약과 출처 교차 확인", en: "Summary and cross-check" }
+      text: { ko: "시스템·메인보드·섀시·BIOS·프로세서·메모리를 한 화면에 요약하고, 패키지·코어·논리 프로세서 수, 프로세서 이름·ID, 설치 메모리, 시스템 UUID, OS 확장 상태(XCR0) 등을 CPUID·Windows API·SMBIOS·레지스트리·WMI 값끼리 비교해 일치·불일치·주의로 보여 줘요.", en: "Summarizes the system, baseboard, chassis, BIOS, processor and memory on one screen, and compares the package, core and logical processor counts, processor name and ID, installed memory, system UUID, OS-enabled extensions (XCR0) and more across CPUID, Windows APIs, SMBIOS, the registry and WMI, marking each as match, mismatch or warning." }
+    - title: { ko: "CPU", en: "CPU" }
+      text: { ko: "CPUID를 직접 읽어 제조사·패밀리/모델/스테핑·마이크로코드·주소 비트·x86-64 수준을 보여 주고, 캐시 계층과 공유 범위, 패키지·코어·논리 프로세서 토폴로지, 하이브리드(P/E 코어) 구성을 해석해요. 기능 탭에서는 AVX·AVX-512·AMX 등 명령어 확장을 분류별로 찾고, CPU가 지원해도 OS가 켰는지까지 확인해요.", en: "Reads CPUID directly to show the vendor, family/model/stepping, microcode, address bits and x86-64 level, and decodes the cache hierarchy and sharing, the package, core and logical processor topology, and hybrid (P/E core) layouts. On the Features tab, search instruction set extensions such as AVX, AVX-512 and AMX by category and see whether the OS has actually enabled them." }
+    - title: { ko: "메모리", en: "Memory" }
+      text: { ko: "설치 메모리, Windows 사용 가능 메모리, 하드웨어 예약, 사용 중·커밋·시스템 캐시·페이징/비페이징 풀을 1초마다 갱신하고, SMBIOS 타입 17에서 슬롯마다 장착된 모듈의 크기·종류·속도·제조사·부품 번호를 보여 줘요.", en: "Refreshes installed memory, memory usable by Windows, hardware-reserved memory, in-use, commit, system cache and paged and nonpaged pools every second, and shows each slot's module size, type, speed, manufacturer and part number from SMBIOS type 17." }
+    - title: { ko: "SMBIOS 구조체", en: "SMBIOS structures" }
+      text: { ko: "원시 SMBIOS 표의 구조체를 하나씩 골라 필드별 해석, 16진수, 문자열로 볼 수 있어요. 필드마다 오프셋과 길이를 함께 보여 줘서 원래 바이트와 맞춰 볼 수 있어요.", en: "Pick any structure in the raw SMBIOS table and see it decoded field by field, as hex and as strings. Each field shows its offset and length so you can match it against the original bytes." }
+    - title: { ko: "SMBIOS 적합성 검사", en: "SMBIOS conformance check" }
+      text: { ko: "SMBIOS 표가 규격을 지키는지 규칙별로 검사해 통과·실패를 보여 줘요. 잘린 구조체, 잘못된 문자열 번호, 중복·끊긴 핸들, 필수 구조체 누락, 'To be filled by O.E.M.'처럼 채우지 않은 제조사 기본 문자열 같은 결함을 찾아요.", en: "Checks the SMBIOS table rule by rule against the specification and shows each pass and fail. It finds defects such as truncated structures, bad string indexes, duplicate or dangling handles, missing required structures, and placeholder strings like 'To be filled by O.E.M.' that the manufacturer never filled in." }
+    - title: { ko: "배터리·온도", en: "Battery and temperature" }
+      text: { ko: "노트북 배터리의 설계·완충·남은 용량, 상태(완충 ÷ 설계), 충방전 횟수, 전압, 충방전 전력을 Windows 배터리 장치에서 직접 읽어요. 온도는 ACPI 열 영역 값만 보여 주고, 펌웨어가 정한 값이라 실제 CPU 온도와 다를 수 있다고 함께 알려 줘요(커널 드라이버를 쓰지 않아요).", en: "Reads a laptop battery's design, full-charge and remaining capacity, health (full ÷ design), cycle count, voltage and charge or discharge rate directly from the Windows battery device. Temperatures come only from ACPI thermal zones, with a note that these are set by the firmware and may differ from the actual CPU temperature (no kernel driver is used)." }
+    - title: { ko: "보고서와 덤프", en: "Reports and dumps" }
+      text: { ko: "전체 정보를 텍스트나 JSON 보고서로 저장해요. 일련번호·UUID·자산 태그는 기본으로 가리고, 가리지 않고 저장하면 보고서에 그렇다고 적어요. SMBIOS 표는 dmidecode --dump-bin 형식, CPUID는 cpuid -r 형식으로 저장하고, 다른 PC에서 저장한 덤프를 열어 같은 화면으로 볼 수도 있어요.", en: "Save all the information as a text or JSON report. Serial numbers, UUIDs and asset tags are masked by default, and a report saved unmasked says so. Save the SMBIOS table in dmidecode --dump-bin format and CPUID in cpuid -r format, or open dumps saved on another PC and view them on the same screens." }
+    - title: { ko: "화면 설정", en: "Display" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대를 지원해요.", en: "Korean or English UI, dark or light theme and Ctrl +/− zoom are supported." }
+  howto:
+    - title: { ko: "정보 보기", en: "View the information" }
+      text: { ko: "실행하면 이 PC의 정보를 읽어 요약 탭에 보여 줘요. CPU·메모리·SMBIOS·적합성·배터리·온도 탭에서 자세히 보고, 다시 읽으려면 새로 고침(F5)을 누르세요.", en: "When it starts, it reads this PC and shows the Summary tab. See the details on the CPU, Memory, SMBIOS, Conformance and Battery & Temperature tabs, and press Refresh (F5) to read again." }
+    - title: { ko: "일련번호 보기", en: "Show serial numbers" }
+      text: { ko: "일련번호·UUID는 가려져 있어요. 보려면 위쪽 '민감 정보 가리기'를 끄세요.", en: "Serial numbers and UUIDs are masked. Turn off 'Mask sensitive values' at the top to see them." }
+    - title: { ko: "저장하고 열기", en: "Save and open" }
+      text: { ko: "파일 메뉴에서 텍스트·JSON 보고서나 SMBIOS·CPUID 덤프를 저장하세요. 다른 PC의 덤프는 'SMBIOS 덤프 열기'나 'CPUID 덤프 열기'로 열어요.", en: "Save a text or JSON report or an SMBIOS or CPUID dump from the File menu. Open dumps from another PC with 'Open SMBIOS Dump' or 'Open CPUID Dump'." }
+  uses: { ko: ["메인보드·BIOS·메모리 모듈의 정확한 모델과 슬롯 구성을 확인할 때", "CPU가 AVX-512 같은 명령어 확장을 지원하고 Windows가 그것을 켰는지 확인할 때", "노트북 배터리가 설계 용량보다 얼마나 줄었는지 볼 때"], en: ["When you want the exact baseboard, BIOS and memory module models and slot layout", "When you want to know whether your CPU supports extensions like AVX-512 and whether Windows has enabled them", "When you want to see how much a laptop battery has worn compared with its design capacity"] }
+  data_files:
+    - path: '%APPDATA%\BigSystem\settings.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 마지막 탭, 민감 정보 가리기 여부, 마지막으로 쓴 폴더를 저장해요. 읽은 시스템 정보는 저장하지 않으니 남기려면 보고서로 저장하세요. 파일이 깨져 있으면 settings.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the last tab, whether sensitive values are masked, and the last folder used. The system information it reads is not stored, so save a report to keep it. If the file is corrupted, it is moved to settings.json.broken-time and the app starts with default settings." }
+    - path: '%LOCALAPPDATA%\BigSystem\log\BigSystem.log'
+      text: { ko: "예기치 않은 오류 기록이에요. 1MB를 넘으면 BigSystem.log.old로 바꾸고 새로 써요.", en: "Log of unexpected errors. When it passes 1 MB, it is renamed to BigSystem.log.old and a new one is started." }
+
 - name: BigTop
   category: desktop
   summary: { ko: "다른 프로그램 창을 항상 위에 두고 투명도와 배치를 바꾸기", en: "Keep other programs' windows on top, change their opacity and save their layout" }
