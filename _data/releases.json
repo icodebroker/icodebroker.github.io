@@ -311,6 +311,14 @@
                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFTP-v1.0.2/BigFTP-1.0.2-win-x64.zip",
                    "released":  "2026-12-15"
                },
+    "BigGit":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigGit-1.0.0-win-x64.zip",
+                   "size":  61027237,
+                   "sha256":  "a3e6cc622ebe0d3386a75a5e3648507b245e757d83e7a6b46fcdfb933cb4eb7e",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGit-v1.0.0/BigGit-1.0.0-win-x64.zip",
+                   "released":  "2026-12-16"
+               },
     "BigGPSTracking":  {
                            "version":  "1.0.2",
                            "zip":  "BigGPSTracking-1.0.2-win-x64.zip",

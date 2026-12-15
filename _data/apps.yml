@@ -1260,6 +1260,44 @@
     - path: '%APPDATA%\BigDocker\BigDocker.json'
       text: { ko: "테마, 언어, 확대, 창, 패널 폭을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window and panel widths. Deleting it resets these settings." }
 
+- name: BigGit
+  category: dev
+  summary: { ko: "줄 단위 스테이지와 분기 그래프를 갖춘 Git 클라이언트", en: "A Git client with line-by-line staging and a branch graph" }
+  tagline: { ko: "고른 줄만 골라 담아 깔끔하게 커밋해요", en: "Stage just the lines you mean, then commit cleanly" }
+  intro: { ko: "BigGit은 설치된 Git for Windows(2.31 이상)를 불러 저장소의 변경을 보고, 파일·헝크·줄 단위로 스테이지해 커밋하는 프로그램이에요. Git을 새로 구현하지 않고 git.exe의 기계용 출력을 그대로 읽기 때문에 결과가 명령 줄에서 한 것과 같아요. 분기 그래프로 기록을 보고, 분기·태그·원격·스태시를 다루며, 병합·리베이스 중 충돌도 화면에서 풀 수 있어요. 강제 밀어넣기는 --force-with-lease로만 하고, 추적 안 되는 파일을 버리면 휴지통으로 옮기며, 되돌릴 수 없는 동작은 늘 먼저 물어봐요. 고른 원격 저장소 말고는 어디에도 접속하지 않아요.", en: "BigGit calls your installed Git for Windows (2.31 or later) to show a repository's changes and lets you stage them by file, hunk or line before committing. It does not reimplement Git; it reads git.exe's machine-readable output directly, so the results match what you would get on the command line. Browse history in a branch graph, manage branches, tags, remotes and stashes, and resolve conflicts during a merge or rebase right in the window. Force pushes only ever use --force-with-lease, discarded untracked files go to the Recycle Bin, and anything that cannot be undone asks first. It connects to nothing but the remotes you choose." }
+  features:
+    - title: { ko: "변경 사항과 디프", en: "Changes and diffs" }
+      text: { ko: "작업 트리 변경과 스테이지된 변경을 나눠 보여 주고, 파일을 고르면 줄 번호가 붙은 디프가 나와요. UTF-8이 아닌 파일은 CP949로 읽어 한글이 깨지지 않고, 이진 파일·큰 파일·줄 끝만 바뀐 파일도 알려 줘요. 작업 트리를 감시해 다른 프로그램에서 바꾼 내용도 바로 반영해요.", en: "Unstaged and staged changes are listed separately, and selecting a file shows a diff with line numbers. Files that are not UTF-8 are read as CP949 so Korean text stays readable, and binary files, large files and line-ending-only changes are flagged. The working tree is watched, so changes made in other programs show up right away." }
+    - title: { ko: "파일·헝크·줄 단위 스테이지", en: "Stage by file, hunk or line" }
+      text: { ko: "파일 전체는 물론 @@ 헝크 머리글이나 Ctrl·Shift로 고른 줄만 스테이지·언스테이지·버릴 수 있어요. 적용하기 전에 git apply --check로 먼저 확인해 화면을 본 뒤 파일이 바뀌었으면 거부해요.", en: "Stage, unstage or discard whole files, a hunk by its @@ header, or just the lines you pick with Ctrl and Shift. Every patch is checked first with git apply --check, so it is refused if the file changed after you looked at it." }
+    - title: { ko: "커밋과 고치기", en: "Commit and amend" }
+      text: { ko: "첫 줄은 제목, 한 줄 띄우고 본문을 쓰고 Ctrl+Enter로 커밋해요. 메시지는 파일로 넘겨 한글이 깨지지 않고, 커밋 인코딩 설정(예: cp949)도 따라요. 마지막 커밋 고치기(amend) 때 이미 원격에 올라간 커밋이면 경고하고, 훅이 거부하면 그 출력을 그대로 보여 줘요.", en: "Write a subject line, a blank line and the body, then press Ctrl+Enter to commit. The message is passed through a file so Korean text survives, and the commit encoding setting (such as cp949) is respected. Amending warns you if the last commit is already on the remote, and hook output is shown as is when a hook rejects the commit." }
+    - title: { ko: "분기 그래프 기록", en: "History with a branch graph" }
+      text: { ko: "커밋을 레인 그래프와 함께 400개씩 이어서 읽어요. 현재 분기만 볼 수 있고, 커밋에서 분기·태그 만들기, 체크아웃, 체리픽, 되돌리기 커밋, 소프트·혼합·하드 재설정, 커밋 ID 복사를 할 수 있어요.", en: "Commits load 400 at a time with a lane graph. You can limit it to the current branch and, from any commit, create a branch or tag, check it out, cherry-pick, create a revert commit, reset soft, mixed or hard, or copy its ID." }
+    - title: { ko: "분기·태그·원격·스태시", en: "Branches, tags, remotes and stashes" }
+      text: { ko: "왼쪽 목록에서 분기 전환·병합·리베이스·삭제, 원격 분기 삭제, 태그 밀어넣기·삭제, 스태시 적용·꺼내기·버리기를 해요. 가져오기·끌어오기(설정 방식·빨리 감기만·병합·리베이스)·밀어넣기·복제는 진행 중에 취소할 수 있어요.", en: "From the sidebar, switch, merge, rebase onto or delete branches, delete remote branches, push or delete tags, and apply, pop or drop stashes. Fetch, pull (git default, fast-forward only, merge or rebase), push and clone can be canceled while they run." }
+    - title: { ko: "충돌과 진행 중 작업", en: "Conflicts and operations in progress" }
+      text: { ko: "병합·리베이스·체리픽·되돌리기·패치 적용·이등분 탐색 중이면 상태를 알려 주고 계속·중단 단추를 보여 줘요. 충돌 파일은 우리 쪽·그쪽 사용이나 직접 고친 뒤 해결됨으로 표시할 수 있고, 충돌 표시가 남아 있으면 한 번 더 물어봐요.", en: "During a merge, rebase, cherry-pick, revert, patch apply or bisect, BigGit shows what is going on with Continue and Abort buttons. Resolve conflicted files by taking ours or theirs, or edit them yourself and mark them resolved; it asks again if conflict markers are still there." }
+    - title: { ko: "저장소 열기와 명령 기록", en: "Opening repositories and the command log" }
+      text: { ko: "저장소 안의 아무 폴더를 골라도 최상위를 찾아 열고, 연결된 작업 트리도 열어요. 새 저장소 만들기·복제·최근 저장소 목록을 지원하고, 다른 사용자 소유 저장소는 동의할 때만 safe.directory에 더해요. 명령 기록 탭에서 실행한 git 명령과 결과·표준 오류를 최근 500개까지 볼 수 있어요.", en: "Pick any folder inside a repository and BigGit finds and opens its top level, including linked worktrees. It can create new repositories, clone and keep a recent list, and adds a repository owned by another user to safe.directory only with your consent. The Command log tab shows up to 500 recent git commands with their results and standard error." }
+    - title: { ko: "화면 설정", en: "Display" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 테마, Ctrl +/−/0 확대를 지원해요.", en: "Korean or English UI, dark or light theme and Ctrl +/−/0 zoom are supported." }
+  howto:
+    - title: { ko: "저장소 열기", en: "Open a repository" }
+      text: { ko: "Git for Windows를 설치한 뒤 BigGit을 실행하고 '열기'(Ctrl+O)로 저장소 폴더를 고르세요. 원격 저장소는 '복제'로 주소와 폴더를 정해 받아요.", en: "Install Git for Windows, run BigGit and choose a repository folder with Open (Ctrl+O). To get a remote repository, use Clone and enter its address and a folder." }
+    - title: { ko: "변경 골라 담기", en: "Pick your changes" }
+      text: { ko: "'변경 사항' 탭에서 파일을 고르면 오른쪽에 디프가 나와요. 파일을 두 번 클릭해 통째로 스테이지하거나, 디프에서 줄이나 @@ 헝크를 골라 '선택 스테이지'를 누르세요.", en: "Select a file on the Changes tab to see its diff on the right. Double-click the file to stage all of it, or select lines or an @@ hunk in the diff and press Stage selection." }
+    - title: { ko: "커밋하고 올리기", en: "Commit and push" }
+      text: { ko: "아래 칸에 메시지를 쓰고 Ctrl+Enter로 커밋한 뒤 '밀어넣기'를 누르세요. 업스트림이 없으면 같은 이름의 원격 분기로 설정해요.", en: "Type a message in the box below, press Ctrl+Enter to commit, then press Push. If there is no upstream, it is set to a remote branch with the same name." }
+    - title: { ko: "기록 살펴보기", en: "Explore history" }
+      text: { ko: "'기록' 탭에서 그래프와 커밋을 보고, 커밋을 오른쪽 클릭해 분기·태그를 만들거나 체리픽·되돌리기를 하세요. 실행된 git 명령은 '명령 기록' 탭에서 확인할 수 있어요.", en: "Browse the graph and commits on the History tab, and right-click a commit to create a branch or tag, cherry-pick or revert it. The git commands that ran are listed on the Command log tab." }
+  uses: { ko: ["한 파일에 섞인 여러 변경을 줄 단위로 나눠 따로 커밋하고 싶을 때", "분기가 어떻게 갈라지고 합쳐졌는지 그래프로 보고 싶을 때", "명령어를 외우지 않고 병합·리베이스 충돌을 풀고 싶을 때"], en: ["When you want to split mixed changes in one file into separate commits, line by line", "When you want to see in a graph how branches split and merged", "When you want to resolve merge or rebase conflicts without memorizing commands"] }
+  data_files:
+    - path: '%APPDATA%\BigGit\settings.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 최근 저장소 목록, 마지막 저장소와 탭, 현재 분기만 보기, 스태시에 추적 안 되는 파일 포함 여부, 마지막으로 쓴 폴더를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 settings.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the recent repository list, the last repository and tab, the current-branch-only option, whether stashes include untracked files, and the last folder used. Deleting it resets these settings. If the file is corrupted, it is moved to settings.json.broken-time and the app starts with default settings." }
+    - path: '%LOCALAPPDATA%\BigGit\log\BigGit.log'
+      text: { ko: "예기치 않은 오류 기록이에요. 1MB를 넘으면 BigGit.log.old로 바꾸고 새로 써요.", en: "Log of unexpected errors. When it passes 1 MB, it is renamed to BigGit.log.old and a new one is started." }
+
 - name: BigLog
   category: dev
   summary: { ko: "큰 로그 파일을 열고 끝을 따라가며 레벨·필터로 보는 뷰어", en: "Open large log files, follow the tail and view them by level and filter" }
