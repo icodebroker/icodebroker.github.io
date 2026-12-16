@@ -1618,6 +1618,38 @@
     - path: '[exe]\CONFIGURATION\BigGUID.json'
       text: { ko: "테마, 언어, 확대, 창, 종류·대소문자·하이픈·개수 옵션을 저장해요. 만든 값과 검사한 UUID는 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigGUID.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window, and the kind, case, hyphen and count options. Generated values and inspected UUIDs are never saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigGUID.json.broken-time and the app starts with default settings." }
 
+- name: BigPE
+  category: dev
+  summary: { ko: "EXE·DLL 같은 PE 파일과 .NET 어셈블리의 구조를 원시 바이트부터 풀어 보는 뷰어", en: "A viewer that decodes the structure of PE files such as EXEs and DLLs and of .NET assemblies, starting from the raw bytes" }
+  tagline: { ko: "필드 하나를 고르면 16진수의 그 바이트로, 바이트를 누르면 그 필드로", en: "Pick a field to jump to its bytes in hex, click a byte to jump to its field" }
+  intro: { ko: "BigPE는 EXE·DLL·SYS 같은 PE 파일을 PE/COFF·Authenticode·ECMA-335 규격대로 원시 바이트에서 직접 해석해, 헤더·섹션·가져오기·내보내기·리소스·서명·.NET 메타데이터를 필드마다 오프셋·크기·원시값·의미와 함께 보여 주는 프로그램이에요. 필드 표와 16진수 보기가 서로 연결되고, 파일 오프셋·RVA·VA 어느 것으로도 이동할 수 있어요. Authenticode 서명은 해시 계산부터 서명 값·타임스탬프·인증서 체인·Windows 신뢰까지 단계별로 판정해요. 파일은 읽기만 하고 바꾸지 않아요.", en: "BigPE decodes PE files such as EXEs, DLLs and SYS drivers directly from their raw bytes according to the PE/COFF, Authenticode and ECMA-335 specifications, and shows headers, sections, imports, exports, resources, signatures and .NET metadata field by field with offset, size, raw value and meaning. The field table and hex view are linked both ways, and you can jump by file offset, RVA or VA. Authenticode signatures are checked step by step, from the hash calculation through the signature value, timestamp and certificate chain to Windows trust. Files are only read, never changed." }
+  features:
+    - title: { ko: "필드마다 오프셋·원시값·의미", en: "Offset, raw value and meaning for every field" }
+      text: { ko: "DOS 헤더·Rich 헤더·NT 헤더·옵션 헤더·데이터 디렉터리·섹션부터 가져오기(지연·바인딩 포함)·내보내기·리소스(버전 정보·매니페스트)·디버그·TLS·로드 구성·재배치·예외 표까지 구조 목록으로 나누고, 필드마다 파일 오프셋, 크기, 원시값, 뜻을 표로 보여 줘요.", en: "The structure list covers the DOS header, Rich header, NT headers, optional header, data directories and sections through imports (including delay and bound), exports, resources (version info and manifests), debug, TLS, load config, relocations and the exception table, with a table giving each field's file offset, size, raw value and meaning." }
+    - title: { ko: "16진수와 양방향 연결", en: "Two-way hex linking" }
+      text: { ko: "표에서 필드를 고르면 16진수 보기에서 그 바이트가 강조되고, 16진수의 바이트를 누르면 그 바이트를 담은 필드로 이동해요. 이동 상자에 파일 오프셋·RVA·VA를 16진수로 넣으면 그 위치로 가고, 상태 표시줄에 오프셋·RVA·VA와 섹션을 함께 보여 줘요.", en: "Selecting a field highlights its bytes in the hex view, and clicking a byte in the hex view moves to the field that contains it. Type a file offset, RVA or VA in hex in the Go to box to jump there, and the status bar shows the offset, RVA, VA and section together." }
+    - title: { ko: "Authenticode 단계별 판정", en: "Step-by-step Authenticode" }
+      text: { ko: "해시에서 빼는 체크섬·보안 디렉터리·인증서 표를 표시하고, 직접 계산한 다이제스트와 서명된 다이제스트, 서명 값, RFC 3161·옛 방식 타임스탬프, 인증서 체인, WinVerifyTrust(파일·카탈로그) 결과를 하나씩 보여 줘요. 중첩 서명도 따로 판정하고, 폐기 확인은 하지 않아요.", en: "Shows the checksum, security directory and certificate table excluded from the hash, then the digest it computes against the signed digest, the signature value, RFC 3161 and legacy timestamps, the certificate chain and the WinVerifyTrust result (file and catalog) one by one. Nested signatures are checked separately; revocation is not checked." }
+    - title: { ko: ".NET 메타데이터", en: ".NET metadata" }
+      text: { ko: "CLI 헤더, 메타데이터 루트와 스트림, 메타데이터 표 전체, 어셈블리·어셈블리 참조, 형식·메서드(본문 헤더 포함), 사용자 문자열, 관리 리소스, 강력한 이름 서명 유무, ReadyToRun 헤더를 ECMA-335 규격대로 풀어요.", en: "Decodes the CLI header, metadata root and streams, every metadata table, the assembly and assembly references, types and methods (with method body headers), user strings, managed resources, whether a strong-name signature is present and the ReadyToRun header, following ECMA-335." }
+    - title: { ko: "요약·보호 기능·이상 징후", en: "Summary, mitigations and anomalies" }
+      text: { ko: "요약에서 MD5·SHA-1·SHA-256, imphash, Rich 해시, 체크섬 일치 여부, 서명과 Windows 신뢰를 한눈에 보고, ASLR·DEP·CFG·SafeSEH·CET·/GS 같은 보호 기능이 켜졌는지 근거 플래그와 함께 확인해요. 정렬이 어긋난 섹션, W+X 섹션, 높은 엔트로피, 오버레이, TLS 콜백 같은 이상 징후를 오류·경고·정보로 모아 보여 줘요.", en: "The summary shows MD5, SHA-1 and SHA-256, the imphash, Rich hash, whether the checksum matches, and the signature and Windows trust at a glance, and the mitigations view tells you whether ASLR, DEP, CFG, SafeSEH, CET, /GS and others are on, with the flags behind each verdict. Anomalies such as misaligned sections, W+X sections, high entropy, overlays and TLS callbacks are collected as errors, warnings and info." }
+    - title: { ko: "보고서와 화면 설정", en: "Report and display" }
+      text: { ko: "분석 결과 전체를 텍스트 보고서로 저장해요. 파일을 창에 끌어 놓아 열 수 있고(최대 1 GiB), 한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대를 지원해요.", en: "Save the whole analysis as a text report. Files can be opened by dropping them on the window (up to 1 GiB), and Korean or English UI, dark or light theme and Ctrl +/− zoom are supported." }
+  howto:
+    - title: { ko: "파일 열기", en: "Open a file" }
+      text: { ko: "'열기'(Ctrl+O)를 누르거나 EXE·DLL·SYS 파일을 창에 끌어 놓으세요. 분석이 끝나면 상태 표시줄에 오류·경고·정보 개수가 나와요.", en: "Click Open (Ctrl+O) or drop an EXE, DLL or SYS file on the window. When the analysis finishes, the status bar shows the number of errors, warnings and info items." }
+    - title: { ko: "구조 둘러보기", en: "Browse the structure" }
+      text: { ko: "왼쪽 구조 목록에서 항목을 고르면 가운데 필드 표에 필드가 나와요. 필드를 고르면 아래 16진수 보기에서 해당 바이트가 강조되고 오른쪽 '상세'에 자세한 내용이 나와요.", en: "Pick an item in the structure list on the left to see its fields in the table. Selecting a field highlights its bytes in the hex view below and shows more under Detail on the right." }
+    - title: { ko: "위치로 이동하기", en: "Jump to a location" }
+      text: { ko: "'이동'(Ctrl+G)에서 오프셋·RVA·VA를 고르고 0x1000처럼 16진수 값을 넣은 뒤 Enter를 누르세요. 16진수 보기의 바이트를 눌러도 그 필드로 이동해요.", en: "In Go to (Ctrl+G), choose offset, RVA or VA, enter a hex value such as 0x1000 and press Enter. Clicking a byte in the hex view also moves to its field." }
+    - title: { ko: "보고서 저장", en: "Save a report" }
+      text: { ko: "'보고서 저장'(Ctrl+S)으로 분석 결과를 텍스트 파일로 남겨요.", en: "Save the analysis as a text file with Save report (Ctrl+S)." }
+  uses: { ko: ["받은 실행 파일의 서명이 정말 유효한지, 어디서 깨졌는지 단계별로 확인할 때", "빌드한 DLL에 ASLR·CFG 같은 보호 기능이 켜졌는지 확인할 때", "PE·.NET 파일 형식을 공부하며 필드가 실제 바이트 어디에 있는지 볼 때"], en: ["When you want to check step by step whether a downloaded executable's signature is really valid, and where it breaks", "When you want to check that a DLL you built has mitigations such as ASLR and CFG turned on", "When you are learning the PE or .NET file format and want to see where each field sits in the actual bytes"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigPE.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 파일 대화 상자의 마지막 폴더, 구조 목록·16진수 보기·상세 영역 크기를 저장해요. 연 파일은 기억하지 않아요. 파일이 깨져 있으면 BigPE.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the last folder of the file dialog, and the sizes of the structure list, hex view and detail areas. Opened files are not remembered. If the file is corrupted, it is moved to BigPE.json.broken-time and the app starts with default settings." }
+
 - name: BigPacket
   category: network
   summary: { ko: "계층별로 보는 패킷 모니터", en: "A packet monitor sorted by layer" }

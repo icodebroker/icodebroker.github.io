@@ -2709,6 +2709,23 @@
                        "url":  null
                    }
                ],
+    "BigPE":  [
+                  {
+                      "name":  ".NET Runtime / WPF",
+                      "license":  "MIT",
+                      "url":  "https://github.com/dotnet/runtime"
+                  },
+                  {
+                      "name":  "pefile 2024.8.26 (ordlookup ordinal name tables), Copyright (c) 2004-2024 Ero Carrera",
+                      "license":  "MIT",
+                      "url":  "https://github.com/erocarrera/pefile"
+                  },
+                  {
+                      "name":  "NanumGothicCoding",
+                      "license":  "SIL OFL 1.1",
+                      "url":  null
+                  }
+              ],
     "BigPiano":  [
                      {
                          "name":  ".NET Runtime / WPF",

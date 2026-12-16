@@ -290,6 +290,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'ImageHash 4.3.2 (pHash/dHash definitions), Copyright (c) 2013-2022 Johannes Buchner'; license = 'BSD-2-Clause'; url = 'https://github.com/JohannesBuchner/imagehash' })
     }
 
+    # BigPE : imphash용 서수 이름 표를 pefile 2024.8.26의 ordlookup에서 옮김 (전문은 zip의 LICENSES\OrdinalLookupHelper-LICENSE.txt)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigPE')
+    {
+        [void]$list.Add([ordered]@{ name = 'pefile 2024.8.26 (ordlookup ordinal name tables), Copyright (c) 2004-2024 Ero Carrera'; license = 'MIT'; url = 'https://github.com/erocarrera/pefile' })
+    }
+
     # BigWeather : 기상청 단기예보 조회서비스 활용가이드의 격자 위경도 표(kma-grid-2610.csv)를 exe에 내장 (공공누리 제1유형, 출처표시)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigWeather')
     {
@@ -456,6 +462,9 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
     {
         # FFMPEG\LICENSE.txt는 위에서 넣은 FFmpeg 항목의 전문이다.
         if($licenseFile.Directory.Name -eq 'FFMPEG') { continue }
+
+        # BigPE의 OrdinalLookupHelper-LICENSE.txt는 위에서 넣은 pefile 항목의 전문이다.
+        if($licenseFile.Name -eq 'OrdinalLookupHelper-LICENSE.txt') { continue }
 
         $text = [System.IO.File]::ReadAllText($licenseFile.FullName)
 

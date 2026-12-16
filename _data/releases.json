@@ -599,6 +599,14 @@
                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPDF-v1.0.4/BigPDF-1.0.4-win-x64.zip",
                    "released":  "2026-12-15"
                },
+    "BigPE":  {
+                  "version":  "1.0.0",
+                  "zip":  "BigPE-1.0.0-win-x64.zip",
+                  "size":  66361210,
+                  "sha256":  "0f442927b0350584ba01d54ddcb8130ceada315c94157c2159a01b91cb753d18",
+                  "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPE-v1.0.0/BigPE-1.0.0-win-x64.zip",
+                  "released":  "2026-12-17"
+              },
     "BigPiano":  {
                      "version":  "1.0.1",
                      "zip":  "BigPiano-1.0.1-win-x64.zip",
