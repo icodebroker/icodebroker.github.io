@@ -1,9 +1,29 @@
-// 분류 필터, 검색, 언어 기억
+// 분류 필터, 검색, 언어·테마 기억
 (function () {
   document.querySelectorAll('.lang-switch a[data-lang]').forEach(function (a) {
     a.addEventListener('click', function () {
       try { localStorage.setItem('lang', a.getAttribute('data-lang')); } catch (e) {}
     });
+  });
+
+  // 테마 전환: 고르면 기억하고, 고른 적 없으면 OS 설정이 바뀔 때 따라간다.
+  var root = document.documentElement;
+  var toggle = document.getElementById('theme-toggle');
+  function setTheme(theme) {
+    root.setAttribute('data-theme', theme);
+    toggle.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+  }
+  setTheme(root.getAttribute('data-theme'));
+  toggle.addEventListener('click', function () {
+    var theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    setTheme(theme);
+    try { localStorage.setItem('theme', theme); } catch (e) {}
+  });
+  var darkQuery = matchMedia('(prefers-color-scheme: dark)');
+  darkQuery.addEventListener('change', function (e) {
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (err) {}
+    if (!saved) { setTheme(e.matches ? 'dark' : 'light'); }
   });
 
   var grid = document.getElementById('grid');

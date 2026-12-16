@@ -19,6 +19,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% if page.url == "/" %}<meta name="google-site-verification" content="UXPCujmCT46lpL2Ry1OwM-M5Lt1135FJ2zw_E2d6lGQ" />{% endif %}
   <script>
+    // 고른 테마(없으면 OS 설정)를 그리기 전에 정한다.
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') { theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <script>
     // 카카오페이는 휴대폰 앱에서만 열린다. 휴대폰(짧은 변 600px 미만 터치 기기)이 아니면 QR 코드를 보여 준다.
     if (!(matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 600)) {
       document.documentElement.classList.add('show-qr');

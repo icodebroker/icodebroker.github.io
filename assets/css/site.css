@@ -22,26 +22,24 @@
   color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #1d1b18;
-    --bg-soft: #24211d;
-    --surface: #2a2723;
-    --text: #f3eee6;
-    --muted: #b6aea2;
-    --line: #3a3530;
-    --green: #2fb874;
-    --green-dark: #3fcf86;
-    --green-soft: #1d3a2b;
-    --yellow: #5a4a1c;
-    --sky: #1f3446;
-    --pink: #452630;
-    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
-    --shadow-hover: 0 2px 4px rgba(0, 0, 0, .35), 0 14px 32px rgba(0, 0, 0, .35);
-    --cat-bg: #34302b;
-    --cat-fg: #c9c1b5;
-    color-scheme: dark;
-  }
+:root[data-theme="dark"] {
+  --bg: #1d1b18;
+  --bg-soft: #24211d;
+  --surface: #2a2723;
+  --text: #f3eee6;
+  --muted: #b6aea2;
+  --line: #3a3530;
+  --green: #2fb874;
+  --green-dark: #3fcf86;
+  --green-soft: #1d3a2b;
+  --yellow: #5a4a1c;
+  --sky: #1f3446;
+  --pink: #452630;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
+  --shadow-hover: 0 2px 4px rgba(0, 0, 0, .35), 0 14px 32px rgba(0, 0, 0, .35);
+  --cat-bg: #34302b;
+  --cat-fg: #c9c1b5;
+  color-scheme: dark;
 }
 
 /* 분류 색 */
@@ -53,15 +51,13 @@
 [data-cat="desktop"] { --cat-bg: #def5e7; --cat-fg: #207c4a; }
 [data-cat="algo"]    { --cat-bg: #fff1c2; --cat-fg: #826300; }
 
-@media (prefers-color-scheme: dark) {
-  [data-cat="files"]   { --cat-bg: #4a3216; --cat-fg: #ffc27a; }
-  [data-cat="docs"]    { --cat-bg: #332c58; --cat-fg: #c2b8ff; }
-  [data-cat="dev"]     { --cat-bg: #1c3550; --cat-fg: #9fd0ff; }
-  [data-cat="network"] { --cat-bg: #4d2330; --cat-fg: #ffadbf; }
-  [data-cat="media"]   { --cat-bg: #4a2240; --cat-fg: #ffaee2; }
-  [data-cat="desktop"] { --cat-bg: #1e3e2b; --cat-fg: #9be4b8; }
-  [data-cat="algo"]    { --cat-bg: #463a12; --cat-fg: #f4d675; }
-}
+[data-theme="dark"] [data-cat="files"]   { --cat-bg: #4a3216; --cat-fg: #ffc27a; }
+[data-theme="dark"] [data-cat="docs"]    { --cat-bg: #332c58; --cat-fg: #c2b8ff; }
+[data-theme="dark"] [data-cat="dev"]     { --cat-bg: #1c3550; --cat-fg: #9fd0ff; }
+[data-theme="dark"] [data-cat="network"] { --cat-bg: #4d2330; --cat-fg: #ffadbf; }
+[data-theme="dark"] [data-cat="media"]   { --cat-bg: #4a2240; --cat-fg: #ffaee2; }
+[data-theme="dark"] [data-cat="desktop"] { --cat-bg: #1e3e2b; --cat-fg: #9be4b8; }
+[data-theme="dark"] [data-cat="algo"]    { --cat-bg: #463a12; --cat-fg: #f4d675; }
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -106,6 +102,13 @@ h1, h2, h3 { line-height: 1.3; margin: 0; }
 .lang-switch a, .lang-switch .lang-on { padding: 4px 12px; border-radius: 999px; text-decoration: none; color: var(--muted); }
 .lang-switch .lang-on { background: var(--green-soft); color: var(--green-dark); font-weight: 700; }
 .lang-switch a:hover { color: var(--text); }
+.header-tools { display: flex; align-items: center; gap: 8px; }
+.theme-toggle { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.theme-toggle:hover { color: var(--text); }
+.theme-toggle svg { width: 18px; height: 18px; }
+.theme-toggle .icon-sun, [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+@media (max-width: 419px) { .logo-text { display: none; } }
 
 /* 한국어 첫 화면의 영어 안내 띠 */
 .lang-banner { background: var(--green-soft); border-bottom: 1px solid var(--line); font-size: .95rem; }
@@ -208,9 +211,7 @@ kbd {
 .card-shot { display: block; aspect-ratio: 16 / 10; background: var(--bg-soft); border-bottom: 1px solid var(--line); overflow: hidden; }
 .card-shot img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
 .card:hover .card-shot img { transform: scale(1.03); }
-@media (prefers-color-scheme: dark) {
-  img[src$="placeholder.png"] { filter: brightness(.82); }
-}
+[data-theme="dark"] img[src$="placeholder.png"] { filter: brightness(.82); }
 .card-body { display: flex; flex-direction: column; gap: 10px; padding: 16px 18px 18px; flex: 1; }
 .card-head { display: flex; align-items: center; gap: 12px; }
 .app-icon { width: 48px; height: 48px; border-radius: 12px; flex: none; }
