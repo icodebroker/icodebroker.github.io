@@ -248,11 +248,11 @@
                    "released":  "2026-12-15"
                },
     "BigERD":  {
-                   "version":  "1.0.0",
-                   "zip":  "BigERD-1.0.0-win-x64.zip",
-                   "size":  62745999,
-                   "sha256":  "bbdf4735dbf592b75a5dae217457980ff6b9b19cdf76ffd18abb06fb8adc3b51",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigERD-v1.0.0/BigERD-1.0.0-win-x64.zip",
+                   "version":  "1.0.1",
+                   "zip":  "BigERD-1.0.1-win-x64.zip",
+                   "size":  62748875,
+                   "sha256":  "33ca13bee5a9e94cc928eeb67e9a8f86014954f3a29a9c25b7685bae06082154",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigERD-v1.0.1/BigERD-1.0.1-win-x64.zip",
                    "released":  "2026-12-16"
                },
     "BigEventLog":  {
