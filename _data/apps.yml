@@ -3737,6 +3737,48 @@
       text: { ko: "테마, 언어, 확대, 창 위치, 배경 지도, 색 기준, 보정 보기, 품질 임계값과 브이월드 API 키를 저장해요. API 키는 암호화하지 않고 이 파일에만 저장해요. 파일이 깨져 있으면 BigGPSTracking.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, base map, coloring, corrected view, quality thresholds and the VWorld API key. The API key is stored unencrypted, only in this file. If the file is corrupted, it is moved to BigGPSTracking.json.broken-time and the app starts with default settings." }
   screenshot_credit: { ko: "스크린샷 궤적: 한강 남쪽 둔치를 따라 만든 합성 GPX(실제 기록 아님). 배경 지도 © 브이월드(국토교통부).", en: "Screenshot track: a synthetic GPX made along the south bank of the Han River (not a real recording). Base map © VWorld (MOLIT, Korea)." }
 
+- name: BigMapEdit
+  category: desktop
+  summary: { ko: "브이월드 지도 위에 점·선·면을 그리고 속성을 다는 지도 편집기", en: "A map editor for drawing points, lines and areas with attributes on VWorld maps" }
+  tagline: { ko: "레이어별로 그리고, 속성으로 찾고, GeoJSON으로 남겨요", en: "Draw by layer, search by attribute and keep it all as GeoJSON" }
+  intro: { ko: "BigMapEdit은 브이월드 배경 지도 위에 점·선·면·텍스트·화살표를 그리고, 레이어마다 필드를 정해 속성을 다는 지도 편집 프로그램이에요. 모든 피처에는 식별 코드(name)와 라벨(label)이 있어 지도에 이름이 늘 보이고, 색·투명도·무늬·이미지 스타일과 속성 값에 따른 규칙으로 꾸밀 수 있어요. 속성 조건과 영역·거리 조건으로 검색하고, 잘못된 도형과 빠진 필수 값을 검사해 고칠 수 있어요. 작업은 표준 GeoJSON 한 파일로 저장하고, KML·KMZ·GPX·NMEA·FIT 파일도 열거나 합칠 수 있어요. 배경 지도는 브이월드 오픈 API 인증키를 넣어야 보이고, 키가 없어도 편집은 할 수 있어요. 지도 타일 말고는 인터넷에 접속하지 않아요.", en: "BigMapEdit draws points, lines, areas, text and arrows on VWorld base maps and lets you define fields per layer to attach attributes. Every feature has an ID (name) and a label, so names are always shown on the map, and you can style features with colors, opacity, patterns and images or with rules based on attribute values. Search by attribute conditions plus area or distance conditions, and validate to find and fix broken geometry and missing required values. Your work is saved as a single standard GeoJSON file, and KML, KMZ, GPX, NMEA and FIT files can be opened or merged in. The base map needs a VWorld Open API key; without one you can still edit. It connects to the internet only for map tiles." }
+  features:
+    - title: { ko: "점·선·면·텍스트·화살표 그리기", en: "Draw points, lines, areas, text and arrows" }
+      text: { ko: "도구를 고르고 지도를 눌러 꼭짓점을 찍은 뒤 두 번 누르거나 Enter로 끝내요. 가까운 꼭짓점에 붙고, Backspace로 마지막 점을 지워요. 꼭짓점 도구로 점을 끌어 옮기거나 변에 넣고 지울 수 있고, 점은 끌어서 옮겨요. 좌표(WGS84, 중부원점 EPSG:5186, UTM-K EPSG:5179)를 직접 넣어 점을 추가할 수도 있어요.", en: "Pick a tool, click the map to place vertices, then double-click or press Enter to finish. Vertices snap to nearby ones and Backspace removes the last point. The Vertices tool moves, inserts and deletes vertices, and points can be dragged. You can also add a point by typing coordinates (WGS84, Korea Central Belt EPSG:5186 or UTM-K EPSG:5179)." }
+    - title: { ko: "레이어와 필드", en: "Layers and fields" }
+      text: { ko: "레이어마다 이름, 보이기, 잠금, 불투명도와 필드(문자·정수·실수·참/거짓·날짜, 필수 여부)를 정해요. 모든 레이어에는 식별 코드 name과 라벨 label이 있고, 새 피처에는 P-001·L-001·A-001처럼 번호가 자동으로 붙어요. 피처를 고르면 위치·길이·면적과 속성이 오른쪽에 보여요.", en: "Each layer has a name, visibility, lock, opacity and fields (text, integer, real, true/false or date, optionally required). Every layer has a name ID and a label field, and new features are numbered automatically like P-001, L-001 and A-001. Selecting a feature shows its position, length, area and attributes on the right." }
+    - title: { ko: "스타일과 규칙", en: "Styles and rules" }
+      text: { ko: "채우기·선 색과 불투명도, 선 굵기, 점 크기, 가로줄·빗금·격자 같은 무늬, 아이콘·채우기 이미지, 라벨 글자 색·크기·외곽선을 레이어 기본값이나 피처마다 정해요. 속성 값에 따라 스타일을 바꾸는 규칙도 만들 수 있어요. 텍스트와 화살촉 크기는 지상 거리라 지도와 함께 커지고 작아져요.", en: "Set fill and line colors and opacity, line width, point size, patterns such as stripes, hatching and grids, icon or fill images, and label color, size and halo as layer defaults or per feature. Rules can change the style based on attribute values. Text height and arrowhead size are ground distances, so they scale with the map." }
+    - title: { ko: "속성·공간 검색", en: "Attribute and spatial search" }
+      text: { ko: "같음·포함·크기 비교·비어 있음 같은 속성 조건을 모두 또는 하나라도 맞게 묶고, 그린 영역과 겹치거나 안에 있는지, 기준점에서 몇 미터 안인지로 좁혀 찾아요. 결과를 누르면 그 피처로 가요.", en: "Combine attribute conditions such as equals, contains, comparisons and is empty with AND or OR, then narrow them to features that intersect or lie within a drawn area, or are within a distance of a picked point. Click a result to go to that feature." }
+    - title: { ko: "검사와 도형 고치기", en: "Validation and geometry fixes" }
+      text: { ko: "스스로 교차하는 면, 닫히지 않은 고리, 점이 모자란 도형, 비어 있는 필수 필드, 타입이 맞지 않는 값, 겹치는 식별 코드를 찾아 목록으로 보여 줘요. '도형 고치기'로 잘못된 도형을 한꺼번에 고치고, 실행 취소로 되돌릴 수 있어요.", en: "Finds self-intersecting areas, unclosed rings, geometry with too few points, empty required fields, values of the wrong type and duplicate IDs, and lists them. Fix geometry repairs broken shapes at once, and Undo reverts it." }
+    - title: { ko: "파일과 이미지", en: "Files and images" }
+      text: { ko: "레이어·스타일·이미지까지 GeoJSON(RFC 7946) 한 파일에 저장해서 다른 GIS 프로그램에서도 도형과 속성을 그대로 열 수 있어요. KML·KMZ·GPX·NMEA·FIT를 열거나 합치고, KML이나 레이어별 GeoJSON으로 내보내요. 지도를 출처 표시와 함께 PNG·JPEG로 저장하거나 클립보드에 복사할 수 있고, 1분마다 자동 저장해 갑자기 꺼져도 복구할 수 있어요.", en: "Layers, styles and images are all saved in one GeoJSON (RFC 7946) file, so other GIS tools can open the shapes and attributes as they are. Open or merge KML, KMZ, GPX, NMEA and FIT files, and export to KML or a GeoJSON file per layer. Save the map with its attribution as PNG or JPEG or copy it to the clipboard, and autosave every minute lets you recover after a crash." }
+    - title: { ko: "화면 설정", en: "Display" }
+      text: { ko: "기본·흰색·야간·위성 배경 지도, 한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대와 전체 화면을 지원해요.", en: "Standard, white, night and satellite base maps, Korean or English UI, dark or light theme, Ctrl +/− zoom and full screen are supported." }
+  howto:
+    - title: { ko: "API 키 넣기", en: "Enter the API key" }
+      text: { ko: "브이월드 오픈 API에서 인증키를 받아 '설정 > API 키·좌표계'에 넣으세요. 키가 없으면 배경 지도 없이 편집만 할 수 있어요.", en: "Get a key from the VWorld Open API and enter it in Settings > API key and coordinate system. Without a key, you can edit without a base map." }
+    - title: { ko: "레이어 만들기", en: "Create a layer" }
+      text: { ko: "왼쪽 '레이어'에서 '추가'를 누르고, '속성'에서 이름과 필요한 필드, 기본 스타일을 정하세요.", en: "Click Add under Layers on the left, then use Properties to set its name, the fields you need and its default style." }
+    - title: { ko: "그리고 속성 달기", en: "Draw and add attributes" }
+      text: { ko: "도구 막대에서 점·선·면·텍스트·화살표를 골라 지도에 그리세요. 피처를 고르면 오른쪽 '속성' 탭에서 값을 넣고 '속성 적용'을 누르면 돼요.", en: "Pick Point, Line, Area, Text or Arrow on the toolbar and draw on the map. Select a feature, enter values on the Attributes tab on the right and click Apply." }
+    - title: { ko: "검사하고 저장하기", en: "Validate and save" }
+      text: { ko: "'검사'로 문제를 확인한 뒤 Ctrl+S로 GeoJSON 파일에 저장하세요. 다른 사람에게 보낼 때는 '파일 > KML로 내보내기'나 '지도 이미지로 저장'을 쓰면 돼요.", en: "Check for problems with Validate, then save to a GeoJSON file with Ctrl+S. To share, use File > Export as KML or Save map image." }
+  uses: { ko: ["답사·현장 조사 위치를 지도에 찍고 속성을 정리하고 싶을 때", "나들이·행사 계획을 경로와 구역으로 그려 공유하고 싶을 때", "GPX나 KML 기록을 GeoJSON으로 정리해 다른 GIS 프로그램으로 넘기고 싶을 때"], en: ["When you want to mark survey or field-work locations on a map and organize their attributes", "When you want to draw an outing or event plan as routes and areas to share", "When you want to tidy GPX or KML records into GeoJSON for other GIS tools"] }
+  apis_note: { ko: "브이월드(www.vworld.kr)에 회원가입·로그인한 뒤 오픈 API 인증키를 발급받아 BigMapEdit의 '설정 > API 키·좌표계'에 넣으세요. 공공데이터포털 인증키는 쓸 수 없어요. 인증키 없이도 편집은 할 수 있어요.", en: "Sign up and log in at VWorld (www.vworld.kr), get an Open API key and enter it in BigMapEdit under Settings > API key and coordinate system. A data.go.kr service key will not work. You can edit even without a key." }
+  apis:
+    - name: { ko: "브이월드 오픈 API (WMTS 배경지도)", en: "VWorld Open API (WMTS base maps)" }
+      url: https://www.vworld.kr
+      use: { ko: "기본·흰색·야간 지도와 위성 영상 타일", en: "Standard, white and night map tiles and satellite imagery" }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigMapEdit.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 패널 폭, 배경 지도, 좌표계, 마지막 지도 위치, 마지막 파일과 폴더, 브이월드 API 키를 저장해요. API 키는 암호화하지 않고 이 파일에만 저장해요. 파일이 깨져 있으면 BigMapEdit.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, panel widths, base map, coordinate system, last map view, last file and folder, and the VWorld API key. The API key is stored unencrypted, only in this file. If the file is corrupted, it is moved to BigMapEdit.json.broken-time and the app starts with default settings." }
+    - path: '[exe]\CONFIGURATION\autosave.geojson'
+      text: { ko: "저장하지 않은 작업의 자동 저장본이에요(1분마다). 다음 실행 때 복구할지 물어보고, 저장하면 지워요.", en: "Autosave of unsaved work (every minute). The app offers to recover it at the next start, and it is removed once you save." }
+  screenshot_credit: { ko: "스크린샷 지도: 여의도 나들이 계획으로 만든 예제 파일(위치는 대략적임). 배경 지도 © 브이월드(국토교통부).", en: "Screenshot map: a sample file made as a Yeouido outing plan (locations are approximate). Base map © VWorld (MOLIT, Korea)." }
+
 - name: BigLH
   category: desktop
   summary: { ko: "LH 분양·임대 공고 알리미", en: "LH sale and rental notice alerts" }

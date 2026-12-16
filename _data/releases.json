@@ -479,6 +479,14 @@
                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLog-v1.0.4/BigLog-1.0.4-win-x64.zip",
                    "released":  "2026-12-15"
                },
+    "BigMapEdit":  {
+                       "version":  "1.0.0",
+                       "zip":  "BigMapEdit-1.0.0-win-x64.zip",
+                       "size":  75158134,
+                       "sha256":  "8e586a37b770da8a4c1e811bac9faca40f965f0654ca8e3985da019500cddcc5",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMapEdit-v1.0.0/BigMapEdit-1.0.0-win-x64.zip",
+                       "released":  "2026-12-16"
+                   },
     "BigMarkdown":  {
                         "version":  "1.0.4",
                         "zip":  "BigMarkdown-1.0.4-win-x64.zip",
