@@ -775,6 +775,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSnap-v1.0.2/BigSnap-1.0.2-win-x64.zip",
                     "released":  "2026-12-16"
                 },
+    "BigSocket":  {
+                      "version":  "1.0.0",
+                      "zip":  "BigSocket-1.0.0-win-x64.zip",
+                      "size":  66344666,
+                      "sha256":  "2204d5640200a068c72054399c82624c91b8e7d88c40e0a086d1b10529f52545",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSocket-v1.0.0/BigSocket-1.0.0-win-x64.zip",
+                      "released":  "2026-12-17"
+                  },
     "BigSort":  {
                     "version":  "1.0.1",
                     "zip":  "BigSort-1.0.1-win-x64.zip",
