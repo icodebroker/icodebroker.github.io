@@ -328,12 +328,12 @@
                    "released":  "2026-12-16"
                },
     "BigGPSTracking":  {
-                           "version":  "1.0.2",
-                           "zip":  "BigGPSTracking-1.0.2-win-x64.zip",
-                           "size":  75076536,
-                           "sha256":  "035c461a61a80a4dd5f633e49890e8980ce4c40a1b3e49a19a51cbfedd1b9016",
-                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGPSTracking-v1.0.2/BigGPSTracking-1.0.2-win-x64.zip",
-                           "released":  "2026-12-15"
+                           "version":  "1.0.3",
+                           "zip":  "BigGPSTracking-1.0.3-win-x64.zip",
+                           "size":  75077277,
+                           "sha256":  "c8793ced2f16d6c65bfd69425453bf2e12405fabf212b524f70f1e9e4362eefe",
+                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGPSTracking-v1.0.3/BigGPSTracking-1.0.3-win-x64.zip",
+                           "released":  "2026-12-16"
                        },
     "BigGraph":  {
                      "version":  "1.0.1",
