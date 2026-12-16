@@ -303,6 +303,14 @@
                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFormula-v1.0.3/BigFormula-1.0.3-win-x64.zip",
                        "released":  "2026-12-15"
                    },
+    "BigFourier":  {
+                       "version":  "1.0.0",
+                       "zip":  "BigFourier-1.0.0-win-x64.zip",
+                       "size":  66375002,
+                       "sha256":  "652b2b2e872520b1fd2ae4fa913524259096035b9d1d6fe9b042d5e6f66b9b25",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFourier-v1.0.0/BigFourier-1.0.0-win-x64.zip",
+                       "released":  "2026-12-16"
+                   },
     "BigFractal":  {
                        "version":  "1.0.1",
                        "zip":  "BigFractal-1.0.1-win-x64.zip",
