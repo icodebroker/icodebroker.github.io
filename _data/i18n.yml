@@ -33,6 +33,8 @@ ko:
   support_text: 후원은 자유예요. 후원하지 않아도 모든 기능을 그대로 쓸 수 있어요. 마음에 드셨다면 커피 한 잔으로 응원해 주세요. 새 프로그램과 업데이트를 만드는 데 큰 힘이 돼요.
   support_kakaopay: 카카오페이로 후원하기
   support_kakaopay_qr: 휴대폰 카메라로 찍으면 카카오페이로 후원할 수 있어요
+  contact_title: 궁금한 점이나 불편한 점이 있나요?
+  contact_text: 프로그램 사용법 문의, 버그 알림, 기능 추가 요청은 메일로 보내 주세요.
   help: 도움말
   license: 라이선스
   footer_short: 무료 사용 · 무보증 · 재배포 금지
@@ -108,6 +110,8 @@ en:
   support_text: Support is entirely optional, and every feature stays free either way. If you'd like to cheer me on, a coffee helps me keep making new apps and updates.
   support_kakaopay: Donate with KakaoPay
   support_kakaopay_qr: Scan with your phone camera to donate with KakaoPay
+  contact_title: Questions or problems?
+  contact_text: For help using the apps, bug reports or feature requests, please email
   help: Help
   license: License
   footer_short: Free to use · No warranty · No redistribution
