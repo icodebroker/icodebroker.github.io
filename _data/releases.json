@@ -247,6 +247,14 @@
                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigEnv-v1.0.1/BigEnv-1.0.1-win-x64.zip",
                    "released":  "2026-12-15"
                },
+    "BigERD":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigERD-1.0.0-win-x64.zip",
+                   "size":  62745999,
+                   "sha256":  "bbdf4735dbf592b75a5dae217457980ff6b9b19cdf76ffd18abb06fb8adc3b51",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigERD-v1.0.0/BigERD-1.0.0-win-x64.zip",
+                   "released":  "2026-12-16"
+               },
     "BigEventLog":  {
                         "version":  "1.0.1",
                         "zip":  "BigEventLog-1.0.1-win-x64.zip",

@@ -238,8 +238,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'cp949 to Unicode table 2.01 (CP949.TXT, Microsoft; unicode.org MAPPINGS)'; license = 'Unicode-3.0'; url = 'https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP949.TXT' })
     }
 
-    # BigCalendar·BigLH·BigClipboard·BigSQLite·BigClaudeDesktop : SQLitePCLRaw가 싣는 네이티브 SQLite
-    if(@('BigCalendar', 'BigLH', 'BigClipboard', 'BigSQLite', 'BigClaudeDesktop') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigCalendar·BigLH·BigClipboard·BigSQLite·BigClaudeDesktop·BigERD : SQLitePCLRaw가 싣는 네이티브 SQLite
+    if(@('BigCalendar', 'BigLH', 'BigClipboard', 'BigSQLite', 'BigClaudeDesktop', 'BigERD') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'SQLite (e_sqlite3)'; license = 'Public domain'; url = 'https://sqlite.org/copyright.html' })
     }

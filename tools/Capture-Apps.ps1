@@ -184,6 +184,7 @@ $settingFileTable = @{
     'BigSystem'     = 'APPDATA\BigSystem\settings.json'
     'BigSnap'       = 'APPDATA\BigSnap\settings.json'
     'BigGit'        = 'APPDATA\BigGit\settings.json'
+    'BigERD'        = 'APPDATA\BigERD\settings.json'
     'BigExplorer'   = 'LOCALAPPDATA\BigExplorer\settings.json'
     'BigCalculator' = 'LOCALAPPDATA\BigCalculator\BigCalculator.json'
     'BigCloser'     = 'LOCALAPPDATA\BigCloser\BigCloser.json'

@@ -1186,6 +1186,44 @@
     - path: '%LOCALAPPDATA%\BigMigration\pgbin\'
       text: { ko: "내장된 pg_dump·pg_restore를 처음 쓸 때 풀어 두는 폴더예요. 지워도 다음에 다시 풀어요(옛 버전 폴더는 남으니 지워도 돼요).", en: "The bundled pg_dump and pg_restore, unpacked the first time they are needed. Safe to delete; they are unpacked again (folders from older versions stay behind and can be deleted)." }
 
+- name: BigERD
+  category: dev
+  summary: { ko: "PostgreSQL·SQLite 테이블 설계를 그리고 DDL로 주고받는 ERD 모델링 도구", en: "An ERD modeling tool that draws PostgreSQL and SQLite table designs and round-trips them as DDL" }
+  tagline: { ko: "모델 하나로 다이어그램, DDL, 정의서를 함께 맞춰요", en: "One model keeps the diagram, DDL and data dictionary in step" }
+  intro: { ko: "BigERD는 PostgreSQL과 SQLite 데이터베이스의 테이블·관계를 다이어그램으로 설계하는 프로그램이에요. 모델 하나가 원본이고, 다이어그램·DDL 스크립트·DBML·정의서는 모두 그 모델에서 만들어져서 서로 어긋나지 않아요. 기존 DDL 파일이나 실제 데이터베이스에서 모델을 가져올 수 있고, 모델을 바꾼 뒤에는 스냅숏·데이터베이스·DDL 파일과 비교해 ALTER 스크립트를 만들어 줘요. 스크립트를 데이터베이스에 직접 실행하지는 않으니 내용을 확인하고 직접 적용하세요. 모델은 스냅숏 이력과 함께 .berd 파일 하나(들여쓴 JSON)에 저장돼요. 사용자가 고른 데이터베이스 말고는 어디에도 접속하지 않아요.", en: "BigERD lets you design the tables and relationships of PostgreSQL and SQLite databases as a diagram. A single model is the source of truth, and the diagram, DDL scripts, DBML and data dictionary are all generated from it, so they never drift apart. You can import a model from existing DDL files or from a live database, and after changing the model, compare it with a snapshot, a database or a DDL file to generate an ALTER script. The script is never run against the database for you; review it and apply it yourself. A model is saved with its snapshot history in one .berd file (indented JSON). It connects to nothing but the databases you choose." }
+  features:
+    - title: { ko: "다이어그램 편집", en: "Diagram editing" }
+      text: { ko: "도구 막대에서 테이블·식별 관계·비식별 관계·뷰·메모·영역을 골라 캔버스에 그려요. 까마귀발과 IDEF1X 표기법, 물리 이름·논리 이름·둘 다 보기를 바꿀 수 있고, 격자 맞추기·정렬·간격 같게·자동 배치·미니맵을 지원해요. 이동 도구, 가운데 단추나 Space+끌기로 화면을 옮기고, 모든 편집은 실행 취소할 수 있어요.", en: "Pick a table, identifying or non-identifying relationship, view, note or area from the toolbar and draw it on the canvas. Switch between crow's foot and IDEF1X notation and between physical, logical or both names, and use snap to grid, alignment, equal spacing, auto layout and a minimap. Pan with the Pan tool, the middle button or Space+drag, and every edit can be undone." }
+    - title: { ko: "테이블과 컬럼 속성", en: "Table and column properties" }
+      text: { ko: "속성 패널에서 컬럼의 이름·타입·NULL 허용·기본값·자동 증가를 표로 고치고, 기본 키·고유 키·인덱스·CHECK 제약·참조 동작을 정해요. PostgreSQL은 스키마·시퀀스·열거 타입·도메인·파티션 테이블도 다뤄요.", en: "Edit column names, types, nullability, defaults and auto-increment in a grid on the property panel, and set primary keys, unique keys, indexes, CHECK constraints and referential actions. For PostgreSQL, schemas, sequences, enum types, domains and partitioned tables are handled too." }
+    - title: { ko: "DDL·DBML·데이터베이스에서 가져오기", en: "Import from DDL, DBML or a database" }
+      text: { ko: "PostgreSQL·SQLite DDL 파일과 DBML 파일을 구문 분석해 모델로 만들고, 읽지 못한 문장은 보고서로 알려 줘요. 실행 중인 PostgreSQL 서버나 SQLite 파일의 카탈로그를 읽어 모델을 만들 수도 있어요. 데이터베이스는 읽기만 하고, 암호는 저장하지 않아요.", en: "PostgreSQL and SQLite DDL files and DBML files are parsed into a model, and statements that could not be read are listed in a report. You can also build a model by reading the catalog of a running PostgreSQL server or a SQLite file. The database is only read, and passwords are never saved." }
+    - title: { ko: "비교와 ALTER 스크립트", en: "Compare and ALTER scripts" }
+      text: { ko: "현재 모델(바라는 상태)을 스냅숏, 데이터베이스, DDL 파일, 다른 .berd 파일과 비교해 바뀐 점을 위험도와 함께 보여 주고 ALTER 스크립트를 만들어요. 이름을 바꾼 테이블·컬럼은 삭제·추가 두 행을 골라 이름 변경으로 이을 수 있고, SQLite처럼 ALTER가 안 되는 변경은 테이블을 다시 만드는 절차로 써요.", en: "Compare the current model (the desired state) with a snapshot, a database, a DDL file or another .berd file to see what changed with a risk level, and generate an ALTER script. A renamed table or column can be linked as a rename by selecting its drop and add rows, and changes SQLite cannot ALTER are written as a table rebuild." }
+    - title: { ko: "검증", en: "Validation" }
+      text: { ko: "검증(F7)은 기본 키 없음, 예약어·너무 긴 이름, 대소문자만 다른 이름 충돌, 외래 키 타입 불일치, 외래 키 대상이 고유하지 않음, 인덱스 없는 외래 키, 중복·불필요한 인덱스, 이름 규칙 위반 등 17가지 규칙을 이유와 함께 보여 줘요. 오류는 데이터베이스가 실제로 거부하는 경우에만 붙여요.", en: "Validate (F7) checks 17 rules, such as a missing primary key, reserved words and overly long names, names that collide only by case, foreign key type mismatches, foreign keys to non-unique columns, foreign keys without an index, duplicate or redundant indexes and naming rule violations, and explains each one. An issue is marked as an error only when the database would actually reject it." }
+    - title: { ko: "내보내기", en: "Export" }
+      text: { ko: "DDL 스크립트(DROP 포함 선택), DBML, 테이블 정의서 CSV·HTML, 다이어그램 SVG·PNG로 내보내요.", en: "Export DDL scripts (optionally with DROP statements), DBML, a table definition document as CSV or HTML, and the diagram as SVG or PNG." }
+    - title: { ko: "스냅숏·변환·도메인·이름 규칙", en: "Snapshots, conversion, domains and naming rules" }
+      text: { ko: "현재 모델의 사본을 이름을 붙여 같은 파일 안에 스냅숏으로 남기고 나중에 비교하거나 되돌려요. 모델을 PostgreSQL↔SQLite로 변환하면 바뀌는 타입을 보고서로 보여 줘요. 도메인으로 컬럼 타입을 한곳에서 관리하고, 이름 규칙으로 테이블·컬럼 이름 패턴(정규식)과 키·인덱스·CHECK 제약 이름 서식을 정해요.", en: "Save a named copy of the current model as a snapshot inside the same file, then compare with it or restore it later. Converting a model between PostgreSQL and SQLite shows a report of the types that change. Domains manage column types in one place, and naming rules set regular-expression patterns for table and column names and the name format of keys, indexes and CHECK constraints." }
+    - title: { ko: "화면 설정", en: "Display" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 테마, Ctrl +/−/0 확대, 객체·속성·검증 패널 보이기·숨기기를 지원해요.", en: "Korean or English UI, dark or light theme, Ctrl +/−/0 zoom and showing or hiding the object, property and validation panels are supported." }
+  howto:
+    - title: { ko: "모델 시작하기", en: "Start a model" }
+      text: { ko: "'파일 → 새 PostgreSQL 모델'이나 '새 SQLite 모델'로 시작하거나, '파일 → 가져오기'에서 DDL 파일·DBML 파일·데이터베이스를 골라 기존 설계를 불러오세요.", en: "Start with File → New PostgreSQL model or New SQLite model, or bring in an existing design from a DDL file, a DBML file or a database under File → Import." }
+    - title: { ko: "테이블과 관계 그리기", en: "Draw tables and relationships" }
+      text: { ko: "도구 막대의 '테이블'을 고르고 캔버스를 클릭해 테이블을 만든 뒤 속성 패널에서 컬럼을 넣으세요. '식별 관계'나 '비식별 관계'를 고르고 부모 테이블에서 자식 테이블로 끌면 외래 키가 생겨요.", en: "Choose Table on the toolbar and click the canvas to create a table, then add columns on the property panel. Choose Identifying or Non-identifying and drag from the parent table to the child table to create a foreign key." }
+    - title: { ko: "검증하고 저장하기", en: "Validate and save" }
+      text: { ko: "'검증'(F7)으로 문제를 확인하고 Ctrl+S로 .berd 파일에 저장하세요. 중요한 시점에는 '모델 → 스냅숏'으로 사본을 남겨 두세요.", en: "Check for problems with Validate (F7) and save to a .berd file with Ctrl+S. At important milestones, keep a copy with Model → Snapshot." }
+    - title: { ko: "DDL과 ALTER 스크립트 만들기", en: "Generate DDL and ALTER scripts" }
+      text: { ko: "'파일 → 내보내기 → DDL 스크립트'로 전체 DDL을 받고, 이미 운영 중인 데이터베이스는 '모델 → 비교와 ALTER 스크립트'에서 대상과 비교해 바뀐 부분만 스크립트로 받으세요.", en: "Get the full DDL with File → Export → DDL script. For a database already in use, compare it under Model → Compare and ALTER script to get a script with only the changes." }
+  uses: { ko: ["새 서비스의 테이블 구조를 그려 보며 설계할 때", "운영 중인 데이터베이스 구조를 다이어그램과 정의서로 정리할 때", "설계를 바꾼 뒤 운영 데이터베이스에 적용할 ALTER 스크립트가 필요할 때"], en: ["When you design the table structure of a new service by drawing it", "When you document an existing database as a diagram and a data dictionary", "When you need an ALTER script to apply a changed design to a database in use"] }
+  data_files:
+    - path: '%APPDATA%\BigERD\settings.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 최근 파일 목록, 마지막 파일과 폴더, 마지막 PostgreSQL 접속 정보(호스트·포트·데이터베이스·사용자·스키마, 암호 제외), 마지막 SQLite 파일, 패널·미니맵 표시 여부를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 settings.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the recent file list, the last file and folder, the last PostgreSQL connection (host, port, database, user and schemas, without the password), the last SQLite file, and whether the panels and minimap are shown. Deleting it resets these settings. If the file is corrupted, it is moved to settings.json.broken-time and the app starts with default settings." }
+    - path: '%LOCALAPPDATA%\BigERD\log\BigERD.log'
+      text: { ko: "예기치 않은 오류 기록이에요. 1MB를 넘으면 BigERD.log.old로 바꾸고 새로 써요.", en: "Log of unexpected errors. When it passes 1 MB, it is renamed to BigERD.log.old and a new one is started." }
+
 - name: BigCURL
   category: dev
   summary: { ko: "curl 명령 저장·실행 도구", en: "Save and run your curl commands" }

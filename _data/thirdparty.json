@@ -1086,6 +1086,78 @@
                        "url":  null
                    }
                ],
+    "BigERD":  [
+                   {
+                       "name":  ".NET Runtime / WPF",
+                       "license":  "MIT",
+                       "url":  "https://github.com/dotnet/runtime"
+                   },
+                   {
+                       "name":  "SQLite (e_sqlite3)",
+                       "license":  "Public domain",
+                       "url":  "https://sqlite.org/copyright.html"
+                   },
+                   {
+                       "name":  "Microsoft.Data.Sqlite",
+                       "license":  "MIT",
+                       "url":  "https://docs.microsoft.com/dotnet/standard/data/sqlite/"
+                   },
+                   {
+                       "name":  "Microsoft.Data.Sqlite.Core",
+                       "license":  "MIT",
+                       "url":  "https://docs.microsoft.com/dotnet/standard/data/sqlite/"
+                   },
+                   {
+                       "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                       "license":  "MIT",
+                       "url":  "https://dot.net/"
+                   },
+                   {
+                       "name":  "Microsoft.Extensions.Logging.Abstractions",
+                       "license":  "MIT",
+                       "url":  "https://dot.net/"
+                   },
+                   {
+                       "name":  "Npgsql",
+                       "license":  "PostgreSQL",
+                       "url":  "https://github.com/npgsql/npgsql"
+                   },
+                   {
+                       "name":  "SQLite",
+                       "license":  "Public domain",
+                       "url":  "https://sqlite.org/"
+                   },
+                   {
+                       "name":  "SQLitePCLRaw.bundle_e_sqlite3",
+                       "license":  "Apache-2.0",
+                       "url":  "https://www.nuget.org/packages/SQLitePCLRaw.bundle_e_sqlite3"
+                   },
+                   {
+                       "name":  "SQLitePCLRaw.config.e_sqlite3",
+                       "license":  "Apache-2.0",
+                       "url":  "https://www.nuget.org/packages/SQLitePCLRaw.config.e_sqlite3"
+                   },
+                   {
+                       "name":  "SQLitePCLRaw.core",
+                       "license":  "Apache-2.0",
+                       "url":  "https://www.nuget.org/packages/SQLitePCLRaw.core"
+                   },
+                   {
+                       "name":  "SQLitePCLRaw.provider.e_sqlite3",
+                       "license":  "Apache-2.0",
+                       "url":  "https://www.nuget.org/packages/SQLitePCLRaw.provider.e_sqlite3"
+                   },
+                   {
+                       "name":  "System.Diagnostics.DiagnosticSource",
+                       "license":  "MIT",
+                       "url":  "https://dot.net/"
+                   },
+                   {
+                       "name":  "NanumGothicCoding",
+                       "license":  "SIL OFL 1.1",
+                       "url":  null
+                   }
+               ],
     "BigEventLog":  [
                         {
                             "name":  ".NET Runtime / WPF",
