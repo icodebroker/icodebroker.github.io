@@ -190,10 +190,16 @@ kbd {
 @media (min-width: 960px) { .search { width: 300px; } }
 .search svg { position: absolute; left: 14px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%); color: var(--muted); }
 .search input {
-  width: 100%; font: inherit; font-size: .95rem; padding: 10px 14px 10px 40px;
+  width: 100%; font: inherit; font-size: .95rem; padding: 10px 44px 10px 40px;
   border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--text);
 }
 .search input:focus { outline: 3px solid var(--green-soft); border-color: var(--green); }
+/* 브라우저 기본 X는 PC에서 포커스·마우스가 있을 때만 보여서, 늘 보이는 버튼으로 바꾼다. */
+.search input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+.search .search-clear { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; }
+.search .search-clear[hidden] { display: none; }
+.search .search-clear:hover { background: var(--bg-soft); color: var(--text); }
+.search .search-clear svg { position: static; transform: none; width: 16px; height: 16px; }
 
 /* 카드 */
 .grid { display: grid; gap: 20px; grid-template-columns: 1fr; }

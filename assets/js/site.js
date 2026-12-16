@@ -26,6 +26,7 @@
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
   var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
   var search = document.getElementById('search');
+  var searchClear = document.getElementById('search-clear');
   var empty = document.getElementById('no-results');
   var filter = 'all';
 
@@ -64,6 +65,14 @@
     if (search.value.trim() && filter !== 'all') {
       selectChip(document.querySelector('.chip[data-filter="all"]'));
     }
+    searchClear.hidden = !search.value;
     apply();
+  });
+
+  searchClear.addEventListener('click', function () {
+    search.value = '';
+    searchClear.hidden = true;
+    apply();
+    search.focus();
   });
 })();

@@ -20,6 +20,7 @@ ko:
   all: 전체
   search_placeholder: 프로그램 이름이나 기능으로 찾기
   search_label: 프로그램 찾기
+  search_clear: 검색어 지우기
   no_results: 찾는 프로그램이 없어요. 다른 낱말로 찾아보세요.
   download: 무료 다운로드
   download_short: 다운로드
@@ -94,6 +95,7 @@ en:
   all: All
   search_placeholder: Search by name or feature
   search_label: Search apps
+  search_clear: Clear search
   no_results: Nothing matched. Try another word.
   download: Free download
   download_short: Download
