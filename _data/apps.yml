@@ -3833,7 +3833,9 @@
     - title: { ko: "빠른 등록", en: "Quick entry" }
       text: { ko: "영어 단어와 한글 뜻 두 칸에 쓰고 Enter를 누르면 다음 칸으로, 다시 Enter를 누르면 등록돼요. 여러 뜻은 ; 로 나눠 쓰고, 앞뒤 공백과 겹친 공백은 알아서 정리해요.", en: "Type in the English word and Korean meaning boxes, press Enter to move on and Enter again to add. Separate several meanings with ;, and extra spaces are cleaned up for you." }
     - title: { ko: "같은 단어 알림", en: "Duplicate check" }
-      text: { ko: "대소문자만 다른 같은 단어가 이미 있으면 '뜻 합치기'(없는 뜻만 덧붙임), '따로 추가', '취소' 중에서 골라요. 단어 칸에 한글, 뜻 칸에 영어를 넣으면 서로 바꿀지 물어봐요.", en: "If the same word, ignoring case, is already there, choose Merge Meanings (adds only new meanings), Add Separately or Cancel. If you put Korean in the word box and English in the meaning box, it asks whether to swap them." }
+      text: { ko: "대소문자만 다른 같은 단어가 이미 있으면 등록하지 않고 알려 준 뒤 그 단어를 선택해 줘요. 고칠 때 다른 단어와 같아지는 것도 막아요. 뜻을 더하려면 그 단어를 고치면 돼요. 단어 칸에 한글, 뜻 칸에 영어를 넣으면 서로 바꿀지 물어봐요.", en: "If the same word, ignoring case, is already there, it is not added; you are told and the existing word is selected. Editing a word into another existing word is blocked too. To add a meaning, edit that word. If you put Korean in the word box and English in the meaning box, it asks whether to swap them." }
+    - title: { ko: "단어·뜻 검색", en: "Search words and meanings" }
+      text: { ko: "목록 위 검색 칸에 쓰는 대로 단어나 뜻에 그 글자가 든 항목만 남겨 보여 줘요. 대소문자는 가리지 않고, 듣기와 삭제도 걸러진 목록을 기준으로 해요.", en: "As you type in the search box above the list, only entries whose word or meaning contains the text stay visible. Case is ignored, and listening and deleting work on the filtered list." }
     - title: { ko: "사전식 정렬", en: "Dictionary sorting" }
       text: { ko: "등록 순, 영어 단어 오름·내림차순, 한글 뜻 오름·내림차순으로 볼 수 있어요. 단어는 대소문자·하이픈·공백을, 뜻은 괄호·물결표 같은 기호를 무시해요. 정렬은 보기만 바꾸고 파일은 늘 등록 순으로 저장해서 언제든 등록 순으로 돌아갈 수 있어요.", en: "View in registration order, by English word ascending or descending, or by Korean meaning ascending or descending. Words ignore case, hyphens and spaces, and meanings ignore symbols such as brackets and tildes. Sorting only changes the view, and the file always keeps registration order, so you can switch back at any time." }
     - title: { ko: "영어·한국어 음성으로 듣기", en: "Listen in English and Korean voices" }
@@ -3847,6 +3849,8 @@
       text: { ko: "BigWordNote.exe를 실행하고 오른쪽 '단어 등록'에서 영어 단어와 한글 뜻을 쓴 뒤 Enter를 누르세요. 처음에는 exe 옆 CONFIGURATION\\WordNote.csv에 저장돼요.", en: "Run BigWordNote.exe, type an English word and its Korean meaning under Add Word on the right, and press Enter. At first the words are saved to CONFIGURATION\\WordNote.csv next to the exe." }
     - title: { ko: "정렬하기", en: "Sort" }
       text: { ko: "목록 머리글의 '영어 단어'나 '한글 뜻'을 누르면 정렬하고, 다시 누르면 반대 순서가 돼요. '번호'를 누르거나 '정렬' 메뉴에서 '등록 순'을 고르면 원래 순서로 돌아가요.", en: "Click the English Word or Korean Meaning header to sort, and click again to reverse. Click No. or choose Sort → Registration Order to go back." }
+    - title: { ko: "검색하기", en: "Search" }
+      text: { ko: "Ctrl+F를 누르거나 목록 위 검색 칸을 클릭해 찾을 글자를 쓰세요. 개수에 '단어 N개 중 M개'로 걸러진 수가 보이고, 검색 칸에서 Esc를 누르면 검색어가 지워져요.", en: "Press Ctrl+F or click the search box above the list and type what to find. The count shows how many of the words match, and Esc in the search box clears it." }
     - title: { ko: "고치기·삭제", en: "Edit or delete" }
       text: { ko: "단어를 두 번 클릭하거나 F2를 누르면 고칠 수 있고, Delete를 누르면 확인한 뒤 삭제해요.", en: "Double-click a word or press F2 to edit it, and press Delete to remove it after confirming." }
     - title: { ko: "듣기", en: "Listen" }
