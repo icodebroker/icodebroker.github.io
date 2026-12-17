@@ -592,12 +592,12 @@
                       "released":  "2026-12-15"
                   },
     "BigPainter":  {
-                       "version":  "1.0.4",
-                       "zip":  "BigPainter-1.0.4-win-x64.zip",
-                       "size":  66018773,
-                       "sha256":  "844452f2fea05c367f6887edc2b38c7824acc546188f752e523d4729df90a746",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPainter-v1.0.4/BigPainter-1.0.4-win-x64.zip",
-                       "released":  "2026-12-15"
+                       "version":  "1.0.5",
+                       "zip":  "BigPainter-1.0.5-win-x64.zip",
+                       "size":  66021692,
+                       "sha256":  "c5dce29addff2daca7665f31495d7d342787d7455bcee2c9f41fa091fd674004",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPainter-v1.0.5/BigPainter-1.0.5-win-x64.zip",
+                       "released":  "2026-12-17"
                    },
     "BigPDF":  {
                    "version":  "1.0.4",
