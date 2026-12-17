@@ -4415,3 +4415,37 @@
   data_files:
     - path: '[exe]\CONFIGURATION\BigFourier.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 마지막으로 고른 탭과 신호 설정, 파일 대화 상자의 마지막 폴더를 저장해요. 파일이 깨져 있으면 BigFourier.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the last selected tab and signal settings, and the last folder of the file dialog. If the file is corrupted, it is moved to BigFourier.json.broken-time and the app starts with default settings." }
+
+- name: BigAutomata
+  category: algo
+  summary: { ko: "정규식이 NFA·DFA·최소 DFA로 바뀌는 과정을 단계별로 보여 주는 시각화 도구", en: "A visualizer that shows a regular expression turning into an NFA, a DFA and a minimal DFA step by step" }
+  tagline: { ko: "정규식 한 줄이 상태 그래프가 되기까지, 한 단계씩 되짚어 봐요", en: "From one line of regex to a state graph, one step at a time" }
+  intro: { ko: "BigAutomata는 정규식을 구문 트리로 나누고, Thompson 구성으로 NFA를 만들고, 부분 집합 구성으로 DFA를 만든 뒤 최소 DFA로 줄이는 과정을 한 단계씩 그림과 표로 보여 주는 프로그램이에요. 최소화는 Moore, Hopcroft, Brzozowski 세 방법 중에서 고르고, 결과가 정말 최소인지 도달 문자열과 구별 문자열로 된 증명서로 확인해요. 입력 문자열을 한 글자씩 넣어 NFA·DFA·최소 DFA와 .NET Regex가 같은 답을 내는지 볼 수 있어요. 계산은 CPython re, greenery, automata-lib 결과와 대조했어요. 인터넷에 접속하지 않아요.", en: "BigAutomata shows, step by step in graphs and tables, how a regular expression is parsed into a syntax tree, turned into an NFA by Thompson's construction, into a DFA by the subset construction, and then reduced to a minimal DFA. Choose Moore, Hopcroft or Brzozowski for minimization, and check that the result really is minimal with a certificate of access strings and distinguishing strings. Feed an input string one character at a time to see whether the NFA, DFA, minimal DFA and .NET Regex give the same answer. The results were checked against CPython re, greenery and automata-lib. It does not connect to the internet." }
+  features:
+    - title: { ko: "정규식 6단계", en: "Six stages from a regex" }
+      text: { ko: "구문 분석, Thompson NFA, 부분 집합 구성, 최소화, 최소성 증명서, 시뮬레이션으로 나눠 단계마다 그래프·설명·표를 보여 줘요. 예제 목록에 (a|b)*abb 같은 교과서 정규식이 들어 있어요.", en: "Split into parse, Thompson NFA, subset construction, minimization, minimality certificate and simulation, each stage shows a graph, an explanation and a table. The example list includes textbook expressions such as (a|b)*abb." }
+    - title: { ko: "Thompson 구성과 부분 집합 구성", en: "Thompson and subset construction" }
+      text: { ko: "기호·연결·합집합·별·더하기·선택 규칙이 상태와 ε 간선을 어떻게 만드는지 한 규칙씩 보여 주고, 상태 수를 공식과 대조해요. DFA는 ε-closure와 move로 Dtran 표를 한 칸씩 채워요.", en: "See how the symbol, concatenation, union, star, plus and optional rules create states and ε edges one rule at a time, with the state count checked against the formula. The DFA fills the Dtran table one cell at a time with ε-closure and move." }
+    - title: { ko: "최소화 세 가지", en: "Three minimization methods" }
+      text: { ko: "Moore(라운드별 분할), Hopcroft(분할자 작업 목록), Brzozowski(뒤집기와 결정화 두 번)를 골라요. 세 결과가 서로 같은 모양(동형)인지 확인하고, 완전 DFA의 상태를 대응하는 최소 상태 색으로 칠해 보여 줘요.", en: "Choose Moore (partition rounds), Hopcroft (splitter work list) or Brzozowski (reverse and determinize twice). The three results are checked to be isomorphic, and the states of the complete DFA are colored like their minimal states." }
+    - title: { ko: "최소성 증명서", en: "Minimality certificate" }
+      text: { ko: "최소 DFA의 모든 상태에 닿는 가장 짧은 문자열과, 상태 쌍마다 한쪽만 받아들이는 가장 짧은 문자열을 표로 보여 줘요. 그래서 어떤 DFA도 이보다 상태가 적을 수 없다는 것(Myhill-Nerode)을 직접 확인할 수 있어요.", en: "Tables show the shortest string reaching every state of the minimal DFA and, for each pair of states, the shortest string only one of them accepts, so you can see directly that no DFA can have fewer states (Myhill-Nerode)." }
+    - title: { ko: "시뮬레이션과 교차 검사", en: "Simulation and cross-check" }
+      text: { ko: "입력 문자열을 한 글자씩 읽으며 NFA 활성 집합과 DFA·최소 DFA 상태를 따라가고, .NET Regex 결과와 비교해요. 교차 검사는 길이 제한 전수, W 방법, 무작위 문자열로 네 결과가 모두 같은지 확인해요.", en: "Read an input string one character at a time, following the NFA's active set and the DFA and minimal DFA states, and compare with .NET Regex. The cross-check tests exhaustive short strings, the W method and random strings to confirm all four agree." }
+    - title: { ko: "받지 않는 문법은 이유와 함께", en: "Unsupported syntax, with reasons" }
+      text: { ko: "문자열 전체 일치로 해석하고, 앵커·역참조·전후방 탐색·\\p{...}·클래스 빼기처럼 유한 오토마타로 만들 수 없거나 엔진마다 뜻이 다른 문법은 위치와 이유를 알려 주고 받지 않아요.", en: "Expressions are read as whole-string matches; syntax that finite automata cannot express or that differs between engines, such as anchors, backreferences, lookaround, \\p{...} and class subtraction, is refused with its position and the reason." }
+    - title: { ko: "저장과 화면 설정", en: "Saving and display" }
+      text: { ko: "주 그래프를 PNG 이미지나 Graphviz DOT 파일로 저장해요. 한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대, 화면 맞춤과 전체 화면(F11)을 지원해요.", en: "Save the main graph as a PNG image or a Graphviz DOT file. Korean or English UI, dark or light theme, Ctrl +/− zoom, fit to view and full screen (F11) are supported." }
+  howto:
+    - title: { ko: "정규식 넣기", en: "Enter a regex" }
+      text: { ko: "왼쪽 위 칸에 정규식을 쓰거나 옆 목록에서 예제를 고르고 '만들기'(Enter)를 누르세요. 최소화 방법은 Hopcroft·Moore·Brzozowski 중에서 골라요.", en: "Type a regular expression in the box at the top left or pick an example from the list next to it, then click Build (Enter). Pick Hopcroft, Moore or Brzozowski as the minimization method." }
+    - title: { ko: "단계 따라가기", en: "Follow the steps" }
+      text: { ko: "아래쪽 '재생'(Space)으로 처음부터 재생하거나 ←/→로 한 단계씩, PgUp/PgDn으로 단계 묶음씩 움직여요. 왼쪽 '단계'와 '세부 단계' 목록을 눌러 바로 가도 돼요. 오른쪽에 설명과 표, 검증 결과가 나와요.", en: "Click Play (Space) at the bottom to replay from the start, or move one step with ←/→ and one stage with PgUp/PgDn. You can also click the Stages and Steps lists on the left. The explanation, table and verification results appear on the right." }
+    - title: { ko: "문자열 넣어 보기", en: "Try an input string" }
+      text: { ko: "입력 칸에 문자열을 쓰고 '시뮬레이션'을 누르면 한 글자씩 진행하며 받아들임·거부를 보여 줘요. \\n, \\x41 같은 이스케이프도 쓸 수 있어요.", en: "Type a string in the input box and click Simulate to step through it one character at a time and see whether it is accepted or rejected. Escapes such as \\n and \\x41 work too." }
+    - title: { ko: "검사하고 저장하기", en: "Check and save" }
+      text: { ko: "'교차 검사'를 눌러 NFA·DFA·최소 DFA·.NET Regex가 같은지 확인하고, 'PNG'·'DOT'로 지금 그래프를 저장하세요.", en: "Click Cross-check to confirm that the NFA, DFA, minimal DFA and .NET Regex agree, and save the current graph with PNG or DOT." }
+  uses: { ko: ["오토마타·컴파일러 수업에서 Thompson 구성과 부분 집합 구성을 보여 주고 싶을 때", "DFA 최소화 알고리즘 세 가지가 어떻게 다르게 움직이는지 비교할 때", "정규식이 어떤 문자열을 받아들이는지 상태 그래프로 확인하고 싶을 때"], en: ["When you want to show Thompson's construction and the subset construction in an automata or compilers class", "When comparing how three DFA minimization algorithms work differently", "When you want to see which strings a regex accepts as a state graph"] }
+  data_files:
+    - path: '%APPDATA%\BigAutomata\BigAutomata.json'
+      text: { ko: "창, 테마, 언어, 확대와 마지막 정규식·최소화 방법·재생 위치·속도·시뮬레이션 입력·패널 너비를 저장해요. 지우면 처음 설정으로 돌아가요. 파일을 읽을 수 없으면 처음 설정으로 시작해요.", en: "Window, theme, language, zoom and the last regex, minimization method, playback position, speed, simulation input and panel widths. Deleting it resets these settings. If the file cannot be read, the app starts with default settings." }

@@ -172,6 +172,7 @@ $settingFileTable = @{
     'BigImageView'  = 'APPDATA\BigImageView\BigImageView.json'
     'BigJSON'       = 'APPDATA\BigJSON\BigJSON.json'
     'BigYAML'       = 'APPDATA\BigYAML\BigYAML.json'
+    'BigAutomata'   = 'APPDATA\BigAutomata\BigAutomata.json'
     'BigCSV'        = 'APPDATA\BigCSV\BigCSV.json'
     'BigSQL'        = 'APPDATA\BigSQL\BigSQL.json'
     'BigSQLite'     = 'APPDATA\BigSQLite\BigSQLite.json'
