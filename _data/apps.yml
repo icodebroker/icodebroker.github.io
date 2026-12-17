@@ -601,6 +601,8 @@
       text: { ko: "파일을 열거나, 클립보드에서 붙여 넣거나, 창에 끌어다 놓으면 돼요.", en: "Open a file, paste from the clipboard, or just drag it onto the window." }
     - title: { ko: "고치고 다시 정렬", en: "Edit and re-tidy" }
       text: { ko: "편집한 내용을 Ctrl+Enter로 다시 정렬하고 복사 버튼으로 가져갈 수 있어요.", en: "Re-tidy your edits with Ctrl+Enter and copy the result with one button." }
+    - title: { ko: "YAML로 바꿔 보기", en: "View as YAML" }
+      text: { ko: "편집기의 JSON을 YAML로 바꿔 색상 강조와 함께 따로 보여 주고, 바로 복사할 수 있어요.", en: "Convert the JSON in the editor to YAML, shown with syntax colors in its own window and ready to copy." }
     - title: { ko: "들여쓰기와 글꼴", en: "Indent and font" }
       text: { ko: "들여쓰기 칸 수와 글꼴, 글꼴 크기를 원하는 대로 고를 수 있어요.", en: "Choose the indent size, font and font size you like." }
     - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
@@ -614,6 +616,8 @@
       text: { ko: "화면에서 바로 내용을 고친 뒤 Ctrl+Enter를 누르거나 정렬 버튼을 누르면 콜론을 다시 맞춰 줘요.", en: "Edit the text right on screen, then press Ctrl+Enter or the Format button to line up the colons again." }
     - title: { ko: "보기 맞추기", en: "Adjust the view" }
       text: { ko: "상태 표시줄 오른쪽에서 들여쓰기 칸 수, 글꼴, 글꼴 크기를 고르세요. 들여쓰기를 바꾸면 지금 보이는 내용이 새 칸 수로 다시 정렬돼요.", en: "Choose the indent size, font and font size at the right of the status bar. Changing the indent re-formats the current content with the new size." }
+    - title: { ko: "YAML로 바꾸기", en: "Convert to YAML" }
+      text: { ko: "도구 모음의 YAML 버튼을 누르면 편집기 내용을 YAML로 바꾼 창이 열려요. 창의 복사 버튼으로 결과를 가져갈 수 있어요. 최상위 값이 여러 개(JSONL)면 ---로 문서를 나눠요.", en: "Press the YAML button on the toolbar to open a window with the editor text converted to YAML. Use the Copy button in that window to take the result. Several top-level values (JSONL) are split into documents with ---." }
     - title: { ko: "복사해 가져가기", en: "Copy it out" }
       text: { ko: "복사 버튼을 누르면 편집기 내용 전체가 클립보드에 들어가요. 지우기를 누르면 화면이 비워져요.", en: "Press Copy to put the whole editor text on the clipboard. Press Clear to empty the screen." }
   uses: { ko: ["API 응답을 읽기 쉽게 보고 싶을 때", "설정 파일 구조를 빠르게 확인할 때", "JSONL 로그를 살펴볼 때"], en: ["Reading an API response more easily", "Checking the structure of a settings file", "Going through JSONL logs"] }
