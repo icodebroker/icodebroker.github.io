@@ -625,6 +625,40 @@
     - path: '%APPDATA%\BigJSON\BigJSON.json'
       text: { ko: "테마, 언어, 확대, 들여쓰기, 글꼴, 창을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, indentation, font and window. Deleting it resets these settings." }
 
+- name: BigYAML
+  category: docs
+  summary: { ko: "콜론을 맞춰 정렬해 보여 주는 YAML 뷰어", en: "A YAML viewer that lines up the colons" }
+  tagline: { ko: "들쭉날쭉한 YAML도 콜론을 맞춰 깔끔하게", en: "Ragged YAML, neatly lined up by the colons" }
+  intro: { ko: "YAML 파일을 열거나 붙여 넣으면 블록 스타일로 다시 쓰고 같은 매핑의 콜론 위치를 맞춰 읽기 쉽게 정렬해 줘요. 주석과 앵커·별칭·태그는 그대로 남기고, 버튼 하나로 JSON으로 바꿔 볼 수도 있어요. 인터넷에 접속하지 않아요.", en: "Open or paste a YAML file and it is rewritten in block style with the colons of each mapping lined up so it reads easily. Comments, anchors, aliases and tags are kept, and one button shows it as JSON. It never connects to the internet." }
+  features:
+    - title: { ko: "콜론 정렬 보기", en: "Colon-aligned view" }
+      text: { ko: "같은 매핑 안의 키 뒤 콜론을 세로로 맞추고 들여쓰기를 공백 4칸으로 고르게 맞춰요.", en: "Colons after the keys of each mapping line up vertically, and indentation is evened out to four spaces." }
+    - title: { ko: "주석·앵커 유지", en: "Keeps comments and anchors" }
+      text: { ko: "한 줄 주석과 줄 끝 주석을 제자리에 남기고, 줄 끝 주석은 # 위치도 맞춰요. 앵커·별칭·태그·병합 키(<<)도 그대로 둬요.", en: "Full-line and end-of-line comments stay where they belong, with end-of-line # marks lined up. Anchors, aliases, tags and merge keys (<<) are left as they are." }
+    - title: { ko: "열기·붙여넣기·끌기", en: "Open, paste or drop" }
+      text: { ko: ".yaml·.yml 파일을 열거나, 클립보드에서 붙여 넣거나, 창에 끌어다 놓으면 돼요.", en: "Open a .yaml or .yml file, paste from the clipboard, or just drag it onto the window." }
+    - title: { ko: "고치고 다시 정렬", en: "Edit and re-tidy" }
+      text: { ko: "편집한 내용을 Ctrl+Enter로 다시 정렬하고, YAML이 잘못됐으면 줄·열 위치와 함께 오류를 알려 줘요.", en: "Re-tidy your edits with Ctrl+Enter; if the YAML is invalid, the error is shown with its line and column." }
+    - title: { ko: "JSON으로 바꿔 보기", en: "View as JSON" }
+      text: { ko: "편집기의 YAML을 콜론 정렬 JSON으로 바꿔 색상 강조와 함께 따로 보여 주고, 바로 복사할 수 있어요.", en: "Convert the YAML in the editor to colon-aligned JSON, shown with syntax colors in its own window and ready to copy." }
+    - title: { ko: "테마·언어·확대", en: "Theme, language, zoom" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, 글꼴 선택, Ctrl +/−로 화면 확대를 지원해요.", en: "Dark/light mode, Korean/English UI, font choice and Ctrl +/− zoom for the whole screen." }
+  howto:
+    - title: { ko: "YAML 불러오기", en: "Load YAML" }
+      text: { ko: "열기(Ctrl+O)로 .yaml·.yml 파일을 고르거나, 파일을 창에 끌어다 놓으세요. 복사해 둔 YAML은 붙여넣기 버튼을 누르면 바로 정렬돼서 보여요.", en: "Pick a .yaml or .yml file with Open (Ctrl+O) or drag it onto the window. For YAML you have copied, press the Paste button and it appears already formatted." }
+    - title: { ko: "결과 확인하기", en: "Check the result" }
+      text: { ko: "불러오면 아래 상태 표시줄에 줄 수, 값 개수, 걸린 시간이 나와요. YAML이 잘못됐으면 같은 자리에 빨간 글씨로 오류 내용이 나와요.", en: "After loading, the status bar shows the number of lines, values and the time taken. If the YAML is invalid, the error appears there in red instead." }
+    - title: { ko: "고치고 다시 정렬하기", en: "Edit and format again" }
+      text: { ko: "화면에서 바로 내용을 고친 뒤 Ctrl+Enter를 누르거나 정렬 버튼을 누르면 콜론을 다시 맞춰 줘요.", en: "Edit the text right on screen, then press Ctrl+Enter or the Format button to line up the colons again." }
+    - title: { ko: "JSON으로 바꾸기", en: "Convert to JSON" }
+      text: { ko: "도구 모음의 JSON 버튼을 누르면 편집기 내용을 JSON으로 바꾼 창이 열려요. 창의 클립보드 복사 버튼으로 결과를 가져갈 수 있어요. 문서가 여러 개(---)면 JSON 값을 빈 줄로 나눠 차례로 보여 줘요.", en: "Press the JSON button on the toolbar to open a window with the editor text converted to JSON. Use the Copy to Clipboard button in that window to take the result. Several documents (---) become JSON values separated by blank lines." }
+    - title: { ko: "복사해 가져가기", en: "Copy it out" }
+      text: { ko: "복사 버튼을 누르면 편집기 내용 전체가 클립보드에 들어가요. 지우기를 누르면 화면이 비워져요.", en: "Press Copy to put the whole editor text on the clipboard. Press Clear to empty the screen." }
+  uses: { ko: ["들여쓰기가 들쭉날쭉한 설정 파일을 정리할 때", "docker-compose나 쿠버네티스 YAML 구조를 빠르게 확인할 때", "YAML을 JSON으로 바꿔 다른 도구에 넣을 때"], en: ["Tidying a settings file with uneven indentation", "Quickly checking the structure of docker-compose or Kubernetes YAML", "Turning YAML into JSON for another tool"] }
+  data_files:
+    - path: '%APPDATA%\BigYAML\BigYAML.json'
+      text: { ko: "테마, 언어, 확대, 글꼴, 창을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, font and window. Deleting it resets these settings." }
+
 - name: BigCSV
   category: docs
   summary: { ko: "아주 큰 CSV 파일도 가볍게 여는 뷰어", en: "A light viewer for very large CSV files" }

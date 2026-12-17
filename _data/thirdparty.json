@@ -4284,6 +4284,33 @@
                               "url":  null
                           }
                       ],
+    "BigYAML":  [
+                    {
+                        "name":  ".NET Runtime / WPF",
+                        "license":  "MIT",
+                        "url":  "https://github.com/dotnet/runtime"
+                    },
+                    {
+                        "name":  "AvalonEdit",
+                        "license":  "MIT",
+                        "url":  "http://www.avalonedit.net/"
+                    },
+                    {
+                        "name":  "YamlDotNet",
+                        "license":  "MIT",
+                        "url":  "https://github.com/aaubry/YamlDotNet/wiki"
+                    },
+                    {
+                        "name":  "D2Coding",
+                        "license":  "SIL OFL 1.1",
+                        "url":  null
+                    },
+                    {
+                        "name":  "NanumGothicCoding",
+                        "license":  "SIL OFL 1.1",
+                        "url":  null
+                    }
+                ],
     "BigZIP":  [
                    {
                        "name":  ".NET Runtime / WPF",

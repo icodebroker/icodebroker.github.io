@@ -999,6 +999,14 @@
                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWorldWatch-v1.0.1/BigWorldWatch-1.0.1-win-x64.zip",
                           "released":  "2026-12-15"
                       },
+    "BigYAML":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigYAML-1.0.0-win-x64.zip",
+                    "size":  73141623,
+                    "sha256":  "a10ffdb2f6d2d14971d942264d64e02365144db2026a995b2c146b096913697c",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigYAML-v1.0.0/BigYAML-1.0.0-win-x64.zip",
+                    "released":  "2026-12-17"
+                },
     "BigZIP":  {
                    "version":  "1.0.5",
                    "zip":  "BigZIP-1.0.5-win-x64.zip",
