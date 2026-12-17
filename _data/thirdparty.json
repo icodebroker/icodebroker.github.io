@@ -2313,6 +2313,48 @@
                         "url":  null
                     }
                 ],
+    "BigMCP":  [
+                   {
+                       "name":  ".NET Runtime / WPF",
+                       "license":  "MIT",
+                       "url":  "https://github.com/dotnet/runtime"
+                   },
+                   {
+                       "name":  "Humanizer.Core",
+                       "license":  "MIT",
+                       "url":  "https://github.com/Humanizr/Humanizer"
+                   },
+                   {
+                       "name":  "Json.More.Net",
+                       "license":  "MIT (binary: Open Source Maintenance Fee EULA)",
+                       "url":  "https://github.com/json-everything/json-everything"
+                   },
+                   {
+                       "name":  "JsonPointer.Net",
+                       "license":  "MIT (binary: Open Source Maintenance Fee EULA)",
+                       "url":  "https://github.com/json-everything/json-everything"
+                   },
+                   {
+                       "name":  "JsonSchema.Net",
+                       "license":  "MIT (binary: Open Source Maintenance Fee EULA)",
+                       "url":  "https://github.com/json-everything/json-everything"
+                   },
+                   {
+                       "name":  "Newtonsoft.Json",
+                       "license":  "MIT",
+                       "url":  "https://www.newtonsoft.com/json"
+                   },
+                   {
+                       "name":  "MCP-SPECIFICATION",
+                       "license":  "Apache-2.0",
+                       "url":  null
+                   },
+                   {
+                       "name":  "NanumGothicCoding",
+                       "license":  "SIL OFL 1.1",
+                       "url":  null
+                   }
+               ],
     "BigMEMO":  [
                     {
                         "name":  ".NET Runtime / WPF",

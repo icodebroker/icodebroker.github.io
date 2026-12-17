@@ -1566,6 +1566,38 @@
     - path: '%LOCALAPPDATA%\BigClaudeDesktop\LOG\'
       text: { ko: "오류와 동작 기록이에요. 지워도 돼요.", en: "Error and activity logs. Safe to delete." }
 
+- name: BigMCP
+  category: dev
+  summary: { ko: "MCP 서버에 연결해 도구·리소스·프롬프트를 직접 호출하고 메시지를 점검하는 도구", en: "Connect to MCP servers, call tools, resources and prompts directly, and inspect every message" }
+  tagline: { ko: "내가 만든 MCP 서버가 사양대로 동작하는지 눈으로 확인해요", en: "See for yourself whether your MCP server follows the spec" }
+  intro: { ko: "BigMCP는 MCP(Model Context Protocol) 서버에 stdio나 Streamable HTTP로 연결해서 도구·리소스·프롬프트 목록을 보고, 인자를 넣어 직접 호출해 보는 점검기예요. 오가는 JSON-RPC 메시지를 모두 기록하고, 서버가 보낸 메시지를 MCP 스키마(JSON Schema 2020-12)와 사양 규칙으로 검사해 위반을 따로 보여 줘요. 프로토콜 2026-07-28(server/discover)과 2025-11-25(initialize)를 모두 지원하고, 자동으로 두면 새 방식부터 시도해요. Claude Desktop 설정의 서버를 가져올 수 있어요. 목록은 MCP Inspector와, 클라이언트 동작은 공식 conformance 시험(78개 검사)과 대조했어요. 사용자가 등록한 서버에만 연결하고, 그 밖의 곳에는 접속하지 않아요.", en: "BigMCP is an inspector that connects to MCP (Model Context Protocol) servers over stdio or Streamable HTTP, lists their tools, resources and prompts, and lets you call them with your own arguments. Every JSON-RPC message is recorded, and messages from the server are checked against the MCP schema (JSON Schema 2020-12) and spec rules, with violations listed separately. Both protocol 2026-07-28 (server/discover) and 2025-11-25 (initialize) are supported, and in automatic mode the newer one is tried first. Servers can be imported from the Claude Desktop config. The lists were checked against MCP Inspector, and the client behavior against the official conformance tests (78 checks). It only connects to the servers you register and nowhere else." }
+  features:
+    - title: { ko: "stdio·HTTP 연결", en: "stdio and HTTP" }
+      text: { ko: "명령·인자·작업 폴더·환경 변수로 로컬 서버를 실행하거나, URL과 머리글로 Streamable HTTP 서버에 연결해요. 프로토콜 시대와 요청 제한 시간을 서버마다 정할 수 있어요.", en: "Start a local server with a command, arguments, working folder and environment variables, or connect to a Streamable HTTP server with a URL and headers. The protocol era and request timeout can be set per server." }
+    - title: { ko: "도구 호출", en: "Call tools" }
+      text: { ko: "inputSchema로 입력 양식을 만들어 주고, JSON으로 직접 쓸 수도 있어요. 스키마와 맞지 않는 인자도 그대로 보내 서버의 오류 처리를 시험할 수 있고, 결과의 텍스트·이미지·structuredContent를 보여 줘요.", en: "An input form is built from inputSchema, or you can write JSON directly. Arguments that do not match the schema can still be sent to test the server's error handling, and text, images and structuredContent in the result are shown." }
+    - title: { ko: "리소스·프롬프트", en: "Resources and prompts" }
+      text: { ko: "리소스를 읽고 RFC 6570 템플릿 변수를 채워 볼 수 있어요. 구독하면 변경 알림을 받고, 프롬프트는 인자를 넣어 메시지를 가져와요. 받은 내용은 파일로 저장할 수 있어요.", en: "Read resources and fill in RFC 6570 template variables. Subscribe to get change notifications, and get prompt messages with your arguments. Received content can be saved to a file." }
+    - title: { ko: "메시지 기록과 판정", en: "Trace and findings" }
+      text: { ko: "오간 메시지와 서버 stderr를 시간순으로 보여 주고, 머리글의 비밀 값은 가려요. 사양 위반은 '판정' 탭에 모이고, 보이는 기록은 JSON Lines로 내보낼 수 있어요.", en: "Messages and server stderr are shown in order, with secret header values masked. Spec violations are collected on the Findings tab, and the visible trace can be exported as JSON Lines." }
+    - title: { ko: "서버 요청 응답", en: "Answer server requests" }
+      text: { ko: "서버가 정보 입력(elicitation)이나 URL 열기, LLM 응답(sampling)을 요청하면 창으로 보여 주고 직접 답해요. 이 앱은 모델을 부르지 않아요. roots/list에는 서버마다 정한 폴더를 알려 줘요.", en: "When a server asks for input (elicitation), to open a URL or for an LLM reply (sampling), it is shown in a window and you answer yourself. The app never calls a model. roots/list is answered with the folders set for each server." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Korean or English UI, light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "서버 추가", en: "Add a server" }
+      text: { ko: "BigMCP.exe를 실행하고 '추가'(Ctrl+N)를 눌러 이름과 전송 방식, 명령이나 URL을 넣으세요. Claude Desktop에 등록한 서버는 '가져오기'로 한 번에 가져올 수 있어요.", en: "Run BigMCP.exe, click Add (Ctrl+N) and enter a name, transport and command or URL. Servers registered in Claude Desktop can be brought in at once with Import." }
+    - title: { ko: "연결", en: "Connect" }
+      text: { ko: "서버를 고르고 '연결'(F5)을 누르거나 두 번 클릭하세요. 연결되면 프로토콜 버전과 서버 능력이 보이고, 도구·리소스·프롬프트 탭에 목록이 나와요.", en: "Select a server and click Connect (F5) or double-click it. Once connected, the protocol version and server capabilities are shown, and the Tools, Resources and Prompts tabs fill in." }
+    - title: { ko: "호출하기", en: "Call" }
+      text: { ko: "도구를 골라 인자를 넣고 '실행'(Ctrl+Enter)을 누르세요. 오래 걸리면 Esc로 요청을 취소할 수 있어요.", en: "Pick a tool, fill in the arguments and click Run (Ctrl+Enter). Press Esc to cancel a long request." }
+    - title: { ko: "기록 확인", en: "Check the trace" }
+      text: { ko: "아래 '기록' 탭에서 메시지를 골라 상세 내용을 보고, '판정' 탭에서 사양 위반을 확인하세요. '내보내기'(Ctrl+S)로 기록을 저장해요.", en: "Select a message on the Trace tab below to see its details, and check spec violations on the Findings tab. Export (Ctrl+S) saves the trace." }
+  uses: { ko: ["직접 만든 MCP 서버가 도구·리소스를 제대로 내놓는지 확인하고 싶을 때", "MCP 클라이언트와 서버 사이에 어떤 메시지가 오가는지 보고 싶을 때", "Claude Desktop에 붙인 서버가 왜 안 되는지 따로 시험해 보고 싶을 때"], en: ["When you want to check that your own MCP server exposes its tools and resources correctly", "When you want to see which messages pass between an MCP client and server", "When you want to test on its own a server that is not working in Claude Desktop"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigMCP.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 등록한 서버 목록과 로그 수준을 저장해요. 서버의 환경 변수와 머리글 값은 Windows 사용자 계정으로 암호화해 둬요. 지우면 등록한 서버도 사라져요. 파일이 깨져 있으면 BigMCP.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the registered servers and the log level. Server environment variables and header values are encrypted with your Windows user account. Deleting it also removes the registered servers. If the file is corrupted, it is moved to BigMCP.json.broken-time and the app starts with default settings." }
+
 - name: BigRegex
   category: dev
   summary: { ko: ".NET과 Python 정규식을 실제로 실행해 비교하는 테스트 도구", en: "A regex tester that really runs .NET and Python and compares them" }

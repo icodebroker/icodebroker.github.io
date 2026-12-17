@@ -535,6 +535,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMaze-v1.0.1/BigMaze-1.0.1-win-x64.zip",
                     "released":  "2026-12-15"
                 },
+    "BigMCP":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigMCP-1.0.0-win-x64.zip",
+                   "size":  67292337,
+                   "sha256":  "978350fdc9a21f36c19aa98d19107b85c1cf89759fe9a77eeb3a4d40e39dcc4c",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMCP-v1.0.0/BigMCP-1.0.0-win-x64.zip",
+                   "released":  "2026-12-18"
+               },
     "BigMEMO":  {
                     "version":  "1.0.2",
                     "zip":  "BigMEMO-1.0.2-win-x64.zip",
