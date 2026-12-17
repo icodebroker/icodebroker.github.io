@@ -2749,6 +2749,40 @@
     - path: '%LOCALAPPDATA%\BigWave\CACHE\'
       text: { ko: "연 파일을 디코딩한 임시 오디오(.pcm)예요. 클 수 있지만 파일을 닫거나 프로그램이 끝나면 Windows가 지워요.", en: "Temporary decoded audio (.pcm) of the open file. It can be large, but Windows deletes it when the file is closed or the app ends." }
 
+- name: BigTag
+  category: media
+  summary: { ko: "MP3·FLAC·MP4 음악 태그와 앨범 아트를 여러 파일 한꺼번에 편집하는 도구", en: "Edit music tags and album art in MP3, FLAC and MP4 files, many at once" }
+  tagline: { ko: "음악 파일 태그를 한꺼번에 고치고, 파일 이름과 태그를 서로 바꿔요", en: "Fix music tags in bulk and turn file names into tags and back" }
+  intro: { ko: "BigTag은 MP3(ID3v2.3·2.4), FLAC, MP4(M4A·M4B) 음악 파일의 제목·아티스트·앨범 같은 태그와 앨범 아트를 여러 파일 한꺼번에 고치는 프로그램이에요. 파일 이름을 패턴으로 나눠 태그에 넣거나, 태그로 파일 이름을 만들 수 있고, 바꾸기 전에 결과를 미리 보여 줘요. 옛 프로그램이 CP949로 써 둔 한국어 태그도 깨지지 않게 읽어요. 저장은 임시 파일에 끝까지 쓴 뒤 바꿔 넣어서 중간에 끊겨도 원래 파일을 지켜요. 태그 처리는 ATL.NET을 쓰고 결과를 mutagen과 대조했어요. 인터넷에 접속하지 않아요.", en: "BigTag edits tags such as title, artist and album, plus album art, in MP3 (ID3v2.3 and 2.4), FLAC and MP4 (M4A, M4B) music files, many files at once. Split file names into tags with a pattern or build file names from tags, with a preview of the result before anything changes. Korean tags written as CP949 by older programs are read without garbled text. Saving writes a complete temporary file and then swaps it in, so an interruption leaves the original file intact. Tag handling uses ATL.NET, and the results were checked against mutagen. It does not connect to the internet." }
+  features:
+    - title: { ko: "여러 파일 한꺼번에", en: "Many files at once" }
+      text: { ko: "파일이나 폴더를 추가하거나 창에 끌어다 놓으면 하위 폴더까지 찾아 목록에 넣어요. 여러 파일을 고르면 값이 다른 칸은 <여러 값>으로 보이고, 고친 칸만 모든 파일에 써요.", en: "Add files or folders, or drop them on the window, and subfolders are searched too. When several files are selected, fields with different values show <multiple values>, and only the fields you change are written to every file." }
+    - title: { ko: "필드 17개", en: "17 fields" }
+      text: { ko: "제목, 아티스트, 앨범, 앨범 아티스트, 연도, 트랙·전체 트랙 수, 디스크·전체 디스크 수, 장르, 작곡가, BPM, 지휘자, 발행사, 저작권, 코멘트, 가사를 고쳐요. 칸을 비우면 그 필드를 지워요.", en: "Edit title, artist, album, album artist, year, track and total tracks, disc and total discs, genre, composer, BPM, conductor, publisher, copyright, comment and lyrics. Clearing a field removes it." }
+    - title: { ko: "앨범 아트", en: "Album art" }
+      text: { ko: "JPEG·PNG 그림으로 앨범 아트를 바꾸거나 지우고, 들어 있는 그림을 파일로 내보내요.", en: "Replace or remove album art with a JPEG or PNG picture, and export the embedded picture to a file." }
+    - title: { ko: "파일 이름 ↔ 태그", en: "File name ↔ tags" }
+      text: { ko: "%artist% - %title%, %track%. %title% 같은 패턴으로 파일 이름을 태그로 나누거나 태그로 파일 이름을 만들어요. 버릴 부분은 %dummy%로 건너뛰고, 적용 전에 파일마다 결과와 건너뛰는 이유를 미리 보여 줘요. 이름 바꾸기는 같은 폴더 안에서만 하고 있는 파일은 덮어쓰지 않아요.", en: "Split file names into tags or build file names from tags with patterns such as %artist% - %title% or %track%. %title%. Skip parts with %dummy%, and preview each file's result and any reason it is skipped before applying. Renaming stays within the same folder and never overwrites an existing file." }
+    - title: { ko: "ID3 버전과 한국어 태그", en: "ID3 version and Korean tags" }
+      text: { ko: "MP3 저장 형식을 ID3v2.3(Windows 탐색기·오래된 기기와 호환, 기본값)과 ID3v2.4 중에서 골라요. 옛 프로그램이 CP949나 UTF-8 바이트로 써 둔 ID3v1·ID3v2 한국어 태그를 알아서 바로잡고, ID3v1에도 한국어를 CP949로 써요.", en: "Choose ID3v2.3 (compatible with Windows Explorer and older devices, the default) or ID3v2.4 for saving MP3s. Korean ID3v1 and ID3v2 tags written as CP949 or UTF-8 bytes by older programs are corrected automatically, and Korean text is written to ID3v1 as CP949." }
+    - title: { ko: "안전한 저장", en: "Safe saving" }
+      text: { ko: "임시 파일에 끝까지 쓴 뒤 원래 파일과 바꿔 넣어서 쓰다가 끊겨도 원래 파일이 남아요. 읽기 전용 파일은 미리 알려 주고, 저장하지 않은 편집이 있으면 닫기 전에 물어봐요.", en: "Each file is written to a temporary file and then swapped with the original, so an interruption leaves the original intact. Read-only files are reported up front, and you are asked before closing with unsaved edits." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Korean or English UI, light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "파일 넣기", en: "Add files" }
+      text: { ko: "'파일 추가'나 '폴더 추가'를 누르거나 음악 파일·폴더를 창에 끌어다 놓으세요. 목록에 제목·아티스트·앨범·트랙이 나와요.", en: "Click Add Files or Add Folder, or drop music files or folders on the window. The list shows title, artist, album and track." }
+    - title: { ko: "태그 고치기", en: "Edit tags" }
+      text: { ko: "목록에서 파일을 하나나 여러 개 고르고 오른쪽 '태그 편집'에서 칸을 고치세요. 앨범 아트는 '바꾸기...'·'지우기'·'내보내기...'로 다뤄요.", en: "Select one or more files in the list and change the fields under Tag Editor on the right. Use Replace..., Remove and Export... for album art." }
+    - title: { ko: "저장하기", en: "Save" }
+      text: { ko: "MP3라면 'MP3 저장 형식'을 고른 뒤 '저장'(Ctrl+S)을 누르세요. 저장하기 전에 '되돌리기'로 편집을 취소할 수 있어요.", en: "For MP3s, choose the MP3 tag format, then click Save (Ctrl+S). Click Undo to cancel your edits before saving." }
+    - title: { ko: "파일 이름과 태그 바꾸기", en: "Convert file names and tags" }
+      text: { ko: "아래 '패턴' 칸에 %artist% - %title% 같은 패턴을 쓰고 '파일 이름 → 태그'나 '태그 → 파일 이름'을 누르세요. 미리보기 창에서 결과를 확인하고 '적용'을 누르면 바뀌어요. 쓸 수 있는 자리 표시자는 '도움말 → 패턴 도움말'에 있어요.", en: "Type a pattern such as %artist% - %title% in the Pattern box at the bottom and click File Name → Tag or Tag → File Name. Check the result in the preview window and click Apply. The available placeholders are listed under Help → Pattern Help." }
+  uses: { ko: ["CD에서 뽑았거나 내려받은 음악 파일의 앨범·아티스트 태그를 한꺼번에 맞출 때", "'아티스트 - 제목' 같은 파일 이름만 있고 태그가 빈 음악 파일을 정리할 때", "옛 MP3의 깨진 한국어 태그를 바로잡거나 앨범 아트를 넣을 때"], en: ["When you want to set album and artist tags for ripped or downloaded music in one go", "When tidying music files that only have names like 'Artist - Title' and empty tags", "When fixing garbled Korean tags in old MP3s or adding album art"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigTag.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, MP3 저장 형식(ID3 버전), 마지막 파일 이름 패턴을 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigTag.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the MP3 save format (ID3 version) and the last file name pattern. Deleting it resets these settings. If the file is corrupted, it is moved to BigTag.json.broken-time and the app starts with default settings." }
+
 - name: BigVolume
   category: media
   summary: { ko: "출력 장치별 앱 볼륨 조절과 기본 출력 장치 전환", en: "Per-app volume for every output device, plus default device switching" }

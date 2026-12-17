@@ -3903,6 +3903,28 @@
                           "url":  null
                       }
                   ],
+    "BigTag":  [
+                   {
+                       "name":  ".NET Runtime / WPF",
+                       "license":  "MIT",
+                       "url":  "https://github.com/dotnet/runtime"
+                   },
+                   {
+                       "name":  "Ude.NetStandard",
+                       "license":  "MPL-1.1 / GPL-2.0 / LGPL-2.1",
+                       "url":  "https://github.com/yinyue200/ude"
+                   },
+                   {
+                       "name":  "z440.atl.core",
+                       "license":  "MIT",
+                       "url":  "https://github.com/Zeugma440/atldotnet"
+                   },
+                   {
+                       "name":  "NanumGothicCoding",
+                       "license":  "SIL OFL 1.1",
+                       "url":  null
+                   }
+               ],
     "BigTextReader":  [
                           {
                               "name":  ".NET Runtime / WPF",

@@ -120,6 +120,8 @@ function Get-PackageLicense([string]$name, [string]$version)
         # 아래 둘은 nuspec이 license type="file"이라 licenseUrl이 aka.ms/deprecateLicenseUrl로만 나온다 (패키지의 license.txt·LICENSE).
         'BruTile'                          = 'Apache-2.0'
         'GeographicLib.NET'                = 'MIT'
+        # Ude.NetStandard(z440.atl.core 의존)는 nuspec license type="file"인 COPYING에 "See license directory"만 있다. Mozilla Universal Charset Detector 이식이라 원본과 같은 3중 라이선스.
+        'Ude.NetStandard'                  = 'MPL-1.1 / GPL-2.0 / LGPL-2.1'
         # OpenTK 4.3.0 하위 패키지는 nuspec에 라이선스가 없다 (같은 버전 OpenTK 메타패키지는 MIT).
         'OpenTK.Core'                      = 'MIT'
         'OpenTK.Compute'                   = 'MIT'

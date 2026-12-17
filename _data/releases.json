@@ -895,6 +895,14 @@
                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSystem-v1.0.2/BigSystem-1.0.2-win-x64.zip",
                       "released":  "2026-12-16"
                   },
+    "BigTag":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigTag-1.0.0-win-x64.zip",
+                   "size":  66785893,
+                   "sha256":  "80f30c03a35c6ca5851d28ad82484460cd71f93afda5f9aeb3efe6e551e6e140",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTag-v1.0.0/BigTag-1.0.0-win-x64.zip",
+                   "released":  "2026-12-17"
+               },
     "BigTextReader":  {
                           "version":  "1.0.1",
                           "zip":  "BigTextReader-1.0.1-win-x64.zip",
