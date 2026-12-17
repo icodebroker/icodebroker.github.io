@@ -3484,6 +3484,40 @@
     - path: '%LOCALAPPDATA%\BigSystem\log\BigSystem.log'
       text: { ko: "예기치 않은 오류 기록이에요. 1MB를 넘으면 BigSystem.log.old로 바꾸고 새로 써요.", en: "Log of unexpected errors. When it passes 1 MB, it is renamed to BigSystem.log.old and a new one is started." }
 
+- name: BigDevice
+  category: desktop
+  summary: { ko: "USB·PnP 장치와 언제 꽂고 뺐는지, 어떤 드라이버를 쓰는지 원본 기록을 근거로 보여 주는 장치 정보 도구", en: "A device information tool that shows your USB and PnP devices, when they were plugged in and removed, and which drivers they use, with the original records as evidence" }
+  tagline: { ko: "이 USB를 언제 처음 꽂았는지, 기록 원문과 함께 확인해요", en: "See when this USB device was first plugged in, with the original log line to prove it" }
+  intro: { ko: "BigDevice는 이 PC에 연결됐던 USB·PnP 장치를 지금 연결 안 된 장치까지 모두 읽고, 장치 속성(CfgMgr32), setupapi.dev 로그, Kernel-PnP·System 이벤트 로그, 드라이버 저장소를 맞춰 장치마다 처음 설치·연결·분리·드라이버 설치 기록과 쓰는 드라이버 패키지를 보여 주는 프로그램이에요. 기록마다 출처와 원문, 근거(파일:줄, 이벤트 레코드 번호)를 함께 보여 주고, 출처별로 기록이 남아 있는 기간을 밝혀 '기록 없음'과 '일이 없었음'을 구분해요. 다른 PC에서 가져온 로그 폴더도 열 수 있어요. 장치나 드라이버를 바꾸지 않는 읽기 전용이고, 인터넷에 접속하지 않아요.", en: "BigDevice reads every USB and PnP device this PC has seen, including ones that are no longer connected, and matches device properties (CfgMgr32), the setupapi.dev log, the Kernel-PnP and System event logs and the driver store to show each device's first install, connections, removals and driver installs and the driver package it uses. Every record comes with its source, original text and evidence (file:line or event record number), and the period each source still covers is shown, so 'no record' is never mistaken for 'nothing happened'. You can also open a log folder copied from another PC. It is read-only, never changing devices or drivers, and it never connects to the internet." }
+  features:
+    - title: { ko: "장치 목록 네 가지 보기", en: "Four device views" }
+      text: { ko: "장치 트리, USB 장치(VID·PID 모델별), 클래스별, 문제 있는 장치로 볼 수 있고, 연결 안 된 장치와 기록에만 남은 장치를 넣거나 뺄 수 있어요. 트리는 모두 펼치기·모두 접기를 지원하고, 찾기 상자로 이름·인스턴스 ID를 검색해요.", en: "View devices as a device tree, by USB model (VID and PID), by class or only those with problems, and choose whether to include disconnected devices and devices that exist only in records. The tree can be expanded or collapsed all at once, and the Find box searches names and instance IDs." }
+    - title: { ko: "장치 요약과 모든 속성", en: "Device summary and every property" }
+      text: { ko: "상태와 문제 코드(설명 포함), 상태 플래그, 클래스, 제조업체, 위치, 부모, 같은 물리 장치(컨테이너 ID), 처음 설치·마지막 연결·마지막 분리 날짜, INF·드라이버 저장소 패키지·버전·순위·일치한 ID를 요약하고, 속성 탭에서는 장치의 모든 속성(DEVPKEY)을 원시 값까지 보여 줘요.", en: "The summary shows the state and problem code (with an explanation), status flags, class, manufacturer, location, parent, the same physical device (container ID), the first install, last arrival and last removal dates, and the INF, driver store package, version, rank and matching ID, and the Properties tab lists every device property (DEVPKEY) down to the raw value." }
+    - title: { ko: "USB 일련 번호 판정", en: "USB serial number check" }
+      text: { ko: "USB 장치가 고유 일련 번호를 보고하는지 장치 능력 값으로 판정해요. 일련 번호가 없는 장치는 꽂은 포트마다 새 인스턴스가 생긴다는 것을 알려 주고, 같은 모델의 인스턴스를 모아 보여 줘요.", en: "Whether a USB device reports a unique serial number is decided from its capability flags. For devices without one, it explains that each port they are plugged into creates a new instance, and it groups the instances of the same model together." }
+    - title: { ko: "연결 기록과 근거", en: "Connection history with evidence" }
+      text: { ko: "장치 속성의 날짜, setupapi 로그(보관본 포함)의 장치 설치·삭제·드라이버 패키지 작업, Kernel-PnP의 구성·시작·실패·삭제, System 로그의 제거 거부·서비스 추가를 한 표에 시간순으로 모아요. 종류(연결·분리·설치·삭제, 드라이버 패키지, 실패·거부)와 USB만으로 거를 수 있고, 기록을 두 번 누르면 그 장치로 가요. SetupAPI 오류 코드는 Windows 설명으로 풀어 보여 줘요.", en: "Dates from device properties, device installs, deletions and driver package operations from the setupapi logs (including archived ones), configure, start, failure and delete events from Kernel-PnP and removal vetoes and service installs from the System log are gathered into one timeline. Filter by kind (connect, remove, install and delete, driver packages, failures and vetoes) or to USB only, and double-click a record to go to its device. SetupAPI error codes are shown with their Windows descriptions." }
+    - title: { ko: "드라이버 저장소", en: "Driver store" }
+      text: { ko: "드라이버 저장소의 패키지마다 게시 이름(oemNN.inf), 원래 이름, 제공자, 클래스, 날짜·버전, 서명자, 가져온 시각, 그 패키지를 쓰는 장치와 기록을 보여 줘요. OEM 패키지만, 쓰는 장치가 없는 패키지만 골라 볼 수 있어요.", en: "For each package in the driver store, see the published name (oemNN.inf), original name, provider, class, date and version, signer, import time, and the devices and records that use it. Show only OEM packages or only packages no device uses." }
+    - title: { ko: "다른 PC 로그와 보고서", en: "Other PCs' logs and reports" }
+      text: { ko: "다른 PC에서 복사한 setupapi.dev*.log와 *.evtx 파일 폴더를 열어 같은 방식으로 기록을 볼 수 있어요. 고른 장치의 요약·기록·속성·출처별 기록 범위를 Markdown 보고서로 저장해요.", en: "Open a folder of setupapi.dev*.log and *.evtx files copied from another PC to see its records the same way. Save the selected device's summary, records, properties and per-source coverage as a Markdown report." }
+    - title: { ko: "화면 설정", en: "Display" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 테마, Ctrl +/− 확대를 지원해요. 관리자 권한 없이 실행돼요.", en: "Korean or English UI, dark or light theme and Ctrl +/− zoom are supported. It runs without administrator rights." }
+  howto:
+    - title: { ko: "장치 찾기", en: "Find a device" }
+      text: { ko: "실행하면 이 PC의 장치와 기록을 읽어요. '장치' 탭의 '보기'에서 장치 트리나 USB 장치(모델별)를 고르거나 찾기 상자에 이름을 넣으세요. 다시 읽으려면 새로 고침(F5)을 누르세요.", en: "When it starts, it reads this PC's devices and records. On the Devices tab, choose Device tree or USB devices (by model) under View, or type a name in the Find box. Press Refresh (F5) to read again." }
+    - title: { ko: "기록 보기", en: "View the history" }
+      text: { ko: "장치를 고르고 오른쪽 '기록' 탭을 보세요. 위쪽 '연결 기록' 탭에서는 모든 장치의 기록을 시간순으로 보고, 아래 원문 창에서 로그 원래 글자와 근거를 확인해요.", en: "Select a device and open the History tab on the right. The History tab at the top shows every device's records in time order, and the raw text pane below shows the original log text and its evidence." }
+    - title: { ko: "다른 PC 로그 열기", en: "Open another PC's logs" }
+      text: { ko: "다른 PC의 C:\\Windows\\INF\\setupapi.dev*.log와 내보낸 *.evtx 파일을 한 폴더에 모아 '로그 폴더 열기'(Ctrl+O)로 여세요.", en: "Put another PC's C:\\Windows\\INF\\setupapi.dev*.log files and exported *.evtx files in one folder and open it with Open log folder (Ctrl+O)." }
+    - title: { ko: "보고서 저장", en: "Save a report" }
+      text: { ko: "장치를 고르고 '보고서 저장'(Ctrl+S)으로 Markdown 파일을 만드세요.", en: "Select a device and create a Markdown file with Save report (Ctrl+S)." }
+  uses: { ko: ["어떤 USB 저장 장치가 언제 처음, 마지막으로 이 PC에 꽂혔는지 확인할 때", "장치 관리자에 느낌표가 뜬 장치의 문제 코드와 드라이버 설치 실패 원인을 찾을 때", "쓰지 않는 오래된 드라이버 패키지가 얼마나 쌓였는지 볼 때"], en: ["When you want to know when a USB storage device was first and last plugged into this PC", "When you are looking for the problem code and the cause of a failed driver install for a device with a warning sign in Device Manager", "When you want to see how many old driver packages no device uses anymore"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigDevice.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 파일 대화 상자의 마지막 폴더, 장치 목록 너비, 장치 보기, 연결 안 된 장치·기록에만 남은 장치 표시 여부, 원문 창 높이를 저장해요. 읽은 장치 정보는 저장하지 않으니 남기려면 보고서로 저장하세요. 파일이 깨져 있으면 BigDevice.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the last folder of the file dialog, the device list width, the device view, whether disconnected devices and devices only in records are shown, and the raw text pane height. Device information that was read is not saved, so save a report to keep it. If the file is corrupted, it is moved to BigDevice.json.broken-time and the app starts with default settings." }
+
 - name: BigTop
   category: desktop
   summary: { ko: "다른 프로그램 창을 항상 위에 두고 투명도와 배치를 바꾸기", en: "Keep other programs' windows on top, change their opacity and save their layout" }

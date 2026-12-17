@@ -167,6 +167,14 @@
                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDetection-v1.0.1/BigDetection-1.0.1-win-x64.zip",
                          "released":  "2026-12-15"
                      },
+    "BigDevice":  {
+                      "version":  "1.0.0",
+                      "zip":  "BigDevice-1.0.0-win-x64.zip",
+                      "size":  66308573,
+                      "sha256":  "585a47146ab75fa7c8be47b8223835a94b503bc2f663ea7035e9af34de3e04a3",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDevice-v1.0.0/BigDevice-1.0.0-win-x64.zip",
+                      "released":  "2026-12-17"
+                  },
     "BigDiagram":  {
                        "version":  "1.0.0",
                        "zip":  "BigDiagram-1.0.0-win-x64.zip",
