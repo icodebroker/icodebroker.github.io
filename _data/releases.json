@@ -1002,8 +1002,8 @@
     "BigYAML":  {
                     "version":  "1.0.0",
                     "zip":  "BigYAML-1.0.0-win-x64.zip",
-                    "size":  73141623,
-                    "sha256":  "a10ffdb2f6d2d14971d942264d64e02365144db2026a995b2c146b096913697c",
+                    "size":  73143497,
+                    "sha256":  "5e17dc49119c56909e442a04d009237a9171450d0d5223cc8380503ce3a7b635",
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigYAML-v1.0.0/BigYAML-1.0.0-win-x64.zip",
                     "released":  "2026-12-17"
                 },
