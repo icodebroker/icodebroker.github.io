@@ -3824,6 +3824,40 @@
     - path: '[exe]\MODEL\supertonic\'
       text: { ko: "'Supertonic 모델 내려받기'를 눌렀을 때만 받는 음성 모델(약 139MB)이에요. 지워도 되고, 다시 쓰려면 다시 받으면 돼요. 'Supertonic 모델 폴더'에서 다른 폴더를 정하면 그곳을 써요.", en: "The speech model (about 139 MB), downloaded only when you choose 'Download Supertonic Model'. Safe to delete; download it again to use it. If you pick another folder under 'Supertonic Model Folder', that folder is used." }
 
+- name: BigWordNote
+  category: desktop
+  summary: { ko: "영어 단어와 한글 뜻을 등록하고 사전 순으로 정렬해 음성으로 듣는 단어장", en: "A word note for English words and Korean meanings, sorted in dictionary order and read aloud" }
+  tagline: { ko: "단어는 영어 목소리로, 뜻은 한국어 목소리로 차례로 들어요", en: "Hear each word in an English voice and its meaning in a Korean voice" }
+  intro: { ko: "BigWordNote는 영어 단어와 한글 뜻을 등록해 두고, 사전 순으로 정렬해서 차례로 소리 내어 들을 수 있는 단어장이에요. 단어는 영어 음성으로, 뜻은 한국어 음성으로 따로 읽어서 발음이 어색하지 않아요. 정렬은 대소문자·하이픈·공백을 무시하는 사전식이라 e-mail과 email이 같은 자리에 오고, 뜻은 가나다순으로 정렬해요. 단어장은 Excel로도 열 수 있는 CSV 파일이고, 바뀔 때마다 바로 저장해요. 정렬 결과는 유니코드 정렬 알고리즘 구현(pyuca)과, 음성은 Whisper 받아쓰기와 대조했어요. 인터넷에 접속하지 않아요.", en: "BigWordNote is a word note where you register English words with Korean meanings, sort them in dictionary order and listen to them one after another. Words are read with an English voice and meanings with a Korean voice, so neither sounds awkward. Sorting is dictionary style, ignoring case, hyphens and spaces, so e-mail sits where email would, and meanings sort in Korean alphabetical order. The word note is a CSV file that Excel can open, and it is saved every time it changes. The sort results were checked against a Unicode Collation Algorithm implementation (pyuca), and the voices against Whisper transcription. It does not connect to the internet." }
+  features:
+    - title: { ko: "빠른 등록", en: "Quick entry" }
+      text: { ko: "영어 단어와 한글 뜻 두 칸에 쓰고 Enter를 누르면 다음 칸으로, 다시 Enter를 누르면 등록돼요. 여러 뜻은 ; 로 나눠 쓰고, 앞뒤 공백과 겹친 공백은 알아서 정리해요.", en: "Type in the English word and Korean meaning boxes, press Enter to move on and Enter again to add. Separate several meanings with ;, and extra spaces are cleaned up for you." }
+    - title: { ko: "같은 단어 알림", en: "Duplicate check" }
+      text: { ko: "대소문자만 다른 같은 단어가 이미 있으면 '뜻 합치기'(없는 뜻만 덧붙임), '따로 추가', '취소' 중에서 골라요. 단어 칸에 한글, 뜻 칸에 영어를 넣으면 서로 바꿀지 물어봐요.", en: "If the same word, ignoring case, is already there, choose Merge Meanings (adds only new meanings), Add Separately or Cancel. If you put Korean in the word box and English in the meaning box, it asks whether to swap them." }
+    - title: { ko: "사전식 정렬", en: "Dictionary sorting" }
+      text: { ko: "등록 순, 영어 단어 오름·내림차순, 한글 뜻 오름·내림차순으로 볼 수 있어요. 단어는 대소문자·하이픈·공백을, 뜻은 괄호·물결표 같은 기호를 무시해요. 정렬은 보기만 바꾸고 파일은 늘 등록 순으로 저장해서 언제든 등록 순으로 돌아갈 수 있어요.", en: "View in registration order, by English word ascending or descending, or by Korean meaning ascending or descending. Words ignore case, hyphens and spaces, and meanings ignore symbols such as brackets and tildes. Sorting only changes the view, and the file always keeps registration order, so you can switch back at any time." }
+    - title: { ko: "영어·한국어 음성으로 듣기", en: "Listen in English and Korean voices" }
+      text: { ko: "지금 보이는 순서대로 단어와 뜻을 읽고, 읽는 줄을 강조하며 따라 스크롤해요. 단어 → 뜻·단어만·뜻만 읽기 방식, 속도, 단어와 뜻 사이 간격, 단어 반복 횟수를 고르고, 선택한 단어부터 읽을 수 있어요. Windows에 설치된 음성을 써요.", en: "Words and meanings are read in the order shown, with the current row highlighted and scrolled into view. Choose word → meaning, word only or meaning only, the rate, the pause between word and meaning and how many times each word repeats, and start from the selected word. It uses the voices installed in Windows." }
+    - title: { ko: "CSV 단어장", en: "CSV word note" }
+      text: { ko: "단어장은 Excel로도 열리는 CSV(UTF-8) 파일이고, 바뀔 때마다 임시 파일에 쓴 뒤 바꿔 넣어 바로 저장해요. 새 단어장·열기·다른 이름으로 저장을 쓸 수 있고, 한국어 Excel이 저장한 CP949 CSV도 열어요. 이때 원본은 따로 보관해 둬요.", en: "The word note is a CSV (UTF-8) file that Excel can open, saved right away on every change by writing a temporary file and swapping it in. Create, open and save as other files, including CP949 CSV files saved by Korean Excel, whose original is kept as a backup." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Korean or English UI, light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "단어 등록", en: "Add words" }
+      text: { ko: "BigWordNote.exe를 실행하고 오른쪽 '단어 등록'에서 영어 단어와 한글 뜻을 쓴 뒤 Enter를 누르세요. 처음에는 exe 옆 CONFIGURATION\\WordNote.csv에 저장돼요.", en: "Run BigWordNote.exe, type an English word and its Korean meaning under Add Word on the right, and press Enter. At first the words are saved to CONFIGURATION\\WordNote.csv next to the exe." }
+    - title: { ko: "정렬하기", en: "Sort" }
+      text: { ko: "목록 머리글의 '영어 단어'나 '한글 뜻'을 누르면 정렬하고, 다시 누르면 반대 순서가 돼요. '번호'를 누르거나 '정렬' 메뉴에서 '등록 순'을 고르면 원래 순서로 돌아가요.", en: "Click the English Word or Korean Meaning header to sort, and click again to reverse. Click No. or choose Sort → Registration Order to go back." }
+    - title: { ko: "고치기·삭제", en: "Edit or delete" }
+      text: { ko: "단어를 두 번 클릭하거나 F2를 누르면 고칠 수 있고, Delete를 누르면 확인한 뒤 삭제해요.", en: "Double-click a word or press F2 to edit it, and press Delete to remove it after confirming." }
+    - title: { ko: "듣기", en: "Listen" }
+      text: { ko: "'음성으로 듣기'에서 읽기 방식·속도·간격·단어 반복을 고르고 '읽기'(F5)를 누르세요. 단어를 선택해 두면 그 단어부터 읽고, '정지'(Esc)로 멈춰요.", en: "Choose the read mode, rate, pause and word repeat under Listen, then click Read (F5). Reading starts from the selected word, and Stop (Esc) ends it." }
+  uses: { ko: ["외운 영어 단어를 정리해 두고 사전 순으로 훑어보고 싶을 때", "단어와 뜻을 귀로 반복해 들으며 외우고 싶을 때", "Excel로 만든 단어 목록을 소리로 듣고 싶을 때"], en: ["When you want to keep the English words you learn and skim them in dictionary order", "When you want to memorize words by hearing words and meanings over and over", "When you want to listen to a word list you made in Excel"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigWordNote.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 마지막으로 연 단어장 경로, 정렬, 읽기 방식·속도·간격·반복을 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigWordNote.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the path of the last word note, sort order, and the read mode, rate, pause and repeat. Deleting it resets these settings. If the file is corrupted, it is moved to BigWordNote.json.broken-time and the app starts with default settings." }
+    - path: '[exe]\CONFIGURATION\WordNote.csv'
+      text: { ko: "기본 단어장이에요. 등록한 단어와 뜻이 들어 있으니 지우면 단어도 사라져요. 다른 곳에 만든 단어장은 그 파일에 저장돼요. CP949 단어장을 열어 다시 저장할 때는 원본을 '<이름>.backup-시각.csv'로 옆에 남겨요.", en: "The default word note, holding your words and meanings, so deleting it deletes them too. Word notes created elsewhere are saved in their own files. When a CP949 word note is opened and saved again, the original is kept next to it as '<name>.backup-time.csv'." }
+
 - name: BigStock
   category: desktop
   summary: { ko: "국내 주식 시세 수집과 차트", en: "Collect and chart Korean stock prices" }

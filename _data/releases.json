@@ -1007,6 +1007,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWiFi-v1.0.1/BigWiFi-1.0.1-win-x64.zip",
                     "released":  "2026-12-15"
                 },
+    "BigWordNote":  {
+                        "version":  "1.0.0",
+                        "zip":  "BigWordNote-1.0.0-win-x64.zip",
+                        "size":  66574268,
+                        "sha256":  "9e900253c04681b31a2da971fca697f2fafde50b927bb8723e17142cb0aef274",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWordNote-v1.0.0/BigWordNote-1.0.0-win-x64.zip",
+                        "released":  "2026-12-18"
+                    },
     "BigWorldWatch":  {
                           "version":  "1.0.1",
                           "zip":  "BigWorldWatch-1.0.1-win-x64.zip",

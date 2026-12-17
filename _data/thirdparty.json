@@ -4271,6 +4271,23 @@
                         "url":  null
                     }
                 ],
+    "BigWordNote":  [
+                        {
+                            "name":  ".NET Runtime / WPF",
+                            "license":  "MIT",
+                            "url":  "https://github.com/dotnet/runtime"
+                        },
+                        {
+                            "name":  "System.Speech",
+                            "license":  "MIT",
+                            "url":  "https://dot.net/"
+                        },
+                        {
+                            "name":  "NanumGothicCoding",
+                            "license":  "SIL OFL 1.1",
+                            "url":  null
+                        }
+                    ],
     "BigWorldWatch":  [
                           {
                               "name":  ".NET Runtime / WPF",
