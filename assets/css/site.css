@@ -248,6 +248,20 @@ kbd {
 
 .no-results { text-align: center; color: var(--muted); padding: 40px 0; }
 
+/* 페이지 나누기: 칩과 같은 모양 */
+/* 페이지를 넘기면 목록 맨 위로 올라가는데, 붙어 있는 머리글(60px)에 가리지 않게 한다. */
+.catalog { scroll-margin-top: 72px; }
+.pager { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 28px 0 0; }
+.pager[hidden] { display: none; }
+.pager button {
+  font: inherit; font-size: .95rem; font-weight: 600; cursor: pointer; min-width: 42px;
+  padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--surface); color: var(--text);
+}
+.pager button:hover:not(:disabled) { border-color: var(--green); }
+.pager button[aria-current="page"] { background: var(--green); border-color: var(--green); color: var(--on-green); }
+.pager button:disabled { opacity: .4; cursor: default; }
+
 .tip { display: flex; gap: 14px; align-items: flex-start; margin: 40px 0 56px; padding: 20px 22px; border-radius: var(--radius); background: var(--bg-soft); border: 1px dashed var(--line); }
 .tip-emoji { font-size: 1.6rem; line-height: 1; }
 .tip h2 { font-size: 1.05rem; margin-bottom: 4px; }
