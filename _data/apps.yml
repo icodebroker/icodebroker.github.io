@@ -3894,6 +3894,44 @@
     - path: '[exe]\CONFIGURATION\WordNote.csv'
       text: { ko: "기본 단어장이에요. 등록한 단어와 뜻이 들어 있으니 지우면 단어도 사라져요. 다른 곳에 만든 단어장은 그 파일에 저장돼요. CP949 단어장을 열어 다시 저장할 때는 원본을 '<이름>.backup-시각.csv'로 옆에 남겨요.", en: "The default word note, holding your words and meanings, so deleting it deletes them too. Word notes created elsewhere are saved in their own files. When a CP949 word note is opened and saved again, the original is kept next to it as '<name>.backup-time.csv'." }
 
+- name: BigHistory
+  category: desktop
+  summary: { ko: "세계사 사건을 세로 시간 축에 펼쳐 지역·장소·분야로 걸러 보고 편집하는 연표", en: "A world history timeline on a vertical time axis, filtered by region, place and field, and editable" }
+  tagline: { ko: "기원전 2070년부터 오늘까지, 814개 사건을 한 줄 시간 축에서 훑어봐요", en: "Skim 814 events on one time axis, from 2070 BC to today" }
+  intro: { ko: "BigHistory는 세계사 사건 814개를 세로 시간 축 위에 제목으로 펼쳐 보이는 연표예요. 지역·장소·분야를 여러 개 골라 거르고 제목·장소로 검색할 수 있고, 확대하면 눈금이 천 년에서 한 해까지 바뀌어요. 기원전 날짜는 0년 없는 천문 연도로 계산해서 기원전과 기원후에 걸친 기간도 정확히 그려요. 연도만 아는 사건은 그해 전체, 월까지만 아는 사건은 그달 전체로 다뤄요. 사건을 더하고 고치고 지울 수 있고, 데이터는 Excel로 열리는 CSV 파일에 바로 저장해요. 화면을 영어로 바꾸면 사건 제목과 장소도 영어로 보여요. 날짜 계산은 NumPy datetime64와, 거르기 개수는 원본 사이트의 검색 건수와 대조했어요. '원본 사이트에서 새 항목 가져오기'를 고를 때만 원본 사이트에 접속해요.", en: "BigHistory is a timeline that lays out 814 world history events as titles on a vertical time axis. Filter by several regions, places and fields at once and search titles and places, and as you zoom the ticks change from a thousand years down to a single year. BC dates are calculated as astronomical years with no year 0, so periods that span BC and AD are drawn exactly. An event with only a year covers that whole year, and one with a year and month covers that month. Events can be added, edited and deleted, and the data is saved right away to a CSV file that Excel can open. Switch the UI to English and event titles and places are shown in English too. Date calculations were checked against NumPy datetime64, and filter counts against the source site's own search counts. It connects to the source site only when you choose Import New Events from Source Site." }
+  features:
+    - title: { ko: "세로 시간 축 연표", en: "Vertical timeline" }
+      text: { ko: "사건을 시간 순서대로 세로 축에 제목으로 보여 주고, 기간 사건은 막대로 그려요. 제목이 겹치면 옆 열로 비켜 두고, 그래도 많으면 '+N' 묶음으로 접어요. 묶음을 누르면 그 구간으로 확대해요.", en: "Events are shown as titles along a vertical axis in time order, and events with a period are drawn as bars. Overlapping titles move to the next column, and when there are still too many they fold into a '+N' group. Click a group to zoom into that span." }
+    - title: { ko: "확대와 이동", en: "Zoom and move" }
+      text: { ko: "휠로 스크롤하고 Ctrl+휠이나 Ctrl+[ ]로 시간 축을 확대·축소해요. 눈금은 확대에 맞춰 1000년부터 1년까지 바뀌고, 기원전 눈금은 기원전 100년·200년처럼 찍혀요. 'BC 500', '1950-06-25'처럼 써서 바로 이동할 수 있어요.", en: "Scroll with the wheel and zoom the time axis with Ctrl+wheel or Ctrl+[ ]. Ticks change with the zoom from 1000 years down to 1 year, and BC ticks land on BC 100, BC 200 and so on. Type 'BC 500' or '1950-06-25' to jump straight there." }
+    - title: { ko: "사건 밀도 개관", en: "Density overview" }
+      text: { ko: "왼쪽 세로 막대에 전체 기간의 사건 밀도와 지금 보이는 구간이 나와요. 누르거나 끌어서 다른 시대로 옮겨 가요.", en: "A vertical strip shows the density of events over the whole range and the span you are looking at. Click or drag it to move to another era." }
+    - title: { ko: "지역·장소·분야 거르기", en: "Region, place and field filters" }
+      text: { ko: "같은 항목 안에서 여러 개를 고르면 하나라도 맞는 사건을, 항목끼리는 모두 맞는 사건을 보여 줘요. 값마다 그것을 고르면 보일 사건 수가 붙어 있어서 0건이 될 선택을 미리 알 수 있어요.", en: "Within one group, events matching any selected value are shown; across groups, events must match all. Each value shows how many events it would give, so you can see beforehand when a choice would leave nothing." }
+    - title: { ko: "상세와 상·하위 사건", en: "Details and related events" }
+      text: { ko: "사건을 고르면 기간과 날짜 정밀도를 보여 주고, '2차 세계 대전/독소 전쟁'처럼 제목에 든 계층으로 상위·하위 사건을 찾아 눌러서 옮겨 가요.", en: "Select an event to see its period and date precision, and move to parent and child events found from the hierarchy in titles such as 'World War II/Eastern Front'." }
+    - title: { ko: "편집과 데이터 점검", en: "Editing and data check" }
+      text: { ko: "사건을 더하고 고치고 지울 수 있고, 없는 날짜·종료가 시작보다 이른 기간·같은 사건을 입력할 때 알려 줘요. '데이터 점검'은 종료가 시작보다 이른 사건, 목록 밖 지역·분야, 빈 장소, 중복 의심을 모아 보여 주고 사건으로 바로 옮겨 가요.", en: "Add, edit and delete events, with warnings for dates that do not exist, periods that end before they start, and duplicates. Data Check collects events that end before they start, regions and fields outside the list, empty places and suspected duplicates, and takes you straight to each one." }
+    - title: { ko: "CSV 저장", en: "CSV file" }
+      text: { ko: "데이터는 Excel로도 열리는 CSV(UTF-8) 파일이고, 바뀔 때마다 임시 파일에 쓴 뒤 바꿔 넣어 바로 저장해요. 다른 CSV를 열거나 다른 이름으로 저장할 수 있어요.", en: "The data is a CSV (UTF-8) file that Excel can open, saved right away on every change by writing a temporary file and swapping it in. Open another CSV or save under another name." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Korean or English UI, light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "연표 보기", en: "Browse the timeline" }
+      text: { ko: "BigHistory.exe를 실행하면 넣어 둔 원본 자료로 사건 814개를 만들어 연표에 보여 줘요. '전체'(Ctrl+Home)를 누르면 모든 사건이 보이게 맞춰요.", en: "Run BigHistory.exe and it builds 814 events from the built-in source data and shows them on the timeline. Click All (Ctrl+Home) to fit every event in view." }
+    - title: { ko: "거르기·검색", en: "Filter and search" }
+      text: { ko: "왼쪽 '조회 조건'에서 지역·분야·장소 칩을 누르거나, Ctrl+F를 눌러 제목·장소를 검색하세요. '초기화'를 누르면 모두 풀려요.", en: "Click region, field and place chips under Filters on the left, or press Ctrl+F to search titles and places. Reset clears them all." }
+    - title: { ko: "사건 보기", en: "View an event" }
+      text: { ko: "연표에서 사건을 누르면 오른쪽에 자세한 내용이 나와요. ↑ ↓ 키로 이전·다음 사건으로 옮겨 가요.", en: "Click an event on the timeline to see its details on the right. Use ↑ and ↓ for the previous or next event." }
+    - title: { ko: "추가·수정·삭제", en: "Add, edit, delete" }
+      text: { ko: "'추가'(Ctrl+N)를 누르거나, 사건을 두 번 클릭·F2로 고치고 Delete로 지워요. 바뀐 내용은 바로 저장돼요.", en: "Click Add (Ctrl+N), double-click an event or press F2 to edit it, and press Delete to remove it. Changes are saved right away." }
+  uses: { ko: ["한 시대에 세계 곳곳에서 무슨 일이 있었는지 한눈에 보고 싶을 때", "특정 지역이나 분야의 사건만 시간 순서로 훑어보고 싶을 때", "나만의 역사 연표를 만들어 계속 더해 가고 싶을 때"], en: ["When you want to see at a glance what was happening around the world in one era", "When you want to skim only the events of one region or field in time order", "When you want to build your own history timeline and keep adding to it"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigHistory.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 데이터 파일 경로, 고른 지역·장소·분야와 검색어, 연표 확대·위치를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigHistory.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the data file path, the selected regions, places and fields with the search text, and the timeline zoom and position. Deleting it resets these settings. If the file is corrupted, it is moved to BigHistory.json.broken-time and the app starts with default settings." }
+    - path: '[exe]\CONFIGURATION\History.csv'
+      text: { ko: "기본 사건 데이터예요. 처음 실행할 때 넣어 둔 원본 자료로 만들고, 더하거나 고친 사건이 여기에 저장돼요. 지우면 다음 실행 때 원본 자료로 다시 만들어요. 예전 형식 파일을 처음 다시 저장할 때는 원본을 'History.backup-시각.csv'로 옆에 남겨요.", en: "The default event data. It is built from the built-in source data on first run, and events you add or edit are saved here. If deleted, it is built again from the source data on the next run. When an older-format file is first saved again, the original is kept next to it as 'History.backup-time.csv'." }
+
 - name: BigStock
   category: desktop
   summary: { ko: "국내 주식 시세 수집과 차트", en: "Collect and chart Korean stock prices" }

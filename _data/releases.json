@@ -407,6 +407,14 @@
                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHex-v1.0.3/BigHex-1.0.3-win-x64.zip",
                    "released":  "2026-12-15"
                },
+    "BigHistory":  {
+                       "version":  "1.0.0",
+                       "zip":  "BigHistory-1.0.0-win-x64.zip",
+                       "size":  66409043,
+                       "sha256":  "d849ad62fb6d346a1b678145a26badb1a819806513eb57561b10c13b98f4ddf5",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHistory-v1.0.0/BigHistory-1.0.0-win-x64.zip",
+                       "released":  "2026-12-18"
+                   },
     "BigHosts":  {
                      "version":  "1.0.4",
                      "zip":  "BigHosts-1.0.4-win-x64.zip",
