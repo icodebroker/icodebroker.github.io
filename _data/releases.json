@@ -1,4 +1,12 @@
 {
+    "BigArtifact":  {
+                        "version":  "1.0.0",
+                        "zip":  "BigArtifact-1.0.0-win-x64.zip",
+                        "size":  66379217,
+                        "sha256":  "90b535ee5d63ea7893f33ebbfe7fe9ade1cf1507c1f9643b76e37aed6c5354e8",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigArtifact-v1.0.0/BigArtifact-1.0.0-win-x64.zip",
+                        "released":  "2026-12-19"
+                    },
     "BigAudio":  {
                      "version":  "1.0.4",
                      "zip":  "BigAudio-1.0.4-win-x64.zip",
