@@ -1,4 +1,21 @@
 {
+    "BigApartment":  [
+                         {
+                             "name":  ".NET Runtime / WPF",
+                             "license":  "MIT",
+                             "url":  "https://github.com/dotnet/runtime"
+                         },
+                         {
+                             "name":  "행정표준코드관리시스템 법정동코드 (2026-11-25) / Legal-dong codes from the Administrative Standard Code Management System, 행정안전부 (Ministry of the Interior and Safety)",
+                             "license":  "Public data (공공데이터)",
+                             "url":  "https://www.code.go.kr/"
+                         },
+                         {
+                             "name":  "NanumGothicCoding",
+                             "license":  "SIL OFL 1.1",
+                             "url":  null
+                         }
+                     ],
     "BigArtifact":  [
                         {
                             "name":  ".NET Runtime / WPF",

@@ -4222,6 +4222,45 @@
     - path: '[exe]\CONFIGURATION\BigWeather.cache.json'
       text: { ko: "마지막으로 받은 날씨·미세먼지 자료와 측정소 목록이에요. 다음 실행 때 바로 보여 주고 API 호출을 줄이는 데 써요. 지우면 다음 새로 고침에서 다시 받아요.", en: "The last weather and fine dust data received and the station list, used to show data immediately on the next start and to reduce API calls. Deleting it makes the next refresh fetch everything again." }
 
+- name: BigApartment
+  category: desktop
+  summary: { ko: "국토교통부 아파트 매매 실거래가로 단지·전용면적별 시세 추이 보기", en: "Apartment sale price trends by complex and floor area from MOLIT actual transaction data" }
+  tagline: { ko: "단지와 평형을 고르면 실거래 점과 월 중위값으로 시세 흐름을 보여 줘요", en: "Pick a complex and floor area to see the price trend as actual deals and monthly medians" }
+  intro: { ko: "BigApartment는 국토교통부 아파트 매매 실거래가 상세 자료를 공공데이터포털(data.go.kr) API로 받아 시군구 안 단지를 고르고, 전용면적별로 실거래 하나하나와 월 중위값·사분위를 그래프로 보여 주는 프로그램이에요. 해제(계약 취소) 거래는 통계에서 빼고, 아직 신고가 덜 들어온 최근 두 달은 '집계 중'으로 따로 표시해요. 쓰기 전에 공공데이터포털에서 아래 API를 활용신청해 인증키를 받아야 해요. 받은 자료는 캐시에 두어 같은 달을 다시 받지 않아요. 국토교통부 공식 프로그램이 아니에요.", en: "BigApartment fetches MOLIT's detailed apartment sale transaction data through the data.go.kr API, lets you pick a complex in a city or district, and charts every actual deal along with monthly medians and quartiles for each floor area. Cancelled deals are left out of the statistics, and the last two months, whose reports are still coming in, are marked as still being reported. Before using it, apply for the API below on data.go.kr to get your own API key. Received data is cached so the same month is not downloaded again. This is not an official MOLIT program." }
+  features:
+    - title: { ko: "단지별 시세 그래프", en: "Price chart per complex" }
+      text: { ko: "중개거래는 ●, 직거래는 ○, 해제 거래는 ✕로 찍고, 월 중위값 선과 1~3사분위 막대(4건 이상인 달)를 겹쳐 그려요. 점이나 달 위에 마우스를 올리면 계약일·면적·층·금액, 그 달의 건수와 중위값·㎡당 금액을 보여 줘요.", en: "Brokered deals are drawn as ●, direct deals as ○ and cancelled deals as ✕, overlaid with a monthly median line and 1st–3rd quartile bars (months with 4 or more deals). Hover over a point or month to see the contract date, area, floor and price, or that month's count, median and price per ㎡." }
+    - title: { ko: "전용면적별로 나눠 보기", en: "Split by floor area" }
+      text: { ko: "전용면적을 소수점 아래를 버린 ㎡형(84.97㎡ → 84㎡형)으로 묶어 평형마다 따로 봐요. 단지는 단지 일련번호로 묶어서 시군구가 개편돼도 과거 거래가 이어져요.", en: "Floor areas are grouped by whole ㎡ (84.97㎡ → 84㎡ type) so each size is viewed separately. Complexes are grouped by their complex ID, so past deals stay connected even after a district is reorganized." }
+    - title: { ko: "요약 지표", en: "Summary figures" }
+      text: { ko: "최근 12개월 중위값과 직전 12개월 대비 변화율, 기간 최고가와 그 날짜·층, 기간 거래 건수(해제·직거래 건수 포함)를 카드로 보여 줘요. 신고 기한 때문에 덜 찬 최근 두 달은 요약에서 빼요.", en: "Cards show the last 12-month median and its change from the previous 12 months, the highest price in the period with its date and floor, and the number of deals in the period (with cancelled and direct counts). The last two months, still incomplete because of the filing window, are left out of the summary." }
+    - title: { ko: "거래 목록과 CSV", en: "Deal list and CSV" }
+      text: { ko: "계약일·면적·층·금액·㎡당 금액·거래 유형·해제일·등기일·동·매도/매수 구분을 표로 보여 주고, 고른 단지의 거래 목록을 CSV로 내보낼 수 있어요. 직거래는 옵션으로 통계에서 뺄 수 있어요.", en: "A table lists contract date, area, floor, price, price per ㎡, deal type, cancellation date, registration date, building and seller/buyer type, and the selected complex's deals can be exported to CSV. Direct deals can optionally be excluded from the statistics." }
+    - title: { ko: "캐시와 호출 제한 대응", en: "Caching and rate limits" }
+      text: { ko: "받은 원본 자료를 실행 파일 옆에 캐시로 두어, 다 신고된 지난 달은 다시 받지 않고 최근 달만 12시간마다 다시 받아요. 공공데이터포털의 초당 요청 제한에 걸리면 잠시 기다렸다 다시 시도하고, 키 오류·하루 한도·연결 실패는 나눠 알려 줘요.", en: "Raw responses are cached next to the executable, so fully reported past months are never downloaded again and only recent months are refreshed every 12 hours. When data.go.kr's per-second limit is hit, requests wait and retry, and key errors, the daily quota and connection failures are reported separately." }
+    - title: { ko: "테마·언어", en: "Theme and language" }
+      text: { ko: "다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대를 지원해요. 지역·단지 이름은 공공데이터 그대로 한국어로 보여 줘요.", en: "Dark/light mode, Korean/English UI and Ctrl +/− zoom are supported. Region and complex names are shown in Korean, as in the public data." }
+  howto:
+    - title: { ko: "인증키 넣기", en: "Enter your API key" }
+      text: { ko: "파일 > 서비스 키...를 열고 공공데이터포털에서 받은 일반 인증키를 붙여 넣은 뒤 '확인 후 저장'을 누르세요. 지난달 자료를 한 번 불러 키를 확인해요.", en: "Open File > Service Key..., paste the general API key you got from data.go.kr and press 'Test and save'. The key is checked with one request for last month's data." }
+    - title: { ko: "지역 조회하기", en: "Query a region" }
+      text: { ko: "시도·시군구와 기간(최근 3·5·10년 또는 2006년부터 전체)을 고르고 '조회'(F5)를 누르세요. 달마다 받는 진행 상황이 아래 상태 줄에 나오고 Esc로 취소할 수 있어요.", en: "Choose a province, district and period (last 3, 5 or 10 years, or everything since 2006) and press Query (F5). Progress for each month appears in the status bar, and Esc cancels." }
+    - title: { ko: "단지와 면적 고르기", en: "Pick a complex and floor area" }
+      text: { ko: "왼쪽 목록에서 단지를 고르세요. 단지명이나 법정동으로 검색(Ctrl+F)할 수 있어요. 오른쪽 위 '전용면적'에서 평형을 바꾸면 그래프와 요약이 바뀌어요.", en: "Pick a complex from the list on the left; you can search by name or legal dong (Ctrl+F). Change the floor area at the top right to update the chart and summary." }
+    - title: { ko: "내보내기", en: "Export" }
+      text: { ko: "파일 > 거래 목록 CSV로 내보내기로 고른 단지의 거래를 CSV 파일로 저장해요. 캐시를 무시하고 다시 받으려면 '새로 고침'(Ctrl+R)을 누르세요.", en: "Use File > Export deal list to CSV to save the selected complex's deals as a CSV file. To ignore the cache and download again, press Refresh (Ctrl+R)." }
+  uses: { ko: ["관심 있는 아파트 단지의 평형별 시세 흐름을 실거래로 확인하고 싶을 때", "최근 1년 시세가 그 전 1년보다 얼마나 올랐거나 내렸는지 볼 때", "해제된 거래나 직거래처럼 시세와 다를 수 있는 거래를 가려 보고 싶을 때"], en: ["When you want to check the price trend of an apartment complex by floor area from actual deals", "When you want to see how much the last year's prices rose or fell compared with the year before", "When you want to tell apart deals that may not reflect market prices, such as cancelled or direct deals"] }
+  apis_note: { ko: "공공데이터포털(data.go.kr)에 회원가입·로그인한 뒤 아래 페이지에서 [활용신청]을 눌러 승인받으세요. 마이페이지의 일반 인증키(인코딩·디코딩 어느 쪽이든)를 BigApartment의 파일 > 서비스 키에 넣으면 돼요(승인 직후에는 반영까지 1시간쯤 걸릴 수 있어요). 개발 계정은 하루 10,000회까지 호출할 수 있어요.", en: "Sign up and log in at data.go.kr, then press [활용신청] (Apply for use) on the page below and wait for approval. Enter your general API key from My Page (either the Encoding or Decoding form) in BigApartment under File > Service Key (it can take about an hour after approval before the key works). A development account can make up to 10,000 calls a day." }
+  apis:
+    - name: { ko: "국토교통부_아파트 매매 실거래가 상세 자료", en: "MOLIT detailed apartment sale transaction data" }
+      url: https://www.data.go.kr/data/15126468/openapi.do
+      use: { ko: "시군구·계약 연월별 아파트 매매 거래 (단지·면적·층·금액·해제 여부)", en: "Apartment sale deals by district and contract month (complex, area, floor, price, cancellation)" }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigApartment.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 고른 지역·기간·단지·면적, 해제 거래 표시·직거래 제외 여부와 서비스 키를 저장해요. 서비스 키는 Windows 사용자 계정으로 암호화(DPAPI)해서 다른 PC나 계정에서는 다시 넣어야 해요. 파일이 깨져 있으면 BigApartment.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the chosen region, period, complex and floor area, whether cancelled deals are shown and direct deals excluded, and the service key. The key is encrypted with your Windows account (DPAPI), so it must be entered again on another PC or account. If the file is corrupted, it is moved to BigApartment.json.broken-time and the app starts with default settings." }
+    - path: '[exe]\CONFIGURATION\CACHE'
+      text: { ko: "받은 원본 거래 자료(XML)를 시군구·연월별로 둬요. 그 달이 끝나고 120일 넘게 지난 뒤 받은 자료는 다시 받지 않고, 그 전 자료는 12시간마다 다시 받아요. 지우면 다음 조회에서 다시 받아요.", en: "Raw deal data (XML) received, kept per district and month. Data received more than 120 days after its month ended is never downloaded again; earlier data is refreshed every 12 hours. Deleting it makes the next query download everything again." }
+
 - name: BigMaze
   category: algo
   summary: { ko: "미로를 만들고 푸는 과정 보기", en: "Watch mazes being built and solved" }

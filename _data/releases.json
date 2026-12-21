@@ -1,4 +1,12 @@
 {
+    "BigApartment":  {
+                         "version":  "1.0.1",
+                         "zip":  "BigApartment-1.0.1-win-x64.zip",
+                         "size":  66765469,
+                         "sha256":  "19429f1ebbf3bbfcbf0b8bd7f6cb9d3f09adc407b9f1458e429a136515c49448",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigApartment-v1.0.1/BigApartment-1.0.1-win-x64.zip",
+                         "released":  "2026-12-22"
+                     },
     "BigArtifact":  {
                         "version":  "1.0.0",
                         "zip":  "BigArtifact-1.0.0-win-x64.zip",

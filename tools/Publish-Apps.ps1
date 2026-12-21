@@ -308,6 +308,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = '기상청 단기예보 조회서비스 활용가이드 격자 위경도 표 / KMA short-term forecast service grid coordinate table (data.go.kr 15084084), 기상청 (Korea Meteorological Administration)'; license = 'KOGL Type 1 (공공누리 제1유형, 출처표시)'; url = 'https://www.data.go.kr/data/15084084/openapi.do' })
     }
 
+    # BigApartment : 행정표준코드관리시스템 법정동코드 전체 자료(2026-11-25 판)를 LegalDongCode.zip으로 exe에 내장
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigApartment')
+    {
+        [void]$list.Add([ordered]@{ name = '행정표준코드관리시스템 법정동코드 (2026-11-25) / Legal-dong codes from the Administrative Standard Code Management System, 행정안전부 (Ministry of the Interior and Safety)'; license = 'Public data (공공데이터)'; url = 'https://www.code.go.kr/' })
+    }
+
     # BigLAN : 제조사 표(oui.txt.gz)를 Wireshark manuf(IEEE 등록 목록에서 생성, 라이선스 표기 없음)의 MAC 블록·정식 이름 열로 만들어 exe에 내장
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigLAN')
     {
