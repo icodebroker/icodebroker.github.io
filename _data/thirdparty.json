@@ -227,6 +227,78 @@
                         "url":  null
                     }
                 ],
+    "BigChat":  [
+                    {
+                        "name":  ".NET Runtime / WPF",
+                        "license":  "MIT",
+                        "url":  "https://github.com/dotnet/runtime"
+                    },
+                    {
+                        "name":  "AWSSDK.Core",
+                        "license":  "Apache-2.0",
+                        "url":  "https://github.com/aws/aws-sdk-net/"
+                    },
+                    {
+                        "name":  "AWSSDK.S3",
+                        "license":  "Apache-2.0",
+                        "url":  "https://github.com/aws/aws-sdk-net/"
+                    },
+                    {
+                        "name":  "Dapper",
+                        "license":  "Apache-2.0",
+                        "url":  "https://dapperlib.dev/"
+                    },
+                    {
+                        "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "Microsoft.Extensions.Logging.Abstractions",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "Newtonsoft.Json",
+                        "license":  "MIT",
+                        "url":  "https://www.newtonsoft.com/json"
+                    },
+                    {
+                        "name":  "Npgsql",
+                        "license":  "PostgreSQL",
+                        "url":  "https://github.com/npgsql/npgsql"
+                    },
+                    {
+                        "name":  "RESPite",
+                        "license":  "MIT",
+                        "url":  "https://seredis.dev/"
+                    },
+                    {
+                        "name":  "Serilog",
+                        "license":  "Apache-2.0",
+                        "url":  "https://serilog.net/"
+                    },
+                    {
+                        "name":  "Serilog.Sinks.File",
+                        "license":  "Apache-2.0",
+                        "url":  "https://github.com/serilog/serilog-sinks-file"
+                    },
+                    {
+                        "name":  "StackExchange.Redis",
+                        "license":  "MIT",
+                        "url":  "https://seredis.dev/"
+                    },
+                    {
+                        "name":  "System.IO.Hashing",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "NanumGothicCoding",
+                        "license":  "SIL OFL 1.1",
+                        "url":  null
+                    }
+                ],
     "BigCipher":  [
                       {
                           "name":  ".NET Runtime / WPF",

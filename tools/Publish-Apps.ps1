@@ -20,9 +20,11 @@ Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $utilityRootPath       = 'D:\UTILITY'
-$excludeNameList       = @('BigChat', 'BigYoutubeSubtitle')
+$excludeNameList       = @('BigYoutubeSubtitle')
 # exe가 여러 개인 앱. 모두 같은 zip에 넣는다(나머지 앱은 publish\<앱>.exe 하나).
-$exeNameTable          = @{ 'BigVideoStream' = @('BigVideoStreamServer', 'BigVideoStreamClient'); 'BigWebcam' = @('BigWebcamServer', 'BigWebcamClient'); 'BigOrca' = @('BigOrcaClient', 'BigOrcaServer', 'BigOrcaPtyHost', 'bigorca') }
+$exeNameTable          = @{ 'BigChat' = @('BigChatServer', 'BigChatClient'); 'BigVideoStream' = @('BigVideoStreamServer', 'BigVideoStreamClient'); 'BigWebcam' = @('BigWebcamServer', 'BigWebcamClient'); 'BigOrca' = @('BigOrcaClient', 'BigOrcaServer', 'BigOrcaPtyHost', 'bigorca') }
+# publish 바로 아래가 아니라 하위 폴더에 게시하는 exe (BigChat의 client2는 client1과 같은 시험용 사본).
+$exeDirectoryTable     = @{ 'BigChatServer' = 'server\'; 'BigChatClient' = 'client1\' }
 # GPL 구성 요소(libmpv)가 들어 있어 실행 파일 전체가 GPL-2.0-or-later인 앱. README·릴리스 노트의 조건이 다르고 zip에 GPL 전문을 넣는다.
 $gplAppList            = @('BigPlayer', 'BigSubtitle')
 $gplLicenseFilePath    = Join-Path $PSScriptRoot 'licenses\GPL-2.0-LICENSE.txt'
@@ -552,6 +554,13 @@ function Get-ReadmeText([string]$name, [string]$version, [string[]]$exeNameList)
         $runTextEn = 'Double-click BigOrcaClient.exe to start. Keep the four exe files in the same folder.'
     }
 
+    # BigChat은 서버 PC와 사용자 PC에서 실행할 exe가 다르고, 서버에는 따로 준비할 것이 있다.
+    if($name -eq 'BigChat')
+    {
+        $runTextKo = "서버 PC에서는 BigChatServer.exe,`n사용자 PC에서는 BigChatClient.exe를 두 번 클릭하면 실행됩니다. 서버에는 PostgreSQL, Redis,`nMinIO(S3 호환 저장소)와 PFX 인증서가 따로 필요합니다. 준비 방법은 아래 소개 페이지에 있습니다."
+        $runTextEn = "On the server PC, double-click BigChatServer.exe;`non each user's PC, double-click BigChatClient.exe. The server also needs PostgreSQL, Redis,`nMinIO (S3-compatible storage) and a PFX certificate. See the page below for setup."
+    }
+
     if($gplAppList -contains $name)
     {
         return @"
@@ -785,7 +794,7 @@ foreach($appDirectory in $appDirectoryList)
 
     if($exeNameTable.ContainsKey($name)) { $exeNameList = $exeNameTable[$name] }
 
-    $exePathList = @($exeNameList | ForEach-Object { Join-Path $appDirectory.FullName "publish\$_.exe" })
+    $exePathList = @($exeNameList | ForEach-Object { Join-Path $appDirectory.FullName "publish\$($exeDirectoryTable[$_])$_.exe" })
 
     if($exePathList | Where-Object { -not (Test-Path $_) })
     {

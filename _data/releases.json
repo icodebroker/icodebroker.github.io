@@ -71,6 +71,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCert-v1.0.4/BigCert-1.0.4-win-x64.zip",
                     "released":  "2026-12-15"
                 },
+    "BigChat":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigChat-1.0.0-win-x64.zip",
+                    "size":  144281492,
+                    "sha256":  "ffff269e7fd8f072929b3a3a9dc250da71403bbd107e0f576a968c30bca57ec2",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigChat-v1.0.0/BigChat-1.0.0-win-x64.zip",
+                    "released":  "2026-12-22"
+                },
     "BigCipher":  {
                       "version":  "1.0.4",
                       "zip":  "BigCipher-1.0.4-win-x64.zip",
