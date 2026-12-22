@@ -375,6 +375,14 @@
                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGit-v1.0.0/BigGit-1.0.0-win-x64.zip",
                    "released":  "2026-12-16"
                },
+    "BigGlobe":  {
+                     "version":  "1.0.0",
+                     "zip":  "BigGlobe-1.0.0-win-x64.zip",
+                     "size":  69428516,
+                     "sha256":  "8ed3b54109c88644cfcf782cf683f21ac37409ad7c2840d218c481c3ba96631f",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGlobe-v1.0.0/BigGlobe-1.0.0-win-x64.zip",
+                     "released":  "2026-12-22"
+                 },
     "BigGPSTracking":  {
                            "version":  "1.0.3",
                            "zip":  "BigGPSTracking-1.0.3-win-x64.zip",

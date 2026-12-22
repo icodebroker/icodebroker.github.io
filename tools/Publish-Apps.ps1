@@ -336,8 +336,17 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = '서울교통공사·부산교통공사·광주교통공사 역간 소요시간 / station-to-station times published by Seoul Metro, Busan Transportation Corp., Gwangju Metropolitan Rapid Transit Corp.'; license = 'Public data (data.go.kr)'; url = 'https://www.data.go.kr/' })
     }
 
-    # BigPainter·BigExplorer : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
-    if(@('BigPainter', 'BigExplorer') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigGlobe : exe에 내장한 지도·도시 자료 (GlobeData.bin)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigGlobe')
+    {
+        [void]$list.Add([ordered]@{ name = 'Natural Earth 5.1.2 (1:10m, Korean point-of-view edition; country boundaries, populated places)'; license = 'Public domain'; url = 'https://www.naturalearthdata.com/' })
+        [void]$list.Add([ordered]@{ name = 'GeoNames (city coordinates, population, time zones; some names and coordinates were corrected)'; license = 'CC-BY-4.0'; url = 'https://www.geonames.org/' })
+        [void]$list.Add([ordered]@{ name = 'Unicode CLDR 48 (country names)'; license = 'Unicode-3.0'; url = 'https://cldr.unicode.org/' })
+        [void]$list.Add([ordered]@{ name = 'Wikidata (city name and coordinate checks)'; license = 'CC0-1.0'; url = 'https://www.wikidata.org/' })
+    }
+
+    # BigPainter·BigExplorer·BigGlobe : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
+    if(@('BigPainter', 'BigExplorer', 'BigGlobe') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'Skia (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://skia.org' })
         [void]$list.Add([ordered]@{ name = 'libwebp (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://chromium.googlesource.com/webm/libwebp' })

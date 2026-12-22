@@ -1473,6 +1473,73 @@
                        "url":  null
                    }
                ],
+    "BigGlobe":  [
+                     {
+                         "name":  ".NET Runtime / WPF",
+                         "license":  "MIT",
+                         "url":  "https://github.com/dotnet/runtime"
+                     },
+                     {
+                         "name":  "Natural Earth 5.1.2 (1:10m, Korean point-of-view edition; country boundaries, populated places)",
+                         "license":  "Public domain",
+                         "url":  "https://www.naturalearthdata.com/"
+                     },
+                     {
+                         "name":  "GeoNames (city coordinates, population, time zones; some names and coordinates were corrected)",
+                         "license":  "CC-BY-4.0",
+                         "url":  "https://www.geonames.org/"
+                     },
+                     {
+                         "name":  "Unicode CLDR 48 (country names)",
+                         "license":  "Unicode-3.0",
+                         "url":  "https://cldr.unicode.org/"
+                     },
+                     {
+                         "name":  "Wikidata (city name and coordinate checks)",
+                         "license":  "CC0-1.0",
+                         "url":  "https://www.wikidata.org/"
+                     },
+                     {
+                         "name":  "Skia (in libSkiaSharp)",
+                         "license":  "BSD-3-Clause",
+                         "url":  "https://skia.org"
+                     },
+                     {
+                         "name":  "libwebp (in libSkiaSharp)",
+                         "license":  "BSD-3-Clause",
+                         "url":  "https://chromium.googlesource.com/webm/libwebp"
+                     },
+                     {
+                         "name":  "libjpeg-turbo (in libSkiaSharp)",
+                         "license":  "IJG, BSD-3-Clause",
+                         "url":  "https://libjpeg-turbo.org"
+                     },
+                     {
+                         "name":  "libpng (in libSkiaSharp)",
+                         "license":  "libpng-2.0",
+                         "url":  "http://www.libpng.org/pub/png/libpng.html"
+                     },
+                     {
+                         "name":  "zlib (in libSkiaSharp)",
+                         "license":  "Zlib",
+                         "url":  "https://zlib.net"
+                     },
+                     {
+                         "name":  "SkiaSharp",
+                         "license":  "MIT",
+                         "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                     },
+                     {
+                         "name":  "SkiaSharp.NativeAssets.Win32",
+                         "license":  "MIT",
+                         "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                     },
+                     {
+                         "name":  "NanumGothicCoding",
+                         "license":  "SIL OFL 1.1",
+                         "url":  null
+                     }
+                 ],
     "BigGPSTracking":  [
                            {
                                "name":  ".NET Runtime / WPF",

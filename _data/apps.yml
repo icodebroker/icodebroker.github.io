@@ -4204,6 +4204,40 @@
       text: { ko: "저장하지 않은 작업의 자동 저장본이에요(1분마다). 다음 실행 때 복구할지 물어보고, 저장하면 지워요.", en: "Autosave of unsaved work (every minute). The app offers to recover it at the next start, and it is removed once you save." }
   screenshot_credit: { ko: "스크린샷 지도: 여의도 나들이 계획으로 만든 예제 파일(위치는 대략적임). 배경 지도 © 브이월드(국토교통부).", en: "Screenshot map: a sample file made as a Yeouido outing plan (locations are approximate). Base map © VWorld (MOLIT, Korea)." }
 
+- name: BigGlobe
+  category: desktop
+  summary: { ko: "나라와 도시의 위치를 인터넷 없이 찾아보는 3D 지구본", en: "An offline 3D globe for finding countries and cities" }
+  tagline: { ko: "돌려 보고, 확대하고, 도시를 눌러 위치를 확인해요", en: "Turn it, zoom in and click a city to see where it is" }
+  intro: { ko: "BigGlobe는 지구본을 마우스로 돌리고 확대하면서 대륙과 국가 경계, 세계 도시 7,314곳을 살펴보는 프로그램이에요. 도시를 누르거나 한글·영어 이름으로 찾으면 국가, 수도 여부, 위도·경도, 인구, 시간대가 나와요. 지도는 Natural Earth 1:1000만 지도의 한국 기준판, 도시 좌표와 인구는 주로 GeoNames 자료를 써요. 자료가 모두 프로그램에 들어 있어서 인터넷에 접속하지 않아요.", en: "BigGlobe lets you turn and zoom a globe with the mouse to explore continent and country boundaries and 7,314 cities around the world. Click a city, or search for it by Korean or English name, to see its country, whether it is a capital, latitude and longitude, population and time zone. The map is the Korean point-of-view edition of the Natural Earth 1:10m map, and city coordinates and population come mostly from GeoNames. All the data is built into the app, so it does not connect to the internet." }
+  features:
+    - title: { ko: "돌리고 확대하기", en: "Turn and zoom" }
+      text: { ko: "지구본을 끌면 잡은 지점이 마우스를 그대로 따라오고, 휠을 돌리면 마우스가 가리키는 곳을 중심으로 확대돼요. 북쪽은 늘 위를 향해요. 방향키와 + − 키, 화면의 버튼으로도 움직일 수 있어요.", en: "Drag the globe and the point you grabbed follows the mouse; turn the wheel to zoom in on the point under the mouse. North always stays up. Arrow keys, the + and − keys and on-screen buttons work too." }
+    - title: { ko: "도시 찾기", en: "Find a city" }
+      text: { ko: "한글이나 영어 이름을 넣으면 맞는 도시를 국가 이름과 함께 보여 줘요. 결과를 고르면 지구본이 그 도시로 옮겨 가요.", en: "Type a Korean or English name to list matching cities with their countries. Pick one and the globe moves to it." }
+    - title: { ko: "도시 정보와 복사", en: "City information and copy" }
+      text: { ko: "국가, 수도 여부, 위도, 경도, 인구, 시간대, 좌표 출처를 보여 주고, 전체나 좌표만 클립보드에 복사해요. 확인되지 않은 값은 '자료 없음'으로 표시해요.", en: "See the country, capital status, latitude, longitude, population, time zone and coordinate source, and copy everything or just the coordinates. Values that could not be confirmed are shown as 'No data'." }
+    - title: { ko: "경계 구분", en: "Boundaries" }
+      text: { ko: "대륙 경계, 국가 경계, 분쟁·미확정 경계를 다른 선으로 그려요. 분쟁 지역의 선은 나라마다 주장이 달라서 법적 판단을 뜻하지 않아요.", en: "Continent, country and disputed boundaries are drawn with different lines. Claims in disputed areas differ between countries, so the lines are not a legal judgement." }
+    - title: { ko: "마우스 위치의 좌표", en: "Coordinates under the mouse" }
+      text: { ko: "지구본 위에 마우스를 두면 그곳의 위도·경도와 국가(또는 바다)가 나와요. 좌표는 십진 도나 도·분·초로 표시해요.", en: "Point at the globe to see the latitude, longitude and country (or sea) there. Coordinates are shown in decimal degrees or degrees, minutes and seconds." }
+    - title: { ko: "그림으로 저장", en: "Save as an image" }
+      text: { ko: "지금 보이는 지구본을 자료 출처와 함께 PNG 그림으로 저장해요.", en: "Save the globe as you see it, with the data credits, as a PNG image." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면을 바꾸면 나라와 도시 이름도 함께 바뀌어요. 라이트/다크 모드와 Ctrl +/− 화면 확대도 쓸 수 있어요.", en: "Switch between Korean and English and country and city names change too. Light and dark modes and Ctrl +/− screen zoom are also available." }
+  howto:
+    - title: { ko: "지구본 돌리기", en: "Turn the globe" }
+      text: { ko: "BigGlobe.exe를 실행하고 지구본을 마우스로 끌어 돌리고, 휠로 확대·축소하세요. '전체'(Home)를 누르면 지구본 전체가 다시 보여요.", en: "Run BigGlobe.exe, drag the globe to turn it and use the wheel to zoom. Click All (Home) to see the whole globe again." }
+    - title: { ko: "도시 고르기", en: "Pick a city" }
+      text: { ko: "지구본의 도시 점을 누르거나, Ctrl+F를 눌러 이름을 넣고 결과에서 고르세요.", en: "Click a city dot on the globe, or press Ctrl+F, type a name and pick a result." }
+    - title: { ko: "정보 복사하기", en: "Copy the information" }
+      text: { ko: "왼쪽 '도시 정보'에서 '전체 복사'(Ctrl+C)나 '좌표 복사'(Ctrl+Shift+C)를 누르세요.", en: "Under City Information on the left, click Copy All (Ctrl+C) or Copy Coordinates (Ctrl+Shift+C)." }
+    - title: { ko: "그림 저장하기", en: "Save an image" }
+      text: { ko: "'파일 > 그림으로 저장'(Ctrl+S)을 누르면 지금 보이는 지구본이 PNG 파일로 남아요.", en: "Choose File > Save as Image (Ctrl+S) to keep the current view as a PNG file." }
+  uses: { ko: ["뉴스나 책에 나온 도시가 어디에 있는지 찾아보고 싶을 때", "아이와 함께 나라와 수도의 위치를 살펴보고 싶을 때", "도시의 위도·경도나 시간대가 필요할 때"], en: ["When you want to find a city mentioned in the news or a book", "When you want to explore countries and capitals with a child", "When you need a city's latitude and longitude or time zone"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigGlobe.json'
+      text: { ko: "테마, 언어, 화면 확대, 창 위치, 마지막으로 본 지구본 위치와 확대, 좌표 형식을 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigGlobe.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, screen zoom, window position, the last globe position and zoom, and the coordinate format. Deleting it resets these settings. If the file is corrupted, it is moved to BigGlobe.json.broken-time and the app starts with default settings." }
+
 - name: BigLH
   category: desktop
   summary: { ko: "LH 분양·임대 공고 알리미", en: "LH sale and rental notice alerts" }
