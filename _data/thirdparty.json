@@ -1404,6 +1404,43 @@
                             "url":  null
                         }
                     ],
+    "BigFileMon":  [
+                       {
+                           "name":  ".NET Runtime / WPF",
+                           "license":  "MIT",
+                           "url":  "https://github.com/dotnet/runtime"
+                       },
+                       {
+                           "name":  "Microsoft.Diagnostics.NETCore.Client",
+                           "license":  "MIT",
+                           "url":  "https://github.com/dotnet/diagnostics"
+                       },
+                       {
+                           "name":  "Microsoft.Diagnostics.Tracing.TraceEvent",
+                           "license":  "MIT",
+                           "url":  "https://github.com/Microsoft/perfview"
+                       },
+                       {
+                           "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                           "license":  "MIT",
+                           "url":  "https://dot.net/"
+                       },
+                       {
+                           "name":  "Microsoft.Extensions.Logging.Abstractions",
+                           "license":  "MIT",
+                           "url":  "https://dot.net/"
+                       },
+                       {
+                           "name":  "System.Reflection.TypeExtensions",
+                           "license":  "MIT",
+                           "url":  "https://github.com/dotnet/corefx"
+                       },
+                       {
+                           "name":  "NanumGothicCoding",
+                           "license":  "SIL OFL 1.1",
+                           "url":  null
+                       }
+                   ],
     "BigFirewall":  [
                         {
                             "name":  ".NET Runtime / WPF",

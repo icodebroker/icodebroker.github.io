@@ -3714,6 +3714,38 @@
     - path: '[exe]\CONFIGURATION\BigProcess.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 아래 DLL·핸들 영역 높이, 마지막으로 연 탭을 저장해요. 프로세스 목록은 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigProcess.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the height of the DLL and handle area, and the last tab. The process list is not saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigProcess.json.broken-time and the app starts with default settings." }
 
+- name: BigFileMon
+  category: desktop
+  summary: { ko: "프로그램이 파일과 레지스트리에 하는 작업을 실시간으로 보기", en: "Watch what programs do to files and the registry, live" }
+  tagline: { ko: "어떤 프로그램이 무엇을 열고, 읽고, 쓰고, 왜 실패했는지", en: "Which program opened, read or wrote what, and why it failed" }
+  intro: { ko: "BigFileMon은 Windows ETW 커널 이벤트(Kernel-File·Kernel-Registry·Kernel-Process)로 모든 프로세스의 파일·레지스트리 작업을 실시간으로 보여 주는 모니터예요. 작업마다 시각, 프로세스, 경로, 결과, 크기, 소요 시간이 나오고, 이름이나 경로로 걸러 필요한 것만 볼 수 있어요. ETW가 이름을 주지 않은 작업은 짐작하지 않고 '이름 모름'으로 적고, 놓친 이벤트 수도 그대로 알려 줘요. 드라이버를 설치하지 않으며, 보기만 하고 작업을 막거나 바꾸지 않아요. ETW 세션을 만들어야 해서 관리자 권한으로 실행돼요. 인터넷에 접속하지 않아요.", en: "BigFileMon uses Windows ETW kernel events (Kernel-File, Kernel-Registry and Kernel-Process) to show the file and registry operations of every process live. Each operation comes with its time, process, path, result, size and duration, and you can filter by name or path to see only what you need. When ETW gives no name for an operation, the app says 'Unknown name' instead of guessing, and it reports how many events were lost. It installs no driver, and it only watches: it never blocks or changes an operation. Because it creates ETW sessions, it runs with administrator rights. It does not connect to the internet." }
+  features:
+    - title: { ko: "파일과 레지스트리를 한 목록에", en: "Files and registry in one list" }
+      text: { ko: "파일 열기·읽기·쓰기·삭제·이름 변경·폴더 열거와 키 만들기·열기·값 조회·값 쓰기 등을 시각 순서대로 보여 줘요. 실패한 결과는 적색으로 표시하고, ACCESS_DENIED나 OBJECT_NAME_NOT_FOUND 같은 상태 이름을 그대로 적어요.", en: "File opens, reads, writes, deletes, renames and directory listings appear in time order together with registry key creates, opens, value queries and value writes. Failed results are shown in red with their status names, such as ACCESS_DENIED or OBJECT_NAME_NOT_FOUND." }
+    - title: { ko: "필터", en: "Filters" }
+      text: { ko: "프로세스 이름이나 PID, 경로나 값 이름의 일부, 파일/레지스트리, 작업 종류, 결과(성공·실패·없음·접근 거부·공유 위반 등)로 걸러요. 필터를 바꾸면 이미 모은 행도 다시 걸러요.", en: "Filter by process name or PID, part of a path or value name, files or registry, operation, and result (success, failure, not found, access denied, sharing violation and more). Changing a filter also applies to rows already collected." }
+    - title: { ko: "프로세스별 집계", en: "Totals by process" }
+      text: { ko: "프로세스마다 작업 수, 읽기·쓰기 횟수와 바이트, 키 읽기·쓰기 횟수, 실패 수를 보여 줘요. 디스크를 많이 쓰는 프로그램이나 계속 실패하는 프로그램을 찾기 좋아요.", en: "See each process's operation count, reads and writes with their bytes, key reads and writes, and failures. It is handy for finding a program that uses the disk heavily or keeps failing." }
+    - title: { ko: "작업 상세", en: "Operation details" }
+      text: { ko: "행을 고르면 커널 경로, 상태 코드와 설명, 오프셋, 요청·처리 바이트, 만들기 옵션, 스레드, 실행 파일과 부모 PID 등 이벤트에 들어 있는 값을 보여 줘요.", en: "Select a row to see the values the event carries, such as the kernel path, status code and description, offset, requested and transferred bytes, create options, thread, executable and parent PID." }
+    - title: { ko: ".etl 기록과 CSV 저장", en: ".etl recording and CSV export" }
+      text: { ko: "원시 이벤트를 .etl 파일로 기록했다가 나중에 다시 열어 같은 화면에서 볼 수 있어요. 필터를 거친 행은 CSV(UTF-8)로 저장해요.", en: "Record the raw events to an .etl file and open it later in the same view. Filtered rows can be saved as CSV (UTF-8)." }
+    - title: { ko: "한계를 숨기지 않는 숫자", en: "Honest about its limits" }
+      text: { ko: "실시간 목록은 최근 50만 행을 보관하고, 밀려난 행 수와 ETW가 잃은 이벤트 수를 상태 줄에 보여 줘요. 페이징 같은 내부 I/O와 BigFileMon 자신의 작업은 기본으로 숨기고 '수집' 메뉴에서 켤 수 있어요. 다크/라이트 모드, 한국어/English 화면, Ctrl +/−로 화면 확대도 지원해요.", en: "The live list keeps the latest 500,000 rows, and the status bar shows how many rows were pushed out and how many events ETW lost. Internal I/O such as paging and BigFileMon's own operations are hidden by default and can be turned on in the Capture menu. Dark/light mode, Korean/English UI and Ctrl +/− zoom are supported too." }
+  howto:
+    - title: { ko: "관리자로 실행하기", en: "Run as administrator" }
+      text: { ko: "BigFileMon.exe를 실행하고 UAC 확인 창에서 '예'를 누르세요. 바로 수집이 시작돼요.", en: "Run BigFileMon.exe and choose 'Yes' in the UAC prompt. Capturing starts right away." }
+    - title: { ko: "필요한 작업만 보기", en: "See only what you need" }
+      text: { ko: "위쪽 '프로세스'나 '경로' 칸에 이름의 일부를 적고, 작업과 결과를 고르세요. '필터 지우기'를 누르면 모두 다시 보여요.", en: "Type part of a name in the 'Process' or 'Path' box at the top and choose an operation and result. 'Clear filter' shows everything again." }
+    - title: { ko: "멈추고 살펴보기", en: "Pause and look" }
+      text: { ko: "확인할 동작 직전에 '지우기'(Ctrl+L)를, 끝나고 2~3초 뒤에 '일시 정지'(Ctrl+P)를 누르세요. 행을 고르면 오른쪽 '상세'에 자세한 값이 나와요.", en: "Press 'Clear' (Ctrl+L) just before the action you want to check, and 'Pause' (Ctrl+P) two or three seconds after it ends. Select a row to see its values under 'Details' on the right." }
+    - title: { ko: "기록하고 저장하기", en: "Record and save" }
+      text: { ko: "'기록 시작'(Ctrl+R)으로 .etl 파일에 기록하고 다시 눌러 끝내세요. 나중에 '.etl 열기'(Ctrl+O)로 볼 수 있고, 보이는 행은 'CSV 저장'(Ctrl+S)으로 내보내요.", en: "Press 'Record' (Ctrl+R) to record to an .etl file, and press it again to stop. Open it later with 'Open .etl' (Ctrl+O), and export the shown rows with 'Save CSV' (Ctrl+S)." }
+  uses: { ko: ["프로그램이 어떤 설정 파일이나 레지스트리 키를 읽고 쓰는지 알아볼 때", "'파일을 찾을 수 없음'이나 '접근 거부' 오류가 어느 경로에서 나는지 찾을 때", "디스크를 계속 읽고 쓰는 프로그램이 무엇을 하는지 확인할 때"], en: ["Finding out which settings files or registry keys a program reads and writes", "Finding which path causes a 'file not found' or 'access denied' error", "Checking what a program that keeps using the disk is doing"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigFileMon.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 화면 나눔 크기, 자동 스크롤과 내부 I/O·자신 표시 여부를 저장해요. 모은 이벤트는 저장하지 않으니 남기려면 .etl로 기록하거나 CSV로 저장하세요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigFileMon.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, pane sizes, auto scroll, and whether internal I/O and the app itself are shown. Collected events are not saved, so record an .etl or save a CSV to keep them. Deleting it resets these settings. If the file is corrupted, it is moved to BigFileMon.json.broken-time and the app starts with default settings." }
+
 - name: BigSystem
   category: desktop
   summary: { ko: "CPU·메모리·SMBIOS·배터리 정보를 원시 자료에서 직접 해석해 보여 주는 시스템 정보 도구", en: "A system information tool that decodes CPU, memory, SMBIOS and battery data straight from the raw sources" }
