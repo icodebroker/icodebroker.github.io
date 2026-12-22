@@ -751,6 +751,14 @@
                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigProcess-v1.0.1/BigProcess-1.0.1-win-x64.zip",
                        "released":  "2026-12-15"
                    },
+    "BigPuzzle":  {
+                      "version":  "1.0.0",
+                      "zip":  "BigPuzzle-1.0.0-win-x64.zip",
+                      "size":  60962487,
+                      "sha256":  "0c6e56f49b3f0f9cdda526bb7ce99a10e1e650c2a5b582d8fc091e0493f6b096",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPuzzle-v1.0.0/BigPuzzle-1.0.0-win-x64.zip",
+                      "released":  "2026-12-22"
+                  },
     "BigQR":  {
                   "version":  "1.0.1",
                   "zip":  "BigQR-1.0.1-win-x64.zip",

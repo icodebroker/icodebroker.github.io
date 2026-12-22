@@ -189,6 +189,7 @@ $settingFileTable = @{
     'BigERD'        = 'APPDATA\BigERD\settings.json'
     'BigDiagram'    = 'APPDATA\BigDiagram\settings.json'
     'BigTimeTrack'  = 'APPDATA\BigTimeTrack\settings.json'
+    'BigPuzzle'     = 'APPDATA\BigPuzzle\settings.json'
     'BigExplorer'   = 'LOCALAPPDATA\BigExplorer\settings.json'
     'BigCalculator' = 'LOCALAPPDATA\BigCalculator\BigCalculator.json'
     'BigCloser'     = 'LOCALAPPDATA\BigCloser\BigCloser.json'

@@ -4657,6 +4657,43 @@
     - path: '[exe]\CONFIGURATION\BigHanoiTop.json'
       text: { ko: "창, 테마, 언어와 프로그램 옵션을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Window, theme, language and app options. Deleting it resets these settings." }
 
+- name: BigPuzzle
+  category: algo
+  summary: { ko: "그림을 직소 퍼즐로 잘라 맞추고, 자동으로 맞춰지는 과정 보기", en: "Cut a picture into a jigsaw puzzle, solve it yourself or watch it solve itself" }
+  tagline: { ko: "내 사진이 진짜 종이 퍼즐이 돼요", en: "Turn your own picture into a cardboard jigsaw" }
+  intro: { ko: "BigPuzzle은 그림 파일을 진짜 종이 퍼즐처럼 조각으로 잘라 마우스나 키보드로 맞추는 프로그램이에요. 이웃한 조각은 재단선 하나를 함께 써서 틈이나 겹침 없이 맞물려요. 직접 맞추다가 자동 맞추기에 맡기고 조각이 제자리를 찾아가는 모습을 볼 수도 있어요. 그림은 이 PC에만 저장하고 인터넷에 접속하지 않아요.", en: "BigPuzzle cuts a picture into pieces like a real cardboard jigsaw, which you join with the mouse or keyboard. Neighboring pieces share a single cut line, so they fit without gaps or overlaps. You can also hand the puzzle over to auto solve at any point and watch the pieces find their places. Pictures are stored only on this PC, and the app does not connect to the internet." }
+  features:
+    - title: { ko: "내 그림으로 퍼즐 만들기", en: "Puzzles from your own pictures" }
+      text: { ko: "JPEG, PNG, BMP, TIFF 그림을 열면 바로 조각으로 나눠요. 24·48·96·144·300조각 중에서 고르고, 실제 조각 수는 그림 비율에 맞춰 조금 달라져요.", en: "Open a JPEG, PNG, BMP or TIFF picture and it is cut into pieces right away. Choose 24, 48, 96, 144 or 300 pieces; the actual count is adjusted slightly to fit the picture's shape." }
+    - title: { ko: "종이 퍼즐 같은 조각", en: "Pieces that look like cardboard" }
+      text: { ko: "두꺼운 판지 느낌의 조각과 퍼즐판을 그림자까지 그려요. 섞을 때마다 새로 잘라서 돌기 모양도 매번 달라져요.", en: "Pieces and the puzzle tray are drawn as thick cardboard, shadows included. Every shuffle makes a new cut, so the tab shapes change each time." }
+    - title: { ko: "가까이 대면 붙는 조각", en: "Pieces snap together" }
+      text: { ko: "맞는 이웃이나 제자리에 가까이 놓으면 붙어요. 붙은 조각은 한 덩어리로 움직이고, 퍼즐판 밖에서도 맞출 수 있어요. 기울어진 조각은 집으면 바로 서서 따로 돌릴 필요가 없어요.", en: "Drop a piece near a matching neighbor or its own place and it snaps in. Joined pieces move as one, and you can build sections outside the tray too. Tilted pieces straighten when you pick them up, so there is no rotating to do." }
+    - title: { ko: "자동 맞추기", en: "Auto solve" }
+      text: { ko: "지금 상태에서 이어서 모서리, 테두리, 안쪽 순서로 맞춰요. 속도(0.5~4배)와 움직임(밀기, 들어 옮기기, 돌며 맞추기, 움직임 없음)을 고르고 언제든 멈출 수 있어요.", en: "Continues from the current state: corners first, then edges, then the inside. Choose the speed (0.5x to 4x) and the motion (slide, lift and place, spin into place, or none), and pause or stop at any time." }
+    - title: { ko: "맞추던 퍼즐 이어 하기", en: "Pick up where you left off" }
+      text: { ko: "끝낼 때 퍼즐을 저장해 다음 실행 때 그대로 되살려요. 그림 사본을 함께 두어서 원본 그림을 지우거나 옮겨도 이어 할 수 있어요.", en: "The puzzle is saved when you exit and restored at the next start. A copy of the picture is kept with it, so you can continue even if the original is moved or deleted." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어, 다크/라이트 테마, 전체 화면(F11), Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Switch between Korean and English and dark or light themes, go full screen with F11, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "그림 열기", en: "Open a picture" }
+      text: { ko: "'그림 열기'를 누르거나 Ctrl+O로 그림을 고르세요. 그림이 조각으로 나뉘어 퍼즐판 둘레에 흩어져요.", en: "Click 'Open picture' or press Ctrl+O and choose a picture. It is cut into pieces that scatter around the tray." }
+    - title: { ko: "조각 수 정하기", en: "Choose the piece count" }
+      text: { ko: "도구 모음에서 조각 수를 고르세요. 조각 수를 바꾸거나 '새로 섞기'를 누르면 새로 잘라 처음부터 시작해요. 맞춘 조각이 있으면 먼저 물어봐요.", en: "Pick a piece count in the toolbar. Changing it, or clicking 'Shuffle', cuts new pieces and starts over. If you have already joined some pieces, it asks first." }
+    - title: { ko: "조각 맞추기", en: "Join the pieces" }
+      text: { ko: "마우스로 조각을 끌어다 놓으세요. 키보드로는 Tab으로 고르고 Space로 집은 뒤 방향키로 옮기고(Shift를 함께 누르면 조금씩) 다시 Space로 놓아요. Esc를 누르면 집은 조각을 되돌려요. 맞춘 조각 수는 아래 상태 줄에 나와요.", en: "Drag pieces with the mouse. With the keyboard, press Tab to select, Space to pick up, the arrow keys to move (hold Shift for small steps) and Space again to drop. Esc puts a held piece back. The status bar at the bottom shows how many pieces are joined." }
+    - title: { ko: "자동으로 맞추기", en: "Let it solve itself" }
+      text: { ko: "'자동 맞추기'를 누르면 남은 조각을 차례로 맞춰요. 같은 버튼으로 일시 정지하거나 계속하고, '중지'를 누르면 그 상태에서 직접 이어서 맞출 수 있어요.", en: "Click 'Auto solve' to place the remaining pieces one by one. Use the same button to pause and resume, or click 'Stop' and carry on by hand from there." }
+  uses: { ko: ["내가 찍은 사진으로 퍼즐을 맞추고 싶을 때", "잠깐 머리를 식히며 조금씩 이어 맞추고 싶을 때", "퍼즐이 저절로 완성되는 모습을 구경하고 싶을 때"], en: ["Making a jigsaw out of your own photos", "Taking a short break and solving a little at a time", "Watching a puzzle complete itself"] }
+  screenshot_credit: { ko: "스크린샷 그림: 가쓰시카 호쿠사이 〈가나가와 해변의 높은 파도 아래〉, 메트로폴리탄 미술관 소장(퍼블릭 도메인, CC0). 프로그램에는 들어 있지 않아요.", en: "Screenshot picture: Katsushika Hokusai, 'Under the Wave off Kanagawa', The Metropolitan Museum of Art (public domain, CC0). It is not included with the app." }
+  data_files:
+    - path: '%APPDATA%\BigPuzzle\settings.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 조각 수, 자동 맞추기 속도와 움직임, 마지막으로 그림을 연 폴더를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 settings.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, piece count, auto solve speed and motion, and the last folder you opened a picture from. Deleting it resets these settings. If the file is corrupted, it is moved to settings.json.broken-time and the app starts with default settings." }
+    - path: '%APPDATA%\BigPuzzle\puzzle.json'
+      text: { ko: "맞추던 퍼즐의 조각 위치예요. 지우면 이어 할 수 없고 빈 화면으로 시작해요.", en: "Piece positions of the puzzle in progress. If you delete it, the puzzle cannot be resumed and the app starts empty." }
+    - path: '%APPDATA%\BigPuzzle\picture-*'
+      text: { ko: "맞추던 퍼즐에 쓴 그림 파일의 사본이에요. 다른 그림으로 바꾸고 끝내면 이전 사본은 지워져요.", en: "A copy of the picture file used in the current puzzle. When you switch to another picture and exit, the old copy is removed." }
+
 - name: BigFractal
   category: algo
   summary: { ko: "정의대로 계산하고 검증한 프랙탈 24종 보기", en: "View 24 fractals computed by their definitions" }
