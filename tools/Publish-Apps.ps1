@@ -22,7 +22,7 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 $utilityRootPath       = 'D:\UTILITY'
 $excludeNameList       = @('BigChat', 'BigYoutubeSubtitle')
 # exe가 여러 개인 앱. 모두 같은 zip에 넣는다(나머지 앱은 publish\<앱>.exe 하나).
-$exeNameTable          = @{ 'BigVideoStream' = @('BigVideoStreamServer', 'BigVideoStreamClient'); 'BigWebcam' = @('BigWebcamServer', 'BigWebcamClient') }
+$exeNameTable          = @{ 'BigVideoStream' = @('BigVideoStreamServer', 'BigVideoStreamClient'); 'BigWebcam' = @('BigWebcamServer', 'BigWebcamClient'); 'BigOrca' = @('BigOrcaClient', 'BigOrcaServer', 'BigOrcaPtyHost', 'bigorca') }
 # GPL 구성 요소(libmpv)가 들어 있어 실행 파일 전체가 GPL-2.0-or-later인 앱. README·릴리스 노트의 조건이 다르고 zip에 GPL 전문을 넣는다.
 $gplAppList            = @('BigPlayer', 'BigSubtitle')
 $gplLicenseFilePath    = Join-Path $PSScriptRoot 'licenses\GPL-2.0-LICENSE.txt'
@@ -244,8 +244,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'cp949 to Unicode table 2.01 (CP949.TXT, Microsoft; unicode.org MAPPINGS)'; license = 'Unicode-3.0'; url = 'https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP949.TXT' })
     }
 
-    # BigCalendar·BigLH·BigClipboard·BigSQLite·BigClaudeDesktop·BigERD : SQLitePCLRaw가 싣는 네이티브 SQLite
-    if(@('BigCalendar', 'BigLH', 'BigClipboard', 'BigSQLite', 'BigClaudeDesktop', 'BigERD') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigCalendar·BigLH·BigClipboard·BigSQLite·BigClaudeDesktop·BigERD·BigOrca : SQLitePCLRaw가 싣는 네이티브 SQLite
+    if(@('BigCalendar', 'BigLH', 'BigClipboard', 'BigSQLite', 'BigClaudeDesktop', 'BigERD', 'BigOrca') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'SQLite (e_sqlite3)'; license = 'Public domain'; url = 'https://sqlite.org/copyright.html' })
     }
@@ -256,10 +256,17 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'mermaid 12.3.0 (grammar, layout and shape code, theme values, samples), Copyright (c) 2014 - 2022 Knut Sveidqvist'; license = 'MIT'; url = 'https://github.com/mermaid-js/mermaid' })
     }
 
-    # BigMarkdown : mermaid 블록을 BigMermaidLibrary(BigMermaid 폴더, ProjectReference)로 그린다
-    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigMarkdown')
+    # BigMarkdown·BigOrca : mermaid 블록을 BigMermaidLibrary(BigMermaid 폴더, ProjectReference)로 그린다
+    if(@('BigMarkdown', 'BigOrca') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'mermaid 12.3.0 (grammar, layout and shape code, theme values; via BigMermaidLibrary), Copyright (c) 2014 - 2022 Knut Sveidqvist'; license = 'MIT'; url = 'https://github.com/mermaid-js/mermaid' })
+    }
+
+    # BigOrca : Orca의 설계·동작을 참고해 다시 구현했고, 이모지 짧은 이름 표를 내장한다 (전문은 zip의 LICENSES\BigOrca-THIRD-PARTY-LICENSES.txt)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigOrca')
+    {
+        [void]$list.Add([ordered]@{ name = 'Orca 1.4.214 (design and behavior reference), Copyright (c) 2026 Lovecast Inc.'; license = 'MIT'; url = 'https://github.com/stablyai/orca' })
+        [void]$list.Add([ordered]@{ name = 'emojibase-data (English shortcodes), Copyright (c) 2017-2019 Miles Johnson'; license = 'MIT'; url = 'https://github.com/milesj/emojibase' })
     }
 
     # BigClassDiagram : BigMermaid의 classDiagram 파서·배치·렌더러를 복사 (mermaid 12.3.0, 배치 구조는 dagre-d3-es 7.0.14를 따름)
@@ -339,8 +346,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'zlib (in libSkiaSharp)'; license = 'Zlib'; url = 'https://zlib.net' })
     }
 
-    # BigPDF : bblanchon.PDFium.Win32 패키지의 pdfium.dll에 들어 있는 PDFium과 그 구성 요소 (전문은 zip의 LICENSES\BigPDF-THIRD-PARTY-LICENSES.txt)
-    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigPDF')
+    # BigPDF·BigOrca : bblanchon.PDFium.Win32 패키지의 pdfium.dll에 들어 있는 PDFium과 그 구성 요소 (전문은 zip의 LICENSES\BigPDF-THIRD-PARTY-LICENSES.txt 또는 PDFium-THIRD-PARTY-LICENSES.txt)
+    if(@('BigPDF', 'BigOrca') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'PDFium chromium/8179 (in pdfium.dll), Copyright 2014 The PDFium Authors'; license = 'BSD-3-Clause, Apache-2.0'; url = 'https://pdfium.googlesource.com/pdfium/' })
         [void]$list.Add([ordered]@{ name = 'Abseil (in pdfium.dll)'; license = 'Apache-2.0'; url = 'https://abseil.io' })
@@ -430,7 +437,7 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
     # 테스트 프로젝트와 조사 자료(RESEARCH, 내려받은 원본 소스)의 패키지는 배포본에 들어가지 않는다.
     $projectFileList = Get-ChildItem $appDirectoryPath -Recurse -Filter *.csproj |
         Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|RESEARCH)\\' } |
-        Where-Object { $_.Name -notmatch 'Test\.csproj$' }
+        Where-Object { $_.Name -notmatch 'Tests?\.csproj$' }
 
     foreach($projectFile in $projectFileList)
     {
@@ -527,6 +534,13 @@ function Get-ReadmeText([string]$name, [string]$version, [string[]]$exeNameList)
     {
         $runTextKo = (($exeNameList | ForEach-Object { "$_.exe" }) -join ' 또는 ') + '를 두 번 클릭하면 실행됩니다.'
         $runTextEn = 'Double-click ' + (($exeNameList | ForEach-Object { "$_.exe" }) -join ' or ') + ' to start.'
+    }
+
+    # BigOrca는 클라이언트만 직접 실행하고 나머지 exe는 클라이언트·서버가 띄운다.
+    if($name -eq 'BigOrca')
+    {
+        $runTextKo = 'BigOrcaClient.exe를 두 번 클릭하면 실행됩니다. exe 4개는 같은 폴더에 두세요.'
+        $runTextEn = 'Double-click BigOrcaClient.exe to start. Keep the four exe files in the same folder.'
     }
 
     if($gplAppList -contains $name)
@@ -826,6 +840,13 @@ foreach($appDirectory in $appDirectoryList)
     if($name -eq 'BigPDF')
     {
         Copy-Item (Join-Path $appDirectory.FullName 'BigPDF\RESOURCE\THIRD-PARTY-NOTICES.txt') (Join-Path (Join-Path $stagePath 'LICENSES') 'BigPDF-THIRD-PARTY-LICENSES.txt')
+    }
+
+    # BigOrca : 앱 폴더의 고지(Orca MIT·BSD-2-Clause 조건 전문)와 BigPDF와 같은 버전의 PDFium 구성 요소 전문 (BigPDF 내장 고지에서 PDFium 부분만 옮긴 파일)
+    if($name -eq 'BigOrca')
+    {
+        Copy-Item (Join-Path $appDirectory.FullName 'THIRD-PARTY-NOTICES.txt') (Join-Path (Join-Path $stagePath 'LICENSES') 'BigOrca-THIRD-PARTY-LICENSES.txt')
+        Copy-Item (Join-Path $PSScriptRoot 'licenses\PDFium-THIRD-PARTY-LICENSES.txt') (Join-Path $stagePath 'LICENSES')
     }
 
     # BigQR은 libzueci BSD-3-Clause 조건 전문과 Apache-2.0 전문이 든 앱 내장 고지(도움말 > 타사 라이선스와 같은 내용)를 그대로 넣는다.

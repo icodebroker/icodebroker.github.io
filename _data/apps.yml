@@ -1514,6 +1514,52 @@
     - path: '.claude\worktrees\'
       text: { ko: "고른 Git 저장소 안에 역할마다 만드는 작업 트리예요. worktree-역할 이름 브랜치와 병합할 때 만든 커밋도 저장소에 남아요. 프로그램이 지우지 않으니 필요 없으면 git worktree remove, git branch -d로 정리하세요. Claude CLI의 대화 기록은 Claude CLI가 자기 폴더에 저장해요.", en: "Worktrees created for each role inside the Git repository you choose. The worktree-role branches and the commits made when merging also stay in the repository. The app does not remove them, so clean up with git worktree remove and git branch -d when no longer needed. Claude CLI keeps its own chat history in its own folder." }
 
+- name: BigOrca
+  category: dev
+  summary: { ko: "Claude·Codex 같은 코딩 에이전트를 git 워크트리마다 띄우고 리뷰하는 작업 창", en: "Run coding agents such as Claude and Codex in separate git worktrees and review their work" }
+  tagline: { ko: "코딩 에이전트 여럿을 워크트리로 나눠 한 창에서 돌리고 살펴봐요", en: "Run several coding agents side by side in their own worktrees, all in one window" }
+  intro: { ko: "BigOrca는 git 저장소의 워크트리마다 코딩 에이전트를 띄워 두고 터미널, 채팅, 변경 사항 리뷰, 병합까지 한 창에서 다루는 프로그램이에요. Claude Code, Codex, opencode, Gemini CLI, GitHub Copilot CLI 등을 쓸 수 있고, 창을 닫아도 터미널과 에이전트는 뒤에서 계속 일해요. git과 쓰려는 에이전트 CLI는 따로 설치하고 로그인해 두어야 하며, GitHub 기능에는 gh가 필요해요. 오픈 소스 Orca의 설계와 동작을 참고해 .NET으로 다시 만든 프로그램이고, Orca 제작사와는 관계가 없어요. 에이전트 CLI, git, gh는 각자의 서비스에 접속해요. BigOrca가 직접 접속하는 것은 채팅 속 링크 미리보기와 편집기의 JSON 스키마를 가져올 때뿐이고, 둘 다 설정에서 끌 수 있어요.", en: "BigOrca runs coding agents in the worktrees of your git repositories and brings terminals, chat, change review and merging into one window. It works with Claude Code, Codex, opencode, Gemini CLI, GitHub Copilot CLI and others, and terminals and agents keep working in the background after you close the window. You need to install git and sign in to the agent CLIs you want to use yourself, and GitHub features need gh. It is a .NET reimplementation based on the design and behavior of the open source Orca, and is not affiliated with its makers. Agent CLIs, git and gh connect to their own services. BigOrca itself only connects to fetch link previews in chat and JSON schemas for the editor, and both can be turned off in Settings." }
+  features:
+    - title: { ko: "워크트리별 에이전트", en: "An agent per worktree" }
+      text: { ko: "할 일마다 새 브랜치와 워크트리를 만들어 에이전트를 터미널이나 채팅으로 실행해요. 작업 중, 승인 대기, 완료 상태가 사이드바와 탭에 보이고 알림도 와요.", en: "Create a branch and worktree for each task and run an agent there in a terminal or as a chat. Working, waiting for approval and done states show in the sidebar and tabs, with notifications." }
+    - title: { ko: "변경 사항 리뷰", en: "Change review" }
+      text: { ko: "에이전트가 바꾼 내용을 디프로 보고 줄마다 주석을 달아 에이전트에게 다시 보내요. 스테이지, 커밋, 충돌 해결, Git 그래프도 있어요.", en: "See what an agent changed as a diff, comment on lines and send the comments back to the agent. Staging, commits, conflict resolution and a Git graph are included." }
+    - title: { ko: "터미널", en: "Terminals" }
+      text: { ko: "탭과 칸 나누기, 찾기, 빠른 명령을 지원해요. 창을 닫았다 열어도 실행 중이던 터미널에 다시 붙어요.", en: "Tabs, split panes, find and quick commands. Close and reopen the window and you are reattached to the terminals that were running." }
+    - title: { ko: "에이전트끼리 협업", en: "Agents working together" }
+      text: { ko: "코디네이터 에이전트가 bigorca 명령으로 작업을 나눠 워커에게 맡기고 보고를 받아요. 중요한 결정은 관문으로 멈춰 두고 직접 승인할 수 있어요.", en: "A coordinator agent uses the bigorca command to split work among workers and collect their reports. Important decisions can stop at a gate for you to approve." }
+    - title: { ko: "GitHub와 자동화", en: "GitHub and automation" }
+      text: { ko: "gh로 PR을 만들고 리뷰 댓글과 체크를 보고 병합해요. 정한 시각이나 내 PC 안의 웹훅으로 에이전트를 실행할 수도 있어요.", en: "Create pull requests, read review comments and checks, and merge through gh. Agents can also run on a schedule or from a webhook on your own PC." }
+    - title: { ko: "기록과 보기 설정", en: "History and view options" }
+      text: { ko: "지난 세션을 찾아 이어 가고 토큰 사용량과 추정 비용을 봐요. 한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 지원해요.", en: "Find and resume past sessions, and see token usage and estimated cost. Korean or English UI, light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "준비하고 실행", en: "Get ready and start" }
+      text: { ko: "git과 쓰려는 에이전트 CLI를 먼저 설치하고 로그인하세요. zip을 풀고 exe 4개를 같은 폴더에 둔 채 BigOrcaClient.exe를 실행하면 나머지는 알아서 시작돼요. '보기 → 환경 점검'에서 빠진 것을 확인할 수 있어요.", en: "Install git and the agent CLIs you want, and sign in to them. Unzip, keep the four exe files in one folder and run BigOrcaClient.exe; it starts the rest. View → Environment check shows what is missing." }
+    - title: { ko: "저장소와 워크트리 추가", en: "Add a repository and worktree" }
+      text: { ko: "왼쪽 '저장소' 옆 +를 눌러 git 저장소 폴더를 고르고, 저장소를 오른쪽 클릭해 '새 워크트리'에서 브랜치 이름을 넣고 '만들기'를 누르세요.", en: "Click + next to Repositories and choose a git repository folder. Then right-click the repository, choose New Worktree, type a branch name and click Create." }
+    - title: { ko: "에이전트 실행", en: "Run an agent" }
+      text: { ko: "워크트리를 오른쪽 클릭해 에이전트를 실행하고 할 일을 적으세요. 처음에는 상태 표시용 훅을 설치할지 물어봐요. 훅은 나중에 설정 메뉴에서 제거할 수 있어요.", en: "Right-click the worktree, run an agent and type the task. The first time, you are asked whether to install a hook that reports agent status. You can remove it later from the Settings menu." }
+    - title: { ko: "리뷰하고 병합", en: "Review and merge" }
+      text: { ko: "변경 사항 탭에서 디프를 보고 줄에 주석을 단 뒤 '에이전트에게 보내기'를 누르세요. 다 되면 커밋하고, 워크트리 메뉴의 '기준 브랜치에 병합'으로 합치세요.", en: "Read the diff on the Changes tab, comment on lines and click Send to agent. When it is ready, commit and use Merge into Base Branch in the worktree menu." }
+    - title: { ko: "완전히 끝내기", en: "Quit completely" }
+      text: { ko: "창을 닫아도 BigOrcaServer.exe와 BigOrcaPtyHost.exe는 계속 실행돼요. 모두 끝내려면 창을 닫은 뒤 작업 관리자에서 BigOrcaServer.exe, BigOrcaPtyHost.exe 순서로 끝내세요. 열려 있던 터미널과 에이전트도 함께 끝나요.", en: "BigOrcaServer.exe and BigOrcaPtyHost.exe keep running after you close the window. To stop everything, close the window, then end BigOrcaServer.exe and BigOrcaPtyHost.exe in that order in Task Manager. Open terminals and agents end with them." }
+  uses: { ko: ["여러 작업을 에이전트 여럿에게 동시에 맡기고 싶을 때", "에이전트가 바꾼 코드를 줄마다 살펴보고 고쳐 달라고 하고 싶을 때", "Claude Code와 Codex 등을 한 창에서 번갈아 쓰고 싶을 때"], en: ["When you want several agents working on different tasks at once", "When you want to review agent changes line by line and ask for fixes", "When you want to switch between Claude Code, Codex and others in one window"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigOrcaClient.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 열린 탭, 글꼴, 알림 같은 화면 설정을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window position, open tabs, fonts, notifications and other view settings. Deleting it resets these settings." }
+    - path: '[exe]\CONFIGURATION\BigOrcaServer.db, BigOrcaServer.json'
+      text: { ko: "등록한 저장소와 워크트리 목록, 리뷰 주석, 자동화, 서버 설정이에요. 지우면 목록과 설정이 사라지지만 git 저장소와 워크트리 폴더는 그대로 남아요.", en: "Registered repositories and worktrees, review comments, automations and server settings. Deleting them removes the lists and settings, but your git repositories and worktree folders stay." }
+    - path: '[exe]\CONFIGURATION\conversations.db'
+      text: { ko: "에이전트와 나눈 대화를 암호화하지 않고 저장해요. 세션 기록 창에서 대화별로 지울 수 있어요.", en: "Your conversations with agents, stored unencrypted. You can delete them one by one in the session history window." }
+    - path: '[exe]\CONFIGURATION\paste\, chat-images\'
+      text: { ko: "붙여 넣거나 변환한 그림이에요. 어느 대화에서도 쓰지 않고 7일이 지나면 자동으로 지워요.", en: "Pasted or converted images. Images no conversation uses are deleted automatically after 7 days." }
+    - path: '%LOCALAPPDATA%\BigOrca\'
+      text: { ko: "실행 중인 서버와 터미널 호스트의 접속 정보예요.", en: "Connection details of the running server and terminal host." }
+    - path: '<repository>.worktrees\'
+      text: { ko: "저장소 옆에 만드는 워크트리 폴더예요. 저장소 설정에서 위치를 바꿀 수 있고, 필요 없으면 워크트리 메뉴에서 제거하세요.", en: "Worktree folders created next to your repository (<repository>.worktrees). The location can be changed in the repository settings; remove worktrees you no longer need from the worktree menu." }
+    - path: '%USERPROFILE%\.claude\settings.json, %USERPROFILE%\.codex\hooks.json, config.toml'
+      text: { ko: "훅 설치에 동의하면 BigOrca 항목만 더하고, 처음 한 번 같은 폴더에 .bigorca-backup으로 백업해요. 설정 메뉴의 '훅 제거'로 지울 수 있으니 프로그램을 지우기 전에 먼저 제거하세요.", en: "If you agree to install hooks, only BigOrca entries are added, and a .bigorca-backup copy is made in the same folder the first time. Use the hook removal item in the Settings menu, and do so before deleting the app." }
+
 - name: BigClaudeDesktop
   category: dev
   summary: { ko: "내 API 키로 쓰는 Claude 채팅·코딩 데스크톱 앱", en: "A Claude chat and coding desktop app that runs on your own API key" }

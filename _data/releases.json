@@ -631,6 +631,14 @@
                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigOpenCode-v1.0.2/BigOpenCode-1.0.2-win-x64.zip",
                         "released":  "2026-12-15"
                     },
+    "BigOrca":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigOrca-1.0.0-win-x64.zip",
+                    "size":  178890798,
+                    "sha256":  "a6c6aeb37d3a6707f47f8678336a9a1c423cbeb004a6e6c7c3cf434d516ee48a",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigOrca-v1.0.0/BigOrca-1.0.0-win-x64.zip",
+                    "released":  "2026-12-22"
+                },
     "BigOTP":  {
                    "version":  "1.0.1",
                    "zip":  "BigOTP-1.0.1-win-x64.zip",

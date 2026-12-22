@@ -2617,6 +2617,203 @@
                             "url":  null
                         }
                     ],
+    "BigOrca":  [
+                    {
+                        "name":  ".NET Runtime / WPF",
+                        "license":  "MIT",
+                        "url":  "https://github.com/dotnet/runtime"
+                    },
+                    {
+                        "name":  "SQLite (e_sqlite3)",
+                        "license":  "Public domain",
+                        "url":  "https://sqlite.org/copyright.html"
+                    },
+                    {
+                        "name":  "mermaid 12.3.0 (grammar, layout and shape code, theme values; via BigMermaidLibrary), Copyright (c) 2014 - 2022 Knut Sveidqvist",
+                        "license":  "MIT",
+                        "url":  "https://github.com/mermaid-js/mermaid"
+                    },
+                    {
+                        "name":  "Orca 1.4.214 (design and behavior reference), Copyright (c) 2026 Lovecast Inc.",
+                        "license":  "MIT",
+                        "url":  "https://github.com/stablyai/orca"
+                    },
+                    {
+                        "name":  "emojibase-data (English shortcodes), Copyright (c) 2017-2019 Miles Johnson",
+                        "license":  "MIT",
+                        "url":  "https://github.com/milesj/emojibase"
+                    },
+                    {
+                        "name":  "PDFium chromium/8179 (in pdfium.dll), Copyright 2014 The PDFium Authors",
+                        "license":  "BSD-3-Clause, Apache-2.0",
+                        "url":  "https://pdfium.googlesource.com/pdfium/"
+                    },
+                    {
+                        "name":  "Abseil (in pdfium.dll)",
+                        "license":  "Apache-2.0",
+                        "url":  "https://abseil.io"
+                    },
+                    {
+                        "name":  "Anti-Grain Geometry 2.3 (in pdfium.dll), Copyright (C) 2002-2005 Maxim Shemanarev",
+                        "license":  "AGG License",
+                        "url":  null
+                    },
+                    {
+                        "name":  "Dragonbox (in pdfium.dll)",
+                        "license":  "Apache-2.0 WITH LLVM-exception OR BSL-1.0",
+                        "url":  "https://github.com/jk-jeon/dragonbox"
+                    },
+                    {
+                        "name":  "fast_float (in pdfium.dll)",
+                        "license":  "MIT",
+                        "url":  "https://github.com/fastfloat/fast_float"
+                    },
+                    {
+                        "name":  "FreeType (in pdfium.dll). Portions of this software are copyright (c) The FreeType Project (www.freetype.org). All rights reserved.",
+                        "license":  "FTL",
+                        "url":  "https://freetype.org"
+                    },
+                    {
+                        "name":  "HarfBuzz (in pdfium.dll)",
+                        "license":  "Old MIT",
+                        "url":  "https://harfbuzz.github.io"
+                    },
+                    {
+                        "name":  "Highway (in pdfium.dll)",
+                        "license":  "Apache-2.0",
+                        "url":  "https://github.com/google/highway"
+                    },
+                    {
+                        "name":  "ICU (in pdfium.dll)",
+                        "license":  "Unicode-3.0",
+                        "url":  "https://icu.unicode.org"
+                    },
+                    {
+                        "name":  "Little CMS (in pdfium.dll)",
+                        "license":  "MIT",
+                        "url":  "https://www.littlecms.com"
+                    },
+                    {
+                        "name":  "libjpeg-turbo (in pdfium.dll). This software is based in part on the work of the Independent JPEG Group.",
+                        "license":  "IJG, BSD-3-Clause, Zlib",
+                        "url":  "https://libjpeg-turbo.org"
+                    },
+                    {
+                        "name":  "OpenJPEG (in pdfium.dll)",
+                        "license":  "BSD-2-Clause",
+                        "url":  "https://www.openjpeg.org"
+                    },
+                    {
+                        "name":  "libpng (in pdfium.dll)",
+                        "license":  "libpng-2.0",
+                        "url":  "http://www.libpng.org/pub/png/libpng.html"
+                    },
+                    {
+                        "name":  "LLVM libc (in pdfium.dll)",
+                        "license":  "Apache-2.0 WITH LLVM-exception",
+                        "url":  "https://libc.llvm.org"
+                    },
+                    {
+                        "name":  "simdutf (in pdfium.dll)",
+                        "license":  "MIT",
+                        "url":  "https://github.com/simdutf/simdutf"
+                    },
+                    {
+                        "name":  "zlib (in pdfium.dll)",
+                        "license":  "Zlib",
+                        "url":  "https://zlib.net"
+                    },
+                    {
+                        "name":  "AvalonEdit",
+                        "license":  "MIT",
+                        "url":  "http://www.avalonedit.net/"
+                    },
+                    {
+                        "name":  "bblanchon.PDFium.Win32",
+                        "license":  "Apache-2.0",
+                        "url":  "https://github.com/bblanchon/pdfium-binaries"
+                    },
+                    {
+                        "name":  "CI.Microsoft.Terminal.Wpf",
+                        "license":  "MIT",
+                        "url":  "https://www.nuget.org/packages/CI.Microsoft.Terminal.Wpf"
+                    },
+                    {
+                        "name":  "Humanizer.Core",
+                        "license":  "MIT",
+                        "url":  "https://github.com/Humanizr/Humanizer"
+                    },
+                    {
+                        "name":  "Json.More.Net",
+                        "license":  "MIT (binary: Open Source Maintenance Fee EULA)",
+                        "url":  "https://github.com/json-everything/json-everything"
+                    },
+                    {
+                        "name":  "JsonPointer.Net",
+                        "license":  "MIT (binary: Open Source Maintenance Fee EULA)",
+                        "url":  "https://github.com/json-everything/json-everything"
+                    },
+                    {
+                        "name":  "JsonSchema.Net",
+                        "license":  "MIT (binary: Open Source Maintenance Fee EULA)",
+                        "url":  "https://github.com/json-everything/json-everything"
+                    },
+                    {
+                        "name":  "Markdig",
+                        "license":  "BSD-2-Clause",
+                        "url":  "https://xoofx.github.io/markdig"
+                    },
+                    {
+                        "name":  "Microsoft.Data.Sqlite",
+                        "license":  "MIT",
+                        "url":  "https://docs.microsoft.com/dotnet/standard/data/sqlite/"
+                    },
+                    {
+                        "name":  "Microsoft.Data.Sqlite.Core",
+                        "license":  "MIT",
+                        "url":  "https://docs.microsoft.com/dotnet/standard/data/sqlite/"
+                    },
+                    {
+                        "name":  "Newtonsoft.Json",
+                        "license":  "MIT",
+                        "url":  "https://www.newtonsoft.com/json"
+                    },
+                    {
+                        "name":  "SQLitePCLRaw.bundle_e_sqlite3",
+                        "license":  "Apache-2.0",
+                        "url":  "https://www.nuget.org/packages/SQLitePCLRaw.bundle_e_sqlite3"
+                    },
+                    {
+                        "name":  "SQLitePCLRaw.core",
+                        "license":  "Apache-2.0",
+                        "url":  "https://www.nuget.org/packages/SQLitePCLRaw.core"
+                    },
+                    {
+                        "name":  "SQLitePCLRaw.lib.e_sqlite3",
+                        "license":  "Apache-2.0",
+                        "url":  "https://www.nuget.org/packages/SQLitePCLRaw.lib.e_sqlite3"
+                    },
+                    {
+                        "name":  "SQLitePCLRaw.provider.e_sqlite3",
+                        "license":  "Apache-2.0",
+                        "url":  "https://www.nuget.org/packages/SQLitePCLRaw.provider.e_sqlite3"
+                    },
+                    {
+                        "name":  "Tomlyn",
+                        "license":  "BSD-2-Clause",
+                        "url":  "https://xoofx.github.io/Tomlyn/"
+                    },
+                    {
+                        "name":  "YamlDotNet",
+                        "license":  "MIT",
+                        "url":  "https://github.com/aaubry/YamlDotNet/wiki"
+                    },
+                    {
+                        "name":  "NanumGothicCoding",
+                        "license":  "SIL OFL 1.1",
+                        "url":  null
+                    }
+                ],
     "BigOTP":  [
                    {
                        "name":  ".NET Runtime / WPF",
