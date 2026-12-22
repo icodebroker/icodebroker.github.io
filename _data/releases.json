@@ -72,11 +72,11 @@
                     "released":  "2026-12-15"
                 },
     "BigChat":  {
-                    "version":  "1.0.0",
-                    "zip":  "BigChat-1.0.0-win-x64.zip",
-                    "size":  144281492,
-                    "sha256":  "ffff269e7fd8f072929b3a3a9dc250da71403bbd107e0f576a968c30bca57ec2",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigChat-v1.0.0/BigChat-1.0.0-win-x64.zip",
+                    "version":  "1.0.1",
+                    "zip":  "BigChat-1.0.1-win-x64.zip",
+                    "size":  144411143,
+                    "sha256":  "8ee2294fcbfe4d78edc2e84be00b93419a4e974ae7787807edf1fd24dbbeebdd",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigChat-v1.0.1/BigChat-1.0.1-win-x64.zip",
                     "released":  "2026-12-22"
                 },
     "BigCipher":  {

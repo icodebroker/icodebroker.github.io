@@ -557,8 +557,8 @@ function Get-ReadmeText([string]$name, [string]$version, [string[]]$exeNameList)
     # BigChat은 서버 PC와 사용자 PC에서 실행할 exe가 다르고, 서버에는 따로 준비할 것이 있다.
     if($name -eq 'BigChat')
     {
-        $runTextKo = "서버 PC에서는 BigChatServer.exe,`n사용자 PC에서는 BigChatClient.exe를 두 번 클릭하면 실행됩니다. 서버에는 PostgreSQL, Redis,`nMinIO(S3 호환 저장소)와 PFX 인증서가 따로 필요합니다. 준비 방법은 아래 소개 페이지에 있습니다."
-        $runTextEn = "On the server PC, double-click BigChatServer.exe;`non each user's PC, double-click BigChatClient.exe. The server also needs PostgreSQL, Redis,`nMinIO (S3-compatible storage) and a PFX certificate. See the page below for setup."
+        $runTextKo = "서버 PC에서는 BigChatServer.exe,`n사용자 PC에서는 BigChatClient.exe를 두 번 클릭하면 실행됩니다. 서버에는 PostgreSQL, Redis,`nMinIO(S3 호환 저장소)가 따로 필요합니다. 설정 방법은 아래 소개 페이지에 있습니다."
+        $runTextEn = "On the server PC, double-click BigChatServer.exe;`non each user's PC, double-click BigChatClient.exe. The server also needs PostgreSQL, Redis`nand MinIO (S3-compatible storage). See the page below for setup."
     }
 
     if($gplAppList -contains $name)
