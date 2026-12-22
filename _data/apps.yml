@@ -3345,6 +3345,42 @@
     - path: '[exe]\CONFIGURATION\BigClock.json'
       text: { ko: "테마, 언어, 확대, 창과 타이머, 알람(이름 포함), 스톱워치 상태, 세계 시계 도시를 저장해요. 지우면 알람과 타이머가 모두 사라져요.", en: "Theme, language, zoom, window, and your timers, alarms (with labels), stopwatch state and world clock cities. Deleting it removes all alarms and timers." }
 
+- name: BigTimeTrack
+  category: desktop
+  summary: { ko: "앱별·창 제목별 사용 시간을 자동으로 기록하고 일간·주간 통계로 보기", en: "Automatic time tracking by app and window title, with daily and weekly statistics" }
+  tagline: { ko: "오늘 어떤 앱을 얼마나 썼는지, 이 PC 안에만 기록해요", en: "See how long you used each app today, recorded only on this PC" }
+  intro: { ko: "BigTimeTrack은 맨 앞에 있는 창을 기준으로 앱과 창 제목마다 사용 시간을 자동으로 기록하는 프로그램이에요. 하루를 사용 중, 입력 없음, 잠금, 절전, 기록 없음으로 나눠 보여 주고, 일간과 주간 통계를 볼 수 있어요. 키보드와 마우스는 마지막 입력 시각만 확인하고 무엇을 눌렀는지는 읽지 않아요. 기록은 이 PC에만 저장하고 인터넷에 접속하지 않아요.", en: "BigTimeTrack automatically records how long you use each app and window title, based on the window in front. It divides the day into active, no input, locked, sleep and not recorded, and shows daily and weekly statistics. For the keyboard and mouse it checks only the time of the last input, never what you pressed. Records are stored only on this PC, and the app does not connect to the internet." }
+  features:
+    - title: { ko: "앱별·창 제목별 사용 시간", en: "Time by app and window title" }
+      text: { ko: "앱마다 사용 시간, 비율, 입력 없음 시간을 많이 쓴 순서로 보여 줘요. 앱을 펼치면 문서나 웹 페이지 같은 창 제목별 시간이 나오고, 진행률이나 재생 시각만 다른 제목은 한데 묶어요.", en: "Each app is listed with its active time, share and no-input time, most used first. Expand an app to see time by window title, such as documents or web pages. Titles that differ only in a percentage or playback time are grouped together." }
+    - title: { ko: "하루 시간대 띠와 주간 막대", en: "Day timeline and weekly bars" }
+      text: { ko: "일간 보기는 24시간 띠에 상태를 색으로 표시하고, 주간 보기는 요일별 사용 시간을 막대로 보여 줘요.", en: "The day view colors a 24-hour timeline by state, and the week view shows usage for each day of the week as bars." }
+    - title: { ko: "자리를 비운 시간 구분", en: "Time away kept separate" }
+      text: { ko: "정한 시간(1·3·5·10·15·30분, 기본 5분) 넘게 입력이 없으면 마지막 입력부터 '입력 없음'으로 세요. 기준을 바꾸면 지난 통계도 다시 계산해요. 입력 없이 영상을 보는 시간도 '입력 없음'에 들어가요.", en: "If there is no input for longer than the threshold (1, 3, 5, 10, 15 or 30 minutes; 5 by default), time counts as 'No input' from the last input on. Changing the threshold recalculates past statistics too. Watching a video without touching anything also counts as 'No input'." }
+    - title: { ko: "모르는 시간은 비워 두기", en: "No guessing" }
+      text: { ko: "프로그램이 꺼져 있던 시간은 짐작하지 않고 '기록 없음'으로 남겨요. 사용 시간은 시계 시각이 아닌 별도의 경과 시간으로 재서, PC 시계를 바꿔도 부풀지 않아요.", en: "Time when the app was not running stays 'Not recorded' instead of being guessed. Durations are measured with a separate elapsed-time counter, not the wall clock, so changing the PC clock does not inflate them." }
+    - title: { ko: "알림 영역에서 계속 기록", en: "Keeps recording in the notification area" }
+      text: { ko: "창을 닫아도 알림 영역에서 계속 기록하고, 5초마다 저장해요. Windows를 시작할 때 자동으로 실행되게 할 수도 있어요.", en: "Closing the window keeps recording in the notification area, and records are saved every 5 seconds. You can also have it start with Windows." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어, 다크/라이트 테마, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Switch between Korean and English and dark or light themes, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "기록 시작하기", en: "Start recording" }
+      text: { ko: "BigTimeTrack.exe를 실행하면 바로 기록이 시작돼요. 지금 기록 중인 앱은 아래 상태 줄에 나와요. 창을 닫거나 Esc를 누르면 알림 영역으로 숨고 기록은 계속돼요.", en: "Recording starts as soon as you run BigTimeTrack.exe. The status bar at the bottom shows the app being recorded. Close the window or press Esc to hide it in the notification area while recording continues." }
+    - title: { ko: "통계 보기", en: "View statistics" }
+      text: { ko: "'일간'과 '주간'을 고르고 화살표로 날짜를 넘기세요. '오늘'을 누르면 오늘로 돌아와요. 앱 이름 앞의 화살표를 누르면 창 제목별 시간이 펼쳐지고, 앱을 고르면 시간대 띠에서 그 앱을 쓴 때가 강조돼요.", en: "Choose 'Day' or 'Week' and move through dates with the arrows; 'Today' brings you back. Click the arrow before an app's name to see time by window title, and select an app to highlight when you used it on the timeline." }
+    - title: { ko: "입력 없음 기준 정하기", en: "Set the no-input threshold" }
+      text: { ko: "오른쪽 위 '입력 없음 기준'에서 시간을 고르세요. 지난 기록도 새 기준으로 다시 계산돼요.", en: "Choose a time under 'No-input threshold' at the top right. Past records are recalculated with the new threshold." }
+    - title: { ko: "자동 실행과 저장 위치", en: "Autostart and data location" }
+      text: { ko: "'설정' 메뉴에서 'Windows 시작 시 자동 실행'을 켜거나 '데이터 폴더 바꾸기...'로 기록을 다른 폴더로 옮길 수 있어요. 자동 실행을 켠 뒤 exe를 옮겼다면 다시 켜 주세요.", en: "In the 'Settings' menu, turn on 'Start with Windows' or use 'Change data folder...' to move your records to another folder. If you move the exe after turning autostart on, turn it on again." }
+    - title: { ko: "끝내기", en: "Exit" }
+      text: { ko: "'파일 > 끝내기'나 알림 아이콘을 오른쪽 클릭하면 나오는 '끝내기'를 누르세요. 끝내면 기록도 멈춰요.", en: "Choose 'File > Exit', or right-click the notification icon and choose 'Exit'. Exiting also stops recording." }
+  uses: { ko: ["하루 동안 어떤 앱에 시간을 가장 많이 썼는지 알고 싶을 때", "문서나 프로젝트마다 작업한 시간을 돌아볼 때", "이번 주에 PC를 언제 얼마나 썼는지 확인할 때"], en: ["Finding out which apps took most of your day", "Looking back at how long you worked on each document or project", "Checking when and how much you used your PC this week"] }
+  data_files:
+    - path: '%APPDATA%\BigTimeTrack\settings.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 입력 없음 기준, 일간·주간 보기와 데이터 폴더 위치를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 settings.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the no-input threshold, day or week view, and the data folder location. Deleting it resets these settings. If the file is corrupted, it is moved to settings.json.broken-time and the app starts with default settings." }
+    - path: '%LOCALAPPDATA%\BigTimeTrack\timetrack.db'
+      text: { ko: "사용 기록을 담은 데이터베이스예요. 앱 이름과 실행 파일 경로, 창 제목(문서 이름이나 웹 페이지 제목 포함)이 암호화되지 않은 채 들어 있으니 다른 사람에게 줄 때 주의하세요. 지우면 기록이 모두 사라져요. 데이터 폴더를 바꾸면 그 폴더에 저장돼요. 파일이 손상되면 timetrack.db.broken-시각 이름으로 옮겨 두고 새 파일로 시작해요.", en: "The database with your usage records. It contains app names, executable paths and window titles (including document names and web page titles) without encryption, so be careful when sharing it. Deleting it removes all records. If you change the data folder, it is stored there instead. If the file is damaged, it is moved to timetrack.db.broken-time and a new one is started." }
+
 - name: BigCalendar
   category: desktop
   summary: { ko: "공휴일·음력이 정확한 달력과 날짜별 메모", en: "A calendar with accurate Korean holidays and lunar dates, plus daily notes" }

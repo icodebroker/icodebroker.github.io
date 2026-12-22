@@ -983,6 +983,14 @@
                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTextReader-v1.0.1/BigTextReader-1.0.1-win-x64.zip",
                           "released":  "2026-12-15"
                       },
+    "BigTimeTrack":  {
+                         "version":  "1.0.0",
+                         "zip":  "BigTimeTrack-1.0.0-win-x64.zip",
+                         "size":  72629200,
+                         "sha256":  "ef3f3b18fcd67c47644b30ccef2946b17d1a4ff6e6d32c880cd5b9beba55e620",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTimeTrack-v1.0.0/BigTimeTrack-1.0.0-win-x64.zip",
+                         "released":  "2026-12-22"
+                     },
     "BigTop":  {
                    "version":  "1.0.1",
                    "zip":  "BigTop-1.0.1-win-x64.zip",
