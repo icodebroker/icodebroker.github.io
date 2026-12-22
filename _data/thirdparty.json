@@ -2460,6 +2460,33 @@
                            "url":  null
                        }
                    ],
+    "BigMIDI":  [
+                    {
+                        "name":  ".NET Runtime / WPF",
+                        "license":  "MIT",
+                        "url":  "https://github.com/dotnet/runtime"
+                    },
+                    {
+                        "name":  "NAudio.Core",
+                        "license":  "MIT",
+                        "url":  "https://github.com/naudio/NAudio"
+                    },
+                    {
+                        "name":  "NAudio.WinMM",
+                        "license":  "MIT",
+                        "url":  "https://github.com/naudio/NAudio"
+                    },
+                    {
+                        "name":  "Newtonsoft.Json",
+                        "license":  "MIT",
+                        "url":  "https://www.newtonsoft.com/json"
+                    },
+                    {
+                        "name":  "NanumGothicCoding",
+                        "license":  "SIL OFL 1.1",
+                        "url":  null
+                    }
+                ],
     "BigMigration":  [
                          {
                              "name":  ".NET Runtime / WPF",

@@ -583,6 +583,14 @@
                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMermaid-v1.0.4/BigMermaid-1.0.4-win-x64.zip",
                        "released":  "2026-12-15"
                    },
+    "BigMIDI":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigMIDI-1.0.0-win-x64.zip",
+                    "size":  66766327,
+                    "sha256":  "7adac7afa1316ca45678af1d021ac2ce900df53125e864850670f966dc344bba",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMIDI-v1.0.0/BigMIDI-1.0.0-win-x64.zip",
+                    "released":  "2026-12-22"
+                },
     "BigMigration":  {
                          "version":  "1.0.1",
                          "zip":  "BigMigration-1.0.1-win-x64.zip",

@@ -2955,6 +2955,38 @@
     - path: '[exe]\CONFIGURATION\BigPiano.json'
       text: { ko: "테마, 언어, 확대, 고른 곡, 창을 저장해요. exe 옆 SONG 폴더는 곡을 추가할 때 직접 넣는 곳이고 프로그램은 읽기만 해요.", en: "Theme, language, zoom, selected song and window. The SONG folder next to the exe is where you add songs yourself; the app only reads it." }
 
+- name: BigMIDI
+  category: media
+  summary: { ko: "피아노 롤로 MIDI 파일을 보고 듣고 고치는 편집기", en: "View, play and edit MIDI files on a piano roll" }
+  tagline: { ko: "MIDI 파일을 열어 노트를 눈으로 보고, 끌어서 고치고, 피아노 소리로 들어요", en: "Open a MIDI file, see its notes, drag to edit them and hear them as piano" }
+  intro: { ko: "BigMIDI는 표준 MIDI 파일(형식 0·1·2)을 피아노 롤로 보여 주고 노트를 그리고 옮기고 지울 수 있는 프로그램이에요. 규격에서 조금 벗어난 파일도 되도록 열고, 이상한 곳은 경고 목록으로 알려 줘요. 고치지 않은 내용은 바이트 그대로 보존해서 저장해요. 재생은 모든 트랙을 피아노 소리로 들려주며, 악기별 음색은 내지 않아요. BigPiano 곡 파일로 바꾸거나 BigPiano 곡을 가져올 수도 있어요. 인터넷에 접속하지 않아요.", en: "BigMIDI shows Standard MIDI Files (formats 0, 1 and 2) on a piano roll, where you can draw, move and erase notes. It opens files that stray a little from the specification whenever it can, and lists anything unusual as warnings. Anything you do not edit is saved byte for byte. Playback uses a piano sound for every track and does not reproduce individual instruments. You can also export to BigPiano song files and import BigPiano songs. It does not connect to the internet." }
+  features:
+    - title: { ko: "피아노 롤 편집", en: "Piano-roll editing" }
+      text: { ko: "선택·그리기·지우개 도구로 노트를 추가하고 옮기고 길이를 바꿔요. 격자는 온음표부터 1/32, 셋잇단까지 고를 수 있고, Alt를 누르고 끌면 격자를 무시해요.", en: "Add, move and resize notes with the Select, Draw and Erase tools. Choose a grid from whole notes to 1/32, including triplets, or hold Alt while dragging to ignore it." }
+    - title: { ko: "세기와 음 높이", en: "Velocity and pitch" }
+      text: { ko: "아래쪽 세기 칸에서 노트 세기를 바꾸고, 화살표 키로 반음·옥타브·격자 한 칸씩 옮겨요.", en: "Change note velocity in the lane at the bottom, and use the arrow keys to move notes by a semitone, an octave or one grid step." }
+    - title: { ko: "피아노 소리로 재생", en: "Piano playback" }
+      text: { ko: "커서 위치부터 재생하고, 트랙마다 체크를 꺼서 소리를 끌 수 있어요. 드럼 채널(10)은 처음에 꺼져 있고 재생 메뉴에서 바꿔요.", en: "Play from the cursor and uncheck tracks to mute them. The drum channel (10) starts muted, which you can change in the Play menu." }
+    - title: { ko: "파일 정보와 읽기 경고", en: "File info and read warnings" }
+      text: { ko: "형식, 트랙 수, 분해능, 노트 수, 길이, 템포를 보여 주고, 잘린 청크나 끝나지 않은 노트처럼 이상한 곳을 트랙·위치와 함께 알려 줘요.", en: "Shows the format, track count, division, note count, length and tempo, and reports problems such as truncated chunks or unclosed notes with their track and offset." }
+    - title: { ko: "BigPiano 곡 변환", en: "BigPiano song conversion" }
+      text: { ko: "MIDI를 BigPiano 곡(JSON)으로 내보내거나 곡을 가져와요. 중간 템포 변경이나 드럼 노트처럼 옮길 수 없는 내용은 내보내기 전에 알려 줘요.", en: "Export MIDI as a BigPiano song (JSON) or import one. Anything a song file cannot hold, such as later tempo changes or drum notes, is listed before exporting." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요. 처음에는 Windows 설정을 따라요.", en: "Korean or English UI, light or dark mode, and zoom with Ctrl +/−. Language and theme follow Windows at first." }
+  howto:
+    - title: { ko: "파일 열기", en: "Open a file" }
+      text: { ko: "'열기'(Ctrl+O)를 누르거나 MIDI 파일(.mid, .midi, .rmi, .kar)을 창에 끌어다 놓으세요. Ctrl+F를 누르면 곡 전체가 보여요.", en: "Click Open (Ctrl+O) or drop a MIDI file (.mid, .midi, .rmi, .kar) on the window. Press Ctrl+F to fit the whole song." }
+    - title: { ko: "듣기", en: "Listen" }
+      text: { ko: "위쪽 눈금자를 눌러 시작할 곳을 정하고 '재생'(Space)을 누르세요. Home을 누르면 처음으로 돌아가요.", en: "Click the ruler at the top to set the starting point, then click Play (Space). Press Home to go back to the start." }
+    - title: { ko: "노트 고치기", en: "Edit notes" }
+      text: { ko: "왼쪽에서 트랙을 고른 뒤 '그리기'(2)로 끌어서 노트를 넣고, '선택'(1)으로 옮기거나 길이를 바꾸고, '지우개'(3)로 지우세요. Ctrl+Z로 되돌릴 수 있어요.", en: "Pick a track on the left, drag with Draw (2) to add notes, use Select (1) to move or resize them and Erase (3) to remove them. Ctrl+Z undoes your changes." }
+    - title: { ko: "저장하거나 내보내기", en: "Save or export" }
+      text: { ko: "'저장'(Ctrl+S)을 누르면 표준 MIDI 파일로 저장해요. '파일 → BigPiano 곡으로 내보내기'로 만든 곡은 BigPiano.exe 옆 SONG 폴더에 넣으면 BigPiano 목록에 나와요.", en: "Click Save (Ctrl+S) to save a Standard MIDI File. Put a song made with File → Export as BigPiano Song in the SONG folder next to BigPiano.exe and it appears in BigPiano's list." }
+  uses: { ko: ["MIDI 파일에 어떤 노트가 들어 있는지 눈으로 확인하고 싶을 때", "MIDI 파일의 틀린 음이나 길이, 세기를 간단히 고칠 때", "가지고 있는 MIDI 곡을 BigPiano에서 악보와 함께 듣고 싶을 때"], en: ["When you want to see which notes a MIDI file contains", "When you need a quick fix to wrong notes, lengths or velocities in a MIDI file", "When you want to hear your MIDI songs in BigPiano along with the score"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigMIDI.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 마지막으로 쓴 폴더, 격자, 피아노 롤 축척, 드럼 채널 소리 끄기 여부를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigMIDI.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, last used folders, grid, piano-roll scale and whether the drum channel is muted. Deleting it resets these settings. If the file is corrupted, it is moved to BigMIDI.json.broken-time and the app starts with default settings." }
+
 - name: BigSteganography
   category: media
   summary: { ko: "이미지 픽셀에 암호화한 텍스트 숨기기", en: "Hide encrypted text inside image pixels" }
