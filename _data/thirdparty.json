@@ -4710,6 +4710,23 @@
                         "url":  null
                     }
                 ],
+    "BigVirtualFile":  [
+                           {
+                               "name":  ".NET Runtime / WPF",
+                               "license":  "MIT",
+                               "url":  "https://github.com/dotnet/runtime"
+                           },
+                           {
+                               "name":  "Recommended Up-case Table from the Microsoft exFAT file system specification",
+                               "license":  "Public specification data (facts only)",
+                               "url":  "https://learn.microsoft.com/windows/win32/fileio/exfat-specification"
+                           },
+                           {
+                               "name":  "NanumGothicCoding",
+                               "license":  "SIL OFL 1.1",
+                               "url":  null
+                           }
+                       ],
     "BigVolume":  [
                       {
                           "name":  ".NET Runtime / WPF",

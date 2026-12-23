@@ -1063,6 +1063,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigView-v1.0.0/BigView-1.0.0-win-x64.zip",
                     "released":  "2026-11-18"
                 },
+    "BigVirtualFile":  {
+                           "version":  "1.0.0",
+                           "zip":  "BigVirtualFile-1.0.0-win-x64.zip",
+                           "size":  66383269,
+                           "sha256":  "7dde2eb75b34085ebba51403cc873f820b1e5d2c9e79bc1d4b9b3c82a52f0128",
+                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigVirtualFile-v1.0.0/BigVirtualFile-1.0.0-win-x64.zip",
+                           "released":  "2026-12-24"
+                       },
     "BigVolume":  {
                       "version":  "1.0.1",
                       "zip":  "BigVolume-1.0.1-win-x64.zip",

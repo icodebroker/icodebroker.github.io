@@ -335,6 +335,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'Bluetooth SIG Assigned Numbers and GATT value formats (names, numbers and field layouts, 2026-12-18 snapshot)'; license = 'Public specification data (no license granted; facts only)'; url = 'https://bitbucket.org/bluetooth-SIG/public' })
     }
 
+    # BigVirtualFile : exFAT 명세 7.2.5.1절의 권장 대문자 표(UpcaseTable.bin)를 exe에 내장
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigVirtualFile')
+    {
+        [void]$list.Add([ordered]@{ name = 'Recommended Up-case Table from the Microsoft exFAT file system specification'; license = 'Public specification data (facts only)'; url = 'https://learn.microsoft.com/windows/win32/fileio/exfat-specification' })
+    }
+
     # BigRailway : 내장 노선 데이터 (railway-data.json은 OSM 파생 데이터베이스라 zip의 DATA 폴더에 ODbL로 함께 넣는다)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigRailway')
     {
