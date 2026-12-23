@@ -776,12 +776,12 @@
                   "released":  "2026-12-15"
               },
     "BigRadio":  {
-                     "version":  "1.0.2",
-                     "zip":  "BigRadio-1.0.2-win-x64.zip",
-                     "size":  110496430,
-                     "sha256":  "be8ebdc0c6d583bd6c84ae288d2f54ce2d7ee48777cacd717359248729515c28",
-                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRadio-v1.0.2/BigRadio-1.0.2-win-x64.zip",
-                     "released":  "2026-12-15"
+                     "version":  "1.0.3",
+                     "zip":  "BigRadio-1.0.3-win-x64.zip",
+                     "size":  110500363,
+                     "sha256":  "6e385bdcf0037539edc94dddf03af57e2814964ab608e312abb1f144cb81ae58",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRadio-v1.0.3/BigRadio-1.0.3-win-x64.zip",
+                     "released":  "2026-12-23"
                  },
     "BigRailway":  {
                        "version":  "1.0.1",
