@@ -263,6 +263,14 @@
                                "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDocumentConvert-v1.0.3/BigDocumentConvert-1.0.3-win-x64.zip",
                                "released":  "2026-12-15"
                            },
+    "BigDraw":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigDraw-1.0.0-win-x64.zip",
+                    "size":  60952563,
+                    "sha256":  "b12fd04dc810a9ba2d087003e254a14cfda74eee2fb14116d3e663018ac05c38",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDraw-v1.0.0/BigDraw-1.0.0-win-x64.zip",
+                    "released":  "2026-12-23"
+                },
     "BigDuplicate":  {
                          "version":  "1.0.4",
                          "zip":  "BigDuplicate-1.0.4-win-x64.zip",

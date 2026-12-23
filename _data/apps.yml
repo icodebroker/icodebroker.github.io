@@ -2547,6 +2547,41 @@
     - path: '[exe]\CONFIGURATION\BigPainter.json'
       text: { ko: "테마, 언어, 확대, 창, 패널 폭, 마지막 폴더, 필터 값, 리샘플링, JPEG·WebP·GIF 옵션, 캡처 지연을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window, panel width, last folder, filter values, resampling, JPEG/WebP/GIF options and capture delay. Deleting it resets these settings." }
 
+- name: BigDraw
+  category: media
+  summary: { ko: "사진을 고흐·쇠라·마네·사전트의 붓터치로 다시 그리기", en: "Repaint a photo with the brush strokes of Van Gogh, Seurat, Manet or Sargent" }
+  tagline: { ko: "사진 한 장을, 붓질 하나하나로 처음부터 다시 그려요", en: "One photo, repainted from scratch, stroke by stroke" }
+  intro: { ko: "BigDraw는 사진을 분석해 고흐, 쇠라, 마네, 사전트의 붓터치로 처음부터 다시 그리는 프로그램이에요. 획의 너비와 길이, 휨, 방향, 색 차이는 워싱턴 국립미술관이 공개한 작품 스캔에서 재어 썼어요. 원본 사진을 섞거나 필터를 씌우지 않고, 바탕칠과 획만으로 그림을 채워요. 화풍은 붓터치만 바꾸고, 화가의 색감이나 구도는 흉내 내지 않아요. 사진은 이 PC를 벗어나지 않고 인터넷에 접속하지 않아요.", en: "BigDraw analyzes a photo and repaints it from scratch with the brush strokes of Van Gogh, Seurat, Manet or Sargent. Stroke width, length, bend, direction and color variation were measured from painting scans published by the National Gallery of Art in Washington. It does not blend in the original photo or apply a filter; the picture is made only of an underpainting and strokes. A style changes the brushwork only and does not imitate the painter's colors or composition. Your photos never leave this PC, and the app does not connect to the internet." }
+  features:
+    - title: { ko: "실제 그림에서 잰 붓터치 4가지", en: "Four styles measured from real paintings" }
+      text: { ko: "고흐, 쇠라, 마네, 사전트 중에서 골라요. 화가마다 작품 2~5점의 스캔에서 잰 획의 크기와 모양을 따라 그려요.", en: "Choose Van Gogh, Seurat, Manet or Sargent. Strokes follow the sizes and shapes measured from scans of two to five works by each painter." }
+    - title: { ko: "캔버스 크기로 바꾸는 붓 굵기", en: "Canvas size sets the brush scale" }
+      text: { ko: "캔버스 긴 변을 30·45·60·73·92cm 중에서 골라요. 붓 크기는 잰 그대로라서 캔버스가 작을수록 붓터치가 크게 보이고, 클수록 섬세해져요.", en: "Choose a canvas long side of 30, 45, 60, 73 or 92 cm. Brushes keep their measured size, so a smaller canvas shows bolder strokes and a larger one looks finer." }
+    - title: { ko: "세밀함과 물감 두께", en: "Detail and paint thickness" }
+      text: { ko: "세밀함을 높이면 눈이나 윤곽선처럼 큰 붓이 뭉갠 곳을 작은 붓으로 더 고쳐요. 물감 두께는 붓결과 가장자리의 음영을 조절해요. 두께는 잰 값이 아니라 보기 좋게 맞추는 값이에요.", en: "Higher detail uses small brushes to rework areas that large ones blurred, such as eyes and outlines. Paint thickness adjusts the shading of bristle marks and stroke edges; it is a matter of taste, not a measured value." }
+    - title: { ko: "그리는 과정 보기", en: "Watch it being painted" }
+      text: { ko: "바탕칠에서 시작해 획이 쌓이며 그림이 완성되는 모습을 볼 수 있어요. 도중에 언제든 취소할 수 있어요.", en: "See the picture build up from the underpainting, stroke upon stroke. You can cancel at any time." }
+    - title: { ko: "긴 변 6000픽셀로 저장", en: "Saved at 6000 pixels" }
+      text: { ko: "완성한 그림을 긴 변 6000픽셀의 PNG나 JPEG로 저장해요. 인쇄하면 고른 캔버스 크기가 되도록 해상도를 적어 둬요. 사진, 옵션, 시드가 같으면 똑같은 그림이 나와요.", en: "Save the finished painting as a PNG or JPEG with a 6000-pixel long side. The file's resolution is set so it prints at the canvas size you chose. The same photo, options and seed always give the same painting." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어, 다크/라이트 테마, 전체 화면(F11), Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Switch between Korean and English and dark or light themes, go full screen with F11, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "사진 열기", en: "Open a photo" }
+      text: { ko: "'사진 열기'(Ctrl+O)를 누르거나 사진을 창에 끌어다 놓으세요. JPEG, PNG, BMP, TIFF를 열 수 있어요.", en: "Click 'Open photo' (Ctrl+O) or drag a photo onto the window. JPEG, PNG, BMP and TIFF files work." }
+    - title: { ko: "화풍과 옵션 고르기", en: "Choose a style and options" }
+      text: { ko: "왼쪽에서 화풍과 캔버스 긴 변을 고르고 세밀함과 물감 두께를 맞추세요. 붓터치를 크게 드러내려면 작은 캔버스에 세밀함 0~30%, 인물이나 동물처럼 형태가 중요하면 세밀함 70~100%에서 시작해 보세요.", en: "On the left, choose a style and canvas long side, then set detail and paint thickness. For bold strokes, try a small canvas with 0-30% detail; for people or animals, where form matters, start at 70-100% detail." }
+    - title: { ko: "그리기", en: "Paint" }
+      text: { ko: "'그리기'를 누르면 그림을 그리기 시작해요. 같은 버튼으로 취소할 수 있어요. '원본과 비교'를 켜면 사진과 그림을 나란히 볼 수 있어요.", en: "Click 'Paint' to start. The same button cancels. Turn on 'Compare with photo' to see the photo and the painting side by side." }
+    - title: { ko: "그림 저장하기", en: "Save the painting" }
+      text: { ko: "'저장'(Ctrl+S)을 누르고 PNG나 JPEG를 고르세요. 다른 사진을 열면 그린 그림이 화면에서 사라지니 먼저 저장하세요.", en: "Click 'Save' (Ctrl+S) and choose PNG or JPEG. Opening another photo clears the current painting, so save it first." }
+  uses: { ko: ["여행 사진을 그림처럼 바꿔 인쇄하고 싶을 때", "같은 사진을 화가마다 다른 붓터치로 비교해 보고 싶을 때", "붓질이 쌓여 그림이 되는 과정을 보고 싶을 때"], en: ["Turning a travel photo into a painting to print", "Comparing one photo in different painters' brushwork", "Watching brush strokes build up into a picture"] }
+  screenshot_credit: { ko: "스크린샷 사진: Arno Smit, Unsplash·위키미디어 공용(CC0), 일부를 잘라 썼어요. 프로그램에는 들어 있지 않아요.", en: "Screenshot photo: Arno Smit, via Unsplash and Wikimedia Commons (CC0), cropped. It is not included with the app." }
+  data_files:
+    - path: '%APPDATA%\BigDraw\settings.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 화풍과 그리기 옵션, 마지막으로 사진을 열고 그림을 저장한 폴더를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 settings.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, style and painting options, and the last folders used to open photos and save paintings. Deleting it resets these settings. If the file is corrupted, it is moved to settings.json.broken-time and the app starts with default settings." }
+    - path: '%LOCALAPPDATA%\BigDraw\log\BigDraw.log'
+      text: { ko: "오류가 났을 때만 생기는 기록이에요. 1MB를 넘으면 이전 기록을 BigDraw.log.old로 옮겨요. 지워도 괜찮아요.", en: "A log created only when an error occurs. Above 1 MB, the previous log is moved to BigDraw.log.old. Safe to delete." }
+
 - name: BigImageConvert
   category: media
   summary: { ko: "이미지를 한꺼번에 크기 조정·형식 변환하고 메타데이터 지우기", en: "Batch-resizes and converts images and strips their metadata" }
