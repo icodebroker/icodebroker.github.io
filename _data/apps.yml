@@ -2513,11 +2513,11 @@
     - path: '%APPDATA%\BigImageView\BigImageView.json'
       text: { ko: "테마, 언어, 확대, 창, 폴더 패널 폭, 보기 방식, 마지막 폴더를 저장해요. 섬네일 캐시는 디스크에 남기지 않아요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window, folder panel width, view mode and the last folder. No thumbnail cache is written to disk. Deleting it resets these settings." }
 
-- name: BigPainter
+- name: BigImageEdit
   category: media
   summary: { ko: "정의대로 계산하고 검증한 이미지 편집기", en: "An image editor that computes by definition, verified" }
   tagline: { ko: "필터도 합성도, 계산이 맞는지 확인했어요", en: "Filters and compositing, checked to compute correctly" }
-  intro: { ko: "BigPainter는 여러 그림을 한 창 안의 자식 창으로 열어 선택·필터·색 조정·크기 조정·합성을 하는 이미지 편집기예요. 공간 연산은 선형 빛 공간에서, 블렌드는 sRGB에서 16비트 프리멀티플라이드 버퍼로 계산해요.", en: "BigPainter is an image editor that opens several pictures as child windows inside one window for selection, filters, color adjustments, resizing and compositing. Spatial operations run in linear light and blends in sRGB on a 16-bit premultiplied buffer." }
+  intro: { ko: "BigImageEdit는 여러 그림을 한 창 안의 자식 창으로 열어 선택·필터·색 조정·크기 조정·합성을 하는 이미지 편집기예요. 공간 연산은 선형 빛 공간에서, 블렌드는 sRGB에서 16비트 프리멀티플라이드 버퍼로 계산해요.", en: "BigImageEdit is an image editor that opens several pictures as child windows inside one window for selection, filters, color adjustments, resizing and compositing. Spatial operations run in linear light and blends in sRGB on a 16-bit premultiplied buffer." }
   features:
     - title: { ko: "필터·조정 25종", en: "25 filters and adjustments" }
       text: { ko: "가우시안·동작 흐림, 선명하게, 중간값, 엠보스, 모자이크, 오목/볼록, 카툰부터 레벨·색조/채도·밝기/대비까지 써요.", en: "From Gaussian and motion blur, sharpening, median, emboss, mosaic, pinch and cartoon to levels, hue/saturation and brightness/contrast." }
@@ -2544,7 +2544,7 @@
       text: { ko: "'이미지 > 크기 조정(리샘플링)...'(Ctrl+Alt+I)에서 커널을 골라 크기를 바꾸고, '선택 영역으로 자르기'(Ctrl+Shift+X)로 잘라요. '파일 > 저장'(Ctrl+S)이나 '다른 이름으로 저장...'(Ctrl+Shift+S)으로 저장하고, JPEG·WebP·GIF는 '저장 옵션' 창에서 품질 등을 정해요.", en: "Resize with a chosen kernel in 'Image > Image Size (Resample)...' (Ctrl+Alt+I), and crop with 'Crop to Selection' (Ctrl+Shift+X). Save with 'File > Save' (Ctrl+S) or 'Save As...' (Ctrl+Shift+S); for JPEG, WebP and GIF, set quality and other options in the 'Save Options' window." }
   uses: { ko: ["사진 일부만 흐리거나 모자이크할 때", "두 사진을 경계 없이 합성하고 싶을 때", "필터와 리샘플링이 실제로 어떻게 계산되는지 비교해 볼 때"], en: ["When you blur or pixelate part of a photo", "When you want to combine two photos without a visible seam", "When you compare how filters and resampling are actually computed"] }
   data_files:
-    - path: '[exe]\CONFIGURATION\BigPainter.json'
+    - path: '[exe]\CONFIGURATION\BigImageEdit.json'
       text: { ko: "테마, 언어, 확대, 창, 패널 폭, 마지막 폴더, 필터 값, 리샘플링, JPEG·WebP·GIF 옵션, 캡처 지연을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window, panel width, last folder, filter values, resampling, JPEG/WebP/GIF options and capture delay. Deleting it resets these settings." }
 
 - name: BigDraw
@@ -2586,7 +2586,7 @@
   category: media
   summary: { ko: "이미지를 한꺼번에 크기 조정·형식 변환하고 메타데이터 지우기", en: "Batch-resizes and converts images and strips their metadata" }
   tagline: { ko: "사진 폴더를 끌어다 놓으면, 작은 WebP·AVIF로 한꺼번에 바꿔요", en: "Drop a photo folder and turn it all into small WebP or AVIF files" }
-  intro: { ko: "BigImageConvert는 여러 이미지를 한꺼번에 크기 조정하고 JPEG·PNG·WebP·AVIF로 바꾸는 프로그램이에요. 이미지 엔진으로 libvips를 쓰고, 크기 조정은 BigPainter의 리샘플링으로 해요. 위치(GPS)·기기 정보·썸네일 같은 메타데이터를 지우고 색을 sRGB로 맞춰, 웹에 올리거나 남에게 보낼 사진을 안전하고 가볍게 만들어요. 원본은 덮어쓰지 않아요.", en: "BigImageConvert resizes many images at once and converts them to JPEG, PNG, WebP or AVIF. It uses libvips as its image engine and BigPainter's resampling for resizing. It strips metadata such as location (GPS), device details and thumbnails and converts colors to sRGB, so photos you post online or send to others are safe and small. It never overwrites the originals." }
+  intro: { ko: "BigImageConvert는 여러 이미지를 한꺼번에 크기 조정하고 JPEG·PNG·WebP·AVIF로 바꾸는 프로그램이에요. 이미지 엔진으로 libvips를 쓰고, 크기 조정은 BigImageEdit의 리샘플링으로 해요. 위치(GPS)·기기 정보·썸네일 같은 메타데이터를 지우고 색을 sRGB로 맞춰, 웹에 올리거나 남에게 보낼 사진을 안전하고 가볍게 만들어요. 원본은 덮어쓰지 않아요.", en: "BigImageConvert resizes many images at once and converts them to JPEG, PNG, WebP or AVIF. It uses libvips as its image engine and BigImageEdit's resampling for resizing. It strips metadata such as location (GPS), device details and thumbnails and converts colors to sRGB, so photos you post online or send to others are safe and small. It never overwrites the originals." }
   features:
     - title: { ko: "여러 형식 읽고 쓰기", en: "Many formats in and out" }
       text: { ko: "JPEG·PNG·WebP·AVIF·GIF·TIFF를 읽고 JPEG·PNG·WebP·AVIF나 원래 형식으로 저장해요. 파일이나 폴더를 창에 끌어다 놓아도 돼요.", en: "Reads JPEG, PNG, WebP, AVIF, GIF and TIFF and saves as JPEG, PNG, WebP, AVIF or the original format. You can also drag files or folders onto the window." }

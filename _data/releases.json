@@ -487,6 +487,14 @@
                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageConvert-v1.0.4/BigImageConvert-1.0.4-win-x64.zip",
                             "released":  "2026-12-15"
                         },
+    "BigImageEdit":  {
+                         "version":  "1.0.6",
+                         "zip":  "BigImageEdit-1.0.6-win-x64.zip",
+                         "size":  66021214,
+                         "sha256":  "79da11aac7278c329fc03a51a154748f59b1ae7ffb097e4d31ba20e4a6c9702b",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageEdit-v1.0.6/BigImageEdit-1.0.6-win-x64.zip",
+                         "released":  "2026-12-23"
+                     },
     "BigImageView":  {
                          "version":  "1.0.4",
                          "zip":  "BigImageView-1.0.4-win-x64.zip",
@@ -687,14 +695,6 @@
                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPacket-v1.0.4/BigPacket-1.0.4-win-x64.zip",
                       "released":  "2026-12-15"
                   },
-    "BigPainter":  {
-                       "version":  "1.0.6",
-                       "zip":  "BigPainter-1.0.6-win-x64.zip",
-                       "size":  66021937,
-                       "sha256":  "8acf10a7fee84ea63fd16f5f26571027e09a6136d78b930c56dfe6a31983d22a",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPainter-v1.0.6/BigPainter-1.0.6-win-x64.zip",
-                       "released":  "2026-12-22"
-                   },
     "BigPDF":  {
                    "version":  "1.0.4",
                    "zip":  "BigPDF-1.0.4-win-x64.zip",
