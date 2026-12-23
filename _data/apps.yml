@@ -2321,6 +2321,39 @@
     - path: '[exe]\CONFIGURATION\BigWiFi.json'
       text: { ko: "테마, 언어, 확대, 스캔 간격, 선택한 대역, 창 위치를 저장해요. 스캔 결과는 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigWiFi.json.broken-시각 이름으로 남겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, scan interval, selected band and window position. Scan results are not saved. Deleting it resets these settings. If the file is corrupted, it is kept as BigWiFi.json.broken-time and the app starts with default settings." }
 
+- name: BigBLE
+  category: network
+  summary: { ko: "주변 BLE(저전력 블루투스) 장치를 찾고 GATT 값을 읽고 쓰는 도구", en: "Find nearby Bluetooth Low Energy devices and read and write their GATT values" }
+  tagline: { ko: "블루투스 장치가 보내는 값을 해석과 원본 바이트로 함께 봐요", en: "See what Bluetooth devices send, decoded and as raw bytes" }
+  intro: { ko: "BigBLE은 주변 BLE 장치의 광고를 받아 보여 주고, 장치에 연결해 서비스와 특성을 살펴보며 값을 읽고 쓰고 알림을 구독하는 프로그램이에요. 해석한 값 옆에 항상 원본 바이트를 함께 보여 주고, 형식을 모르는 값은 짐작하지 않고 모른다고 적어요. 서비스·특성·회사 이름과 값 형식은 Bluetooth SIG 공개 자료를 따라요. BLE를 지원하는 블루투스 어댑터와 Windows 10 버전 2004 이상이 필요해요. 장치 연결과 GATT 기능은 아직 실제 장치에서 확인하지 못했어요. 인터넷에 접속하지 않아요.", en: "BigBLE receives the advertisements of nearby BLE devices, and connects to a device so you can browse its services and characteristics, read and write values and subscribe to notifications. Raw bytes are always shown next to the decoded value, and a value in an unknown format is reported as unknown instead of guessed. Service, characteristic and company names and value formats follow public Bluetooth SIG data. It needs a Bluetooth adapter that supports BLE and Windows 10 version 2004 or later. Connecting and the GATT features have not yet been confirmed with a real device. It does not connect to the internet." }
+  features:
+    - title: { ko: "장치 검색", en: "Device scan" }
+      text: { ko: "이름, 주소와 주소 종류, 신호 세기(RSSI), 마지막 수신 시각, 광고 간격, 연결 가능 여부를 표로 보여 줘요. 이름·주소·서비스로 거르고 신호가 약한 장치를 숨길 수 있어요. 능동 검색과 Bluetooth 5 확장 광고는 켜고 끌 수 있어요.", en: "A table shows each device's name, address and address type, signal strength (RSSI), last seen time, advertising interval and whether it is connectable. Filter by name, address or service and hide weak devices. Active scanning and Bluetooth 5 extended advertising can be turned on or off." }
+    - title: { ko: "광고 내용 해석", en: "Decoded advertisements" }
+      text: { ko: "장치를 고르면 광고와 검색 응답을 AD 타입별로 나눠 원본 바이트와 해석을 나란히 보여 줘요. 플래그, 서비스 UUID, 외형, 송신 세기, 서비스 데이터, 제조사 데이터를 풀어 줘요.", en: "Select a device to see its advertisement and scan response split by AD type, with raw bytes beside their meaning. Flags, service UUIDs, appearance, transmit power, service data and manufacturer data are decoded." }
+    - title: { ko: "GATT 읽기와 쓰기", en: "GATT read and write" }
+      text: { ko: "연결한 장치의 서비스·특성·설명자를 트리로 보고, 장치에서 직접 읽은 값과 Windows가 기억하는 캐시 값을 구분해서 읽어요. 쓰기는 16진수, UTF-8 텍스트, 정수로 입력하고, 보낼 바이트를 미리 확인한 뒤 응답 있음/없음을 골라 보내요.", en: "Browse a connected device's services, characteristics and descriptors as a tree, and read values straight from the device or from the Windows cache, clearly told apart. Enter values to write as hex, UTF-8 text or integers, preview the exact bytes, then send them with or without response." }
+    - title: { ko: "알림 구독과 페어링", en: "Notifications and pairing" }
+      text: { ko: "Notify와 Indicate를 구독하면 받은 값마다 번호와 앞 알림과의 간격을 기록해요. 인증이나 암호화가 필요한 값이면 페어링할지 물어보고, PIN 확인과 입력도 할 수 있어요.", en: "Subscribe to Notify or Indicate, and every value received is logged with its number and the gap since the previous one. If a value needs authentication or encryption, the app asks whether to pair, and it supports confirming and entering a PIN." }
+    - title: { ko: "활동 로그와 CSV", en: "Activity log and CSV" }
+      text: { ko: "검색, 연결, 읽기, 쓰기, 알림을 결과·오류 코드·원본 바이트와 함께 최근 20만 개까지 보관하고 CSV로 저장해요. 한도를 넘어 버린 개수도 알려 줘요.", en: "Scans, connections, reads, writes and notifications are kept with their result, error code and raw bytes, up to the latest 200,000 entries, and can be saved as CSV. The number of entries dropped beyond that limit is shown too." }
+    - title: { ko: "한/영·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 모드, Ctrl +/− 확대를 지원해요. 관리자 권한 없이 실행돼요.", en: "Korean or English interface, dark or light mode and Ctrl +/− zoom. It runs without administrator rights." }
+  howto:
+    - title: { ko: "블루투스 켜기", en: "Turn on Bluetooth" }
+      text: { ko: "Windows 설정에서 블루투스를 켜세요. 'Bluetooth 지원 서비스'가 꺼져 있다는 안내가 나오면 서비스(services.msc)에서 시작 유형을 '수동'으로 바꾸고 시작하세요.", en: "Turn on Bluetooth in Windows Settings. If the app says the Bluetooth Support Service is disabled, set its startup type to Manual in Services (services.msc) and start it." }
+    - title: { ko: "장치 찾기", en: "Find a device" }
+      text: { ko: "BigBLE.exe를 실행하고 '검색' 탭에서 '검색 시작'을 누르세요. 목록에서 장치를 고르면 오른쪽에 광고 내용이 나와요.", en: "Run BigBLE.exe and press 'Start scan' on the Scan tab. Select a device in the list to see its advertisement on the right." }
+    - title: { ko: "연결해서 값 보기", en: "Connect and view values" }
+      text: { ko: "연결 가능한 장치를 고르고 '연결'을 누르면 'GATT' 탭으로 넘어가요. 왼쪽에서 특성을 고른 뒤 읽거나 구독하세요. 쓰기는 장치의 동작이나 설정을 바꿀 수 있으니 내 장치에만, 뜻을 아는 값만 쓰세요.", en: "Select a connectable device and press 'Connect' to move to the GATT tab. Pick a characteristic on the left, then read it or subscribe. Writing can change how a device behaves or is set up, so write only to your own devices and only values you understand." }
+    - title: { ko: "기록 저장하기", en: "Save the log" }
+      text: { ko: "아래 '활동 로그'의 '저장'이나 Ctrl+S를 누르면 CSV 파일로 저장돼요.", en: "Press 'Save' in the Activity log at the bottom, or Ctrl+S, to save it as a CSV file." }
+  uses: { ko: ["만들고 있는 BLE 기기가 광고를 제대로 내보내는지 확인할 때", "센서가 보내는 값의 원본 바이트와 해석을 비교할 때", "주변에 어떤 BLE 장치가 있고 신호가 얼마나 센지 볼 때"], en: ["Checking that a BLE device you are building advertises correctly", "Comparing the raw bytes a sensor sends with their decoded meaning", "Seeing which BLE devices are nearby and how strong their signals are"] }
+  screenshot_credit: { ko: "스크린샷의 장치는 화면을 보여 주려고 만든 가상 장치예요(실제 검색 결과 아님).", en: "The devices in the screenshot are made up to show the screen (not a real scan)." }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigBLE.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 마지막으로 고른 탭, 파일 대화 상자의 마지막 폴더, 검색 설정과 로그 높이를 저장해요. 찾은 장치와 로그는 저장하지 않으니 남기려면 CSV로 저장하세요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigBLE.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the last selected tab, the last folder of the file dialog, scan settings and log height. Devices found and the log are not saved, so save a CSV to keep them. Deleting it resets these settings. If the file is corrupted, it is moved to BigBLE.json.broken-time and the app starts with default settings." }
+
 - name: BigLAN
   category: network
   summary: { ko: "내 네트워크 기기 찾기와 Wake-on-LAN 깨우기", en: "Finds devices on your network and wakes them with Wake-on-LAN" }

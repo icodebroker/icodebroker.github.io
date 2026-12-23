@@ -31,6 +31,14 @@
                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigAutomata-v1.0.3/BigAutomata-1.0.3-win-x64.zip",
                         "released":  "2026-12-17"
                     },
+    "BigBLE":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigBLE-1.0.0-win-x64.zip",
+                   "size":  66449467,
+                   "sha256":  "69815f71b167a1f37ed73c3591c28938002850ea98acaf254b45cf580d908af6",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigBLE-v1.0.0/BigBLE-1.0.0-win-x64.zip",
+                   "released":  "2026-12-23"
+               },
     "BigBrightness":  {
                           "version":  "1.0.1",
                           "zip":  "BigBrightness-1.0.1-win-x64.zip",

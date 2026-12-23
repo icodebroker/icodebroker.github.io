@@ -92,6 +92,23 @@
                             "url":  null
                         }
                     ],
+    "BigBLE":  [
+                   {
+                       "name":  ".NET Runtime / WPF",
+                       "license":  "MIT",
+                       "url":  "https://github.com/dotnet/runtime"
+                   },
+                   {
+                       "name":  "Bluetooth SIG Assigned Numbers and GATT value formats (names, numbers and field layouts, 2026-12-18 snapshot)",
+                       "license":  "Public specification data (no license granted; facts only)",
+                       "url":  "https://bitbucket.org/bluetooth-SIG/public"
+                   },
+                   {
+                       "name":  "NanumGothicCoding",
+                       "license":  "SIL OFL 1.1",
+                       "url":  null
+                   }
+               ],
     "BigBrightness":  [
                           {
                               "name":  ".NET Runtime / WPF",

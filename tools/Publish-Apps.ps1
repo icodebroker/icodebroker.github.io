@@ -329,6 +329,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'IEEE Registration Authority MAC address block assignments (MA-L, MA-M, MA-S), via Wireshark manuf (2026-12-09 snapshot)'; license = 'Public registry listing (no license stated)'; url = 'https://www.wireshark.org/download/automated/data/manuf' })
     }
 
+    # BigBLE : 서비스·특성·회사 이름과 값 형식 표(BluetoothData.txt.gz)를 Bluetooth SIG 공개 저장소의 YAML에서 사실 정보만 옮겨 exe에 내장 (저장소에 라이선스 표기 없음)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigBLE')
+    {
+        [void]$list.Add([ordered]@{ name = 'Bluetooth SIG Assigned Numbers and GATT value formats (names, numbers and field layouts, 2026-12-18 snapshot)'; license = 'Public specification data (no license granted; facts only)'; url = 'https://bitbucket.org/bluetooth-SIG/public' })
+    }
+
     # BigRailway : 내장 노선 데이터 (railway-data.json은 OSM 파생 데이터베이스라 zip의 DATA 폴더에 ODbL로 함께 넣는다)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigRailway')
     {
