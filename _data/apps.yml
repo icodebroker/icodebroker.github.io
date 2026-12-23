@@ -2547,11 +2547,11 @@
     - path: '[exe]\CONFIGURATION\BigImageEdit.json'
       text: { ko: "테마, 언어, 확대, 창, 패널 폭, 마지막 폴더, 필터 값, 리샘플링, JPEG·WebP·GIF 옵션, 캡처 지연을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window, panel width, last folder, filter values, resampling, JPEG/WebP/GIF options and capture delay. Deleting it resets these settings." }
 
-- name: BigDraw
+- name: BigPainter
   category: media
   summary: { ko: "사진을 고흐·쇠라·뭉크 등 화가 8명의 붓터치로 다시 그리기", en: "Repaint a photo with the brush strokes of eight painters, from Van Gogh to Munch" }
   tagline: { ko: "사진 한 장을, 붓질 하나하나로 처음부터 다시 그려요", en: "One photo, repainted from scratch, stroke by stroke" }
-  intro: { ko: "BigDraw는 사진을 분석해 고흐, 쇠라, 마네, 사전트, 시냐크, 크로스, 소로야, 뭉크의 붓터치로 처음부터 다시 그리는 프로그램이에요. 획의 너비와 길이, 휨, 방향, 색 차이는 워싱턴 국립미술관, 클리블랜드 미술관, 위키미디어 공용에 공개된 작품 스캔에서 재어 썼어요. 원본 사진을 섞거나 필터를 씌우지 않고, 바탕칠과 획만으로 그림을 채워요. 화풍은 붓터치만 바꾸고, 화가의 색감이나 구도는 흉내 내지 않아요. 사진은 이 PC를 벗어나지 않고 인터넷에 접속하지 않아요.", en: "BigDraw analyzes a photo and repaints it from scratch with the brush strokes of Van Gogh, Seurat, Manet, Sargent, Signac, Cross, Sorolla or Munch. Stroke width, length, bend, direction and color variation were measured from public domain painting scans from the National Gallery of Art in Washington, the Cleveland Museum of Art and Wikimedia Commons. It does not blend in the original photo or apply a filter; the picture is made only of an underpainting and strokes. A style changes the brushwork only and does not imitate the painter's colors or composition. Your photos never leave this PC, and the app does not connect to the internet." }
+  intro: { ko: "BigPainter는 사진을 분석해 고흐, 쇠라, 마네, 사전트, 시냐크, 크로스, 소로야, 뭉크의 붓터치로 처음부터 다시 그리는 프로그램이에요. 획의 너비와 길이, 휨, 방향, 색 차이는 워싱턴 국립미술관, 클리블랜드 미술관, 위키미디어 공용에 공개된 작품 스캔에서 재어 썼어요. 원본 사진을 섞거나 필터를 씌우지 않고, 바탕칠과 획만으로 그림을 채워요. 화풍은 붓터치만 바꾸고, 화가의 색감이나 구도는 흉내 내지 않아요. 사진은 이 PC를 벗어나지 않고 인터넷에 접속하지 않아요.", en: "BigPainter analyzes a photo and repaints it from scratch with the brush strokes of Van Gogh, Seurat, Manet, Sargent, Signac, Cross, Sorolla or Munch. Stroke width, length, bend, direction and color variation were measured from public domain painting scans from the National Gallery of Art in Washington, the Cleveland Museum of Art and Wikimedia Commons. It does not blend in the original photo or apply a filter; the picture is made only of an underpainting and strokes. A style changes the brushwork only and does not imitate the painter's colors or composition. Your photos never leave this PC, and the app does not connect to the internet." }
   features:
     - title: { ko: "실제 그림에서 잰 붓터치 8가지", en: "Eight styles measured from real paintings" }
       text: { ko: "고흐, 쇠라, 마네, 사전트, 시냐크, 크로스, 소로야, 뭉크 중에서 골라요. 화가마다 작품 2~5점의 스캔에서 잰 획의 크기와 모양을 따라 그려요.", en: "Choose Van Gogh, Seurat, Manet, Sargent, Signac, Cross, Sorolla or Munch. Strokes follow the sizes and shapes measured from scans of two to five works by each painter." }
@@ -2577,10 +2577,10 @@
   uses: { ko: ["여행 사진을 그림처럼 바꿔 인쇄하고 싶을 때", "같은 사진을 화가마다 다른 붓터치로 비교해 보고 싶을 때", "붓질이 쌓여 그림이 되는 과정을 보고 싶을 때"], en: ["Turning a travel photo into a painting to print", "Comparing one photo in different painters' brushwork", "Watching brush strokes build up into a picture"] }
   screenshot_credit: { ko: "스크린샷 사진: Arno Smit, Unsplash·위키미디어 공용(CC0), 일부를 잘라 썼어요. 프로그램에는 들어 있지 않아요.", en: "Screenshot photo: Arno Smit, via Unsplash and Wikimedia Commons (CC0), cropped. It is not included with the app." }
   data_files:
-    - path: '%APPDATA%\BigDraw\settings.json'
+    - path: '%APPDATA%\BigPainter\settings.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 화풍과 그리기 옵션, 마지막으로 사진을 열고 그림을 저장한 폴더를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 settings.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, style and painting options, and the last folders used to open photos and save paintings. Deleting it resets these settings. If the file is corrupted, it is moved to settings.json.broken-time and the app starts with default settings." }
-    - path: '%LOCALAPPDATA%\BigDraw\log\BigDraw.log'
-      text: { ko: "오류가 났을 때만 생기는 기록이에요. 1MB를 넘으면 이전 기록을 BigDraw.log.old로 옮겨요. 지워도 괜찮아요.", en: "A log created only when an error occurs. Above 1 MB, the previous log is moved to BigDraw.log.old. Safe to delete." }
+    - path: '%LOCALAPPDATA%\BigPainter\log\BigPainter.log'
+      text: { ko: "오류가 났을 때만 생기는 기록이에요. 1MB를 넘으면 이전 기록을 BigPainter.log.old로 옮겨요. 지워도 괜찮아요.", en: "A log created only when an error occurs. Above 1 MB, the previous log is moved to BigPainter.log.old. Safe to delete." }
 
 - name: BigImageConvert
   category: media
