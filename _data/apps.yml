@@ -2549,12 +2549,12 @@
 
 - name: BigDraw
   category: media
-  summary: { ko: "사진을 고흐·쇠라·마네·사전트의 붓터치로 다시 그리기", en: "Repaint a photo with the brush strokes of Van Gogh, Seurat, Manet or Sargent" }
+  summary: { ko: "사진을 고흐·쇠라·뭉크 등 화가 8명의 붓터치로 다시 그리기", en: "Repaint a photo with the brush strokes of eight painters, from Van Gogh to Munch" }
   tagline: { ko: "사진 한 장을, 붓질 하나하나로 처음부터 다시 그려요", en: "One photo, repainted from scratch, stroke by stroke" }
-  intro: { ko: "BigDraw는 사진을 분석해 고흐, 쇠라, 마네, 사전트의 붓터치로 처음부터 다시 그리는 프로그램이에요. 획의 너비와 길이, 휨, 방향, 색 차이는 워싱턴 국립미술관이 공개한 작품 스캔에서 재어 썼어요. 원본 사진을 섞거나 필터를 씌우지 않고, 바탕칠과 획만으로 그림을 채워요. 화풍은 붓터치만 바꾸고, 화가의 색감이나 구도는 흉내 내지 않아요. 사진은 이 PC를 벗어나지 않고 인터넷에 접속하지 않아요.", en: "BigDraw analyzes a photo and repaints it from scratch with the brush strokes of Van Gogh, Seurat, Manet or Sargent. Stroke width, length, bend, direction and color variation were measured from painting scans published by the National Gallery of Art in Washington. It does not blend in the original photo or apply a filter; the picture is made only of an underpainting and strokes. A style changes the brushwork only and does not imitate the painter's colors or composition. Your photos never leave this PC, and the app does not connect to the internet." }
+  intro: { ko: "BigDraw는 사진을 분석해 고흐, 쇠라, 마네, 사전트, 시냐크, 크로스, 소로야, 뭉크의 붓터치로 처음부터 다시 그리는 프로그램이에요. 획의 너비와 길이, 휨, 방향, 색 차이는 워싱턴 국립미술관, 클리블랜드 미술관, 위키미디어 공용에 공개된 작품 스캔에서 재어 썼어요. 원본 사진을 섞거나 필터를 씌우지 않고, 바탕칠과 획만으로 그림을 채워요. 화풍은 붓터치만 바꾸고, 화가의 색감이나 구도는 흉내 내지 않아요. 사진은 이 PC를 벗어나지 않고 인터넷에 접속하지 않아요.", en: "BigDraw analyzes a photo and repaints it from scratch with the brush strokes of Van Gogh, Seurat, Manet, Sargent, Signac, Cross, Sorolla or Munch. Stroke width, length, bend, direction and color variation were measured from public domain painting scans from the National Gallery of Art in Washington, the Cleveland Museum of Art and Wikimedia Commons. It does not blend in the original photo or apply a filter; the picture is made only of an underpainting and strokes. A style changes the brushwork only and does not imitate the painter's colors or composition. Your photos never leave this PC, and the app does not connect to the internet." }
   features:
-    - title: { ko: "실제 그림에서 잰 붓터치 4가지", en: "Four styles measured from real paintings" }
-      text: { ko: "고흐, 쇠라, 마네, 사전트 중에서 골라요. 화가마다 작품 2~5점의 스캔에서 잰 획의 크기와 모양을 따라 그려요.", en: "Choose Van Gogh, Seurat, Manet or Sargent. Strokes follow the sizes and shapes measured from scans of two to five works by each painter." }
+    - title: { ko: "실제 그림에서 잰 붓터치 8가지", en: "Eight styles measured from real paintings" }
+      text: { ko: "고흐, 쇠라, 마네, 사전트, 시냐크, 크로스, 소로야, 뭉크 중에서 골라요. 화가마다 작품 2~5점의 스캔에서 잰 획의 크기와 모양을 따라 그려요.", en: "Choose Van Gogh, Seurat, Manet, Sargent, Signac, Cross, Sorolla or Munch. Strokes follow the sizes and shapes measured from scans of two to five works by each painter." }
     - title: { ko: "캔버스 크기로 바꾸는 붓 굵기", en: "Canvas size sets the brush scale" }
       text: { ko: "캔버스 긴 변을 30·45·60·73·92cm 중에서 골라요. 붓 크기는 잰 그대로라서 캔버스가 작을수록 붓터치가 크게 보이고, 클수록 섬세해져요.", en: "Choose a canvas long side of 30, 45, 60, 73 or 92 cm. Brushes keep their measured size, so a smaller canvas shows bolder strokes and a larger one looks finer." }
     - title: { ko: "세밀함과 물감 두께", en: "Detail and paint thickness" }
@@ -2569,7 +2569,7 @@
     - title: { ko: "사진 열기", en: "Open a photo" }
       text: { ko: "'사진 열기'(Ctrl+O)를 누르거나 사진을 창에 끌어다 놓으세요. JPEG, PNG, BMP, TIFF를 열 수 있어요.", en: "Click 'Open photo' (Ctrl+O) or drag a photo onto the window. JPEG, PNG, BMP and TIFF files work." }
     - title: { ko: "화풍과 옵션 고르기", en: "Choose a style and options" }
-      text: { ko: "왼쪽에서 화풍과 캔버스 긴 변을 고르고 세밀함과 물감 두께를 맞추세요. 붓터치를 크게 드러내려면 작은 캔버스에 세밀함 0~30%, 인물이나 동물처럼 형태가 중요하면 세밀함 70~100%에서 시작해 보세요.", en: "On the left, choose a style and canvas long side, then set detail and paint thickness. For bold strokes, try a small canvas with 0-30% detail; for people or animals, where form matters, start at 70-100% detail." }
+      text: { ko: "왼쪽에서 화풍과 캔버스 긴 변을 고르고 세밀함과 물감 두께를 맞추세요. 붓터치를 크게 드러내려면 작은 캔버스에 세밀함 0~30%, 인물이나 동물처럼 형태가 중요하면 세밀함 70~100%에서 시작해 보세요. 화풍을 바꾸면 세밀함과 물감 두께가 기본값(50%, 100%)으로 돌아가니 화풍부터 고르세요.", en: "On the left, choose a style and canvas long side, then set detail and paint thickness. For bold strokes, try a small canvas with 0-30% detail; for people or animals, where form matters, start at 70-100% detail. Changing the style resets detail and paint thickness to their defaults (50% and 100%), so pick the style first." }
     - title: { ko: "그리기", en: "Paint" }
       text: { ko: "'그리기'를 누르면 그림을 그리기 시작해요. 같은 버튼으로 취소할 수 있어요. '원본과 비교'를 켜면 사진과 그림을 나란히 볼 수 있어요.", en: "Click 'Paint' to start. The same button cancels. Turn on 'Compare with photo' to see the photo and the painting side by side." }
     - title: { ko: "그림 저장하기", en: "Save the painting" }

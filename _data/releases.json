@@ -266,8 +266,8 @@
     "BigDraw":  {
                     "version":  "1.0.0",
                     "zip":  "BigDraw-1.0.0-win-x64.zip",
-                    "size":  60952563,
-                    "sha256":  "b12fd04dc810a9ba2d087003e254a14cfda74eee2fb14116d3e663018ac05c38",
+                    "size":  60954196,
+                    "sha256":  "29e4c8536a93c32a2e716644729613090e2936a861ba3ecd95a5a62a480a0915",
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDraw-v1.0.0/BigDraw-1.0.0-win-x64.zip",
                     "released":  "2026-12-23"
                 },
