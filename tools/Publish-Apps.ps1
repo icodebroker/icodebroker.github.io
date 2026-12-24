@@ -341,6 +341,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'Recommended Up-case Table from the Microsoft exFAT file system specification'; license = 'Public specification data (facts only)'; url = 'https://learn.microsoft.com/windows/win32/fileio/exfat-specification' })
     }
 
+    # BigTrain : 산 지형(Terrain.bin)을 swisstopo swissALTI3D 고도 자료로 만들어 exe에 내장 (출처 표시 조건)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigTrain')
+    {
+        [void]$list.Add([ordered]@{ name = 'swissALTI3D terrain data (derived height grid), Source: Federal Office of Topography swisstopo'; license = 'swisstopo Open Government Data terms (free use, source must be acknowledged)'; url = 'https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices' })
+    }
+
     # BigRailway : 내장 노선 데이터 (railway-data.json은 OSM 파생 데이터베이스라 zip의 DATA 폴더에 ODbL로 함께 넣는다)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigRailway')
     {

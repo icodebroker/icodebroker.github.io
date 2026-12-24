@@ -4572,6 +4572,58 @@
                          "url":  null
                      }
                  ],
+    "BigTrain":  [
+                     {
+                         "name":  ".NET Runtime / WPF",
+                         "license":  "MIT",
+                         "url":  "https://github.com/dotnet/runtime"
+                     },
+                     {
+                         "name":  "swissALTI3D terrain data (derived height grid), Source: Federal Office of Topography swisstopo",
+                         "license":  "swisstopo Open Government Data terms (free use, source must be acknowledged)",
+                         "url":  "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices"
+                     },
+                     {
+                         "name":  "SharpGen.Runtime",
+                         "license":  "MIT",
+                         "url":  "https://github.com/SharpGenTools/SharpGenTools"
+                     },
+                     {
+                         "name":  "SharpGen.Runtime.COM",
+                         "license":  "MIT",
+                         "url":  "https://github.com/SharpGenTools/SharpGenTools"
+                     },
+                     {
+                         "name":  "Vortice.D3DCompiler",
+                         "license":  "MIT",
+                         "url":  "https://www.nuget.org/packages/Vortice.D3DCompiler"
+                     },
+                     {
+                         "name":  "Vortice.Direct3D11",
+                         "license":  "MIT",
+                         "url":  "https://www.nuget.org/packages/Vortice.Direct3D11"
+                     },
+                     {
+                         "name":  "Vortice.DirectX",
+                         "license":  "MIT",
+                         "url":  "https://www.nuget.org/packages/Vortice.DirectX"
+                     },
+                     {
+                         "name":  "Vortice.DXGI",
+                         "license":  "MIT",
+                         "url":  "https://www.nuget.org/packages/Vortice.DXGI"
+                     },
+                     {
+                         "name":  "Vortice.Mathematics",
+                         "license":  "MIT",
+                         "url":  "https://github.com/amerkoleci/Vortice.Mathematics"
+                     },
+                     {
+                         "name":  "NanumGothicCoding",
+                         "license":  "SIL OFL 1.1",
+                         "url":  null
+                     }
+                 ],
     "BigUninstall":  [
                          {
                              "name":  ".NET Runtime / WPF",

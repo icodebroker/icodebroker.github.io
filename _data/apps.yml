@@ -4801,6 +4801,41 @@
     - path: '%APPDATA%\BigPuzzle\picture-*'
       text: { ko: "맞추던 퍼즐에 쓴 그림 파일의 사본이에요. 다른 그림으로 바꾸고 끝내면 이전 사본은 지워져요.", en: "A copy of the picture file used in the current puzzle. When you switch to another picture and exit, the old copy is removed." }
 
+- name: BigTrain
+  category: algo
+  summary: { ko: "HO 1:87 철도 모형 마을을 3D로 돌려 보고 열차를 직접 운전하기", en: "Explore an HO 1:87 model railway in 3D and drive the trains yourself" }
+  tagline: { ko: "책상 위 철도 모형을 화면 안에 펼쳐요", en: "A tabletop model railway, right on your screen" }
+  intro: { ko: "BigTrain은 산과 마을, 역과 고가교가 있는 HO 1:87 철도 모형을 3D로 보여 주는 프로그램이에요. 열차 네 대가 신호와 진로를 지키며 스스로 다니고, 원하는 열차를 골라 직접 운전할 수도 있어요. 분기기를 바꾸고, 카메라로 열차를 따라가거나 운전석에서 보고, 낮과 밤, 비와 눈을 바꿔 가며 구경하세요. 선로 배치는 정해져 있어서 직접 편집할 수는 없어요. Direct3D 11을 지원하는 그래픽 장치가 필요하고, 인터넷에 접속하지 않아요.", en: "BigTrain shows an HO 1:87 model railway in 3D, with mountains, a town, stations and a viaduct. Four trains run on their own, obeying signals and routes, and you can pick any of them and drive it yourself. Throw the switches, follow a train with the camera or ride in its cab, and change between day and night, rain and snow. The track layout is fixed and cannot be edited. It needs a graphics device that supports Direct3D 11, and it does not connect to the internet." }
+  features:
+    - title: { ko: "스스로 다니는 열차 네 대", en: "Four trains that run themselves" }
+      text: { ko: "고속열차 두 대, 디젤 객차, 전동차가 외선·내선·산악선·마을선을 다녀요. 다른 열차가 있거나 진로가 잡힌 구간 앞에서는 기다리고, 막힌 이유를 열차 목록에 보여 줘요.", en: "Two high-speed trains, a diesel passenger train and an electric unit share the outer, inner, mountain and village lines. They wait before sections that are occupied or locked by another route, and the train list shows what is blocking them." }
+    - title: { ko: "레버로 직접 운전", en: "Drive with a lever" }
+      text: { ko: "수동으로 바꾸고 제동 B3~B1, 중립 N, 가속 P1~P3 레버로 운전해요. 정지 신호나 제한 속도에 가까워지면 속도 감시 장치가 대신 제동해요.", en: "Switch to manual and use the lever: B3 to B1 to brake, N for neutral, P1 to P3 for power. Near a stop signal or a speed limit, the speed supervisor brakes for you." }
+    - title: { ko: "분기기와 진로", en: "Switches and routes" }
+      text: { ko: "3D 화면이나 선로 배선도에서 분기기를 눌러 바꾸고, 신호기에서 다음 진로를 골라요. 열차가 있거나 다른 진로가 잡은 분기기는 바뀌지 않고 이유를 알려 줘요.", en: "Click a switch in the 3D view or on the track diagram to throw it, and choose the next route at a signal. A switch that is occupied or locked by another route stays put, and the app tells you why." }
+    - title: { ko: "자유·추적·운전석 카메라", en: "Free, follow and cab cameras" }
+      text: { ko: "마우스로 돌리고 다가가며 보거나, 열차를 따라가거나, 운전석에서 볼 수 있어요. 중앙역, 산악 고가교 같은 지점으로 바로 옮기고, 마음에 드는 곳에는 카메라를 직접 두세요.", en: "Orbit and zoom with the mouse, follow a train, or look out from its cab. Jump to spots such as Central Station or the Mountain Viaduct, and place your own cameras where you like the view." }
+    - title: { ko: "낮과 밤, 비와 눈", en: "Day and night, rain and snow" }
+      text: { ko: "낮과 밤, 맑음·비·눈을 고르고, 초점 앞뒤를 흐리게 하는 정도도 세 가지 중에서 골라요.", en: "Choose day or night and clear, rain or snow, and pick one of three levels of focus blur." }
+    - title: { ko: "운전 상태와 그림 저장", en: "Save the state or a picture" }
+      text: { ko: "지금 운전 상태를 파일로 저장했다가 다시 열고, 보고 있는 화면은 PNG 그림으로 저장해요. 끝낼 때 운전 상태를 자동으로 저장하지는 않아요.", en: "Save the current railway state to a file and open it again later, or save the view as a PNG picture. The railway state is not saved automatically when you exit." }
+    - title: { ko: "한/영·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 모드, Ctrl +/− 화면 확대를 지원해요.", en: "Korean or English interface, dark or light mode and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "실행하고 둘러보기", en: "Start and look around" }
+      text: { ko: "BigTrain.exe를 실행하고 모형이 만들어질 때까지 잠시 기다리세요. 왼쪽 끌기로 돌리고, 오른쪽 끌기나 W A S D 키로 옮기고, 휠로 다가가요.", en: "Run BigTrain.exe and wait a moment while the model is built. Drag with the left button to orbit, drag with the right button or press W A S D to move, and use the wheel to get closer." }
+    - title: { ko: "열차 따라가기", en: "Follow a train" }
+      text: { ko: "오른쪽 목록에서 열차를 고르고 카메라에서 '추적'이나 '운전석'을 누르세요.", en: "Select a train in the list on the right, then click 'Follow' or 'Cab' under Camera." }
+    - title: { ko: "직접 운전하기", en: "Drive it yourself" }
+      text: { ko: "열차를 고르고 '수동'을 누른 뒤 레버 버튼이나 PageUp(가속)·PageDown(제동)으로 운전하세요. 멈춘 다음에는 '방향 전환'으로 반대로 갈 수 있어요.", en: "Select a train, click 'Manual' and use the lever buttons or PageUp (power) and PageDown (brake). Once it has stopped, click 'Reverse' to go the other way." }
+    - title: { ko: "선로 바꾸기", en: "Change the track" }
+      text: { ko: "아래 선로 배선도에서 마름모를 누르면 분기기가 바뀌고, 큰 원을 누르면 그 신호기에서 갈 진로를 골라요.", en: "On the track diagram below, click a diamond to throw a switch, or click a large circle to choose the route from that signal." }
+  uses: { ko: ["철도 모형을 놓을 자리 없이 디오라마를 구경하고 싶을 때", "신호와 분기기가 어떻게 함께 움직이는지 보고 싶을 때", "잠깐 쉬면서 열차를 운전해 보고 싶을 때"], en: ["Enjoying a railway diorama without space for a real one", "Seeing how signals and switches work together", "Taking a short break to drive a train"] }
+  screenshot_credit: { ko: "지형: swissALTI3D ©swisstopo. 열차와 마을은 코드로 만든 모형이며 특정 철도 회사와 관계가 없어요.", en: "Terrain: swissALTI3D ©swisstopo. Trains and buildings are generated models and are not affiliated with any railway company." }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigTrain.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 낮·밤과 날씨, 초점 흐림, 직접 둔 지점 카메라를 저장해요. 지우면 처음 설정으로 돌아가고 직접 둔 카메라도 사라져요. 파일이 깨져 있으면 BigTrain.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, time and weather, focus blur and the spot cameras you placed. Deleting it resets these settings and removes your cameras. If the file is corrupted, it is moved to BigTrain.json.broken-time and the app starts with default settings." }
+
 - name: BigFractal
   category: algo
   summary: { ko: "정의대로 계산하고 검증한 프랙탈 24종 보기", en: "View 24 fractals computed by their definitions" }

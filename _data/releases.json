@@ -1031,6 +1031,14 @@
                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTrace-v1.0.4/BigTrace-1.0.4-win-x64.zip",
                      "released":  "2026-12-16"
                  },
+    "BigTrain":  {
+                     "version":  "1.0.0",
+                     "zip":  "BigTrain-1.0.0-win-x64.zip",
+                     "size":  60857973,
+                     "sha256":  "bfc483b8264dac925ec78f133a35709c98dcd10c6f7cef7415608a1b6176a640",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTrain-v1.0.0/BigTrain-1.0.0-win-x64.zip",
+                     "released":  "2026-12-24"
+                 },
     "BigUninstall":  {
                          "version":  "1.0.3",
                          "zip":  "BigUninstall-1.0.3-win-x64.zip",
