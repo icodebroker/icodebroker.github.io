@@ -741,7 +741,7 @@
     - title: { ko: "상한·하한 선", en: "Upper and lower limits" }
       text: { ko: "기준값을 넣으면 모든 차트에 선을 그어, 넘은 차트가 바로 눈에 띄어요. 선 색도 바꿀 수 있어요.", en: "Enter a limit to draw a line on every chart, so the ones that cross it stand out. The line color can be changed." }
     - title: { ko: "확대와 이동", en: "Zoom and pan" }
-      text: { ko: "보고 싶은 부분을 끌어서 확대하면 원본 행으로 다시 그려요. 차트를 두 번 누르면 갤러리 가득 크게 볼 수 있어요.", en: "Drag over the part you want to zoom in, and it is redrawn from the original rows. Double-click a chart with the select tool to fill the gallery with it." }
+      text: { ko: "보고 싶은 부분을 끌어서 확대하면 원본 행으로 다시 그려요. 확대한 차트 위쪽의 버튼으로 축소하거나 원래 크기로 돌아가요. 차트 선택 도구로 차트를 두 번 누르면 갤러리 가득 크게 볼 수 있어요.", en: "Drag over the part you want to zoom in, and it is redrawn from the original rows. Buttons above a zoomed chart zoom out or reset it. Double-click a chart with the select tool to fill the gallery with it." }
     - title: { ko: "차트에서 원본 데이터로", en: "From chart to source rows" }
       text: { ko: "차트를 고르면 아래 데이터 목록에 그 차트의 행만 나와요. 차트 일부를 끌어서 고른 뒤 그 안의 행만 보고 복사할 수도 있어요.", en: "Select a chart to list only its rows in the data list below. You can also drag over part of a chart to view and copy just the rows inside." }
     - title: { ko: "그림과 CSV로 저장", en: "Save as pictures or CSV" }
@@ -754,7 +754,7 @@
     - title: { ko: "축 고르고 그리기", en: "Choose axes and draw" }
       text: { ko: "차트 종류와 Category, X축, Y1축을 고르고 '그리기'를 누르세요. 전체 데이터는 이때 읽어요. 항목을 바꾼 뒤에도 '그리기'를 다시 눌러야 차트가 바뀌어요.", en: "Choose the chart type, Category, X axis and Y1 axis, then click 'Draw'. The full data is read at this point. After changing an option, click 'Draw' again to update the charts." }
     - title: { ko: "차트 살펴보기", en: "Explore the charts" }
-      text: { ko: "왼쪽 도구에서 차트 선택, 확대, 이동, 영역 선택을 고르고 차트 위에서 끌거나 누르세요. 확대 도구에서 오른쪽 클릭은 한 단계 전으로, 두 번 누르면 전체로 돌아가요.", en: "Pick a tool on the left (select, zoom, pan or select region) and click or drag on a chart. With the zoom tool, right-click goes back one step and double-click returns to the full view." }
+      text: { ko: "왼쪽 도구에서 차트 선택, 확대, 이동, 영역 선택을 고르고 차트 위에서 끌거나 누르세요. 확대한 차트는 위쪽의 축소 버튼과 '원래 크기'로 되돌려요. 확대 도구에서 오른쪽 클릭은 한 단계 전으로, 두 번 누르면 원래 크기로 돌아가요.", en: "Pick a tool on the left (select, zoom, pan or select region) and click or drag on a chart. Use the zoom out button or 'Reset' above a zoomed chart to go back. With the zoom tool, right-click goes back one step and double-click resets the chart." }
     - title: { ko: "저장하기", en: "Save" }
       text: { ko: "차트 선택 도구로 차트를 누르고(Ctrl은 여러 개, Ctrl+A는 전체) 오른쪽 버튼 메뉴에서 이미지나 데이터 저장을 고르세요.", en: "With the select tool, click charts (Ctrl for several, Ctrl+A for all), then right-click and choose to save the images or the data." }
   uses: { ko: ["설비나 센서 수백 개의 추세를 나란히 놓고 이상한 것을 찾을 때", "엑셀로 그리기 힘든 큰 CSV를 차트로 볼 때", "데이터베이스 쿼리 결과를 항목별로 비교할 때"], en: ["Finding the odd one out among hundreds of machines or sensors", "Charting a CSV that is too big for a spreadsheet", "Comparing database query results by category"] }

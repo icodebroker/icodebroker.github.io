@@ -82,8 +82,8 @@
     "BigChartGallery":  {
                             "version":  "1.0.0",
                             "zip":  "BigChartGallery-1.0.0-win-x64.zip",
-                            "size":  67345808,
-                            "sha256":  "2540f7d613c4e01d0d1bf8876182f5f62ab15d3ad52f44c140dfccbba9693441",
+                            "size":  67346185,
+                            "sha256":  "bae426d8eb6fbba607e5c58079a726a0921f1690aadb28ad0db68283c16a3197",
                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigChartGallery-v1.0.0/BigChartGallery-1.0.0-win-x64.zip",
                             "released":  "2026-12-26"
                         },
