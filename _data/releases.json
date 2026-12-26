@@ -279,6 +279,14 @@
                                "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDocumentConvert-v1.0.3/BigDocumentConvert-1.0.3-win-x64.zip",
                                "released":  "2026-12-15"
                            },
+    "BigDownloadWebImage":  {
+                                "version":  "1.0.0",
+                                "zip":  "BigDownloadWebImage-1.0.0-win-x64.zip",
+                                "size":  73001723,
+                                "sha256":  "418c8d654b823e65d12a043384cf1ac6b8b789059edc3079a0654ac9cbe2e9c6",
+                                "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDownloadWebImage-v1.0.0/BigDownloadWebImage-1.0.0-win-x64.zip",
+                                "released":  "2026-12-27"
+                            },
     "BigDuplicate":  {
                          "version":  "1.0.4",
                          "zip":  "BigDuplicate-1.0.4-win-x64.zip",

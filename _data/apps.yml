@@ -2498,6 +2498,41 @@
       text: { ko: "프로젝트 파일은 저장한 위치에 생기고, 실행할 때마다 프로젝트 파일 옆 '이름.runs' 폴더에 실행 시각 폴더(crawl.warc.gz 받은 응답, items.jsonl 항목, log.txt)와 다음 실행 비교용 state.json이 쌓여요. 오래된 실행 폴더는 직접 지우세요.", en: "Project files are created where you save them, and every run adds a timestamped folder (crawl.warc.gz with the responses, items.jsonl with the items, log.txt) plus a state.json for comparing with the next run to the 'name.runs' folder next to the project file. Delete old run folders yourself." }
     - path: '%LOCALAPPDATA%\BigScraping\WebView2\'
       text: { ko: "브라우저 선택기와 브라우저 렌더링이 쓰는 WebView2 사용자 데이터(방문한 사이트의 쿠키·캐시)예요. 지워도 다음에 다시 만들어요.", en: "WebView2 user data (cookies and cache of the sites you visit) used by the browser picker and browser rendering. It is recreated if deleted." }
+- name: BigDownloadWebImage
+  category: network
+  summary: { ko: "웹 페이지에서 만화 이미지만 골라 순서대로 원본 그대로 저장", en: "Pick only the comic images on a web page and save the originals in order" }
+  tagline: { ko: "광고와 아이콘은 빼고, 만화만 0001번부터 차례대로", en: "Leave out the ads and icons, and number the comic pages from 0001" }
+  intro: { ko: "BigDownloadWebImage는 페이지 주소를 넣으면 만화로 보이는 이미지만 골라, 페이지에 나온 순서대로 번호를 붙여 저장하는 프로그램이에요. 이미지마다 만화·확인 필요·제외로 나누고 그렇게 본 이유를 점수로 보여 줘서, 직접 보고 체크를 바꿀 수 있어요. 서버에서 받은 파일은 다시 압축하지 않고 그대로 저장해요. 한 번에 한 페이지씩 받고, 로그인·CAPTCHA·DRM은 우회하지 않아요. 입력한 페이지와 그 페이지가 불러오는 주소에만 접속해요. 받은 이미지의 저작권과 사이트 이용 약관은 꼭 지켜 주세요.", en: "Give BigDownloadWebImage a page address and it picks the images that look like comic pages, numbers them in the order they appear and saves them. Each image is marked Comic, Review or Excluded with the reasons shown as scores, so you can check and change the selection yourself. Files received from the server are saved as they are, without recompression. It handles one page at a time and does not get around logins, CAPTCHAs or DRM. It connects only to the page you enter and the addresses that page loads. Please respect the copyright of the images and the site's terms of use." }
+  features:
+    - title: { ko: "만화만 골라내기", en: "Picks the comic images" }
+      text: { ko: "본문 영역, 이미지 크기, 같은 너비의 연속 이미지, 이어지는 파일 번호, 링크, 광고 크기 같은 단서를 점수로 더해 판별해요. 판별은 틀릴 수 있으니 '확인 필요'로 나온 이미지는 직접 보고 정하세요.", en: "Clues such as the main content area, image size, runs of images with the same width, sequential file numbers, links and standard ad sizes are added up as scores. The result can be wrong, so look at the images marked Review and decide for yourself." }
+    - title: { ko: "원본 그대로 저장", en: "Saves the originals" }
+      text: { ko: "서버가 보낸 JPG, PNG, GIF, WebP, AVIF, BMP 파일을 바꾸지 않고 저장해요. 원본을 구할 수 없어 캔버스 픽셀이나 화면 캡처로 저장하는 이미지는 '원본 아님'이라고 표시해요.", en: "JPG, PNG, GIF, WebP, AVIF and BMP files are saved exactly as the server sent them. If the original is not available and the image comes from canvas pixels or a screen capture, it is labeled as not original." }
+    - title: { ko: "브라우저로 분석", en: "Browser analysis" }
+      text: { ko: "먼저 HTML에서 찾고, 부족하면 보이지 않는 브라우저(WebView2)로 페이지를 열어 끝까지 스크롤하며 다시 찾아요. 스크롤해야 나오는 이미지도 찾을 수 있어요. 이 기능에는 Microsoft Edge WebView2 런타임이 필요해요.", en: "It looks in the HTML first, and if that is not enough it opens the page in a hidden browser (WebView2), scrolls to the end and looks again, so images that load on scroll can be found too. This needs the Microsoft Edge WebView2 Runtime." }
+    - title: { ko: "순서대로 번호 붙이기", en: "Numbered in order" }
+      text: { ko: "파일 이름은 접두사와 네 자리 번호예요(예: 0100-0001.png). 받지 못한 이미지는 번호를 비워 두어 어느 쪽이 빠졌는지 알 수 있어요.", en: "Files are named with your prefix and a four-digit number, such as 0100-0001.png. The number of an image that could not be saved is left empty, so you can tell which page is missing." }
+    - title: { ko: "실패만 다시 받기", en: "Retry only the failures" }
+      text: { ko: "잘리거나 깨진 이미지를 찾아 알려 주고, '실패만 재시도'로 그 이미지만 다시 받아요. 같은 이름의 다른 파일이 있으면 덮어쓸지 먼저 물어봐요.", en: "Cut-off or broken images are detected and reported, and 'Retry failed' downloads only those again. If a different file with the same name exists, the app asks before overwriting it." }
+    - title: { ko: "한/영·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 모드, Ctrl +/− 화면 확대를 지원해요.", en: "Korean or English interface, dark or light mode and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "주소 넣고 분석하기", en: "Enter the address and analyze" }
+      text: { ko: "'페이지 URL'에 만화가 있는 페이지 주소를 넣고 '분석 (F5)'을 누르세요.", en: "Enter the address of the page in 'Page URL' and click 'Analyze (F5)'." }
+    - title: { ko: "목록 확인하기", en: "Check the list" }
+      text: { ko: "저장할 이미지의 체크를 확인하세요. '제외한 이미지도 보기'를 켜면 빠진 이미지와 이유를 볼 수 있어요. 빠진 이미지가 있으면 '브라우저로 분석'을 눌러 보세요.", en: "Check which images are selected. Turn on 'Show excluded images' to see what was left out and why. If images are missing, try 'Analyze with browser'." }
+    - title: { ko: "이름과 폴더 정하기", en: "Choose the name and folder" }
+      text: { ko: "파일 이름 앞에 붙일 '접두사'와 '저장 폴더'를 정하세요.", en: "Set the 'Prefix' for the file names and the 'Folder' to save to." }
+    - title: { ko: "다운로드하기", en: "Download" }
+      text: { ko: "'다운로드 (Ctrl+S)'를 누르세요. 받지 못한 이미지가 있으면 '실패만 재시도'를 누르세요.", en: "Click 'Download (Ctrl+S)'. If some images could not be saved, click 'Retry failed'." }
+  uses: { ko: ["내가 올린 만화를 원본 파일로 다시 모아 둘 때", "저장이 허용된 웹 만화를 오프라인에서 순서대로 볼 때", "이미지가 많은 페이지에서 광고와 아이콘을 빼고 본문 이미지만 받을 때"], en: ["Collecting the original files of comics you posted yourself", "Reading web comics that allow saving offline, in order", "Getting only the main images from a page full of ads and icons"] }
+  screenshot_credit: { ko: "화면의 만화와 광고는 스크린샷용으로 직접 만든 예제 그림이에요.", en: "The comic and the ad shown are sample pictures made for this screenshot." }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigDownloadWebImage.json'
+      text: { ko: "테마, 언어, 확대, 창 위치와 마지막 페이지 주소, 접두사, 저장 폴더를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigDownloadWebImage.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, and the last page address, prefix and folder. Deleting it resets these settings. If the file is corrupted, it is moved to BigDownloadWebImage.json.broken-time and the app starts with default settings." }
+    - path: '%TEMP%\BigDownloadWebImage\'
+      text: { ko: "받은 이미지와 브라우저 쿠키·캐시를 잠시 두는 폴더예요. 프로그램을 끝낼 때 지워요. 남아 있으면 프로그램을 끈 뒤 지워도 돼요.", en: "Holds downloaded images and browser cookies and cache for a while. It is cleared when the app closes. If anything is left, you can delete it while the app is closed." }
+
 - name: BigSocket
   category: network
   summary: { ko: "TCP·UDP·WebSocket 클라이언트/서버를 열어 주고받는 바이트를 프레임 단위로 풀어 보는 시험 도구", en: "A test tool that opens TCP, UDP and WebSocket clients and servers and breaks the bytes exchanged down frame by frame" }

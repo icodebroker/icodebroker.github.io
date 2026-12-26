@@ -365,8 +365,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'Wikidata (city name and coordinate checks)'; license = 'CC0-1.0'; url = 'https://www.wikidata.org/' })
     }
 
-    # BigImageEdit·BigExplorer·BigGlobe·BigChartGallery : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
-    if(@('BigImageEdit', 'BigExplorer', 'BigGlobe', 'BigChartGallery') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigImageEdit·BigExplorer·BigGlobe·BigChartGallery·BigDownloadWebImage : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
+    if(@('BigImageEdit', 'BigExplorer', 'BigGlobe', 'BigChartGallery', 'BigDownloadWebImage') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'Skia (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://skia.org' })
         [void]$list.Add([ordered]@{ name = 'libwebp (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://chromium.googlesource.com/webm/libwebp' })
