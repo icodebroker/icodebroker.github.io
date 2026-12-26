@@ -79,6 +79,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCert-v1.0.4/BigCert-1.0.4-win-x64.zip",
                     "released":  "2026-12-15"
                 },
+    "BigChartGallery":  {
+                            "version":  "1.0.0",
+                            "zip":  "BigChartGallery-1.0.0-win-x64.zip",
+                            "size":  67345808,
+                            "sha256":  "2540f7d613c4e01d0d1bf8876182f5f62ab15d3ad52f44c140dfccbba9693441",
+                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigChartGallery-v1.0.0/BigChartGallery-1.0.0-win-x64.zip",
+                            "released":  "2026-12-26"
+                        },
     "BigChat":  {
                     "version":  "1.0.1",
                     "zip":  "BigChat-1.0.1-win-x64.zip",

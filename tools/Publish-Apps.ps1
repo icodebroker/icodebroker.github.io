@@ -246,8 +246,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'cp949 to Unicode table 2.01 (CP949.TXT, Microsoft; unicode.org MAPPINGS)'; license = 'Unicode-3.0'; url = 'https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP949.TXT' })
     }
 
-    # BigCalendar·BigLH·BigClipboard·BigSQLite·BigClaudeDesktop·BigERD·BigOrca·BigTimeTrack : SQLitePCLRaw가 싣는 네이티브 SQLite
-    if(@('BigCalendar', 'BigLH', 'BigClipboard', 'BigSQLite', 'BigClaudeDesktop', 'BigERD', 'BigOrca', 'BigTimeTrack') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigCalendar·BigLH·BigClipboard·BigSQLite·BigClaudeDesktop·BigERD·BigOrca·BigTimeTrack·BigChartGallery : SQLitePCLRaw가 싣는 네이티브 SQLite
+    if(@('BigCalendar', 'BigLH', 'BigClipboard', 'BigSQLite', 'BigClaudeDesktop', 'BigERD', 'BigOrca', 'BigTimeTrack', 'BigChartGallery') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'SQLite (e_sqlite3)'; license = 'Public domain'; url = 'https://sqlite.org/copyright.html' })
     }
@@ -365,8 +365,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'Wikidata (city name and coordinate checks)'; license = 'CC0-1.0'; url = 'https://www.wikidata.org/' })
     }
 
-    # BigImageEdit·BigExplorer·BigGlobe : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
-    if(@('BigImageEdit', 'BigExplorer', 'BigGlobe') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigImageEdit·BigExplorer·BigGlobe·BigChartGallery : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
+    if(@('BigImageEdit', 'BigExplorer', 'BigGlobe', 'BigChartGallery') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'Skia (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://skia.org' })
         [void]$list.Add([ordered]@{ name = 'libwebp (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://chromium.googlesource.com/webm/libwebp' })
@@ -548,9 +548,9 @@ function Get-LicenseFileList([string]$appDirectoryPath)
         $searchPathList += Join-Path (Split-Path -Parent $appDirectoryPath) 'BigMermaid\BigMermaidLibrary'
     }
 
-    # 검증용 파이썬 가상 환경(.venv)의 패키지와 조사 자료(RESEARCH)는 배포본에 들어가지 않는다.
+    # 검증용 파이썬 가상 환경(.venv, venv)의 패키지와 조사 자료(RESEARCH)는 배포본에 들어가지 않는다.
     return Get-ChildItem $searchPathList -Recurse -File -Include '*LICENSE*.txt', '*OFL*.txt' |
-        Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|\.venv|RESEARCH)\\' } |
+        Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|\.?venv|RESEARCH)\\' } |
         Sort-Object Name -Unique
 }
 

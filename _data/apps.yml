@@ -728,6 +728,41 @@
     - path: '%APPDATA%\BigCSV\BigCSV.json'
       text: { ko: "테마, 언어, 확대, 창을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom and window. Deleting it resets these settings." }
 
+- name: BigChartGallery
+  category: docs
+  summary: { ko: "천만 행 데이터를 항목별 차트로 나눠 한눈에 비교하기", en: "Split up to ten million rows into one chart per category and compare them" }
+  tagline: { ko: "설비마다, 지역마다 차트 하나씩 쭉 늘어놓고 봐요", en: "One chart for every machine, region or product, side by side" }
+  intro: { ko: "BigChartGallery는 CSV, SQLite, PostgreSQL 데이터를 읽어 고른 항목(Category)의 값마다 차트를 하나씩 그려 늘어놓는 프로그램이에요. 설비 수백 대의 온도처럼 비슷한 데이터를 나란히 놓고, 혼자 튀는 값을 찾을 때 좋아요. 1,000만 행 데이터로 시험했고, 점을 줄여 그려도 한 행짜리 이상값이 사라지지 않아요. 데이터베이스는 읽기 전용으로 열고, 직접 입력한 PostgreSQL 서버 말고는 어디에도 접속하지 않아요.", en: "BigChartGallery reads CSV, SQLite or PostgreSQL data and draws one chart for each value of the category you choose. It is handy for putting similar data side by side, such as the temperature of hundreds of machines, and spotting the one that stands out. It was tested with ten million rows, and even though points are reduced for drawing, a single-row outlier does not disappear. Databases are opened read-only, and the app connects to nothing except the PostgreSQL server you enter." }
+  features:
+    - title: { ko: "항목마다 차트 하나", en: "One chart per category" }
+      text: { ko: "Category로 고른 컬럼의 값마다 차트를 만들어요. 컬럼을 여러 개 묶을 수 있고, 컬럼마다 오름차순·내림차순을 정해요. Y축 범위를 모두 같게 맞춰 바로 비교할 수 있어요.", en: "A chart is made for each value of the category column. You can combine several columns and sort each one ascending or descending. A shared Y axis makes the charts directly comparable." }
+    - title: { ko: "차트 7종", en: "Seven chart types" }
+      text: { ko: "산점도, 선, 영역, 막대, 상자 그림, 누적 선, 누적 영역을 그려요. 막대는 같은 X의 평균이고, 오른쪽 축에 Y2를 하나 더 겹칠 수 있어요.", en: "Scatter, line, area, bar, box plot, accumulative line and accumulative area. Bars show the average for the same X, and you can add a second value, Y2, on the right axis." }
+    - title: { ko: "상한·하한 선", en: "Upper and lower limits" }
+      text: { ko: "기준값을 넣으면 모든 차트에 선을 그어, 넘은 차트가 바로 눈에 띄어요. 선 색도 바꿀 수 있어요.", en: "Enter a limit to draw a line on every chart, so the ones that cross it stand out. The line color can be changed." }
+    - title: { ko: "확대와 이동", en: "Zoom and pan" }
+      text: { ko: "보고 싶은 부분을 끌어서 확대하면 원본 행으로 다시 그려요. 차트를 두 번 누르면 갤러리 가득 크게 볼 수 있어요.", en: "Drag over the part you want to zoom in, and it is redrawn from the original rows. Double-click a chart with the select tool to fill the gallery with it." }
+    - title: { ko: "차트에서 원본 데이터로", en: "From chart to source rows" }
+      text: { ko: "차트를 고르면 아래 데이터 목록에 그 차트의 행만 나와요. 차트 일부를 끌어서 고른 뒤 그 안의 행만 보고 복사할 수도 있어요.", en: "Select a chart to list only its rows in the data list below. You can also drag over part of a chart to view and copy just the rows inside." }
+    - title: { ko: "그림과 CSV로 저장", en: "Save as pictures or CSV" }
+      text: { ko: "고른 차트를 PNG 그림으로 한꺼번에 저장하거나, 그 데이터를 CSV 파일 하나로 저장해요.", en: "Save the selected charts as PNG pictures in one go, or save their data to a single CSV file." }
+    - title: { ko: "한/영·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 다크/라이트 모드, Ctrl +/− 화면 확대를 지원해요.", en: "Korean or English interface, dark or light mode and Ctrl +/− zoom." }
+  howto:
+    - title: { ko: "데이터 가져오기", en: "Import data" }
+      text: { ko: "'데이터 가져오기'를 누르고 CSV 파일을 고르거나, SQLite·PostgreSQL은 쿼리를 입력한 뒤 '가져오기'를 누르세요. '컬럼 읽기'로 날짜·숫자·문자열 판정을 확인하고 바꿀 수 있어요.", en: "Click 'Import data', choose a CSV file or enter a query for SQLite or PostgreSQL, then click 'Import'. 'Read columns' shows whether each column was detected as date, number or text, and lets you change it." }
+    - title: { ko: "축 고르고 그리기", en: "Choose axes and draw" }
+      text: { ko: "차트 종류와 Category, X축, Y1축을 고르고 '그리기'를 누르세요. 전체 데이터는 이때 읽어요. 항목을 바꾼 뒤에도 '그리기'를 다시 눌러야 차트가 바뀌어요.", en: "Choose the chart type, Category, X axis and Y1 axis, then click 'Draw'. The full data is read at this point. After changing an option, click 'Draw' again to update the charts." }
+    - title: { ko: "차트 살펴보기", en: "Explore the charts" }
+      text: { ko: "왼쪽 도구에서 차트 선택, 확대, 이동, 영역 선택을 고르고 차트 위에서 끌거나 누르세요. 확대 도구에서 오른쪽 클릭은 한 단계 전으로, 두 번 누르면 전체로 돌아가요.", en: "Pick a tool on the left (select, zoom, pan or select region) and click or drag on a chart. With the zoom tool, right-click goes back one step and double-click returns to the full view." }
+    - title: { ko: "저장하기", en: "Save" }
+      text: { ko: "차트 선택 도구로 차트를 누르고(Ctrl은 여러 개, Ctrl+A는 전체) 오른쪽 버튼 메뉴에서 이미지나 데이터 저장을 고르세요.", en: "With the select tool, click charts (Ctrl for several, Ctrl+A for all), then right-click and choose to save the images or the data." }
+  uses: { ko: ["설비나 센서 수백 개의 추세를 나란히 놓고 이상한 것을 찾을 때", "엑셀로 그리기 힘든 큰 CSV를 차트로 볼 때", "데이터베이스 쿼리 결과를 항목별로 비교할 때"], en: ["Finding the odd one out among hundreds of machines or sensors", "Charting a CSV that is too big for a spreadsheet", "Comparing database query results by category"] }
+  screenshot_credit: { ko: "화면의 데이터는 계산으로 만든 예제이며 실제 측정값이 아니에요.", en: "The data shown is a computed example, not real measurements." }
+  data_files:
+    - path: '%APPDATA%\BigChartGallery\BigChartGallery.json'
+      text: { ko: "테마, 언어, 확대, 창 위치와 마지막으로 가져온 파일 경로, 쿼리, 데이터베이스 연결 정보를 저장해요. 비밀번호는 Windows 계정으로 암호화(DPAPI)해요. 읽은 데이터는 저장하지 않아요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window position, and the last imported file path, query and database connection. The password is encrypted with your Windows account (DPAPI). The data you read is not stored. Deleting it resets these settings." }
+
 - name: BigFormula
   category: docs
   summary: { ko: "LaTeX 수식을 만들어 이미지로 저장", en: "Make LaTeX formulas and save them as images" }
