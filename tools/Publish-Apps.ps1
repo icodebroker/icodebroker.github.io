@@ -22,11 +22,13 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 $utilityRootPath       = 'D:\UTILITY'
 $excludeNameList       = @('BigYoutubeSubtitle')
 # exe가 여러 개인 앱. 모두 같은 zip에 넣는다(나머지 앱은 publish\<앱>.exe 하나).
-$exeNameTable          = @{ 'BigChat' = @('BigChatServer', 'BigChatClient'); 'BigVideoStream' = @('BigVideoStreamServer', 'BigVideoStreamClient'); 'BigWebcam' = @('BigWebcamServer', 'BigWebcamClient'); 'BigOrca' = @('BigOrcaClient', 'BigOrcaServer', 'BigOrcaPtyHost', 'bigorca') }
+$exeNameTable          = @{ 'BigChat' = @('BigChatServer', 'BigChatClient'); 'BigVideoStream' = @('BigVideoStreamServer', 'BigVideoStreamClient'); 'BigWebcam' = @('BigWebcamServer', 'BigWebcamClient'); 'BigOrca' = @('BigOrcaClient', 'BigOrcaServer', 'BigOrcaPtyHost', 'bigorca'); 'BigAtrium' = @('BigAtriumServer', 'BigAtriumClient', 'BigAtriumRuntime') }
 # publish 바로 아래가 아니라 하위 폴더에 게시하는 exe (BigChat의 client2는 client1과 같은 시험용 사본).
 $exeDirectoryTable     = @{ 'BigChatServer' = 'server\'; 'BigChatClient' = 'client1\' }
 # GPL 구성 요소(libmpv)가 들어 있어 실행 파일 전체가 GPL-2.0-or-later인 앱. README·릴리스 노트의 조건이 다르고 zip에 GPL 전문을 넣는다.
 $gplAppList            = @('BigPlayer', 'BigSubtitle')
+# Atrium(AGPL)을 다시 구현해 프로그램 전체가 AGPL-3.0-or-later인 앱. zip에 앱 폴더의 LICENSE·NOTICE·고지·설치 안내를 넣는다.
+$agplAppList           = @('BigAtrium')
 $gplLicenseFilePath    = Join-Path $PSScriptRoot 'licenses\GPL-2.0-LICENSE.txt'
 # BigRailway 내장 데이터는 OpenStreetMap(ODbL) 파생 데이터베이스라 zip에 데이터 파일(DATA\)과 ODbL 전문을 넣는다.
 $odblLicenseFilePath   = Join-Path $PSScriptRoot 'licenses\ODbL-1.0-LICENSE.txt'
@@ -246,8 +248,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'cp949 to Unicode table 2.01 (CP949.TXT, Microsoft; unicode.org MAPPINGS)'; license = 'Unicode-3.0'; url = 'https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP949.TXT' })
     }
 
-    # BigCalendar·BigLH·BigClipboard·BigSQLite·BigClaudeDesktop·BigERD·BigOrca·BigTimeTrack·BigChartGallery : SQLitePCLRaw가 싣는 네이티브 SQLite
-    if(@('BigCalendar', 'BigLH', 'BigClipboard', 'BigSQLite', 'BigClaudeDesktop', 'BigERD', 'BigOrca', 'BigTimeTrack', 'BigChartGallery') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigCalendar·BigLH·BigClipboard·BigSQLite·BigClaudeDesktop·BigERD·BigOrca·BigTimeTrack·BigChartGallery·BigAtrium : SQLitePCLRaw가 싣는 네이티브 SQLite
+    if(@('BigCalendar', 'BigLH', 'BigClipboard', 'BigSQLite', 'BigClaudeDesktop', 'BigERD', 'BigOrca', 'BigTimeTrack', 'BigChartGallery', 'BigAtrium') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'SQLite (e_sqlite3)'; license = 'Public domain'; url = 'https://sqlite.org/copyright.html' })
     }
@@ -269,6 +271,14 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
     {
         [void]$list.Add([ordered]@{ name = 'Orca 1.4.214 (design and behavior reference), Copyright (c) 2026 Lovecast Inc.'; license = 'MIT'; url = 'https://github.com/stablyai/orca' })
         [void]$list.Add([ordered]@{ name = 'emojibase-data (English shortcodes), Copyright (c) 2017-2019 Miles Johnson'; license = 'MIT'; url = 'https://github.com/milesj/emojibase' })
+    }
+
+    # BigAtrium : Atrium을 다시 구현하고 SQL 마이그레이션을 그대로 쓴다 (전문은 zip의 LICENSES\BigAtrium-THIRD-PARTY-LICENSES.txt)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigAtrium')
+    {
+        [void]$list.Add([ordered]@{ name = 'Atrium (design, wire contract and SQL migrations), Copyright (c) 2026 Gary Basin'; license = 'AGPL-3.0-or-later'; url = $null })
+        [void]$list.Add([ordered]@{ name = 'whisper.cpp / ggml (in Whisper.net.Runtime), Copyright (c) 2023-2026 The ggml authors'; license = 'MIT'; url = 'https://github.com/ggml-org/whisper.cpp' })
+        [void]$list.Add([ordered]@{ name = 'NanumGothicCoding'; license = 'SIL OFL 1.1'; url = $null })
     }
 
     # BigClassDiagram : BigMermaid의 classDiagram 파서·배치·렌더러를 복사 (mermaid 12.3.0, 배치 구조는 dagre-d3-es 7.0.14를 따름)
@@ -366,7 +376,7 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
     }
 
     # BigImageEdit·BigExplorer·BigGlobe·BigChartGallery·BigDownloadWebImage : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
-    if(@('BigImageEdit', 'BigExplorer', 'BigGlobe', 'BigChartGallery', 'BigDownloadWebImage') -contains (Split-Path -Leaf $appDirectoryPath))
+    if(@('BigImageEdit', 'BigExplorer', 'BigGlobe', 'BigChartGallery', 'BigDownloadWebImage', 'BigAtrium') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'Skia (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://skia.org' })
         [void]$list.Add([ordered]@{ name = 'libwebp (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://chromium.googlesource.com/webm/libwebp' })
@@ -375,8 +385,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'zlib (in libSkiaSharp)'; license = 'Zlib'; url = 'https://zlib.net' })
     }
 
-    # BigPDF·BigOrca : bblanchon.PDFium.Win32 패키지의 pdfium.dll에 들어 있는 PDFium과 그 구성 요소 (전문은 zip의 LICENSES\BigPDF-THIRD-PARTY-LICENSES.txt 또는 PDFium-THIRD-PARTY-LICENSES.txt)
-    if(@('BigPDF', 'BigOrca') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigPDF·BigOrca·BigAtrium : bblanchon.PDFium.Win32 패키지의 pdfium.dll에 들어 있는 PDFium과 그 구성 요소 (전문은 zip의 LICENSES\BigPDF-THIRD-PARTY-LICENSES.txt 또는 PDFium-THIRD-PARTY-LICENSES.txt)
+    if(@('BigPDF', 'BigOrca', 'BigAtrium') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'PDFium chromium/8179 (in pdfium.dll), Copyright 2014 The PDFium Authors'; license = 'BSD-3-Clause, Apache-2.0'; url = 'https://pdfium.googlesource.com/pdfium/' })
         [void]$list.Add([ordered]@{ name = 'Abseil (in pdfium.dll)'; license = 'Apache-2.0'; url = 'https://abseil.io' })
@@ -572,11 +582,69 @@ function Get-ReadmeText([string]$name, [string]$version, [string[]]$exeNameList)
         $runTextEn = 'Double-click BigOrcaClient.exe to start. Keep the four exe files in the same folder.'
     }
 
+    # BigAtrium은 서버·클라이언트·런타임을 쓰는 곳에서 각각 실행하고, 서버에는 따로 준비할 것이 있다.
+    if($name -eq 'BigAtrium')
+    {
+        $runTextKo = "서버 PC에서는 BigAtriumServer.exe,`n쓰는 사람마다 BigAtriumClient.exe를 두 번 클릭하면 실행됩니다. AI 에이전트를 쓰려면 서버 PC에서`nBigAtriumRuntime.exe도 실행합니다. 서버에는 PostgreSQL과 MinIO(S3 호환 저장소)가 따로 필요합니다."
+        $runTextEn = "On the server PC, double-click BigAtriumServer.exe;`non each user's PC, double-click BigAtriumClient.exe. To use AI agents, also run`nBigAtriumRuntime.exe on the server PC. The server needs PostgreSQL and MinIO (S3-compatible storage)."
+    }
+
     # BigChat은 서버 PC와 사용자 PC에서 실행할 exe가 다르고, 서버에는 따로 준비할 것이 있다.
     if($name -eq 'BigChat')
     {
         $runTextKo = "서버 PC에서는 BigChatServer.exe,`n사용자 PC에서는 BigChatClient.exe를 두 번 클릭하면 실행됩니다. 서버에는 PostgreSQL, Redis,`nMinIO(S3 호환 저장소)가 따로 필요합니다. 설정 방법은 아래 소개 페이지에 있습니다."
         $runTextEn = "On the server PC, double-click BigChatServer.exe;`non each user's PC, double-click BigChatClient.exe. The server also needs PostgreSQL, Redis`nand MinIO (S3-compatible storage). See the page below for setup."
+    }
+
+    if($agplAppList -contains $name)
+    {
+        return @"
+$name $version
+==============================
+
+[한국어]
+
+설치 없이 바로 쓰는 무료 프로그램입니다. $runTextKo
+Windows 10/11 64비트에서 돌아가며 .NET을 따로 설치할 필요가 없습니다.
+처음 설정하는 방법은 INSTALL.txt에 있습니다.
+
+소개와 새 버전: $siteUrl/apps/$name/
+도움말: $siteUrl/help/
+
+라이선스: AGPL-3.0-or-later
+이 프로그램은 Atrium(Copyright (C) 2026 Gary Basin, AGPL-3.0-or-later)을 .NET으로 다시 구현한
+것이라, 프로그램 전체가 GNU Affero General Public License 3.0 이상 조건으로 배포됩니다.
+AGPL 조건에 따라 복사·수정·재배포할 수 있습니다. AGPL 전문은 LICENSES 폴더에 있습니다.
+어떤 보증도 없이 '있는 그대로' 제공되며, 사용하면서 생긴 손해에 대해 제작자는
+책임지지 않습니다.
+
+소스 코드 공개 안내: ${name}의 소스 코드는 추후 공개할 예정입니다.
+공개되면 $siteUrl/apps/$name/ 에 위치를 알려 드립니다.
+
+[English]
+
+A free app that runs without installing. $runTextEn
+Runs on Windows 10/11 (64-bit). No .NET installation needed.
+See INSTALL.txt (Korean) or the page below for first-time setup.
+
+About and updates: $siteUrl/en/apps/$name/
+Help: $siteUrl/en/help/
+
+License: AGPL-3.0-or-later
+This app is a .NET reimplementation of Atrium (Copyright (C) 2026 Gary Basin,
+AGPL-3.0-or-later), so the whole app is distributed under the GNU Affero General
+Public License, version 3 or later. You may copy, modify and redistribute it under
+the terms of the AGPL. The full AGPL text is in the LICENSES folder.
+Provided "as is", without warranty of any kind. The author is not liable for
+any damages arising from its use.
+
+Source code: the source code of $name will be published at a later date.
+Its location will be announced at $siteUrl/en/apps/$name/.
+
+See THIRD-PARTY-NOTICES.txt for the open source components included in this app.
+
+(c) icodebroker
+"@
     }
 
     if($gplAppList -contains $name)
@@ -885,6 +953,15 @@ foreach($appDirectory in $appDirectoryList)
         Copy-Item (Join-Path $PSScriptRoot 'licenses\PDFium-THIRD-PARTY-LICENSES.txt') (Join-Path $stagePath 'LICENSES')
     }
 
+    # BigAtrium : AGPL 전문과 앱 폴더의 NOTICE·구성 요소 고지 전문, 첫 설정 안내
+    if($name -eq 'BigAtrium')
+    {
+        Copy-Item (Join-Path $appDirectory.FullName 'LICENSE') (Join-Path (Join-Path $stagePath 'LICENSES') 'AGPL-3.0-LICENSE.txt')
+        Copy-Item (Join-Path $appDirectory.FullName 'NOTICE') (Join-Path (Join-Path $stagePath 'LICENSES') 'BigAtrium-NOTICE.txt')
+        Copy-Item (Join-Path $appDirectory.FullName 'THIRD-PARTY-NOTICES.txt') (Join-Path (Join-Path $stagePath 'LICENSES') 'BigAtrium-THIRD-PARTY-LICENSES.txt')
+        Copy-Item (Join-Path $appDirectory.FullName 'INSTALL.txt') $stagePath
+    }
+
     # BigQR은 libzueci BSD-3-Clause 조건 전문과 Apache-2.0 전문이 든 앱 내장 고지(도움말 > 타사 라이선스와 같은 내용)를 그대로 넣는다.
     if($name -eq 'BigQR')
     {
@@ -980,6 +1057,11 @@ foreach($appDirectory in $appDirectoryList)
         if($gplAppList -contains $name)
         {
             $terms = "GPL-2.0-or-later (mpv·FFmpeg 포함) · 무보증 / No warranty`n`n소스 코드는 곧 공개할 예정입니다. / The source code will be published soon."
+        }
+
+        if($agplAppList -contains $name)
+        {
+            $terms = "AGPL-3.0-or-later (Atrium 재구현 / reimplementation of Atrium) · 무보증 / No warranty`n`n소스 코드는 추후 공개할 예정입니다. / The source code will be published at a later date."
         }
 
         $notes     = "**$name $version** (Windows 10/11 64-bit)`n`n- 소개 / About: $siteUrl/apps/$name/ · $siteUrl/en/apps/$name/`n- SHA-256 (zip): ``$sha256```n`n$terms`n"

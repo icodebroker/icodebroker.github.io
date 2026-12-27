@@ -2619,6 +2619,52 @@
     - path: '%LOCALAPPDATA%\WinChat\'
       text: { ko: "클라이언트가 받아 둔 사진과 미리 보기 그림이에요. 지워도 다시 받아요.", en: "Pictures and thumbnails cached by the client. Safe to delete; they are downloaded again." }
 
+- name: BigAtrium
+  category: network
+  summary: { ko: "사람과 AI 에이전트(Claude Code, Codex)가 같은 채널에서 함께 일하는 메신저", en: "A self-hosted messenger where people and AI agents (Claude Code, Codex) work in the same channels" }
+  tagline: { ko: "동료와 이야기하던 채널에서 바로 AI 에이전트에게 일을 맡겨요", en: "Hand work to AI agents right in the channel where your team talks" }
+  intro: { ko: "BigAtrium은 서버(BigAtriumServer), 클라이언트(BigAtriumClient), 에이전트 런타임(BigAtriumRuntime) 세 프로그램으로 된 메신저예요. 채널에서 동료와 대화하다가 Claude Code나 Codex 에이전트에게 일을 맡기고, 진행 상황과 만든 파일을 함께 봐요. 서버를 쓰려면 PostgreSQL과 MinIO 같은 S3 호환 저장소를 먼저 준비해야 하고, 에이전트를 쓰려면 Claude Code나 Codex를 따로 설치하고 로그인해야 해요. 에이전트는 격리되지 않고 런타임을 켠 Windows 사용자의 권한으로 실행되니, 믿을 수 있는 사람끼리만 쓰세요. 대화와 파일은 내가 준비한 서버에 저장돼요. 에이전트에게 맡긴 내용은 그 AI 서비스로 전송되고, 메시지에 링크가 있으면 서버가 미리보기를 가져오려고 그 주소에 접속해요. 오픈 소스 Atrium을 .NET으로 다시 만든 프로그램이에요.", en: "BigAtrium is a messenger made of three apps: a server (BigAtriumServer), a client (BigAtriumClient) and an agent runtime (BigAtriumRuntime). While chatting with your team in a channel, you can hand work to Claude Code or Codex agents and follow their progress and files together. The server needs PostgreSQL and S3-compatible storage such as MinIO, and agents need Claude Code or Codex installed and signed in separately. Agents are not sandboxed: they run with the permissions of the Windows user who started the runtime, so use it only with people you trust. Chats and files are stored on the servers you set up. Work you give to an agent is sent to that AI service, and when a message contains a link, the server visits it to fetch a preview. BigAtrium is a .NET reimplementation of the open source Atrium." }
+  features:
+    - title: { ko: "채널과 다이렉트 메시지", en: "Channels and direct messages" }
+      text: { ko: "공개·비공개 채널과 다이렉트 메시지에서 대화하고, 스레드로 답하고, 이모지로 반응해요. 연결이 끊긴 동안 쓴 메시지는 다시 연결되면 보내요.", en: "Talk in public or private channels and direct messages, reply in threads and react with emoji. Messages written while offline are sent when you reconnect." }
+    - title: { ko: "에이전트에게 맡기기", en: "Hand work to agents" }
+      text: { ko: "'새 에이전트'를 누르거나 !!로 시작하는 글을 보내면 에이전트가 일을 시작해요. 이름을 붙여 두면 채널에서 '@이름 할 일'로 다시 시킬 수 있어요.", en: "Click New agent or send a message starting with !! and an agent gets to work. Give it a name and you can call it again in the channel with \"@name task\"." }
+    - title: { ko: "진행 상황 함께 보기", en: "Follow the work together" }
+      text: { ko: "하는 중, 답 필요, 끝남 같은 상태가 채널 카드와 사이드바에 보여요. 세션을 열면 실행한 명령과 바꾼 파일을 볼 수 있고, 조종석을 동료에게 넘길 수도 있어요.", en: "Running, needs an answer and done states appear on channel cards and in the sidebar. Open a session to see its commands and file changes, or hand the controls to a teammate." }
+    - title: { ko: "파일 공유", en: "Shared files" }
+      text: { ko: "사람이 올린 파일과 에이전트가 만든 파일을 채널별로 모아 봐요. 미리보기, 버전 기록, 되돌리기를 지원하고 동시에 고쳐 충돌하면 직접 골라 합칠 수 있어요.", en: "Browse files from people and agents by channel, with previews, version history and restore. If edits collide, you choose how to merge them." }
+    - title: { ko: "음성 메시지", en: "Voice messages" }
+      text: { ko: "마이크로 녹음해 보내요. 서버에 Whisper 모델 파일을 지정하면 음성을 글로도 바꿔 줘요.", en: "Record and send voice messages. Point the server at a Whisper model file and they are transcribed too." }
+    - title: { ko: "백업과 HTTPS", en: "Backup and HTTPS" }
+      text: { ko: "서버를 켜 둔 채 대화와 파일을 파일 하나로 백업해요. 다른 PC에서 접속할 때 쓸 HTTPS 인증서도 버튼으로 만들어요.", en: "Back up chats and files to a single file while the server runs, and create an HTTPS certificate with one button for access from other PCs." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "세 프로그램 모두 한국어/영어, 라이트/다크 모드, Ctrl +/−로 화면 확대를 지원해요.", en: "All three apps support Korean and English, light and dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "PostgreSQL과 MinIO 준비하기", en: "Set up PostgreSQL and MinIO" }
+      text: { ko: "PostgreSQL 16 또는 17과 MinIO를 실행하세요. 데이터베이스와 버킷은 서버가 만들어요. Docker로 켜는 명령은 zip 안의 INSTALL.txt에 있어요.", en: "Start PostgreSQL 16 or 17 and MinIO. The server creates the databases and the bucket for you. INSTALL.txt in the zip (Korean) has Docker commands for both." }
+    - title: { ko: "서버 시작하기", en: "Start the server" }
+      text: { ko: "BigAtriumServer.exe를 실행해 'PostgreSQL 연결'과 '파일 저장소'의 주소, 접근 키, 비밀 키를 넣고 '시작'을 누르세요. <b>PostgreSQL 포트가 5433으로 채워져 있으니, 기본값으로 설치했다면 5432로 바꾸세요.</b>", en: "Run BigAtriumServer.exe, fill in the PostgreSQL connection and the file storage address, access key and secret key, then click Start. <b>The PostgreSQL port is prefilled with 5433, so change it to 5432 if you installed PostgreSQL with its defaults.</b>" }
+    - title: { ko: "클라이언트로 로그인하기", en: "Sign in with the client" }
+      text: { ko: "BigAtriumClient.exe를 실행해 서버 창에 나온 주소(기본 <code>http://127.0.0.1:3001</code>)로 연결하고 핸들을 넣어 로그인하세요. 처음 쓰는 핸들이면 계정이 저절로 만들어져요.", en: "Run BigAtriumClient.exe, connect to the address shown in the server window (default <code>http://127.0.0.1:3001</code>) and sign in with a handle. A new handle creates an account automatically." }
+    - title: { ko: "에이전트 런타임 연결하기", en: "Connect the agent runtime" }
+      text: { ko: "에이전트를 쓸 때만 필요해요. 서버를 중지하고, 같은 PC에서 BigAtriumRuntime.exe를 실행하세요. 런타임의 '서버에 입력할 접속 키'를 서버의 '런타임 접속 키'에, 서버의 '내부 키'를 런타임의 '내부 API 키'에 넣은 뒤 서버와 런타임을 차례로 시작하세요.", en: "Only needed for agents. Stop the server and run BigAtriumRuntime.exe on the same PC. Copy the runtime's access key into Runtime access key on the server, and the server's internal key into the runtime, then start the server and the runtime in that order." }
+    - title: { ko: "다른 PC에서 접속하기", en: "Connect from other PCs" }
+      text: { ko: "서버에서 '다른 PC에서 접속 허용'을 켜고 '인증서 만들기'로 HTTPS를 켜세요. <b>기본 설정은 핸들만 알면 누구나 그 사람으로 로그인할 수 있으니 믿을 수 있는 내부 네트워크에서만 여세요.</b> 방화벽과 저장소 주소 설정은 INSTALL.txt 8단계에 있어요.", en: "On the server, turn on Allow access from other PCs and click Create certificate to use HTTPS. <b>By default anyone who knows a handle can sign in as that person, so open it only on a trusted internal network.</b> Firewall and storage address settings are in step 8 of INSTALL.txt." }
+  uses: { ko: ["팀이 이야기하던 채널에서 바로 AI 에이전트에게 일을 맡기고 싶을 때", "에이전트가 한 일과 만든 파일을 동료와 함께 보고 싶을 때", "대화와 파일을 직접 운영하는 서버에 두고 싶을 때"], en: ["When you want to hand work to AI agents in the channel where your team talks", "When you want to review what agents did and made together with teammates", "When you want to keep chats and files on a server you run"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigAtriumServer.json'
+      text: { ko: "서버의 포트, PostgreSQL과 저장소 연결 정보, 인증서 경로, 테마와 언어, 창 위치를 저장해요. 암호와 비밀 키는 Windows DPAPI로 암호화해서 다른 PC나 다른 사용자는 풀 수 없어요.", en: "The server's port, PostgreSQL and storage connection details, certificate path, theme, language and window position. Passwords and secret keys are encrypted with Windows DPAPI and can't be decrypted on another PC or by another user." }
+    - path: '[exe]\CONFIGURATION\BigAtriumClient.json'
+      text: { ko: "클라이언트의 서버 주소, 믿는 인증서 지문, 마지막 핸들, 테마와 언어, 창 위치를 저장해요. 로그인 토큰은 DPAPI로 암호화해요.", en: "The client's server address, trusted certificate fingerprints, last handle, theme, language and window position. The login token is encrypted with DPAPI." }
+    - path: '[exe]\CONFIGURATION\BigAtriumClient-*.db'
+      text: { ko: "서버와 사용자별로 받아 둔 대화와 아직 보내지 못한 메시지예요. 지우면 대화는 서버에서 다시 받지만 보내지 못한 메시지는 사라져요.", en: "Cached chats and unsent messages for each server and user. If deleted, chats are downloaded again but unsent messages are lost." }
+    - path: '[exe]\CONFIGURATION\BigAtriumRuntime.json'
+      text: { ko: "런타임의 포트, 서버 주소, PostgreSQL 연결 정보, 테마와 언어를 저장해요. 키와 암호는 DPAPI로 암호화해요.", en: "The runtime's port, server address, PostgreSQL connection details, theme and language. Keys and passwords are encrypted with DPAPI." }
+    - path: '%LOCALAPPDATA%\BigAtrium\'
+      text: { ko: "에이전트 세션의 작업 폴더(runtime), 웹 미리보기 데이터(preview-web), 음성 인식 구성 요소(whisper-1.9.1)예요. 작업 폴더는 저절로 지우지 않으니 필요 없으면 직접 지우세요. exe 폴더에 쓸 수 없으면 설정 파일도 여기에 저장해요.", en: "Working folders of agent sessions (runtime), web preview data (preview-web) and speech recognition components (whisper-1.9.1). Working folders are not removed automatically, so delete the ones you no longer need. If the exe folder is not writable, the settings are stored here too." }
+  notice: { ko: "BigAtrium은 Atrium(Copyright (C) 2026 Gary Basin)을 다시 구현한 프로그램이라 전체가 AGPL-3.0-or-later 조건으로 배포됩니다. 이 사이트의 '재배포 금지' 조건은 BigAtrium에 적용되지 않으며, AGPL 조건에 따라 복사·수정·재배포할 수 있습니다. 소스 코드는 추후 공개할 예정이며, 공개되면 이 페이지에 위치를 알려 드립니다.", en: "BigAtrium is a reimplementation of Atrium (Copyright (C) 2026 Gary Basin), so the whole app is distributed under AGPL-3.0-or-later. This site's no-redistribution term does not apply to BigAtrium; you may copy, modify and redistribute it under the AGPL. The source code will be published at a later date, and its location will be announced on this page." }
+  license_terms: { ko: "AGPL-3.0-or-later · 무보증", en: "AGPL-3.0-or-later · No warranty" }
+
 - name: BigImageView
   category: media
   summary: { ko: "썸네일로 빠르게 훑는 이미지 뷰어", en: "An image viewer for browsing by thumbnail" }

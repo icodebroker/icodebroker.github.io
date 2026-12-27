@@ -15,6 +15,14 @@
                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigArtifact-v1.0.0/BigArtifact-1.0.0-win-x64.zip",
                         "released":  "2026-12-19"
                     },
+    "BigAtrium":  {
+                      "version":  "1.0.0",
+                      "zip":  "BigAtrium-1.0.0-win-x64.zip",
+                      "size":  229176015,
+                      "sha256":  "21dd62a92b4a9ebfeafe9f494927e501591282203e2f4f7fd0366f6d078c0d27",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigAtrium-v1.0.0/BigAtrium-1.0.0-win-x64.zip",
+                      "released":  "2026-12-27"
+                  },
     "BigAudio":  {
                      "version":  "1.0.4",
                      "zip":  "BigAudio-1.0.4-win-x64.zip",
