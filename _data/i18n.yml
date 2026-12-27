@@ -41,7 +41,7 @@ ko:
   help: 도움말
   license: 라이선스
   footer_short: 무료 사용 · 무보증 · 재배포 금지
-  footer_note: 모든 프로그램은 icodebroker가 만들어 무료로 나눠 드려요.
+  footer_note: 모든 프로그램은 devlack이 만들어 무료로 나눠 드려요.
   back_all: 모든 프로그램
   features_title: 이런 걸 할 수 있어요
   uses_title: 이럴 때 쓰세요
@@ -121,7 +121,7 @@ en:
   help: Help
   license: License
   footer_short: Free to use · No warranty · No redistribution
-  footer_note: Every app here is made by icodebroker and shared for free.
+  footer_note: Every app here is made by devlack and shared for free.
   back_all: All apps
   features_title: What it can do
   uses_title: Handy when you are

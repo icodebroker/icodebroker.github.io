@@ -76,7 +76,7 @@ $bitmap.Dispose()
 
 #endregion
 
-#region 파비콘 (64x64, 초록 둥근 사각형 + i)
+#region 파비콘 (64x64, 초록 둥근 사각형 + d)
 
 $bitmap   = New-Object System.Drawing.Bitmap 64, 64
 $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
@@ -92,7 +92,7 @@ $iconFormat = New-Object System.Drawing.StringFormat
 $iconFormat.Alignment     = 'Center'
 $iconFormat.LineAlignment = 'Center'
 
-$graphics.DrawString('i', $iconFont, [System.Drawing.Brushes]::White, (New-Object System.Drawing.RectangleF 0, 2, 64, 64), $iconFormat)
+$graphics.DrawString('d', $iconFont, [System.Drawing.Brushes]::White, (New-Object System.Drawing.RectangleF 0, 2, 64, 64), $iconFormat)
 
 $bitmap.Save((Join-Path $siteRootPath 'assets\favicon.png'), [System.Drawing.Imaging.ImageFormat]::Png)
 
@@ -120,7 +120,7 @@ foreach($size in $iconSizeList)
 
     $iconFont = New-Object System.Drawing.Font 'Segoe UI', (40 * $scale), ([System.Drawing.FontStyle]::Bold), ([System.Drawing.GraphicsUnit]::Pixel)
 
-    $graphics.DrawString('i', $iconFont, [System.Drawing.Brushes]::White, (New-Object System.Drawing.RectangleF 0, (2 * $scale), $size, $size), $iconFormat)
+    $graphics.DrawString('d', $iconFont, [System.Drawing.Brushes]::White, (New-Object System.Drawing.RectangleF 0, (2 * $scale), $size, $size), $iconFormat)
 
     $memoryStream = New-Object System.IO.MemoryStream
     $bitmap.Save($memoryStream, [System.Drawing.Imaging.ImageFormat]::Png)
