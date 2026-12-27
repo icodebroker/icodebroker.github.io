@@ -279,6 +279,14 @@
                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDocker-v1.0.1/BigDocker-1.0.1-win-x64.zip",
                       "released":  "2026-12-15"
                   },
+    "BigDocument":  {
+                        "version":  "1.0.14",
+                        "zip":  "BigDocument-1.0.14-win-x64.zip",
+                        "size":  64589920,
+                        "sha256":  "94d9d0a9d29d55e205c1fea9cb1ecbffe86b657c27efcd4b946ee054caf187bc",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDocument-v1.0.14/BigDocument-1.0.14-win-x64.zip",
+                        "released":  "2026-12-28"
+                    },
     "BigDocumentConvert":  {
                                "version":  "1.0.4",
                                "zip":  "BigDocumentConvert-1.0.4-win-x64.zip",
