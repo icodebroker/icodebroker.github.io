@@ -1,51 +1,51 @@
 {
     "BigApartment":  {
-                         "version":  "1.0.1",
-                         "zip":  "BigApartment-1.0.1-win-x64.zip",
-                         "size":  66765469,
-                         "sha256":  "19429f1ebbf3bbfcbf0b8bd7f6cb9d3f09adc407b9f1458e429a136515c49448",
-                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigApartment-v1.0.1/BigApartment-1.0.1-win-x64.zip",
-                         "released":  "2026-12-22"
+                         "version":  "1.0.2",
+                         "zip":  "BigApartment-1.0.2-win-x64.zip",
+                         "size":  66775819,
+                         "sha256":  "327c6e26ae93b446d73972d9d5d6a95d8b6da62d70aed29c908f1b4010f052bd",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigApartment-v1.0.2/BigApartment-1.0.2-win-x64.zip",
+                         "released":  "2026-12-27"
                      },
     "BigArtifact":  {
-                        "version":  "1.0.0",
-                        "zip":  "BigArtifact-1.0.0-win-x64.zip",
-                        "size":  66379217,
-                        "sha256":  "90b535ee5d63ea7893f33ebbfe7fe9ade1cf1507c1f9643b76e37aed6c5354e8",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigArtifact-v1.0.0/BigArtifact-1.0.0-win-x64.zip",
-                        "released":  "2026-12-19"
+                        "version":  "1.0.1",
+                        "zip":  "BigArtifact-1.0.1-win-x64.zip",
+                        "size":  66388559,
+                        "sha256":  "7a10449470046819a6db9c5531188d35d85cc04910f0567cf462594d62b67957",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigArtifact-v1.0.1/BigArtifact-1.0.1-win-x64.zip",
+                        "released":  "2026-12-27"
                     },
     "BigAtrium":  {
-                      "version":  "1.0.0",
-                      "zip":  "BigAtrium-1.0.0-win-x64.zip",
-                      "size":  229176015,
-                      "sha256":  "21dd62a92b4a9ebfeafe9f494927e501591282203e2f4f7fd0366f6d078c0d27",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigAtrium-v1.0.0/BigAtrium-1.0.0-win-x64.zip",
+                      "version":  "1.0.1",
+                      "zip":  "BigAtrium-1.0.1-win-x64.zip",
+                      "size":  229201104,
+                      "sha256":  "098274e8146858cb486dc6060a76bb1e9bfc53e1a82966a8247fad6f35483583",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigAtrium-v1.0.1/BigAtrium-1.0.1-win-x64.zip",
                       "released":  "2026-12-27"
                   },
     "BigAudio":  {
-                     "version":  "1.0.4",
-                     "zip":  "BigAudio-1.0.4-win-x64.zip",
-                     "size":  110180657,
-                     "sha256":  "72dfcd8afa5f9ecd7e15217c38b548b8bbc1b01aa75ee567eef5263ee74392b1",
-                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigAudio-v1.0.4/BigAudio-1.0.4-win-x64.zip",
-                     "released":  "2026-12-15"
+                     "version":  "1.0.5",
+                     "zip":  "BigAudio-1.0.5-win-x64.zip",
+                     "size":  110188012,
+                     "sha256":  "67a81bb15b0b61c2e1abdc3318e2222b2901f5afebfe0239efdfbad5fb18abb8",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigAudio-v1.0.5/BigAudio-1.0.5-win-x64.zip",
+                     "released":  "2026-12-27"
                  },
     "BigAutomata":  {
-                        "version":  "1.0.3",
-                        "zip":  "BigAutomata-1.0.3-win-x64.zip",
-                        "size":  60321999,
-                        "sha256":  "7759d9e775f4fd19fefa6680a0103f89f941e656dd14fb6344b3549a1b570eaf",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigAutomata-v1.0.3/BigAutomata-1.0.3-win-x64.zip",
-                        "released":  "2026-12-17"
+                        "version":  "1.0.4",
+                        "zip":  "BigAutomata-1.0.4-win-x64.zip",
+                        "size":  60333185,
+                        "sha256":  "7efd31cec89ec794d3ae046146e0879db825415ae4622a974cbb79d9cc8a57a2",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigAutomata-v1.0.4/BigAutomata-1.0.4-win-x64.zip",
+                        "released":  "2026-12-27"
                     },
     "BigBLE":  {
-                   "version":  "1.0.0",
-                   "zip":  "BigBLE-1.0.0-win-x64.zip",
-                   "size":  66449467,
-                   "sha256":  "69815f71b167a1f37ed73c3591c28938002850ea98acaf254b45cf580d908af6",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigBLE-v1.0.0/BigBLE-1.0.0-win-x64.zip",
-                   "released":  "2026-12-23"
+                   "version":  "1.0.1",
+                   "zip":  "BigBLE-1.0.1-win-x64.zip",
+                   "size":  66457063,
+                   "sha256":  "d12889a5188f5fc75c6e2d0971ba0e4e2a6fc42bdd16cdd979f1b820058fe84b",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigBLE-v1.0.1/BigBLE-1.0.1-win-x64.zip",
+                   "released":  "2026-12-27"
                },
     "BigBrightness":  {
                           "version":  "1.0.1",
@@ -72,52 +72,52 @@
                         "released":  "2026-11-22"
                     },
     "BigCapture":  {
-                       "version":  "1.0.4",
-                       "zip":  "BigCapture-1.0.4-win-x64.zip",
-                       "size":  67009016,
-                       "sha256":  "db999d86ca3f4574c68b1957e642020b4fc725f81bd20547f00ee90f121268a1",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCapture-v1.0.4/BigCapture-1.0.4-win-x64.zip",
-                       "released":  "2026-12-15"
+                       "version":  "1.0.5",
+                       "zip":  "BigCapture-1.0.5-win-x64.zip",
+                       "size":  67014703,
+                       "sha256":  "6982bb973c7bf7bbaf48a749b880a927bcb6143a3f08c4cf73b3563a733a0485",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCapture-v1.0.5/BigCapture-1.0.5-win-x64.zip",
+                       "released":  "2026-12-27"
                    },
     "BigCert":  {
-                    "version":  "1.0.4",
-                    "zip":  "BigCert-1.0.4-win-x64.zip",
-                    "size":  66354082,
-                    "sha256":  "0c03328a9787c6152a441c1c6cd0e9949295956926784062e426df74e0fef272",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCert-v1.0.4/BigCert-1.0.4-win-x64.zip",
-                    "released":  "2026-12-15"
+                    "version":  "1.0.5",
+                    "zip":  "BigCert-1.0.5-win-x64.zip",
+                    "size":  66362716,
+                    "sha256":  "2f21dedf45335881bd377d67be54dae9dcde82b38435e5115d164c2b1267c4ef",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCert-v1.0.5/BigCert-1.0.5-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigChartGallery":  {
-                            "version":  "1.0.0",
-                            "zip":  "BigChartGallery-1.0.0-win-x64.zip",
-                            "size":  67346185,
-                            "sha256":  "bae426d8eb6fbba607e5c58079a726a0921f1690aadb28ad0db68283c16a3197",
-                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigChartGallery-v1.0.0/BigChartGallery-1.0.0-win-x64.zip",
-                            "released":  "2026-12-26"
+                            "version":  "1.0.1",
+                            "zip":  "BigChartGallery-1.0.1-win-x64.zip",
+                            "size":  67348224,
+                            "sha256":  "3677e46647cf25f23a47e54c61829587a11e96dd4857ff0971c1e46ad52b8307",
+                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigChartGallery-v1.0.1/BigChartGallery-1.0.1-win-x64.zip",
+                            "released":  "2026-12-27"
                         },
     "BigChat":  {
-                    "version":  "1.0.1",
-                    "zip":  "BigChat-1.0.1-win-x64.zip",
-                    "size":  144411143,
-                    "sha256":  "8ee2294fcbfe4d78edc2e84be00b93419a4e974ae7787807edf1fd24dbbeebdd",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigChat-v1.0.1/BigChat-1.0.1-win-x64.zip",
-                    "released":  "2026-12-22"
+                    "version":  "1.0.2",
+                    "zip":  "BigChat-1.0.2-win-x64.zip",
+                    "size":  144434638,
+                    "sha256":  "81dbb50baf0f05f1f90c9872a3adf08c68b0242593b05e375794ff22814acde0",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigChat-v1.0.2/BigChat-1.0.2-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigCipher":  {
-                      "version":  "1.0.4",
-                      "zip":  "BigCipher-1.0.4-win-x64.zip",
-                      "size":  60267850,
-                      "sha256":  "3b85bd539da74e6adaf12736b178343ea1360c485d7ca26fc0fc4694dacf2e2e",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCipher-v1.0.4/BigCipher-1.0.4-win-x64.zip",
-                      "released":  "2026-12-15"
+                      "version":  "1.0.5",
+                      "zip":  "BigCipher-1.0.5-win-x64.zip",
+                      "size":  60276223,
+                      "sha256":  "5773c8a937b677758d9212d6fe7a7c1a962b55366d384acb86ca67505133275f",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCipher-v1.0.5/BigCipher-1.0.5-win-x64.zip",
+                      "released":  "2026-12-27"
                   },
     "BigClassDiagram":  {
-                            "version":  "1.0.4",
-                            "zip":  "BigClassDiagram-1.0.4-win-x64.zip",
-                            "size":  67995297,
-                            "sha256":  "33f58b369b0f4cf58b49302c0f3cc94339fea8e50beb3b4d5f68bd9c9c395c2f",
-                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClassDiagram-v1.0.4/BigClassDiagram-1.0.4-win-x64.zip",
-                            "released":  "2026-12-15"
+                            "version":  "1.0.5",
+                            "zip":  "BigClassDiagram-1.0.5-win-x64.zip",
+                            "size":  68002128,
+                            "sha256":  "862276b86c2f0762324822f0dc71b126cfacd4a83b184bde70650aa2669a10b1",
+                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClassDiagram-v1.0.5/BigClassDiagram-1.0.5-win-x64.zip",
+                            "released":  "2026-12-27"
                         },
     "BigClaudeAgent":  {
                            "version":  "1.0.2",
@@ -128,12 +128,12 @@
                            "released":  "2026-12-15"
                        },
     "BigClaudeDesktop":  {
-                             "version":  "1.0.5",
-                             "zip":  "BigClaudeDesktop-1.0.5-win-x64.zip",
-                             "size":  88010531,
-                             "sha256":  "f2af1601e381715ce93e5ce80a4dd57706fc7eae7edde6a2adef8f6643625354",
-                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClaudeDesktop-v1.0.5/BigClaudeDesktop-1.0.5-win-x64.zip",
-                             "released":  "2026-12-15"
+                             "version":  "1.0.6",
+                             "zip":  "BigClaudeDesktop-1.0.6-win-x64.zip",
+                             "size":  88018662,
+                             "sha256":  "ea09775f5d2766cdcd3907359ebe855a94d0e849b163c1d8d9c39e1b59f235ab",
+                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigClaudeDesktop-v1.0.6/BigClaudeDesktop-1.0.6-win-x64.zip",
+                             "released":  "2026-12-27"
                          },
     "BigCleaner":  {
                        "version":  "1.0.1",
@@ -184,36 +184,36 @@
                      "released":  "2026-12-15"
                  },
     "BigContourMap":  {
-                          "version":  "1.0.4",
-                          "zip":  "BigContourMap-1.0.4-win-x64.zip",
-                          "size":  61856521,
-                          "sha256":  "5092d11f0ce3c4788dbea220e4cd947af179831e3e7b044a531470cc7ec4b355",
-                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigContourMap-v1.0.4/BigContourMap-1.0.4-win-x64.zip",
-                          "released":  "2026-12-15"
+                          "version":  "1.0.5",
+                          "zip":  "BigContourMap-1.0.5-win-x64.zip",
+                          "size":  61864933,
+                          "sha256":  "ffa01ea5e9a64bd27bc87064b92819872a24f4c2118c7de90ecc2ee4b8faffe6",
+                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigContourMap-v1.0.5/BigContourMap-1.0.5-win-x64.zip",
+                          "released":  "2026-12-27"
                       },
     "BigCSV":  {
-                   "version":  "1.0.4",
-                   "zip":  "BigCSV-1.0.4-win-x64.zip",
-                   "size":  59873038,
-                   "sha256":  "ad792e79f44a8bab0bce210828c78c86e17022351e12d12bba1d70586893dd3f",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCSV-v1.0.4/BigCSV-1.0.4-win-x64.zip",
-                   "released":  "2026-12-15"
+                   "version":  "1.0.5",
+                   "zip":  "BigCSV-1.0.5-win-x64.zip",
+                   "size":  59887067,
+                   "sha256":  "537d75471b98b6e233a01472523d17486e65e7a80ea6c7e3c81e56013eda5d7f",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCSV-v1.0.5/BigCSV-1.0.5-win-x64.zip",
+                   "released":  "2026-12-27"
                },
     "BigCURL":  {
-                    "version":  "1.0.5",
-                    "zip":  "BigCURL-1.0.5-win-x64.zip",
-                    "size":  65562928,
-                    "sha256":  "f987234898fb6466b2bbe29355edae4ccbeedf1f5242f6be897e5fb38f4a0282",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCURL-v1.0.5/BigCURL-1.0.5-win-x64.zip",
-                    "released":  "2026-12-15"
+                    "version":  "1.0.6",
+                    "zip":  "BigCURL-1.0.6-win-x64.zip",
+                    "size":  65568052,
+                    "sha256":  "01c2fe9d6c9303b0e65571ee1b44194d0d2feae39d5d81d337735d1b09d68bd4",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCURL-v1.0.6/BigCURL-1.0.6-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigDataStructure":  {
-                             "version":  "1.0.3",
-                             "zip":  "BigDataStructure-1.0.3-win-x64.zip",
-                             "size":  60261933,
-                             "sha256":  "d62b0677def740ffc256c23d28edd414b4dcfc465537dbb17a9cec94c7deb710",
-                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDataStructure-v1.0.3/BigDataStructure-1.0.3-win-x64.zip",
-                             "released":  "2026-12-15"
+                             "version":  "1.0.4",
+                             "zip":  "BigDataStructure-1.0.4-win-x64.zip",
+                             "size":  60269985,
+                             "sha256":  "b1d68c9f71da7cf769597b9c825ce6a7b0123238592e36368863ac9c2718dd83",
+                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDataStructure-v1.0.4/BigDataStructure-1.0.4-win-x64.zip",
+                             "released":  "2026-12-27"
                          },
     "BigDetection":  {
                          "version":  "1.0.1",
@@ -224,52 +224,52 @@
                          "released":  "2026-12-15"
                      },
     "BigDevice":  {
-                      "version":  "1.0.0",
-                      "zip":  "BigDevice-1.0.0-win-x64.zip",
-                      "size":  66308573,
-                      "sha256":  "585a47146ab75fa7c8be47b8223835a94b503bc2f663ea7035e9af34de3e04a3",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDevice-v1.0.0/BigDevice-1.0.0-win-x64.zip",
-                      "released":  "2026-12-17"
+                      "version":  "1.0.1",
+                      "zip":  "BigDevice-1.0.1-win-x64.zip",
+                      "size":  66314672,
+                      "sha256":  "2ceba6a85ba684f4007ff2e9d34f04b112840a3eef7e72b807b7678bffa9aae9",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDevice-v1.0.1/BigDevice-1.0.1-win-x64.zip",
+                      "released":  "2026-12-27"
                   },
     "BigDiagram":  {
-                       "version":  "1.0.0",
-                       "zip":  "BigDiagram-1.0.0-win-x64.zip",
-                       "size":  61027057,
-                       "sha256":  "0d726acce3ce34a88596253d9d5f1e3b8738b0aaa9f66f9a49e3c7f0e2563188",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDiagram-v1.0.0/BigDiagram-1.0.0-win-x64.zip",
-                       "released":  "2026-12-17"
+                       "version":  "1.0.1",
+                       "zip":  "BigDiagram-1.0.1-win-x64.zip",
+                       "size":  61032438,
+                       "sha256":  "92e7889f1b5912ff30bec2c13a5bb3f1638d70d2e04c3d4cba49b36c67228208",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDiagram-v1.0.1/BigDiagram-1.0.1-win-x64.zip",
+                       "released":  "2026-12-27"
                    },
     "BigDiff":  {
-                    "version":  "1.0.5",
-                    "zip":  "BigDiff-1.0.5-win-x64.zip",
-                    "size":  66306432,
-                    "sha256":  "44451d7a79d8c027a61fad919c4ecccbabc0fc6bb865a284d0afbb35094978bf",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDiff-v1.0.5/BigDiff-1.0.5-win-x64.zip",
-                    "released":  "2026-12-15"
+                    "version":  "1.0.6",
+                    "zip":  "BigDiff-1.0.6-win-x64.zip",
+                    "size":  66315807,
+                    "sha256":  "cfa0d776cf0dc7b2df964a5b185754c9610a3d476533b81cc8e69397134fa2bf",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDiff-v1.0.6/BigDiff-1.0.6-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigDisk":  {
-                    "version":  "1.0.3",
-                    "zip":  "BigDisk-1.0.3-win-x64.zip",
-                    "size":  60459187,
-                    "sha256":  "aab417dc8f2d81c77bedc4f92fdbafd0e1ea53bbb1db25545b83cdbdd6fd076f",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDisk-v1.0.3/BigDisk-1.0.3-win-x64.zip",
-                    "released":  "2026-12-15"
+                    "version":  "1.0.4",
+                    "zip":  "BigDisk-1.0.4-win-x64.zip",
+                    "size":  60466015,
+                    "sha256":  "6709e8aceb4a558728895f8cc7a4a8f0436a89e783f1b150861b36a2bb6954c7",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDisk-v1.0.4/BigDisk-1.0.4-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigDiskSize":  {
-                        "version":  "1.0.3",
-                        "zip":  "BigDiskSize-1.0.3-win-x64.zip",
-                        "size":  60222858,
-                        "sha256":  "d9cc6fdedf0f944129c25d2a2757274c6db254033c524b100c04dbacd9b19929",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDiskSize-v1.0.3/BigDiskSize-1.0.3-win-x64.zip",
-                        "released":  "2026-12-15"
+                        "version":  "1.0.4",
+                        "zip":  "BigDiskSize-1.0.4-win-x64.zip",
+                        "size":  60229110,
+                        "sha256":  "abecfe8a0721f50da0d403d033b1b1437fb9b72d66634032b684b6fe10093489",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDiskSize-v1.0.4/BigDiskSize-1.0.4-win-x64.zip",
+                        "released":  "2026-12-27"
                     },
     "BigDNS":  {
-                   "version":  "1.0.2",
-                   "zip":  "BigDNS-1.0.2-win-x64.zip",
-                   "size":  61391478,
-                   "sha256":  "729d5b7ec2076e554626e2a028955d62491f64aa31f014c1522fc3321db75e09",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDNS-v1.0.2/BigDNS-1.0.2-win-x64.zip",
-                   "released":  "2026-12-15"
+                   "version":  "1.0.3",
+                   "zip":  "BigDNS-1.0.3-win-x64.zip",
+                   "size":  61396221,
+                   "sha256":  "48b59c8171b133dd80eee8da413ec232bf915a30dc21cd0bc94cc30bd2ba782b",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDNS-v1.0.3/BigDNS-1.0.3-win-x64.zip",
+                   "released":  "2026-12-27"
                },
     "BigDocker":  {
                       "version":  "1.0.1",
@@ -280,44 +280,44 @@
                       "released":  "2026-12-15"
                   },
     "BigDocumentConvert":  {
-                               "version":  "1.0.3",
-                               "zip":  "BigDocumentConvert-1.0.3-win-x64.zip",
-                               "size":  68799537,
-                               "sha256":  "63363886dc78b423aabc603e9a9fcce601ce3a964db579890aaad8edff30748d",
-                               "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDocumentConvert-v1.0.3/BigDocumentConvert-1.0.3-win-x64.zip",
-                               "released":  "2026-12-15"
+                               "version":  "1.0.4",
+                               "zip":  "BigDocumentConvert-1.0.4-win-x64.zip",
+                               "size":  68803500,
+                               "sha256":  "495144d05a6e13bb1351766b7b462527629d68c295d386abcd437e96efdb768f",
+                               "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDocumentConvert-v1.0.4/BigDocumentConvert-1.0.4-win-x64.zip",
+                               "released":  "2026-12-27"
                            },
     "BigDownloadWebImage":  {
-                                "version":  "1.0.0",
-                                "zip":  "BigDownloadWebImage-1.0.0-win-x64.zip",
-                                "size":  73001723,
-                                "sha256":  "418c8d654b823e65d12a043384cf1ac6b8b789059edc3079a0654ac9cbe2e9c6",
-                                "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDownloadWebImage-v1.0.0/BigDownloadWebImage-1.0.0-win-x64.zip",
+                                "version":  "1.0.1",
+                                "zip":  "BigDownloadWebImage-1.0.1-win-x64.zip",
+                                "size":  73006801,
+                                "sha256":  "ed8a0e12de00a02878e6dd291d64b40aa63e6a47a2f771afada50cf788269fa2",
+                                "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDownloadWebImage-v1.0.1/BigDownloadWebImage-1.0.1-win-x64.zip",
                                 "released":  "2026-12-27"
                             },
     "BigDuplicate":  {
-                         "version":  "1.0.4",
-                         "zip":  "BigDuplicate-1.0.4-win-x64.zip",
-                         "size":  66324860,
-                         "sha256":  "3d479aa8a28e4be3c6bc94e931d6d99a31c1f5c7c2110397ce101a2b98b8f0ed",
-                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDuplicate-v1.0.4/BigDuplicate-1.0.4-win-x64.zip",
-                         "released":  "2026-12-15"
+                         "version":  "1.0.5",
+                         "zip":  "BigDuplicate-1.0.5-win-x64.zip",
+                         "size":  66331333,
+                         "sha256":  "32905c41021c0c2df8db0210db728be3a48ab25b11650a9fe91147331ae285dc",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDuplicate-v1.0.5/BigDuplicate-1.0.5-win-x64.zip",
+                         "released":  "2026-12-27"
                      },
     "BigEdit":  {
-                    "version":  "1.0.5",
-                    "zip":  "BigEdit-1.0.5-win-x64.zip",
-                    "size":  60448026,
-                    "sha256":  "aa5935f7b44b2e4ca8fe9da4ea6f699c95aad0a62dcb18f52f217da5a6505bed",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigEdit-v1.0.5/BigEdit-1.0.5-win-x64.zip",
-                    "released":  "2026-12-15"
+                    "version":  "1.0.6",
+                    "zip":  "BigEdit-1.0.6-win-x64.zip",
+                    "size":  60455691,
+                    "sha256":  "481201e8a543924b23c6202c25ca627186d8faacabd8afdb27da47eeff403c7d",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigEdit-v1.0.6/BigEdit-1.0.6-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigEML":  {
-                   "version":  "1.0.3",
-                   "zip":  "BigEML-1.0.3-win-x64.zip",
-                   "size":  65907796,
-                   "sha256":  "5bc2d778874ffeb12bcb963cfce4b4d40dd3e24394a2fc275787e02c0db5dabd",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigEML-v1.0.3/BigEML-1.0.3-win-x64.zip",
-                   "released":  "2026-12-15"
+                   "version":  "1.0.4",
+                   "zip":  "BigEML-1.0.4-win-x64.zip",
+                   "size":  65915445,
+                   "sha256":  "a429c3fa12c5e3aed495bdcafed85a1bac961236b078cb16fddd12689d453968",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigEML-v1.0.4/BigEML-1.0.4-win-x64.zip",
+                   "released":  "2026-12-27"
                },
     "BigEnv":  {
                    "version":  "1.0.1",
@@ -328,19 +328,19 @@
                    "released":  "2026-12-15"
                },
     "BigERD":  {
-                   "version":  "1.0.1",
-                   "zip":  "BigERD-1.0.1-win-x64.zip",
-                   "size":  62748875,
-                   "sha256":  "33ca13bee5a9e94cc928eeb67e9a8f86014954f3a29a9c25b7685bae06082154",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigERD-v1.0.1/BigERD-1.0.1-win-x64.zip",
-                   "released":  "2026-12-16"
+                   "version":  "1.0.2",
+                   "zip":  "BigERD-1.0.2-win-x64.zip",
+                   "size":  62760238,
+                   "sha256":  "3a371f020dcad7b1370b33318530e0227e9898a6baed70e2ca4934b135aec2c0",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigERD-v1.0.2/BigERD-1.0.2-win-x64.zip",
+                   "released":  "2026-12-27"
                },
     "BigETL":  {
-                   "version":  "1.0.0",
-                   "zip":  "BigETL-1.0.0-win-x64.zip",
-                   "size":  72837535,
-                   "sha256":  "651df064b3f56d5e245613f0e4036780277ea0066974831100491397a754e4ac",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigETL-v1.0.0/BigETL-1.0.0-win-x64.zip",
+                   "version":  "1.0.1",
+                   "zip":  "BigETL-1.0.1-win-x64.zip",
+                   "size":  72845150,
+                   "sha256":  "d6360074141beac77642b325a321fe55d7577c035e9992c7644be865dfb9a208",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigETL-v1.0.1/BigETL-1.0.1-win-x64.zip",
                    "released":  "2026-12-27"
                },
     "BigEventLog":  {
@@ -360,52 +360,52 @@
                         "released":  "2026-12-23"
                     },
     "BigFileMon":  {
-                       "version":  "1.0.0",
-                       "zip":  "BigFileMon-1.0.0-win-x64.zip",
-                       "size":  71631847,
-                       "sha256":  "7876f93172c828eb62e9507edaf78b7581785f7ce1f8e456c58d42c002e06ce0",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFileMon-v1.0.0/BigFileMon-1.0.0-win-x64.zip",
-                       "released":  "2026-12-22"
+                       "version":  "1.0.1",
+                       "zip":  "BigFileMon-1.0.1-win-x64.zip",
+                       "size":  71641777,
+                       "sha256":  "b1392738af83d952458f8759e75904ebf38f8ad0f9f5aa3da258ae9fc79eeab0",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFileMon-v1.0.1/BigFileMon-1.0.1-win-x64.zip",
+                       "released":  "2026-12-27"
                    },
     "BigFirewall":  {
-                        "version":  "1.0.2",
-                        "zip":  "BigFirewall-1.0.2-win-x64.zip",
-                        "size":  76785224,
-                        "sha256":  "82282e313e6b1cc9f212c69922ddc5d32f5ec5634810ca863691a20a8537c8ea",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFirewall-v1.0.2/BigFirewall-1.0.2-win-x64.zip",
-                        "released":  "2026-12-15"
+                        "version":  "1.0.3",
+                        "zip":  "BigFirewall-1.0.3-win-x64.zip",
+                        "size":  76792629,
+                        "sha256":  "778a1c37efd96dadd1b58e0b6d9d6daf77dbe1064a45ed9d041748918f11a9e4",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFirewall-v1.0.3/BigFirewall-1.0.3-win-x64.zip",
+                        "released":  "2026-12-27"
                     },
     "BigFolderBackup":  {
-                            "version":  "1.0.4",
-                            "zip":  "BigFolderBackup-1.0.4-win-x64.zip",
-                            "size":  60214097,
-                            "sha256":  "c63579cfdab2ee94aaf2a10158ec65dbca87ea9a4647fcb3db8a86a705ad57b5",
-                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFolderBackup-v1.0.4/BigFolderBackup-1.0.4-win-x64.zip",
-                            "released":  "2026-12-15"
+                            "version":  "1.0.5",
+                            "zip":  "BigFolderBackup-1.0.5-win-x64.zip",
+                            "size":  60221983,
+                            "sha256":  "04f7b5fe16b83ab631f2392b75806c264ea6b22236b1e5815930a3eb97ed0d42",
+                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFolderBackup-v1.0.5/BigFolderBackup-1.0.5-win-x64.zip",
+                            "released":  "2026-12-27"
                         },
     "BigFont":  {
-                    "version":  "1.0.3",
-                    "zip":  "BigFont-1.0.3-win-x64.zip",
-                    "size":  66735383,
-                    "sha256":  "f04b01dfbeb0842a3f3582a934aff42220198c674133b57ecffcb5f990c8e4b1",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFont-v1.0.3/BigFont-1.0.3-win-x64.zip",
-                    "released":  "2026-12-15"
+                    "version":  "1.0.4",
+                    "zip":  "BigFont-1.0.4-win-x64.zip",
+                    "size":  66743229,
+                    "sha256":  "2169e934b5b1c12f97661995df792da7fc598d1d831a4ff7ef9d81a9b01820aa",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFont-v1.0.4/BigFont-1.0.4-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigFormula":  {
-                       "version":  "1.0.3",
-                       "zip":  "BigFormula-1.0.3-win-x64.zip",
-                       "size":  60806553,
-                       "sha256":  "8395f2f4b795cb403fddb1d247cb5bacf682e7f1871b241c61c8d6f955862451",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFormula-v1.0.3/BigFormula-1.0.3-win-x64.zip",
-                       "released":  "2026-12-15"
+                       "version":  "1.0.4",
+                       "zip":  "BigFormula-1.0.4-win-x64.zip",
+                       "size":  60814627,
+                       "sha256":  "9cb38b7fc77cde13fd1ee49de5be9faabb0ab431896347b7b87362a435a651e2",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFormula-v1.0.4/BigFormula-1.0.4-win-x64.zip",
+                       "released":  "2026-12-27"
                    },
     "BigFourier":  {
-                       "version":  "1.0.0",
-                       "zip":  "BigFourier-1.0.0-win-x64.zip",
-                       "size":  66375002,
-                       "sha256":  "652b2b2e872520b1fd2ae4fa913524259096035b9d1d6fe9b042d5e6f66b9b25",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFourier-v1.0.0/BigFourier-1.0.0-win-x64.zip",
-                       "released":  "2026-12-16"
+                       "version":  "1.0.1",
+                       "zip":  "BigFourier-1.0.1-win-x64.zip",
+                       "size":  66382113,
+                       "sha256":  "25492cedb03b01e8588cc76eedecbaf49f60f3b112c31c256594a7aebb13c8d4",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigFourier-v1.0.1/BigFourier-1.0.1-win-x64.zip",
+                       "released":  "2026-12-27"
                    },
     "BigFractal":  {
                        "version":  "1.0.1",
@@ -424,28 +424,28 @@
                    "released":  "2026-12-15"
                },
     "BigGit":  {
-                   "version":  "1.0.0",
-                   "zip":  "BigGit-1.0.0-win-x64.zip",
-                   "size":  61027237,
-                   "sha256":  "a3e6cc622ebe0d3386a75a5e3648507b245e757d83e7a6b46fcdfb933cb4eb7e",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGit-v1.0.0/BigGit-1.0.0-win-x64.zip",
-                   "released":  "2026-12-16"
+                   "version":  "1.0.1",
+                   "zip":  "BigGit-1.0.1-win-x64.zip",
+                   "size":  61034329,
+                   "sha256":  "665b2188f208f3d343689afb24808130235d926a6189278fa5274c85289e7d04",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGit-v1.0.1/BigGit-1.0.1-win-x64.zip",
+                   "released":  "2026-12-27"
                },
     "BigGlobe":  {
-                     "version":  "1.0.0",
-                     "zip":  "BigGlobe-1.0.0-win-x64.zip",
-                     "size":  69428516,
-                     "sha256":  "8ed3b54109c88644cfcf782cf683f21ac37409ad7c2840d218c481c3ba96631f",
-                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGlobe-v1.0.0/BigGlobe-1.0.0-win-x64.zip",
-                     "released":  "2026-12-22"
+                     "version":  "1.0.1",
+                     "zip":  "BigGlobe-1.0.1-win-x64.zip",
+                     "size":  69438670,
+                     "sha256":  "3362d9fac3e2dd7d5804fd9a066135440545f98fac388a1a013b1502977d11f6",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGlobe-v1.0.1/BigGlobe-1.0.1-win-x64.zip",
+                     "released":  "2026-12-27"
                  },
     "BigGPSTracking":  {
-                           "version":  "1.0.3",
-                           "zip":  "BigGPSTracking-1.0.3-win-x64.zip",
-                           "size":  75077277,
-                           "sha256":  "c8793ced2f16d6c65bfd69425453bf2e12405fabf212b524f70f1e9e4362eefe",
-                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGPSTracking-v1.0.3/BigGPSTracking-1.0.3-win-x64.zip",
-                           "released":  "2026-12-16"
+                           "version":  "1.0.4",
+                           "zip":  "BigGPSTracking-1.0.4-win-x64.zip",
+                           "size":  75087742,
+                           "sha256":  "4b0ec18abf0da32c39e4e277457f20e0fcd31396a12f026a95fd1aa3fc5c9eaa",
+                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigGPSTracking-v1.0.4/BigGPSTracking-1.0.4-win-x64.zip",
+                           "released":  "2026-12-27"
                        },
     "BigGraph":  {
                      "version":  "1.0.1",
@@ -472,36 +472,36 @@
                         "released":  "2026-12-15"
                     },
     "BigHash":  {
-                    "version":  "1.0.4",
-                    "zip":  "BigHash-1.0.4-win-x64.zip",
-                    "size":  66347399,
-                    "sha256":  "51dd0337110b75ff2cf2982cc998340acb7640f6cd19d89d4de751c10b4604b6",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHash-v1.0.4/BigHash-1.0.4-win-x64.zip",
-                    "released":  "2026-12-15"
+                    "version":  "1.0.5",
+                    "zip":  "BigHash-1.0.5-win-x64.zip",
+                    "size":  66357591,
+                    "sha256":  "354566a7f7b77db6fe43088b651b03112505137723a0871b5944ea264fc18a2c",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHash-v1.0.5/BigHash-1.0.5-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigHex":  {
-                   "version":  "1.0.3",
-                   "zip":  "BigHex-1.0.3-win-x64.zip",
-                   "size":  66331808,
-                   "sha256":  "46d6c9854cfbd52458205fef8a1db43c7a957912c6f7ce1f2dd2236bc21e6825",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHex-v1.0.3/BigHex-1.0.3-win-x64.zip",
-                   "released":  "2026-12-15"
+                   "version":  "1.0.4",
+                   "zip":  "BigHex-1.0.4-win-x64.zip",
+                   "size":  66338903,
+                   "sha256":  "ad35f2b783925420ecf9871b0086f43ed43867b4b9ff7a6320129d7651a3a5dd",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHex-v1.0.4/BigHex-1.0.4-win-x64.zip",
+                   "released":  "2026-12-27"
                },
     "BigHistory":  {
-                       "version":  "1.0.0",
-                       "zip":  "BigHistory-1.0.0-win-x64.zip",
-                       "size":  66409043,
-                       "sha256":  "d849ad62fb6d346a1b678145a26badb1a819806513eb57561b10c13b98f4ddf5",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHistory-v1.0.0/BigHistory-1.0.0-win-x64.zip",
-                       "released":  "2026-12-18"
+                       "version":  "1.0.1",
+                       "zip":  "BigHistory-1.0.1-win-x64.zip",
+                       "size":  66417050,
+                       "sha256":  "baa90f687acf5165f1c1880b9bb870e1d9db6127d9775931efba52638715d7b6",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHistory-v1.0.1/BigHistory-1.0.1-win-x64.zip",
+                       "released":  "2026-12-27"
                    },
     "BigHosts":  {
-                     "version":  "1.0.4",
-                     "zip":  "BigHosts-1.0.4-win-x64.zip",
-                     "size":  66367194,
-                     "sha256":  "c4c7225d547d61c60f21d56bbbe09a65305209785d14b56474cf6b641a540358",
-                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHosts-v1.0.4/BigHosts-1.0.4-win-x64.zip",
-                     "released":  "2026-12-15"
+                     "version":  "1.0.5",
+                     "zip":  "BigHosts-1.0.5-win-x64.zip",
+                     "size":  66372532,
+                     "sha256":  "869ddb01d0f5152562f0b95c3dff6f1b06d5e81dbe2ed64c3c8f5d5721172b36",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigHosts-v1.0.5/BigHosts-1.0.5-win-x64.zip",
+                     "released":  "2026-12-27"
                  },
     "BigHuffman":  {
                        "version":  "1.0.1",
@@ -512,20 +512,20 @@
                        "released":  "2026-12-15"
                    },
     "BigImageConvert":  {
-                            "version":  "1.0.4",
-                            "zip":  "BigImageConvert-1.0.4-win-x64.zip",
-                            "size":  74498151,
-                            "sha256":  "08a0ce335edd8bd468ce3bf890f96a1b4f31582899aefed78d8771ccb4f9a970",
-                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageConvert-v1.0.4/BigImageConvert-1.0.4-win-x64.zip",
-                            "released":  "2026-12-15"
+                            "version":  "1.0.5",
+                            "zip":  "BigImageConvert-1.0.5-win-x64.zip",
+                            "size":  74506489,
+                            "sha256":  "705c0ee536393d5607f1f00325cd6ea0a4c50d60a2de1e6737b4fda2fe22ae9e",
+                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageConvert-v1.0.5/BigImageConvert-1.0.5-win-x64.zip",
+                            "released":  "2026-12-27"
                         },
     "BigImageEdit":  {
-                         "version":  "1.0.6",
-                         "zip":  "BigImageEdit-1.0.6-win-x64.zip",
-                         "size":  66021214,
-                         "sha256":  "79da11aac7278c329fc03a51a154748f59b1ae7ffb097e4d31ba20e4a6c9702b",
-                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageEdit-v1.0.6/BigImageEdit-1.0.6-win-x64.zip",
-                         "released":  "2026-12-23"
+                         "version":  "1.0.7",
+                         "zip":  "BigImageEdit-1.0.7-win-x64.zip",
+                         "size":  66027142,
+                         "sha256":  "98b94eb6b99edbeed8b52f2f1f893edb63aa278b834b6a380e0d2df5925dbb9a",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageEdit-v1.0.7/BigImageEdit-1.0.7-win-x64.zip",
+                         "released":  "2026-12-27"
                      },
     "BigImageView":  {
                          "version":  "1.0.4",
@@ -536,12 +536,12 @@
                          "released":  "2026-12-15"
                      },
     "BigJSON":  {
-                    "version":  "1.0.5",
-                    "zip":  "BigJSON-1.0.5-win-x64.zip",
-                    "size":  73008612,
-                    "sha256":  "a5ce7cb33376cf70316f6aa4249f4609457f17c0f19421590b5c913b12227c1d",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigJSON-v1.0.5/BigJSON-1.0.5-win-x64.zip",
-                    "released":  "2026-12-17"
+                    "version":  "1.0.6",
+                    "zip":  "BigJSON-1.0.6-win-x64.zip",
+                    "size":  73021781,
+                    "sha256":  "578aa5770a8e58d63c1a90338b6a525b455bbfab948a28c29415a4c01c01467d",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigJSON-v1.0.6/BigJSON-1.0.6-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigJWT":  {
                    "version":  "1.0.1",
@@ -568,11 +568,11 @@
                    "released":  "2026-12-15"
                },
     "BigLauncher":  {
-                        "version":  "1.0.12",
-                        "zip":  "BigLauncher-1.0.12-win-x64.zip",
-                        "size":  60271307,
-                        "sha256":  "481da50671a09f3f322cb749368788deefb2f4e6537ad5cfdf5e5914427be593",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLauncher-v1.0.12/BigLauncher-1.0.12-win-x64.zip",
+                        "version":  "1.0.13",
+                        "zip":  "BigLauncher-1.0.13-win-x64.zip",
+                        "size":  60279717,
+                        "sha256":  "6062e75e79cf29bd0747baad3df615339cb178336b4e9ef46233fca4ab71e2c0",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLauncher-v1.0.13/BigLauncher-1.0.13-win-x64.zip",
                         "released":  "2026-12-27"
                     },
     "BigLH":  {
@@ -584,44 +584,44 @@
                   "released":  "2026-12-15"
               },
     "BigLife":  {
-                    "version":  "1.0.2",
-                    "zip":  "BigLife-1.0.2-win-x64.zip",
-                    "size":  66379330,
-                    "sha256":  "50078f37c811b5cd542e24dd984cef9d1dc0d0c0205ee396b0915c19fefebc64",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLife-v1.0.2/BigLife-1.0.2-win-x64.zip",
-                    "released":  "2026-12-15"
+                    "version":  "1.0.3",
+                    "zip":  "BigLife-1.0.3-win-x64.zip",
+                    "size":  66390179,
+                    "sha256":  "21b23344a0dec7450c02c684f201846de454dcaed91da56a29082c6520ec525b",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLife-v1.0.3/BigLife-1.0.3-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigLockingProcess":  {
-                              "version":  "1.0.3",
-                              "zip":  "BigLockingProcess-1.0.3-win-x64.zip",
-                              "size":  66355882,
-                              "sha256":  "78e84c33c6e0ed24f9aeafe0c088231e051c92278ac57f280273788d5a924194",
-                              "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLockingProcess-v1.0.3/BigLockingProcess-1.0.3-win-x64.zip",
-                              "released":  "2026-12-15"
+                              "version":  "1.0.4",
+                              "zip":  "BigLockingProcess-1.0.4-win-x64.zip",
+                              "size":  66365075,
+                              "sha256":  "4005e259c7c7000f8ccec801f2ee040a011917814d26647653b71d17f897f066",
+                              "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLockingProcess-v1.0.4/BigLockingProcess-1.0.4-win-x64.zip",
+                              "released":  "2026-12-27"
                           },
     "BigLog":  {
-                   "version":  "1.0.4",
-                   "zip":  "BigLog-1.0.4-win-x64.zip",
-                   "size":  66282592,
-                   "sha256":  "76432f41522b642504efb551de184f3c83feec3ccaee9e3a5cfa23f4f5ba6f2b",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLog-v1.0.4/BigLog-1.0.4-win-x64.zip",
-                   "released":  "2026-12-15"
+                   "version":  "1.0.5",
+                   "zip":  "BigLog-1.0.5-win-x64.zip",
+                   "size":  66291176,
+                   "sha256":  "ef9445bb6d55b21b9612a99ca9d64b5881ec86d5902c6a169b9e36d4ab8e8681",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLog-v1.0.5/BigLog-1.0.5-win-x64.zip",
+                   "released":  "2026-12-27"
                },
     "BigMapEdit":  {
-                       "version":  "1.0.0",
-                       "zip":  "BigMapEdit-1.0.0-win-x64.zip",
-                       "size":  75158134,
-                       "sha256":  "8e586a37b770da8a4c1e811bac9faca40f965f0654ca8e3985da019500cddcc5",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMapEdit-v1.0.0/BigMapEdit-1.0.0-win-x64.zip",
-                       "released":  "2026-12-16"
+                       "version":  "1.0.1",
+                       "zip":  "BigMapEdit-1.0.1-win-x64.zip",
+                       "size":  75167147,
+                       "sha256":  "acafd455dc2a5b697662e445bd9c837ca12beba830e307704bd22eb5867b733c",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMapEdit-v1.0.1/BigMapEdit-1.0.1-win-x64.zip",
+                       "released":  "2026-12-27"
                    },
     "BigMarkdown":  {
-                        "version":  "1.0.4",
-                        "zip":  "BigMarkdown-1.0.4-win-x64.zip",
-                        "size":  71522006,
-                        "sha256":  "f3b891e1eae5fa06f4c06bb62244e9cd80927a9678aa971f38f3ecf00740aa29",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMarkdown-v1.0.4/BigMarkdown-1.0.4-win-x64.zip",
-                        "released":  "2026-12-15"
+                        "version":  "1.0.5",
+                        "zip":  "BigMarkdown-1.0.5-win-x64.zip",
+                        "size":  71527434,
+                        "sha256":  "b5e578bd708a5b2d106aef8d1a6049931cea1092bbd47ad84124a6fe21fe3733",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMarkdown-v1.0.5/BigMarkdown-1.0.5-win-x64.zip",
+                        "released":  "2026-12-27"
                     },
     "BigMaze":  {
                     "version":  "1.0.1",
@@ -632,36 +632,36 @@
                     "released":  "2026-12-15"
                 },
     "BigMCP":  {
-                   "version":  "1.0.0",
-                   "zip":  "BigMCP-1.0.0-win-x64.zip",
-                   "size":  67292337,
-                   "sha256":  "978350fdc9a21f36c19aa98d19107b85c1cf89759fe9a77eeb3a4d40e39dcc4c",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMCP-v1.0.0/BigMCP-1.0.0-win-x64.zip",
-                   "released":  "2026-12-18"
+                   "version":  "1.0.1",
+                   "zip":  "BigMCP-1.0.1-win-x64.zip",
+                   "size":  67301702,
+                   "sha256":  "ae2c292c49ee3c01f14679f9c9d09d3aef7b26b953656c3214869bf390cd9cba",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMCP-v1.0.1/BigMCP-1.0.1-win-x64.zip",
+                   "released":  "2026-12-27"
                },
     "BigMEMO":  {
-                    "version":  "1.0.2",
-                    "zip":  "BigMEMO-1.0.2-win-x64.zip",
-                    "size":  58204261,
-                    "sha256":  "af2eca7af7f015ed7d555e876d355393dfb0215bde7ef680315d66602503bc06",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMEMO-v1.0.2/BigMEMO-1.0.2-win-x64.zip",
-                    "released":  "2026-12-15"
+                    "version":  "1.0.3",
+                    "zip":  "BigMEMO-1.0.3-win-x64.zip",
+                    "size":  58211475,
+                    "sha256":  "ed4c7afa61382afea0f2cc6ffa39bc51261487b44797f0d69f52c371278f3d49",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMEMO-v1.0.3/BigMEMO-1.0.3-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigMermaid":  {
-                       "version":  "1.0.4",
-                       "zip":  "BigMermaid-1.0.4-win-x64.zip",
-                       "size":  71288409,
-                       "sha256":  "39beab6b953eabfeedd853bb95b87c38d39b8b0a2f1cb1820ec5ce4654f7927e",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMermaid-v1.0.4/BigMermaid-1.0.4-win-x64.zip",
-                       "released":  "2026-12-15"
+                       "version":  "1.0.5",
+                       "zip":  "BigMermaid-1.0.5-win-x64.zip",
+                       "size":  71293344,
+                       "sha256":  "2420ee400f8a665cd0172d24ccede5bd1c3691309a70dafab6a987ca170d27c6",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMermaid-v1.0.5/BigMermaid-1.0.5-win-x64.zip",
+                       "released":  "2026-12-27"
                    },
     "BigMIDI":  {
-                    "version":  "1.0.0",
-                    "zip":  "BigMIDI-1.0.0-win-x64.zip",
-                    "size":  66766327,
-                    "sha256":  "7adac7afa1316ca45678af1d021ac2ce900df53125e864850670f966dc344bba",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMIDI-v1.0.0/BigMIDI-1.0.0-win-x64.zip",
-                    "released":  "2026-12-22"
+                    "version":  "1.0.1",
+                    "zip":  "BigMIDI-1.0.1-win-x64.zip",
+                    "size":  66775876,
+                    "sha256":  "e1ef12bfec472ce6554309ccfac0949c55e50b9c77ff6a041de60ed6ccc56684",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMIDI-v1.0.1/BigMIDI-1.0.1-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigMigration":  {
                          "version":  "1.0.1",
@@ -672,28 +672,28 @@
                          "released":  "2026-12-15"
                      },
     "BigMindMap":  {
-                       "version":  "1.0.4",
-                       "zip":  "BigMindMap-1.0.4-win-x64.zip",
-                       "size":  57095015,
-                       "sha256":  "665219068d74d6fde4e740c64d7cf62c892a4834e43c8ff7acef40402cf8d8e1",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMindMap-v1.0.4/BigMindMap-1.0.4-win-x64.zip",
-                       "released":  "2026-12-15"
+                       "version":  "1.0.5",
+                       "zip":  "BigMindMap-1.0.5-win-x64.zip",
+                       "size":  57101938,
+                       "sha256":  "48540dc2a406f3f86e35bef5c9c09da8c777fff77d2d2e45143e1e1f144af69e",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMindMap-v1.0.5/BigMindMap-1.0.5-win-x64.zip",
+                       "released":  "2026-12-27"
                    },
     "BigNeural":  {
-                      "version":  "1.0.2",
-                      "zip":  "BigNeural-1.0.2-win-x64.zip",
-                      "size":  66432799,
-                      "sha256":  "bc2182c58dc7c932e6b1688d0de319cf83100ff578ce680199ae820db65a63c2",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigNeural-v1.0.2/BigNeural-1.0.2-win-x64.zip",
-                      "released":  "2026-12-15"
+                      "version":  "1.0.3",
+                      "zip":  "BigNeural-1.0.3-win-x64.zip",
+                      "size":  66440632,
+                      "sha256":  "ced000e82058549d2f18548ef04c0fd31258b38fd41c320f2e4f7b2699b38376",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigNeural-v1.0.3/BigNeural-1.0.3-win-x64.zip",
+                      "released":  "2026-12-27"
                   },
     "BigOCR":  {
-                   "version":  "1.0.4",
-                   "zip":  "BigOCR-1.0.4-win-x64.zip",
-                   "size":  238943073,
-                   "sha256":  "495704c20a89af3a34cdb0fd7d2a64be4272602b5efbae007ea8797c3d100f19",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigOCR-v1.0.4/BigOCR-1.0.4-win-x64.zip",
-                   "released":  "2026-12-15"
+                   "version":  "1.0.5",
+                   "zip":  "BigOCR-1.0.5-win-x64.zip",
+                   "size":  238951396,
+                   "sha256":  "eddda133e36788f02ec9a3d6aa863a7bff7b1f852fb364cdfd431d834299e734",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigOCR-v1.0.5/BigOCR-1.0.5-win-x64.zip",
+                   "released":  "2026-12-27"
                },
     "BigOpenCode":  {
                         "version":  "1.0.2",
@@ -704,12 +704,12 @@
                         "released":  "2026-12-15"
                     },
     "BigOrca":  {
-                    "version":  "1.0.0",
-                    "zip":  "BigOrca-1.0.0-win-x64.zip",
-                    "size":  178890798,
-                    "sha256":  "a6c6aeb37d3a6707f47f8678336a9a1c423cbeb004a6e6c7c3cf434d516ee48a",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigOrca-v1.0.0/BigOrca-1.0.0-win-x64.zip",
-                    "released":  "2026-12-22"
+                    "version":  "1.0.1",
+                    "zip":  "BigOrca-1.0.1-win-x64.zip",
+                    "size":  178894900,
+                    "sha256":  "5e1bc9c1fa89cee1a2c5ae2eea4bb7df09d31936006099b853f521493436e37c",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigOrca-v1.0.1/BigOrca-1.0.1-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigOTP":  {
                    "version":  "1.0.1",
@@ -720,36 +720,36 @@
                    "released":  "2026-12-15"
                },
     "BigPacket":  {
-                      "version":  "1.0.4",
-                      "zip":  "BigPacket-1.0.4-win-x64.zip",
-                      "size":  62365453,
-                      "sha256":  "f614c29472cbcca8f0f3c81168972c7edcbed0aa3fe1ecf5ccce263b7adbf2e1",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPacket-v1.0.4/BigPacket-1.0.4-win-x64.zip",
-                      "released":  "2026-12-15"
+                      "version":  "1.0.5",
+                      "zip":  "BigPacket-1.0.5-win-x64.zip",
+                      "size":  62371939,
+                      "sha256":  "e27c4b368acf01baa32af1afc4198a23d89f5a1875a48e1604868125957ad04b",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPacket-v1.0.5/BigPacket-1.0.5-win-x64.zip",
+                      "released":  "2026-12-27"
                   },
     "BigPainter":  {
-                       "version":  "1.0.0",
-                       "zip":  "BigPainter-1.0.0-win-x64.zip",
-                       "size":  60953935,
-                       "sha256":  "7c47f6fdc6ab96e1d595231313944b920694e52eec99c03b40f7a025db66cc2e",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPainter-v1.0.0/BigPainter-1.0.0-win-x64.zip",
-                       "released":  "2026-12-23"
+                       "version":  "1.0.1",
+                       "zip":  "BigPainter-1.0.1-win-x64.zip",
+                       "size":  60965441,
+                       "sha256":  "b5444b2c98d98a2e7b24a99e975711e2c8d3a24fe3a4b4dc4dda488cd969322d",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPainter-v1.0.1/BigPainter-1.0.1-win-x64.zip",
+                       "released":  "2026-12-27"
                    },
     "BigPDF":  {
-                   "version":  "1.0.4",
-                   "zip":  "BigPDF-1.0.4-win-x64.zip",
-                   "size":  71091588,
-                   "sha256":  "2313efb61d20451a9be4e139042f3129fdee66709be0eff571e8d4f829e82fd0",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPDF-v1.0.4/BigPDF-1.0.4-win-x64.zip",
-                   "released":  "2026-12-15"
+                   "version":  "1.0.5",
+                   "zip":  "BigPDF-1.0.5-win-x64.zip",
+                   "size":  71097876,
+                   "sha256":  "846cd886391bcbc1c11a8c68d920d5d5c7d1cb3275ccf1bf3dd6f70421169a1f",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPDF-v1.0.5/BigPDF-1.0.5-win-x64.zip",
+                   "released":  "2026-12-27"
                },
     "BigPE":  {
-                  "version":  "1.0.0",
-                  "zip":  "BigPE-1.0.0-win-x64.zip",
-                  "size":  66361210,
-                  "sha256":  "0f442927b0350584ba01d54ddcb8130ceada315c94157c2159a01b91cb753d18",
-                  "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPE-v1.0.0/BigPE-1.0.0-win-x64.zip",
-                  "released":  "2026-12-17"
+                  "version":  "1.0.1",
+                  "zip":  "BigPE-1.0.1-win-x64.zip",
+                  "size":  66369035,
+                  "sha256":  "1b31a05373266dd03a71408b325df209f6a0b93f630503e2fc86ebdd948805ee",
+                  "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPE-v1.0.1/BigPE-1.0.1-win-x64.zip",
+                  "released":  "2026-12-27"
               },
     "BigPiano":  {
                      "version":  "1.0.1",
@@ -760,20 +760,20 @@
                      "released":  "2026-12-15"
                  },
     "BigPing":  {
-                    "version":  "1.0.4",
-                    "zip":  "BigPing-1.0.4-win-x64.zip",
-                    "size":  66329049,
-                    "sha256":  "a7c5ccc19523d3a87d59b55c678372598f7c28cdf10ce29664d8a3a64574eac4",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPing-v1.0.4/BigPing-1.0.4-win-x64.zip",
-                    "released":  "2026-12-15"
+                    "version":  "1.0.5",
+                    "zip":  "BigPing-1.0.5-win-x64.zip",
+                    "size":  66335333,
+                    "sha256":  "2def06f9fc3eadb83db94dc2f15d921f04759b20e939bbc07e6d6ff623066841",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPing-v1.0.5/BigPing-1.0.5-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigPlayer":  {
-                      "version":  "1.0.4",
-                      "zip":  "BigPlayer-1.0.4-win-x64.zip",
-                      "size":  107215374,
-                      "sha256":  "5540d4b8a574576329fea2e4a764114c587246e9b53f48fc14a486ba059300be",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPlayer-v1.0.4/BigPlayer-1.0.4-win-x64.zip",
-                      "released":  "2026-12-16"
+                      "version":  "1.0.5",
+                      "zip":  "BigPlayer-1.0.5-win-x64.zip",
+                      "size":  107221934,
+                      "sha256":  "7bacf5d56f3e3de6efa16099d556d5bb3d00e65d92ccc7f34731978eb200649a",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPlayer-v1.0.5/BigPlayer-1.0.5-win-x64.zip",
+                      "released":  "2026-12-27"
                   },
     "BigPort":  {
                     "version":  "1.0.1",
@@ -800,12 +800,12 @@
                        "released":  "2026-12-15"
                    },
     "BigPuzzle":  {
-                      "version":  "1.0.0",
-                      "zip":  "BigPuzzle-1.0.0-win-x64.zip",
-                      "size":  60962487,
-                      "sha256":  "0c6e56f49b3f0f9cdda526bb7ce99a10e1e650c2a5b582d8fc091e0493f6b096",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPuzzle-v1.0.0/BigPuzzle-1.0.0-win-x64.zip",
-                      "released":  "2026-12-22"
+                      "version":  "1.0.1",
+                      "zip":  "BigPuzzle-1.0.1-win-x64.zip",
+                      "size":  60969306,
+                      "sha256":  "f81c34698f637a45087ee2b3aa4757fbc607b7937ea550e0d9fcf37ca3735e95",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPuzzle-v1.0.1/BigPuzzle-1.0.1-win-x64.zip",
+                      "released":  "2026-12-27"
                   },
     "BigQR":  {
                   "version":  "1.0.1",
@@ -840,12 +840,12 @@
                       "released":  "2026-12-15"
                   },
     "BigRecover":  {
-                       "version":  "1.0.3",
-                       "zip":  "BigRecover-1.0.3-win-x64.zip",
-                       "size":  66373641,
-                       "sha256":  "380ef124c8d5729316e8f23ef466ea85c2f84750f5e60f35e9519da923084d7a",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRecover-v1.0.3/BigRecover-1.0.3-win-x64.zip",
-                       "released":  "2026-12-16"
+                       "version":  "1.0.4",
+                       "zip":  "BigRecover-1.0.4-win-x64.zip",
+                       "size":  66382454,
+                       "sha256":  "60a2556c665ed89964d0080008e5af6793fa05c473d1a1d985a074bbf2bb39e4",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRecover-v1.0.4/BigRecover-1.0.4-win-x64.zip",
+                       "released":  "2026-12-27"
                    },
     "BigRegex":  {
                      "version":  "1.0.1",
@@ -856,12 +856,12 @@
                      "released":  "2026-12-15"
                  },
     "BigRegistry":  {
-                        "version":  "1.0.4",
-                        "zip":  "BigRegistry-1.0.4-win-x64.zip",
-                        "size":  66338457,
-                        "sha256":  "0db652c938db3a26c37381e7171f2e4ad436eb71a39779235005ae460baa5776",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRegistry-v1.0.4/BigRegistry-1.0.4-win-x64.zip",
-                        "released":  "2026-12-16"
+                        "version":  "1.0.5",
+                        "zip":  "BigRegistry-1.0.5-win-x64.zip",
+                        "size":  66348799,
+                        "sha256":  "31b16c0f24ec8ad6e4fd31e6659068a438b5cfe430e59436d9259f58eb738a9a",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRegistry-v1.0.5/BigRegistry-1.0.5-win-x64.zip",
+                        "released":  "2026-12-27"
                     },
     "BigRemote":  {
                       "version":  "1.0.0",
@@ -872,36 +872,36 @@
                       "released":  "2026-11-18"
                   },
     "BigRename":  {
-                      "version":  "1.0.4",
-                      "zip":  "BigRename-1.0.4-win-x64.zip",
-                      "size":  66638706,
-                      "sha256":  "fa472bbaf5a227cc72a962f71875386270e7c72b7a03077d5e6ecdf71786cc15",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRename-v1.0.4/BigRename-1.0.4-win-x64.zip",
-                      "released":  "2026-12-16"
+                      "version":  "1.0.5",
+                      "zip":  "BigRename-1.0.5-win-x64.zip",
+                      "size":  66647798,
+                      "sha256":  "709963bfc99ce60b9d0cf6a6dca71a5e3f4789520314c4e38b121583d986479d",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRename-v1.0.5/BigRename-1.0.5-win-x64.zip",
+                      "released":  "2026-12-27"
                   },
     "BigS3":  {
-                  "version":  "1.0.5",
-                  "zip":  "BigS3-1.0.5-win-x64.zip",
-                  "size":  57837461,
-                  "sha256":  "4081a13cc9404dbafabe85073e1e7c9f3a5081d646e507de0359cc74c9391ebb",
-                  "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigS3-v1.0.5/BigS3-1.0.5-win-x64.zip",
-                  "released":  "2026-12-16"
+                  "version":  "1.0.6",
+                  "zip":  "BigS3-1.0.6-win-x64.zip",
+                  "size":  57844048,
+                  "sha256":  "e593ef3e743a6c6d591013fa55b2e6e82c6b62cb8eb370b62d70412d42205d1f",
+                  "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigS3-v1.0.6/BigS3-1.0.6-win-x64.zip",
+                  "released":  "2026-12-27"
               },
     "BigScraping":  {
-                        "version":  "1.0.4",
-                        "zip":  "BigScraping-1.0.4-win-x64.zip",
-                        "size":  67370034,
-                        "sha256":  "befaf1c33b73e114765537845be19ba1ee10b755025ccac6c78d27ced05da754",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigScraping-v1.0.4/BigScraping-1.0.4-win-x64.zip",
-                        "released":  "2026-12-16"
+                        "version":  "1.0.5",
+                        "zip":  "BigScraping-1.0.5-win-x64.zip",
+                        "size":  67377448,
+                        "sha256":  "fb1e0ce35b3c821e537e3885f4a374433491f99dfd103432fc4f3689d4d5cd76",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigScraping-v1.0.5/BigScraping-1.0.5-win-x64.zip",
+                        "released":  "2026-12-27"
                     },
     "BigScribe":  {
-                      "version":  "1.0.4",
-                      "zip":  "BigScribe-1.0.4-win-x64.zip",
-                      "size":  278187827,
-                      "sha256":  "da78ae34657e318ef4f9ef4f386a19c5171e426964364705846dee29b8a1bb3d",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigScribe-v1.0.4/BigScribe-1.0.4-win-x64.zip",
-                      "released":  "2026-12-16"
+                      "version":  "1.0.5",
+                      "zip":  "BigScribe-1.0.5-win-x64.zip",
+                      "size":  278209435,
+                      "sha256":  "2e4d1c8d1e334867af3dd32a0f94da9cda82eacbfba604cb0a7272fe8e479d95",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigScribe-v1.0.5/BigScribe-1.0.5-win-x64.zip",
+                      "released":  "2026-12-27"
                   },
     "BigSearch":  {
                       "version":  "1.0.1",
@@ -912,36 +912,36 @@
                       "released":  "2026-12-15"
                   },
     "BigSequenceDiagram":  {
-                               "version":  "1.0.3",
-                               "zip":  "BigSequenceDiagram-1.0.3-win-x64.zip",
-                               "size":  68000318,
-                               "sha256":  "1a4182457b7aaa1beaa5c20af1115b0e35a7578bd63210e67bd2def693a7624c",
-                               "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSequenceDiagram-v1.0.3/BigSequenceDiagram-1.0.3-win-x64.zip",
-                               "released":  "2026-12-16"
+                               "version":  "1.0.4",
+                               "zip":  "BigSequenceDiagram-1.0.4-win-x64.zip",
+                               "size":  68007489,
+                               "sha256":  "703734a831b718790e9e1a396e7ea5cc4eb549ce9b3157817894b1aedcb6aabc",
+                               "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSequenceDiagram-v1.0.4/BigSequenceDiagram-1.0.4-win-x64.zip",
+                               "released":  "2026-12-27"
                            },
     "BigService":  {
-                       "version":  "1.0.2",
-                       "zip":  "BigService-1.0.2-win-x64.zip",
-                       "size":  66363419,
-                       "sha256":  "39be55ca7bf7feb211424b7de9f4fe78744cd91b8cd768c292ed562649b44b45",
-                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigService-v1.0.2/BigService-1.0.2-win-x64.zip",
-                       "released":  "2026-12-16"
+                       "version":  "1.0.3",
+                       "zip":  "BigService-1.0.3-win-x64.zip",
+                       "size":  66370897,
+                       "sha256":  "e525b16efa9ac174082e4078f389362ca4852995c673986e19ef3ad1889eeaea",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigService-v1.0.3/BigService-1.0.3-win-x64.zip",
+                       "released":  "2026-12-27"
                    },
     "BigSnap":  {
-                    "version":  "1.0.2",
-                    "zip":  "BigSnap-1.0.2-win-x64.zip",
-                    "size":  71393922,
-                    "sha256":  "a82a28d2384cb00f0df88039c5492dfe7259a45420a7b92ed88ae0f56ae5085b",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSnap-v1.0.2/BigSnap-1.0.2-win-x64.zip",
-                    "released":  "2026-12-16"
+                    "version":  "1.0.3",
+                    "zip":  "BigSnap-1.0.3-win-x64.zip",
+                    "size":  71401564,
+                    "sha256":  "05cb99e39c3a90149bf9a532a53af185149c20fa17c304731388543f54b695e6",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSnap-v1.0.3/BigSnap-1.0.3-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigSocket":  {
-                      "version":  "1.0.0",
-                      "zip":  "BigSocket-1.0.0-win-x64.zip",
-                      "size":  66344666,
-                      "sha256":  "2204d5640200a068c72054399c82624c91b8e7d88c40e0a086d1b10529f52545",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSocket-v1.0.0/BigSocket-1.0.0-win-x64.zip",
-                      "released":  "2026-12-17"
+                      "version":  "1.0.1",
+                      "zip":  "BigSocket-1.0.1-win-x64.zip",
+                      "size":  66351235,
+                      "sha256":  "364f216945956b67697e944a245f5425f24da40a97051dd8e59f83f05743d191",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSocket-v1.0.1/BigSocket-1.0.1-win-x64.zip",
+                      "released":  "2026-12-27"
                   },
     "BigSort":  {
                     "version":  "1.0.1",
@@ -960,12 +960,12 @@
                    "released":  "2026-12-15"
                },
     "BigSQLite":  {
-                      "version":  "1.0.4",
-                      "zip":  "BigSQLite-1.0.4-win-x64.zip",
-                      "size":  72181232,
-                      "sha256":  "064799aa7b3bd464576df1c00221015312f0f44fc9e46a0af87faf7886e03c1c",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSQLite-v1.0.4/BigSQLite-1.0.4-win-x64.zip",
-                      "released":  "2026-12-16"
+                      "version":  "1.0.5",
+                      "zip":  "BigSQLite-1.0.5-win-x64.zip",
+                      "size":  72187704,
+                      "sha256":  "ec536e3349d6ea258e9f371470dc73071e199ecbd6f09a118b6b63ced288bfe0",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSQLite-v1.0.5/BigSQLite-1.0.5-win-x64.zip",
+                      "released":  "2026-12-27"
                   },
     "BigSSH":  {
                    "version":  "1.0.1",
@@ -984,20 +984,20 @@
                        "released":  "2026-12-15"
                    },
     "BigSteganography":  {
-                             "version":  "1.0.3",
-                             "zip":  "BigSteganography-1.0.3-win-x64.zip",
-                             "size":  60271264,
-                             "sha256":  "2832f1d98d5705655c211710e339fe78b6d8f1ba6b848a5347329b5aa3a6f060",
-                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSteganography-v1.0.3/BigSteganography-1.0.3-win-x64.zip",
-                             "released":  "2026-12-16"
+                             "version":  "1.0.4",
+                             "zip":  "BigSteganography-1.0.4-win-x64.zip",
+                             "size":  60278537,
+                             "sha256":  "5e581bf08333e34974349a3843c60e03707e450cef961e03532b2d922873d806",
+                             "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSteganography-v1.0.4/BigSteganography-1.0.4-win-x64.zip",
+                             "released":  "2026-12-27"
                          },
     "BigStereogram":  {
-                          "version":  "1.0.3",
-                          "zip":  "BigStereogram-1.0.3-win-x64.zip",
-                          "size":  60340944,
-                          "sha256":  "57ba029868879a806ab49403a5e09a17172d0ab0063a00750899ed65d6282305",
-                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigStereogram-v1.0.3/BigStereogram-1.0.3-win-x64.zip",
-                          "released":  "2026-12-16"
+                          "version":  "1.0.4",
+                          "zip":  "BigStereogram-1.0.4-win-x64.zip",
+                          "size":  60348309,
+                          "sha256":  "090b974708ffc7251322c707fd86599494ca4c70013756f9c618bcdcad0345f9",
+                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigStereogram-v1.0.4/BigStereogram-1.0.4-win-x64.zip",
+                          "released":  "2026-12-27"
                       },
     "BigStock":  {
                      "version":  "1.0.1",
@@ -1008,28 +1008,28 @@
                      "released":  "2026-12-15"
                  },
     "BigSubtitle":  {
-                        "version":  "1.0.4",
-                        "zip":  "BigSubtitle-1.0.4-win-x64.zip",
-                        "size":  113373185,
-                        "sha256":  "9ba0ba99f2c1706a63ad5cb3a24c2a546e2a78fdadc4c38124cc9cba5deb7091",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSubtitle-v1.0.4/BigSubtitle-1.0.4-win-x64.zip",
-                        "released":  "2026-12-16"
+                        "version":  "1.0.5",
+                        "zip":  "BigSubtitle-1.0.5-win-x64.zip",
+                        "size":  113379337,
+                        "sha256":  "59332f27d67254a2d2bc1157ba07c5587ee21ad2937a74267aa91bfd87bf07d2",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSubtitle-v1.0.5/BigSubtitle-1.0.5-win-x64.zip",
+                        "released":  "2026-12-27"
                     },
     "BigSystem":  {
-                      "version":  "1.0.2",
-                      "zip":  "BigSystem-1.0.2-win-x64.zip",
-                      "size":  61096618,
-                      "sha256":  "8a5caa283f8e8c7dfedddfef4b9bfdf043ffb42b75d56ae6eae36d3911d6d68b",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSystem-v1.0.2/BigSystem-1.0.2-win-x64.zip",
-                      "released":  "2026-12-16"
+                      "version":  "1.0.3",
+                      "zip":  "BigSystem-1.0.3-win-x64.zip",
+                      "size":  61105738,
+                      "sha256":  "09b3917f26893539bbe55d3e815c90a884f39c1e7e466dea8ec755a462123d6f",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSystem-v1.0.3/BigSystem-1.0.3-win-x64.zip",
+                      "released":  "2026-12-27"
                   },
     "BigTag":  {
-                   "version":  "1.0.0",
-                   "zip":  "BigTag-1.0.0-win-x64.zip",
-                   "size":  66785893,
-                   "sha256":  "80f30c03a35c6ca5851d28ad82484460cd71f93afda5f9aeb3efe6e551e6e140",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTag-v1.0.0/BigTag-1.0.0-win-x64.zip",
-                   "released":  "2026-12-17"
+                   "version":  "1.0.1",
+                   "zip":  "BigTag-1.0.1-win-x64.zip",
+                   "size":  66792404,
+                   "sha256":  "82a7fff2ecedb6a5d808448e4d6842a32063df73901f34d5785bd303be82b837",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTag-v1.0.1/BigTag-1.0.1-win-x64.zip",
+                   "released":  "2026-12-27"
                },
     "BigTextReader":  {
                           "version":  "1.0.1",
@@ -1040,12 +1040,12 @@
                           "released":  "2026-12-15"
                       },
     "BigTimeTrack":  {
-                         "version":  "1.0.0",
-                         "zip":  "BigTimeTrack-1.0.0-win-x64.zip",
-                         "size":  72629200,
-                         "sha256":  "ef3f3b18fcd67c47644b30ccef2946b17d1a4ff6e6d32c880cd5b9beba55e620",
-                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTimeTrack-v1.0.0/BigTimeTrack-1.0.0-win-x64.zip",
-                         "released":  "2026-12-22"
+                         "version":  "1.0.1",
+                         "zip":  "BigTimeTrack-1.0.1-win-x64.zip",
+                         "size":  72635826,
+                         "sha256":  "0e2c29798917bbd8026166e90101f5cade155b248cb9f2fb32d99c4fd2bf02d5",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTimeTrack-v1.0.1/BigTimeTrack-1.0.1-win-x64.zip",
+                         "released":  "2026-12-27"
                      },
     "BigTop":  {
                    "version":  "1.0.1",
@@ -1056,44 +1056,44 @@
                    "released":  "2026-12-15"
                },
     "BigTrace":  {
-                     "version":  "1.0.4",
-                     "zip":  "BigTrace-1.0.4-win-x64.zip",
-                     "size":  66661263,
-                     "sha256":  "5953a68c6da85da2165e2771f875fafef4e70405a6e756a602f0d1d3edf3c2fb",
-                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTrace-v1.0.4/BigTrace-1.0.4-win-x64.zip",
-                     "released":  "2026-12-16"
+                     "version":  "1.0.5",
+                     "zip":  "BigTrace-1.0.5-win-x64.zip",
+                     "size":  66669460,
+                     "sha256":  "613533a19d4794500dd8184250a17e9cf3a4f72cb42ba2229ad185ed32191c97",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTrace-v1.0.5/BigTrace-1.0.5-win-x64.zip",
+                     "released":  "2026-12-27"
                  },
     "BigTrain":  {
-                     "version":  "1.0.0",
-                     "zip":  "BigTrain-1.0.0-win-x64.zip",
-                     "size":  60857973,
-                     "sha256":  "bfc483b8264dac925ec78f133a35709c98dcd10c6f7cef7415608a1b6176a640",
-                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTrain-v1.0.0/BigTrain-1.0.0-win-x64.zip",
-                     "released":  "2026-12-24"
+                     "version":  "1.0.1",
+                     "zip":  "BigTrain-1.0.1-win-x64.zip",
+                     "size":  60865755,
+                     "sha256":  "676ec7cca580cdb6432ab84838ae4bd7be025ddd7fa7e9c53f7367460ba19931",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTrain-v1.0.1/BigTrain-1.0.1-win-x64.zip",
+                     "released":  "2026-12-27"
                  },
     "BigUninstall":  {
-                         "version":  "1.0.3",
-                         "zip":  "BigUninstall-1.0.3-win-x64.zip",
-                         "size":  66333095,
-                         "sha256":  "9f3a1957ca5b61999611b730f073d90bfc3ecfde7af931af3c51aaa643692819",
-                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigUninstall-v1.0.3/BigUninstall-1.0.3-win-x64.zip",
-                         "released":  "2026-12-16"
+                         "version":  "1.0.4",
+                         "zip":  "BigUninstall-1.0.4-win-x64.zip",
+                         "size":  66340593,
+                         "sha256":  "65696388c3dc1e824a3d7c3afc2030d9acce37f7de05db11ed702899cab2c38d",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigUninstall-v1.0.4/BigUninstall-1.0.4-win-x64.zip",
+                         "released":  "2026-12-27"
                      },
     "BigVideo":  {
-                     "version":  "1.0.4",
-                     "zip":  "BigVideo-1.0.4-win-x64.zip",
-                     "size":  135842490,
-                     "sha256":  "7f3deb2b71d8aee2aee05ef2e23bb3a3e7aea136948282349e6539693e67501b",
-                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigVideo-v1.0.4/BigVideo-1.0.4-win-x64.zip",
-                     "released":  "2026-12-16"
+                     "version":  "1.0.5",
+                     "zip":  "BigVideo-1.0.5-win-x64.zip",
+                     "size":  135848828,
+                     "sha256":  "58a2bb4179f715307a5a96913af630ecb740b25437dc87b801403eda390789bd",
+                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigVideo-v1.0.5/BigVideo-1.0.5-win-x64.zip",
+                     "released":  "2026-12-27"
                  },
     "BigVideoStream":  {
-                           "version":  "1.0.4",
-                           "zip":  "BigVideoStream-1.0.4-win-x64.zip",
-                           "size":  305077231,
-                           "sha256":  "997e117987e3228e99824bfabdc6a4fe7508f5566a690b76e55fe254ef39e015",
-                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigVideoStream-v1.0.4/BigVideoStream-1.0.4-win-x64.zip",
-                           "released":  "2026-12-16"
+                           "version":  "1.0.5",
+                           "zip":  "BigVideoStream-1.0.5-win-x64.zip",
+                           "size":  305111727,
+                           "sha256":  "cd4da9a3fca54cf2b5ac734004b5a190ea2c070a213e25d9feede0621385ffba",
+                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigVideoStream-v1.0.5/BigVideoStream-1.0.5-win-x64.zip",
+                           "released":  "2026-12-27"
                        },
     "BigView":  {
                     "version":  "1.0.0",
@@ -1104,12 +1104,12 @@
                     "released":  "2026-11-18"
                 },
     "BigVirtualFile":  {
-                           "version":  "1.0.0",
-                           "zip":  "BigVirtualFile-1.0.0-win-x64.zip",
-                           "size":  66383269,
-                           "sha256":  "7dde2eb75b34085ebba51403cc873f820b1e5d2c9e79bc1d4b9b3c82a52f0128",
-                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigVirtualFile-v1.0.0/BigVirtualFile-1.0.0-win-x64.zip",
-                           "released":  "2026-12-24"
+                           "version":  "1.0.1",
+                           "zip":  "BigVirtualFile-1.0.1-win-x64.zip",
+                           "size":  66393481,
+                           "sha256":  "7d84cd6d4c4d7858096d6592250892fc7178a91bb655ba5162e4de777b274524",
+                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigVirtualFile-v1.0.1/BigVirtualFile-1.0.1-win-x64.zip",
+                           "released":  "2026-12-27"
                        },
     "BigVolume":  {
                       "version":  "1.0.1",
@@ -1128,12 +1128,12 @@
                      "released":  "2026-11-28"
                  },
     "BigWave":  {
-                    "version":  "1.0.4",
-                    "zip":  "BigWave-1.0.4-win-x64.zip",
-                    "size":  110203927,
-                    "sha256":  "56c178016c97c03c29450e9f0460ac0f3f9dac5325ea7251e7d4d36327c3da87",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWave-v1.0.4/BigWave-1.0.4-win-x64.zip",
-                    "released":  "2026-12-16"
+                    "version":  "1.0.5",
+                    "zip":  "BigWave-1.0.5-win-x64.zip",
+                    "size":  110212312,
+                    "sha256":  "28923b81b80b6ee941585a8672ffab299c85b965f141ca4b262df41e5d8a279d",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWave-v1.0.5/BigWave-1.0.5-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigWeather":  {
                        "version":  "1.0.1",
@@ -1160,12 +1160,12 @@
                     "released":  "2026-12-15"
                 },
     "BigWordNote":  {
-                        "version":  "1.0.1",
-                        "zip":  "BigWordNote-1.0.1-win-x64.zip",
-                        "size":  66574049,
-                        "sha256":  "5d9c77dc26d1b68ee128d5a5d34c0fe507d809d84f117450a275c6ec7ad3a8b9",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWordNote-v1.0.1/BigWordNote-1.0.1-win-x64.zip",
-                        "released":  "2026-12-18"
+                        "version":  "1.0.2",
+                        "zip":  "BigWordNote-1.0.2-win-x64.zip",
+                        "size":  66582304,
+                        "sha256":  "fbe4f200fdff7b76af94d0614518f827fa9f08da8d49ca4447419d7b3fda5143",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigWordNote-v1.0.2/BigWordNote-1.0.2-win-x64.zip",
+                        "released":  "2026-12-27"
                     },
     "BigWorldWatch":  {
                           "version":  "1.0.1",
@@ -1176,19 +1176,19 @@
                           "released":  "2026-12-15"
                       },
     "BigYAML":  {
-                    "version":  "1.0.0",
-                    "zip":  "BigYAML-1.0.0-win-x64.zip",
-                    "size":  73143497,
-                    "sha256":  "5e17dc49119c56909e442a04d009237a9171450d0d5223cc8380503ce3a7b635",
-                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigYAML-v1.0.0/BigYAML-1.0.0-win-x64.zip",
-                    "released":  "2026-12-17"
+                    "version":  "1.0.1",
+                    "zip":  "BigYAML-1.0.1-win-x64.zip",
+                    "size":  73153682,
+                    "sha256":  "54d1ab3363383dd43a4145f2456b59f1d0d7ffd328df19a786c4e97c5ab821bd",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigYAML-v1.0.1/BigYAML-1.0.1-win-x64.zip",
+                    "released":  "2026-12-27"
                 },
     "BigZIP":  {
-                   "version":  "1.0.5",
-                   "zip":  "BigZIP-1.0.5-win-x64.zip",
-                   "size":  57093472,
-                   "sha256":  "86c960f2bb427cd365b7d162085237a49e97cd63653092c42ac271e6e356cdfe",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigZIP-v1.0.5/BigZIP-1.0.5-win-x64.zip",
-                   "released":  "2026-12-16"
+                   "version":  "1.0.6",
+                   "zip":  "BigZIP-1.0.6-win-x64.zip",
+                   "size":  57101986,
+                   "sha256":  "5e4e82961305022999d71b1acd4e1fb54619c48dc89b924ef836d50d8b22e821",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigZIP-v1.0.6/BigZIP-1.0.6-win-x64.zip",
+                   "released":  "2026-12-27"
                }
 }

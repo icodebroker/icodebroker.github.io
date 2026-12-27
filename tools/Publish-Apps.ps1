@@ -895,10 +895,21 @@ foreach($appDirectory in $appDirectoryList)
         Select-Object -First 1
 
     $version = '1.0.0'
+    $match   = $null
 
     if($projectFile)
     {
         $match = [regex]::Match([System.IO.File]::ReadAllText($projectFile.FullName), '<Version>([^<]+)</Version>')
+
+        if($match.Success) { $version = $match.Groups[1].Value.Trim() }
+    }
+
+    # csproj에 버전이 없으면 앱 폴더의 Directory.Build.props에서 읽는다 (BigAtrium).
+    $propsFilePath = Join-Path $appDirectory.FullName 'Directory.Build.props'
+
+    if(-not ($match -and $match.Success) -and (Test-Path $propsFilePath))
+    {
+        $match = [regex]::Match([System.IO.File]::ReadAllText($propsFilePath), '<Version>([^<]+)</Version>')
 
         if($match.Success) { $version = $match.Groups[1].Value.Trim() }
     }
