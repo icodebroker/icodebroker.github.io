@@ -1334,6 +1334,47 @@
     - path: '%LOCALAPPDATA%\BigMigration\pgbin\'
       text: { ko: "내장된 pg_dump·pg_restore를 처음 쓸 때 풀어 두는 폴더예요. 지워도 다음에 다시 풀어요(옛 버전 폴더는 남으니 지워도 돼요).", en: "The bundled pg_dump and pg_restore, unpacked the first time they are needed. Safe to delete; they are unpacked again (folders from older versions stay behind and can be deleted)." }
 
+- name: BigETL
+  category: dev
+  summary: { ko: "CSV, PostgreSQL, SQLite 데이터를 다이어그램으로 이어 거르고 합쳐 옮기기", en: "Filter, join and move CSV, PostgreSQL and SQLite data by connecting nodes in a diagram" }
+  tagline: { ko: "읽고, 거르고, 합치고, 저장하는 과정을 선으로 이어요", en: "Read, filter, join and save, all connected with lines" }
+  intro: { ko: "BigETL은 CSV 파일과 PostgreSQL, SQLite 데이터를 읽어서 거르고, 정렬하고, 합쳐 다른 곳에 저장하는 프로그램이에요. 할 일을 노드로 놓고 선으로 이으면 되고, 만든 과정은 파일로 저장해 언제든 다시 실행해요. 데이터를 메모리에 한꺼번에 올리지 않아 큰 데이터도 다룰 수 있고, 1,000만 행과 100만 행의 조인으로 시험했어요. 값이 조용히 바뀌거나 사라지지 않도록, 그대로 옮길 수 없는 값은 이유와 함께 알려 줘요. 직접 입력한 PostgreSQL 서버 말고는 어디에도 접속하지 않아요.", en: "BigETL reads data from CSV files, PostgreSQL and SQLite, then filters, sorts and combines it and saves the result somewhere else. Place each step as a node, connect them with lines, and save the workflow to a file to run it again anytime. Data is never loaded into memory all at once, so large data works too; it was tested by joining ten million rows with one million. Values are not silently changed or lost: anything that can't be moved as is gets reported with the reason. The app connects to nothing except the PostgreSQL servers you enter." }
+  features:
+    - title: { ko: "다이어그램으로 만들기", en: "Build with a diagram" }
+      text: { ko: "왼쪽 목록에서 노드를 골라 놓고 선으로 이어요. 하나의 결과를 여러 곳에 저장할 수도 있어요. 실행 취소와 다시 실행을 지원하고, 잘못된 연결이나 빠진 설정은 '문제' 탭에 나와요.", en: "Pick nodes from the list and connect them with lines. One result can be saved to several places. Undo and redo are supported, and wrong connections or missing settings show up on the Issues tab." }
+    - title: { ko: "읽기", en: "Extract" }
+      text: { ko: "CSV는 인코딩과 구분자를 알아서 제안하고, PostgreSQL과 SQLite는 SQL 쿼리로 읽어요. 데이터베이스를 읽을 때는 읽기 전용으로 접속해요.", en: "Encoding and delimiter are suggested for CSV files, and PostgreSQL and SQLite are read with SQL queries. Databases are read over read-only access." }
+    - title: { ko: "거르고 정렬하고 합치기", en: "Filter, sort and combine" }
+      text: { ko: "AND/OR 묶음으로 조건을 만들고, 여러 열로 정렬해요. INNER, LEFT, FULL 조인과 이어 붙이기(UNION ALL)로 서로 다른 곳의 데이터를 합쳐요.", en: "Build conditions with AND/OR groups and sort by several columns. Combine data from different places with INNER, LEFT and FULL joins or Union All." }
+    - title: { ko: "저장", en: "Load" }
+      text: { ko: "CSV 파일이나 PostgreSQL, SQLite 테이블에 저장해요. 테이블은 새로 만들기, 추가, 내용 교체 중에서 골라요. 같은 데이터베이스에 저장하는 것은 모두 반영되거나 모두 반영되지 않아요.", en: "Save to CSV files or PostgreSQL and SQLite tables, creating a table, appending or replacing its contents. Everything saved to the same database is applied together or not at all." }
+    - title: { ko: "값 지키기", en: "Keeps values intact" }
+      text: { ko: "자릿수가 긴 숫자와 앞에 0이 붙은 코드도 그대로 옮겨요. 옮길 수 없는 행이 있으면 저장하지 않고 멈추고, 몇 건까지 허용할지 정하면 그 행만 원래 값, 위치, 이유와 함께 따로 남겨요.", en: "Long numbers and codes with leading zeros are moved as is. If a row can't be moved, the run stops without saving; set a reject limit and such rows are written to a separate file with the original value, position and reason." }
+    - title: { ko: "미리보기와 실행 결과", en: "Preview and run result" }
+      text: { ko: "저장하기 전에 노드마다 최대 1,000행을 미리 봐요. 실행하면 노드별로 들어온 행, 나간 행, 거부한 행과 걸린 시간이 나와요.", en: "Preview up to 1,000 rows at any node before saving. After a run, see the rows in, rows out, rejected rows and time for each node." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, 화면 확대를 지원해요.", en: "Korean or English interface, light or dark mode, and interface zoom." }
+  howto:
+    - title: { ko: "접속 추가하기", en: "Add a connection" }
+      text: { ko: "데이터베이스를 쓰려면 '접속 관리'에서 PostgreSQL이나 SQLite 접속을 추가하고 '접속 시험'으로 확인하세요. CSV만 쓴다면 건너뛰어도 돼요.", en: "To use a database, open Connections, add a PostgreSQL or SQLite connection and check it with the test button. Skip this if you only use CSV files." }
+    - title: { ko: "노드 놓고 설정하기", en: "Place and set up nodes" }
+      text: { ko: "왼쪽 목록에서 노드를 누르거나 끌어 놓고, 노드를 선택해 오른쪽에서 파일, 쿼리, 조건을 정하세요. 읽기 노드는 '열 가져오기'로 열과 타입을 확인하세요.", en: "Click or drag nodes from the list on the left, then select a node and set its file, query or conditions on the right. For nodes that read data, load the columns and check their types." }
+    - title: { ko: "선으로 잇기", en: "Connect the nodes" }
+      text: { ko: "노드 오른쪽 점에서 다음 노드로 선을 끌어요. 조인은 위쪽 점이 왼쪽 데이터, 아래쪽 점이 오른쪽 데이터예요.", en: "Drag a line from the dot on the right of a node to the next node. For a join, the top dot is the left data and the bottom dot is the right data." }
+    - title: { ko: "확인하고 실행하기", en: "Check and run" }
+      text: { ko: "노드를 고르고 '미리보기'로 결과를 확인한 뒤 '실행'을 누르세요. <b>'내용 교체'로 저장하면 테이블에 있던 행이 지워지니, 저장 방식을 먼저 확인하세요.</b>", en: "Select a node, click Preview to check the result, then click Run. <b>The Replace contents mode deletes the rows already in the table, so check the save mode first.</b>" }
+  uses: { ko: ["엑셀로 열기 힘든 큰 CSV를 거르고 합칠 때", "CSV와 데이터베이스 데이터를 하나로 묶을 때", "PostgreSQL 데이터를 SQLite나 CSV로 옮길 때"], en: ["When a CSV is too big to filter or combine in a spreadsheet", "When you want to combine CSV files with database data", "When you want to move PostgreSQL data to SQLite or CSV"] }
+  screenshot_credit: { ko: "화면의 데이터는 프로그램으로 만든 예제예요.", en: "The data shown is a generated example." }
+  data_files:
+    - path: '%APPDATA%\BigETL\settings.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 임시 폴더 위치와 데이터베이스 접속 정보를 저장해요. 암호는 Windows 계정으로 암호화(DPAPI)해요. 지우면 접속 정보도 사라져요.", en: "Theme, language, zoom, window position, temporary folder location and database connections. Passwords are encrypted with your Windows account (DPAPI). Deleting it also removes your connections." }
+    - path: '%LOCALAPPDATA%\BigETL\log\BigETL.log'
+      text: { ko: "오류를 기록하는 파일이에요. 지워도 괜찮아요.", en: "An error log. Safe to delete." }
+    - path: '%TEMP%\BigETL_*\'
+      text: { ko: "실행하는 동안 정렬과 조인에 쓰는 임시 파일이고, 끝나면 지워요. 데이터가 크면 자리를 많이 쓰니 '실행 → 임시 폴더 위치'에서 다른 드라이브로 바꿀 수 있어요.", en: "Temporary files used for sorting and joining during a run, deleted when it ends. They can be large; use the temporary folder item in the Run menu to move them to another drive." }
+    - path: '<workflow>.betl, <workflow>_reject_*.csv'
+      text: { ko: "직접 저장한 워크플로우와, 그 옆에 남기는 거부한 행 목록이에요. 워크플로우에 암호는 들어가지 않아요. 워크플로우를 저장한 적이 없으면 거부한 행 목록은 문서 폴더에 남겨요.", en: "Workflows you save, and the list of rejected rows written next to them. Workflows never contain passwords. If the workflow has not been saved, the list goes to your Documents folder." }
+
 - name: BigERD
   category: dev
   summary: { ko: "PostgreSQL·SQLite 테이블 설계를 그리고 DDL로 주고받는 ERD 모델링 도구", en: "An ERD modeling tool that draws PostgreSQL and SQLite table designs and round-trips them as DDL" }

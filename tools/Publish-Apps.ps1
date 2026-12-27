@@ -473,9 +473,9 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
 
     $packageTable = [ordered]@{}
 
-    # 테스트 프로젝트와 조사 자료(RESEARCH, 내려받은 원본 소스)의 패키지는 배포본에 들어가지 않는다.
+    # 테스트·검증 프로젝트(VERIFICATION)와 조사 자료(RESEARCH, 내려받은 원본 소스)의 패키지는 배포본에 들어가지 않는다.
     $projectFileList = Get-ChildItem $appDirectoryPath -Recurse -Filter *.csproj |
-        Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|RESEARCH)\\' } |
+        Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|RESEARCH|VERIFICATION)\\' } |
         Where-Object { $_.Name -notmatch 'Tests?\.csproj$' }
 
     foreach($projectFile in $projectFileList)

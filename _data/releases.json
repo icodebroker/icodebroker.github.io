@@ -335,6 +335,14 @@
                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigERD-v1.0.1/BigERD-1.0.1-win-x64.zip",
                    "released":  "2026-12-16"
                },
+    "BigETL":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigETL-1.0.0-win-x64.zip",
+                   "size":  72837535,
+                   "sha256":  "651df064b3f56d5e245613f0e4036780277ea0066974831100491397a754e4ac",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigETL-v1.0.0/BigETL-1.0.0-win-x64.zip",
+                   "released":  "2026-12-27"
+               },
     "BigEventLog":  {
                         "version":  "1.0.1",
                         "zip":  "BigEventLog-1.0.1-win-x64.zip",
