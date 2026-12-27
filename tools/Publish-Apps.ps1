@@ -643,7 +643,7 @@ Its location will be announced at $siteUrl/en/apps/$name/.
 
 See THIRD-PARTY-NOTICES.txt for the open source components included in this app.
 
-(c) icodebroker
+(c) devlack
 "@
     }
 
@@ -692,7 +692,7 @@ Its location will be announced at $siteUrl/en/apps/$name/.
 
 See THIRD-PARTY-NOTICES.txt for the open source components included in this app.
 
-(c) icodebroker
+(c) devlack
 "@
     }
 
@@ -734,7 +734,7 @@ $siteUrl/ instead.
 Open source components included in this app follow their own licenses.
 See THIRD-PARTY-NOTICES.txt and the LICENSES folder.
 
-(c) icodebroker
+(c) devlack
 "@
 }
 
