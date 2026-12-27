@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://icodebroker.github.io/sitemap.xml
+Sitemap: https://devlack.com/sitemap.xml

@@ -34,7 +34,7 @@ $gplLicenseFilePath    = Join-Path $PSScriptRoot 'licenses\GPL-2.0-LICENSE.txt'
 $odblLicenseFilePath   = Join-Path $PSScriptRoot 'licenses\ODbL-1.0-LICENSE.txt'
 $railwayDataFilePath   = Join-Path $utilityRootPath 'BigRailway\BigRailwayLibrary\DATA\railway-data.json'
 $repository            = 'icodebroker/icodebroker.github.io'
-$siteUrl               = 'https://icodebroker.github.io'
+$siteUrl               = 'https://devlack.com'
 $nugetPackageRootPath  = 'D:\NugetPackages'
 # BigImageConvert에 내장한 libvips(NetVips.Native.win-x64)는 LGPL이라 zip에 LGPL-3.0 전문과 패키지의 구성 요소 고지를 넣는다.
 $lgplLicenseFilePath   = Join-Path $PSScriptRoot 'licenses\LGPL-3.0-LICENSE.txt'
