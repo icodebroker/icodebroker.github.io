@@ -346,6 +346,43 @@
     - path: '.~bigrename-*.tmp'
       text: { ko: "A↔B처럼 서로 이름을 맞바꿀 때 이름을 바꾼 폴더에 잠시 쓰는 임시 이름이에요. 강제 종료되면 남을 수 있고, 다음 실행 때 작업 기록으로 복구해요.", en: "A temporary name used in the renamed folder when names are swapped (A↔B). It can stay behind after a crash, and the journal restores it at the next start." }
 
+- name: BigRenameImage
+  category: files
+  summary: { ko: "회차별 이미지 폴더와 파일 이름을 자릿수 맞춘 번호로 정리", en: "Tidy image folder and file names into evenly padded numbers" }
+  tagline: { ko: "뒤죽박죽인 이미지 번호를 순서대로 맞추세요", en: "Put jumbled image numbers back in order" }
+  intro: { ko: "BigRenameImage는 만화나 스캔 자료처럼 회차별로 나뉜 이미지 폴더와 파일의 이름을 정리하는 프로그램이에요. 1, 2, 10처럼 자릿수가 다른 이름을 0001, 0002, 0010으로 맞춰 어디서 열어도 순서대로 보이게 해요. 바뀔 이름을 표로 먼저 보여 주고, 문제가 하나라도 있으면 아무것도 바꾸지 않아요. 인터넷에 접속하지 않아요.", en: "BigRenameImage tidies the names of image folders and files split by chapter, such as comics or scans. Names with uneven digits like 1, 2 and 10 become 0001, 0002 and 0010, so they stay in order wherever you open them. New names are shown in a table first, and nothing is renamed if even one has a problem. It never connects to the internet." }
+  features:
+    - title: { ko: "폴더 이름 정규화", en: "Normalize folder names" }
+      text: { ko: "1은 0001로, 12-3은 0012-03으로 바꿔요. 숫자로 되어 있지 않은 폴더 이름은 그대로 둬요.", en: "Turns 1 into 0001 and 12-3 into 0012-03. Folder names that are not numbers are left as they are." }
+    - title: { ko: "파일 이름 정규화", en: "Normalize file names" }
+      text: { ko: "1.webp는 0001.webp로, page0012.jpg는 0012.jpg로 바꿔요. cover.jpg나 12345.jpg처럼 규칙에 맞지 않는 이름은 자르지 않고 그대로 둬요.", en: "Turns 1.webp into 0001.webp and page0012.jpg into 0012.jpg. Names that don't fit the rule, such as cover.jpg or 12345.jpg, are left whole." }
+    - title: { ko: "순번 매기기", en: "Number items" }
+      text: { ko: "고른 항목에 표에 보이는 순서대로 번호를 붙여요. 순서는 Windows 탐색기의 이름순과 같고, 시작 번호를 정할 수 있어요.", en: "Numbers the selected items in the order shown, which matches name order in Windows Explorer. You can set the first number." }
+    - title: { ko: "문자열 변경과 직접 고치기", en: "Replace text or edit directly" }
+      text: { ko: "여러 이름에서 같은 글자를 한꺼번에 바꾸거나 지우고, 표의 타겟 항목명을 직접 고칠 수도 있어요.", en: "Replace or remove the same text in many names at once, or edit a target name right in the table." }
+    - title: { ko: "하위 폴더의 파일 모으기", en: "Gather files from subfolders" }
+      text: { ko: "'파일 복사'는 하위 폴더의 파일을 위 폴더 한곳에 0001-0001.webp처럼 번호를 붙여 복사해요. 0001-01, 0001-02처럼 나뉜 폴더는 번호를 이어서 매기고, 원본은 그대로 남아요.", en: "Copy files puts the files from all subfolders into the parent folder with names like 0001-0001.webp. Split folders such as 0001-01 and 0001-02 share one running number, and the originals stay in place." }
+    - title: { ko: "되돌리기와 복구", en: "Undo and recovery" }
+      text: { ko: "마지막으로 바꾼 이름을 원래대로 되돌려요. 작업 중에 프로그램이 강제로 꺼지면 다음에 켤 때 시작 전 상태로 자동으로 돌려 놓아요.", en: "Puts the last renamed names back. If the app is cut off in the middle of a job, the next start automatically restores the state before that job." }
+  howto:
+    - title: { ko: "폴더 고르기", en: "Choose a folder" }
+      text: { ko: "'폴더 선택'으로 정리할 폴더를 고르고, '폴더'와 '파일' 중 이름을 바꿀 것을 고르세요. 그 폴더 바로 아래의 항목이 모두 선택된 채로 나와요.", en: "Pick the folder to tidy with 'Select folder', then choose whether to rename 'Folders' or 'Files'. The items directly inside it appear, all selected." }
+    - title: { ko: "새 이름 만들기", en: "Make the new names" }
+      text: { ko: "'명칭 정규화'를 누르면 자릿수를 맞춘 이름이 '타겟 항목명'에 나와요. 필요하면 '문자열 변경'이나 '순번 버튼'을 쓰거나 칸을 직접 고치세요. 아직 실제 이름은 바뀌지 않아요.", en: "Click 'Normalize names' to fill 'Target name' with padded numbers. Use 'Replace string' or 'Number', or edit a cell yourself, if needed. Nothing on disk has changed yet." }
+    - title: { ko: "실행하기", en: "Run it" }
+      text: { ko: "'상태' 칸에 문제가 없는지 보고 '명칭 정규화 실행'을 누르세요. <b>확인 창 없이 선택한 항목의 이름이 바로 바뀌어요.</b> 마음에 들지 않으면 '되돌리기'를 누르세요.", en: "Check that 'Status' shows no problems, then click 'Execute normalization'. <b>The selected items are renamed right away, without a confirmation.</b> Click 'Undo' if you don't like the result." }
+    - title: { ko: "한 폴더로 모으기", en: "Gather into one folder" }
+      text: { ko: "하위 폴더의 파일을 한곳에 모으려면 '파일 복사'를 누르고, 복사할 개수와 이름을 확인한 뒤 계속하세요. <b>'되돌리기'는 이름 바꾸기에만 쓸 수 있어요.</b> 복사한 파일은 직접 지워야 해요.", en: "To gather the files from subfolders, click 'Copy files', check the count and names, and confirm. <b>'Undo' only works for renaming,</b> so copied files have to be deleted by hand." }
+  uses: { ko: ["회차별 이미지 폴더가 1, 10, 2 순서로 뒤섞여 보일 때", "여러 폴더에 나뉜 이미지를 한 폴더에 순서대로 모을 때", "스캔한 쪽 이미지에 차례대로 번호를 붙일 때"], en: ["When chapter folders are shown out of order as 1, 10, 2", "When you want images from many folders in one folder, in order", "When you need to number scanned pages in sequence"] }
+  screenshot_credit: { ko: "화면의 폴더는 예시로 만든 것이에요.", en: "The folders shown are made-up examples." }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigRenameImage.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 마지막 폴더, 폴더/파일 선택, 순번 시작 값을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window position, last folder, the folder/file choice and the first number. Deleting it resets these settings." }
+    - path: '%LOCALAPPDATA%\BigRenameImage\JOURNAL\'
+      text: { ko: "바꾸거나 복사한 이름과 경로를 적은 작업 기록이에요(끝난 기록은 최근 20개만 남겨요). 되돌리기와 강제 종료 뒤 복구에 쓰이니, 지우면 되돌릴 수 없어요.", en: "A journal of the names and paths that were renamed or copied (only the latest 20 finished journals are kept). It is used for Undo and for recovery after a crash, so deleting it makes undo impossible." }
+    - path: '.~bigrenameimage-*.tmp'
+      text: { ko: "서로 이름을 맞바꿀 때 작업한 폴더에 잠시 쓰는 임시 이름이에요. 강제 종료되면 남을 수 있고, 다음에 켤 때 작업 기록으로 복구하니 지우지 마세요.", en: "A temporary name used in the working folder when names are swapped. It can stay behind after a crash and is restored from the journal at the next start, so do not delete it." }
+
 - name: BigDuplicate
   category: files
   summary: { ko: "바이트·픽셀·유사 이미지까지 찾는 중복 파일 정리", en: "Find duplicate files by bytes, pixels and similar images" }
