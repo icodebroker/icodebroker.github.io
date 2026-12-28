@@ -1461,11 +1461,6 @@
                             "url":  "https://github.com/dotnet/Open-XML-SDK"
                         },
                         {
-                            "name":  "Microsoft.Data.Sqlite",
-                            "license":  "MIT",
-                            "url":  "https://docs.microsoft.com/dotnet/standard/data/sqlite/"
-                        },
-                        {
                             "name":  "Microsoft.Data.Sqlite.Core",
                             "license":  "MIT",
                             "url":  "https://docs.microsoft.com/dotnet/standard/data/sqlite/"
@@ -1486,29 +1481,24 @@
                             "url":  "https://github.com/npgsql/npgsql"
                         },
                         {
-                            "name":  "SQLite",
-                            "license":  "Public domain",
-                            "url":  "https://sqlite.org/"
+                            "name":  "SQLite3MC.PCLRaw.bundle",
+                            "license":  "MIT",
+                            "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
                         },
                         {
-                            "name":  "SQLitePCLRaw.bundle_e_sqlite3",
-                            "license":  "Apache-2.0",
-                            "url":  "https://www.nuget.org/packages/SQLitePCLRaw.bundle_e_sqlite3"
+                            "name":  "SQLite3MC.PCLRaw.lib",
+                            "license":  "MIT",
+                            "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
                         },
                         {
-                            "name":  "SQLitePCLRaw.config.e_sqlite3",
-                            "license":  "Apache-2.0",
-                            "url":  "https://www.nuget.org/packages/SQLitePCLRaw.config.e_sqlite3"
+                            "name":  "SQLite3MC.PCLRaw.provider",
+                            "license":  "MIT",
+                            "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
                         },
                         {
                             "name":  "SQLitePCLRaw.core",
                             "license":  "Apache-2.0",
                             "url":  "https://www.nuget.org/packages/SQLitePCLRaw.core"
-                        },
-                        {
-                            "name":  "SQLitePCLRaw.provider.e_sqlite3",
-                            "license":  "Apache-2.0",
-                            "url":  "https://www.nuget.org/packages/SQLitePCLRaw.provider.e_sqlite3"
                         },
                         {
                             "name":  "NanumGothicCoding",

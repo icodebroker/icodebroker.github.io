@@ -1176,8 +1176,10 @@
       text: { ko: "여러 자료를 골라 제목, 회원 등급, 연령 제한, 자료 타입, 분류를 바꾸고, 다른 게시판으로 옮기고, 지워요. 설명에 든 그림의 크기를 한 번에 맞추거나, 그림만 ZIP으로 묶어 첨부할 수도 있어요.", en: "Select several items to change their subject, member grade, age limit, data type and categories, move them to another board or delete them. You can also resize all pictures in the descriptions at once, or attach just the pictures as a ZIP." }
     - title: { ko: "내보내기", en: "Export" }
       text: { ko: "자료를 RTF, DOCX, HTML, 마크다운, XAML 파일로 저장해요. 옮기지 못한 요소가 있으면 무엇이 몇 개인지 알려 줘요.", en: "Save items as RTF, DOCX, HTML, Markdown or XAML files. Anything that could not be carried over is listed with its count." }
+    - title: { ko: "데이터베이스 열기와 암호화", en: "Open and encrypt databases" }
+      text: { ko: "'설정' 메뉴에서 다른 데이터베이스 파일을 골라 바꿔 열고, 비밀번호를 걸어 암호화해요. 암호화한 데이터베이스는 열 때마다 비밀번호를 물어요. <b>비밀번호를 잊으면 자료를 되찾을 수 없고, 첨부 파일은 암호화하지 않아요.</b>", en: "Use the Settings menu to switch to another database file or encrypt the current one with a password. An encrypted database asks for the password each time it is opened. <b>If you forget the password, the data cannot be recovered. Attached files are not encrypted.</b>" }
     - title: { ko: "패널 배치와 화면 설정", en: "Panels and display" }
-      text: { ko: "패널을 띄우거나 탭으로 묶어 배치하면 게시판마다 따로 기억해요. 한국어/영어 화면, 라이트/다크 테마, 화면 확대를 지원해요.", en: "Float panels or group them into tabs, and each board remembers its own layout. Korean or English interface, light or dark theme, and interface zoom." }
+      text: { ko: "패널을 띄우거나 탭으로 묶어 배치하면 게시판마다 따로 기억해요. 패널이나 탭을 오른쪽 클릭하면 너비를 숫자로 정할 수 있어요. 한국어/영어 화면, 라이트/다크 테마, 화면 확대를 지원해요.", en: "Float panels or group them into tabs, and each board remembers its own layout. Right-click a panel or tab to set its width as a number. Korean or English interface, light or dark theme, and interface zoom." }
   howto:
     - title: { ko: "게시판 만들기", en: "Create a board" }
       text: { ko: "왼쪽 '자료' 패널 아래의 + 단추로 게시판을 추가하고, 위쪽 '자료실 설정'에서 분류 이름과 조회 기간을 정하세요.", en: "Add a board with the + button under the Boards panel on the left, then set its category names and search period in Board Settings at the top." }
@@ -1191,9 +1193,9 @@
   screenshot_credit: { ko: "화면의 자료는 예시로 만든 내용이에요.", en: "The items shown are made-up examples." }
   data_files:
     - path: '%APPDATA%\BigDocument\LIBRARY\'
-      text: { ko: "자료 데이터베이스(library.db)와 첨부 파일(FILE 폴더)이에요. 지우면 모아 둔 자료가 사라지니, 백업할 때는 프로그램을 끄고 이 폴더를 통째로 복사하세요. 자료는 암호화하지 않아요.", en: "The item database (library.db) and attachments (FILE folder). Deleting it removes everything you have collected. To back up, close the app and copy the whole folder. Items are not encrypted." }
+      text: { ko: "자료 데이터베이스(library.db)와 첨부 파일(FILE 폴더)이에요. 지우면 모아 둔 자료가 사라지니, 백업할 때는 프로그램을 끄고 이 폴더를 통째로 복사하세요. 처음에는 암호화되어 있지 않고, '설정' 메뉴에서 데이터베이스를 암호화할 수 있어요. 다른 데이터베이스 파일을 열면 첨부 파일은 그 파일 옆 FILE 폴더에 있어요.", en: "The item database (library.db) and attachments (FILE folder). Deleting it removes everything you have collected. To back up, close the app and copy the whole folder. The database is not encrypted at first; you can encrypt it from the Settings menu. If you open another database file, its attachments are in the FILE folder next to that file." }
     - path: '%APPDATA%\BigDocument\settings.json'
-      text: { ko: "창 위치, 확대, 테마, 언어, 마지막으로 연 게시판을 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Window position, zoom, theme, language and the last opened board. Deleting it resets these settings." }
+      text: { ko: "창 위치, 확대, 테마, 언어, 마지막으로 연 게시판, 고른 데이터베이스 파일의 위치를 저장해요. 비밀번호는 저장하지 않아요. 지우면 처음 설정으로 돌아가요.", en: "Window position, zoom, theme, language, the last opened board and the location of the database file you chose. Passwords are not saved. Deleting it resets these settings." }
     - path: '%APPDATA%\BigDocument\LAYOUT\'
       text: { ko: "게시판별 패널 배치예요. 지우면 기본 배치로 돌아가요.", en: "The panel layout of each board. Deleting it restores the default layout." }
     - path: '%LOCALAPPDATA%\BigDocument\log\BigDocument.log'
