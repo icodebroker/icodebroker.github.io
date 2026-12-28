@@ -943,6 +943,14 @@
                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigService-v1.0.3/BigService-1.0.3-win-x64.zip",
                        "released":  "2026-12-27"
                    },
+    "BigSky":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigSky-1.0.0-win-x64.zip",
+                   "size":  111540648,
+                   "sha256":  "31f9a834c43fe109be9d878d43b2d6aa8f1e0b8a5307a80750ea315ac7c0b81f",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSky-v1.0.0/BigSky-1.0.0-win-x64.zip",
+                   "released":  "2026-12-29"
+               },
     "BigSnap":  {
                     "version":  "1.0.3",
                     "zip":  "BigSnap-1.0.3-win-x64.zip",

@@ -372,8 +372,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = '서울교통공사·부산교통공사·광주교통공사 역간 소요시간 / station-to-station times published by Seoul Metro, Busan Transportation Corp., Gwangju Metropolitan Rapid Transit Corp.'; license = 'Public data (data.go.kr)'; url = 'https://www.data.go.kr/' })
     }
 
-    # BigGlobe : exe에 내장한 지도·도시 자료 (GlobeData.bin)
-    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigGlobe')
+    # BigGlobe·BigSky : exe에 내장한 지도·도시 자료 (BigGlobeLibrary의 GlobeData.bin)
+    if(@('BigGlobe', 'BigSky') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'Natural Earth 5.1.2 (1:10m, Korean point-of-view edition; country boundaries, populated places)'; license = 'Public domain'; url = 'https://www.naturalearthdata.com/' })
         [void]$list.Add([ordered]@{ name = 'GeoNames (city coordinates, population, time zones; some names and coordinates were corrected)'; license = 'CC-BY-4.0'; url = 'https://www.geonames.org/' })
@@ -381,8 +381,22 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'Wikidata (city name and coordinate checks)'; license = 'CC0-1.0'; url = 'https://www.wikidata.org/' })
     }
 
-    # BigImageEdit·BigExplorer·BigGlobe·BigChartGallery·BigDownloadWebImage : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
-    if(@('BigImageEdit', 'BigExplorer', 'BigGlobe', 'BigChartGallery', 'BigDownloadWebImage', 'BigAtrium') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigSky : exe에 내장한 천문·시간대 자료와 ERFA 이식 코드 (Stellarium·OSM 파생 자료 파일은 zip의 DATA 폴더에도 넣는다)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigSky')
+    {
+        [void]$list.Add([ordered]@{ name = 'JPL DE440s planetary ephemeris, courtesy NASA/JPL-Caltech'; license = 'Public data (NASA/JPL)'; url = 'https://ssd.jpl.nasa.gov/planets/eph_export.html' })
+        [void]$list.Add([ordered]@{ name = 'Hipparcos Catalogue (ESA 1997) and Hipparcos, the New Reduction (van Leeuwen 2007)'; license = 'Public scientific data (source acknowledged)'; url = 'https://cdsarc.cds.unistra.fr/viz-bin/cat/I/311' })
+        [void]$list.Add([ordered]@{ name = 'Constellation boundaries, Roman 1987 (CDS VI/49)'; license = 'Public scientific data (source acknowledged)'; url = 'https://cdsarc.cds.unistra.fr/viz-bin/cat/VI/49' })
+        [void]$list.Add([ordered]@{ name = 'Stellarium modern sky culture (constellation lines, star names; converted into Constellation.bin and Star.bin in the DATA folder), (c) Stellarium contributors'; license = 'CC-BY-SA-4.0'; url = 'https://github.com/Stellarium/stellarium' })
+        [void]$list.Add([ordered]@{ name = 'IERS Earth orientation parameters and leap seconds'; license = 'Public scientific data (source acknowledged)'; url = 'https://www.iers.org' })
+        [void]$list.Add([ordered]@{ name = 'IANA Time Zone Database 2026f'; license = 'Public domain'; url = 'https://www.iana.org/time-zones' })
+        [void]$list.Add([ordered]@{ name = 'timezone-boundary-builder 2026f (converted into TimeZoneBoundary.bin in the DATA folder), (c) OpenStreetMap contributors'; license = 'ODbL-1.0'; url = 'https://github.com/evansiroky/timezone-boundary-builder' })
+        # 전문은 앱 폴더의 ERFA-LICENSE.txt가 LICENSES에 들어간다.
+        [void]$list.Add([ordered]@{ name = 'ERFA'; license = 'BSD-3-Clause'; url = 'https://github.com/liberfa/erfa' })
+    }
+
+    # BigImageEdit·BigExplorer·BigGlobe·BigSky·BigChartGallery·BigDownloadWebImage : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
+    if(@('BigImageEdit', 'BigExplorer', 'BigGlobe', 'BigSky', 'BigChartGallery', 'BigDownloadWebImage', 'BigAtrium') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'Skia (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://skia.org' })
         [void]$list.Add([ordered]@{ name = 'libwebp (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://chromium.googlesource.com/webm/libwebp' })
@@ -1020,6 +1034,18 @@ foreach($appDirectory in $appDirectoryList)
         Copy-Item $odblLicenseFilePath (Join-Path $stagePath 'LICENSES')
         New-Item -ItemType Directory -Force (Join-Path $stagePath 'DATA') | Out-Null
         Copy-Item $railwayDataFilePath (Join-Path $stagePath 'DATA')
+    }
+
+    # BigSky : OSM(ODbL)·Stellarium(CC BY-SA) 파생 자료 파일과 ODbL 전문
+    if($name -eq 'BigSky')
+    {
+        Copy-Item $odblLicenseFilePath (Join-Path $stagePath 'LICENSES')
+        New-Item -ItemType Directory -Force (Join-Path $stagePath 'DATA') | Out-Null
+
+        foreach($dataFileName in @('TimeZoneBoundary.bin', 'Constellation.bin', 'Star.bin'))
+        {
+            Copy-Item (Join-Path $appDirectory.FullName "BigSkyLibrary\DATA\$dataFileName") (Join-Path $stagePath 'DATA')
+        }
     }
 
     # Compress-Archive(PS 5.1)는 zip 안 경로를 역슬래시로 써서 다른 압축 프로그램에서 폴더가 깨진다. 항목을 직접 '/'로 넣는다.

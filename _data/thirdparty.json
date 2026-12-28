@@ -4615,6 +4615,118 @@
                            "url":  null
                        }
                    ],
+    "BigSky":  [
+                   {
+                       "name":  ".NET Runtime / WPF",
+                       "license":  "MIT",
+                       "url":  "https://github.com/dotnet/runtime"
+                   },
+                   {
+                       "name":  "Natural Earth 5.1.2 (1:10m, Korean point-of-view edition; country boundaries, populated places)",
+                       "license":  "Public domain",
+                       "url":  "https://www.naturalearthdata.com/"
+                   },
+                   {
+                       "name":  "GeoNames (city coordinates, population, time zones; some names and coordinates were corrected)",
+                       "license":  "CC-BY-4.0",
+                       "url":  "https://www.geonames.org/"
+                   },
+                   {
+                       "name":  "Unicode CLDR 48 (country names)",
+                       "license":  "Unicode-3.0",
+                       "url":  "https://cldr.unicode.org/"
+                   },
+                   {
+                       "name":  "Wikidata (city name and coordinate checks)",
+                       "license":  "CC0-1.0",
+                       "url":  "https://www.wikidata.org/"
+                   },
+                   {
+                       "name":  "JPL DE440s planetary ephemeris, courtesy NASA/JPL-Caltech",
+                       "license":  "Public data (NASA/JPL)",
+                       "url":  "https://ssd.jpl.nasa.gov/planets/eph_export.html"
+                   },
+                   {
+                       "name":  "Hipparcos Catalogue (ESA 1997) and Hipparcos, the New Reduction (van Leeuwen 2007)",
+                       "license":  "Public scientific data (source acknowledged)",
+                       "url":  "https://cdsarc.cds.unistra.fr/viz-bin/cat/I/311"
+                   },
+                   {
+                       "name":  "Constellation boundaries, Roman 1987 (CDS VI/49)",
+                       "license":  "Public scientific data (source acknowledged)",
+                       "url":  "https://cdsarc.cds.unistra.fr/viz-bin/cat/VI/49"
+                   },
+                   {
+                       "name":  "Stellarium modern sky culture (constellation lines, star names; converted into Constellation.bin and Star.bin in the DATA folder), (c) Stellarium contributors",
+                       "license":  "CC-BY-SA-4.0",
+                       "url":  "https://github.com/Stellarium/stellarium"
+                   },
+                   {
+                       "name":  "IERS Earth orientation parameters and leap seconds",
+                       "license":  "Public scientific data (source acknowledged)",
+                       "url":  "https://www.iers.org"
+                   },
+                   {
+                       "name":  "IANA Time Zone Database 2026f",
+                       "license":  "Public domain",
+                       "url":  "https://www.iana.org/time-zones"
+                   },
+                   {
+                       "name":  "timezone-boundary-builder 2026f (converted into TimeZoneBoundary.bin in the DATA folder), (c) OpenStreetMap contributors",
+                       "license":  "ODbL-1.0",
+                       "url":  "https://github.com/evansiroky/timezone-boundary-builder"
+                   },
+                   {
+                       "name":  "ERFA",
+                       "license":  "BSD-3-Clause",
+                       "url":  "https://github.com/liberfa/erfa"
+                   },
+                   {
+                       "name":  "Skia (in libSkiaSharp)",
+                       "license":  "BSD-3-Clause",
+                       "url":  "https://skia.org"
+                   },
+                   {
+                       "name":  "libwebp (in libSkiaSharp)",
+                       "license":  "BSD-3-Clause",
+                       "url":  "https://chromium.googlesource.com/webm/libwebp"
+                   },
+                   {
+                       "name":  "libjpeg-turbo (in libSkiaSharp)",
+                       "license":  "IJG, BSD-3-Clause",
+                       "url":  "https://libjpeg-turbo.org"
+                   },
+                   {
+                       "name":  "libpng (in libSkiaSharp)",
+                       "license":  "libpng-2.0",
+                       "url":  "http://www.libpng.org/pub/png/libpng.html"
+                   },
+                   {
+                       "name":  "zlib (in libSkiaSharp)",
+                       "license":  "Zlib",
+                       "url":  "https://zlib.net"
+                   },
+                   {
+                       "name":  "NodaTime",
+                       "license":  "Apache-2.0",
+                       "url":  "https://nodatime.org/"
+                   },
+                   {
+                       "name":  "SkiaSharp",
+                       "license":  "MIT",
+                       "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                   },
+                   {
+                       "name":  "SkiaSharp.NativeAssets.Win32",
+                       "license":  "MIT",
+                       "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                   },
+                   {
+                       "name":  "NanumGothicCoding",
+                       "license":  "SIL OFL 1.1",
+                       "url":  null
+                   }
+               ],
     "BigSnap":  [
                     {
                         "name":  ".NET Runtime / WPF",

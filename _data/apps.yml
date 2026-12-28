@@ -4704,6 +4704,42 @@
     - path: '[exe]\CONFIGURATION\BigGlobe.json'
       text: { ko: "테마, 언어, 화면 확대, 창 위치, 마지막으로 본 지구본 위치와 확대, 좌표 형식을 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigGlobe.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, screen zoom, window position, the last globe position and zoom, and the coordinate format. Deleting it resets these settings. If the file is corrupted, it is moved to BigGlobe.json.broken-time and the app starts with default settings." }
 
+- name: BigSky
+  category: desktop
+  summary: { ko: "지구본에서 고른 곳의 별자리·행성과 뜨고 지는 시각을 보여 주는 하늘 지도", en: "A sky map with constellations, planets and rise and set times for any place you pick on a globe" }
+  tagline: { ko: "위치와 시각을 고르면 그때 그곳의 하늘이 보여요", en: "Pick a place and a time to see the sky there" }
+  intro: { ko: "BigSky는 지구본에서 고른 위치와 시각의 하늘을 그려 주는 프로그램이에요. 별과 별자리, 해·달·행성의 위치를 보여 주고, 그날 해·달·행성이 뜨고 지는 시각과 박명 시각을 표로 알려 줘요. 해·달·행성 위치는 JPL DE440s, 별 위치는 Hipparcos 자료로 계산하고, 1850년부터 2149년까지 볼 수 있어요. 자료가 모두 프로그램에 들어 있어서 인터넷 없이 동작해요.", en: "BigSky draws the sky for the place and time you pick on a globe. It shows stars, constellations and the positions of the Sun, Moon and planets, and lists the day's rise and set times and twilight times in a table. Sun, Moon and planet positions are calculated from JPL DE440s and star positions from Hipparcos data, for dates from 1850 to 2149. All the data is built into the app, so it works without the internet." }
+  features:
+    - title: { ko: "지구본에서 위치 고르기", en: "Pick a place on the globe" }
+      text: { ko: "지구본에서 고르거나, 도시 이름을 한글·영어로 찾거나, 위도·경도·고도를 직접 넣어요. 시간대는 위치에 맞춰 자동으로 정해지고 직접 바꿀 수도 있어요.", en: "Pick a point on the globe, search for a city by Korean or English name, or type the latitude, longitude and height. The time zone is chosen from the location, and you can also set it yourself." }
+    - title: { ko: "하늘 지도", en: "Sky map" }
+      text: { ko: "별자리 선과 이름, 별 이름, 고도·방위 격자를 켜고 끌 수 있어요. 동서남북 버튼으로 방향을 바꾸거나 하늘 전체를 한 번에 볼 수 있어요.", en: "Turn constellation lines and names, star names and the altitude-azimuth grid on or off. Use the direction buttons to face north, east, south or west, or see the whole sky at once." }
+    - title: { ko: "뜨고 지는 시각", en: "Rise and set times" }
+      text: { ko: "해·달·행성이 뜨고, 남중하고, 지는 시각을 방위·고도와 함께 보여 줘요. 시민·항해·천문 박명과 달의 모양, 밝은 부분의 비율, 거리도 나와요. 평평한 지평선 기준이라 실제 시각은 대기 상태와 지형에 따라 몇 분 다를 수 있어요.", en: "See when the Sun, Moon and planets rise, transit and set, with azimuth and altitude. Civil, nautical and astronomical twilight and the Moon's phase, lit percentage and distance are shown too. Times assume a flat horizon, so weather and terrain can shift them by a few minutes." }
+    - title: { ko: "지금 또는 원하는 시각", en: "Now or any time" }
+      text: { ko: "지금의 하늘을 실시간으로 보거나, 날짜와 시각을 정하고 10분·1시간·1일씩 옮겨 볼 수 있어요. 서머타임으로 두 번 있거나 없는 시각도 알려 줘요.", en: "Follow the current sky, or set a date and time and step by 10 minutes, an hour or a day. The app also tells you when daylight saving time makes a time occur twice or not at all." }
+    - title: { ko: "하늘 저장", en: "Save a sky" }
+      text: { ko: "보고 있는 위치·시각·방향에 이름을 붙여 저장해요. '항상 지금'으로 저장하면 열 때마다 그 위치의 현재 하늘이 나와요.", en: "Name and save the location, time and direction you are viewing. Save it as Always now to see the current sky at that place each time you open it." }
+    - title: { ko: "계산 결과 대조", en: "Check the results" }
+      text: { ko: "계산 결과를 파일로 내보내면, 파이썬 천문 라이브러리 Skyfield와 비교하는 스크립트도 함께 나와요.", en: "Export the results to a file, along with a script that compares them with Skyfield, a Python astronomy library." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/− 화면 확대를 쓸 수 있어요.", en: "Korean and English screens, light and dark modes, and Ctrl +/− screen zoom are available." }
+  howto:
+    - title: { ko: "위치 고르기", en: "Pick a place" }
+      text: { ko: "BigSky.exe를 실행하고 지구본에서 위치를 고르거나, Ctrl+F를 눌러 도시 이름으로 찾으세요.", en: "Run BigSky.exe and pick a place on the globe, or press Ctrl+F to search for a city." }
+    - title: { ko: "시각 정하기", en: "Set the time" }
+      text: { ko: "'지금'을 누르면 현재 하늘이 나와요. 다른 때를 보려면 '지정한 시각'을 누르고 날짜와 시각을 넣으세요.", en: "Click Now for the current sky. For another time, click Fixed time and enter the date and time." }
+    - title: { ko: "하늘 둘러보기", en: "Look around" }
+      text: { ko: "하늘 지도의 '북·동·남·서' 버튼으로 방향을 고르고, 휠로 시야를 좁히거나 넓히세요. F4를 누르면 하늘만 크게 보여요.", en: "Choose a direction with the N, E, S and W buttons on the sky map and use the wheel to narrow or widen the view. Press F4 to show only the sky." }
+    - title: { ko: "저장하기", en: "Save it" }
+      text: { ko: "Ctrl+S를 누르고 이름을 넣으면 '저장한 하늘'에 남아서 나중에 다시 열 수 있어요.", en: "Press Ctrl+S and enter a name to keep it under Saved skies and open it again later." }
+  uses: { ko: ["오늘 밤 어느 방향에 어떤 별자리와 행성이 보이는지 알고 싶을 때", "여행지의 일출·일몰·월출 시각을 미리 확인하고 싶을 때", "지나간 날이나 앞으로 올 날의 밤하늘이 궁금할 때"], en: ["When you want to know which constellations and planets are up tonight, and where", "When you want to check sunrise, sunset or moonrise times before a trip", "When you are curious about the night sky on a past or future date"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigSky.json'
+      text: { ko: "테마, 언어, 화면 확대, 창 위치, 보기 방식, 하늘 표시 항목, 마지막으로 본 위치와 시각을 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigSky.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, screen zoom, window position, view mode, sky display options and the last location and time. Deleting it resets these settings. If the file is corrupted, it is moved to BigSky.json.broken-time and the app starts with default settings." }
+    - path: '[exe]\CONFIGURATION\SavedSky.json'
+      text: { ko: "'저장한 하늘'의 이름, 위치, 시간대, 시각, 보는 방향을 저장해요. 지우면 저장한 하늘이 모두 사라져요.", en: "The names, locations, time zones, times and viewing directions of your saved skies. Deleting it removes all saved skies." }
+
 - name: BigLH
   category: desktop
   summary: { ko: "LH 분양·임대 공고 알리미", en: "LH sale and rental notice alerts" }
