@@ -1179,7 +1179,7 @@
     - title: { ko: "데이터베이스 열기와 암호화", en: "Open and encrypt databases" }
       text: { ko: "'설정' 메뉴에서 다른 데이터베이스 파일을 골라 바꿔 열고, 비밀번호를 걸어 암호화해요. 암호화한 데이터베이스는 열 때마다 비밀번호를 물어요. <b>비밀번호를 잊으면 자료를 되찾을 수 없고, 첨부 파일은 암호화하지 않아요.</b>", en: "Use the Settings menu to switch to another database file or encrypt the current one with a password. An encrypted database asks for the password each time it is opened. <b>If you forget the password, the data cannot be recovered. Attached files are not encrypted.</b>" }
     - title: { ko: "패널 배치와 화면 설정", en: "Panels and display" }
-      text: { ko: "패널을 띄우거나 탭으로 묶어 배치하면 게시판마다 따로 기억해요. 패널이나 탭을 오른쪽 클릭하면 너비를 숫자로 정할 수 있어요. 한국어/영어 화면, 라이트/다크 테마, 화면 확대를 지원해요.", en: "Float panels or group them into tabs, and each board remembers its own layout. Right-click a panel or tab to set its width as a number. Korean or English interface, light or dark theme, and interface zoom." }
+      text: { ko: "패널을 띄우거나 탭으로 묶어 배치하면 게시판마다 따로 기억해요. 패널이나 탭을 오른쪽 클릭하면 너비를 숫자로 정할 수 있어요. '줄 바꿈'을 끄면 설명의 긴 줄을 접지 않고 가로로 스크롤해 봐요. 한국어/영어 화면, 라이트/다크 테마, 화면 확대를 지원해요.", en: "Float panels or group them into tabs, and each board remembers its own layout. Right-click a panel or tab to set its width as a number. Turn off Word Wrap to keep long lines in a description unbroken and scroll sideways. Korean or English interface, light or dark theme, and interface zoom." }
   howto:
     - title: { ko: "게시판 만들기", en: "Create a board" }
       text: { ko: "왼쪽 '자료' 패널 아래의 + 단추로 게시판을 추가하고, 위쪽 '자료실 설정'에서 분류 이름과 조회 기간을 정하세요.", en: "Add a board with the + button under the Boards panel on the left, then set its category names and search period in Board Settings at the top." }
