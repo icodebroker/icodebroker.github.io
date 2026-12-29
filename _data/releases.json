@@ -1104,11 +1104,11 @@
                      "released":  "2026-12-27"
                  },
     "BigTTS":  {
-                   "version":  "1.0.0",
-                   "zip":  "BigTTS-1.0.0-win-x64.zip",
-                   "size":  133090882,
-                   "sha256":  "f365769054933b3a1bcf24cdd03ed76850362346e5ad928ca2e7f79f1e8b14b6",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTTS-v1.0.0/BigTTS-1.0.0-win-x64.zip",
+                   "version":  "1.0.1",
+                   "zip":  "BigTTS-1.0.1-win-x64.zip",
+                   "size":  133090291,
+                   "sha256":  "eea98f034c1ab67ba91d73c8554ce34784c4a55dcd495d92fc4ef971a0145707",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTTS-v1.0.1/BigTTS-1.0.1-win-x64.zip",
                    "released":  "2026-12-29"
                },
     "BigUninstall":  {
