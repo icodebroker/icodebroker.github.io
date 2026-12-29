@@ -138,6 +138,8 @@ function Get-PackageLicense([string]$name, [string]$version)
         'Dirkster.AvalonDock.Themes.VS2013' = 'MS-PL'
         # Clipper2(BigRoom)는 nuspec license type="file"이고 패키지의 License.txt가 Boost Software License 1.0이다.
         'Clipper2'                         = 'BSL-1.0'
+        # HdrHistogram(BigLoad)은 nuspec이 licenseUrl(GitHub LICENSE.txt)이고 전문이 CC0 1.0과 BSD-2-Clause 중 선택이다.
+        'HdrHistogram'                     = 'CC0-1.0 / BSD-2-Clause'
         # OpenTK 4.3.0 하위 패키지는 nuspec에 라이선스가 없다 (같은 버전 OpenTK 메타패키지는 MIT).
         'OpenTK.Core'                      = 'MIT'
         'OpenTK.Compute'                   = 'MIT'
@@ -541,6 +543,7 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
     {
         # 빌드 전용 패키지와 다른 플랫폼용 런타임 패키지는 배포본에 들어가지 않는다.
         if($name -eq 'Microsoft.NET.ILLink.Tasks') { continue }
+        if(@('NETStandard.Library', 'Microsoft.NETCore.Platforms') -contains $name) { continue }
         if($name -match '\.(android|linux|osx|macOS|ios|maccatalyst|win-arm64|win-x86)(-|$|\.)') { continue }
         if($name -match '\.runtime\.(android|linux|osx|win-arm64|win-x86)') { continue }
 

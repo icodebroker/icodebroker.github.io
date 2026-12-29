@@ -2956,6 +2956,23 @@
                         "url":  null
                     }
                 ],
+    "BigLoad":  [
+                    {
+                        "name":  ".NET Runtime / WPF",
+                        "license":  "MIT",
+                        "url":  "https://github.com/dotnet/runtime"
+                    },
+                    {
+                        "name":  "HdrHistogram",
+                        "license":  "CC0-1.0 / BSD-2-Clause",
+                        "url":  "https://github.com/HdrHistogram/HdrHistogram.NET"
+                    },
+                    {
+                        "name":  "NanumGothicCoding",
+                        "license":  "SIL OFL 1.1",
+                        "url":  null
+                    }
+                ],
     "BigLockingProcess":  [
                               {
                                   "name":  ".NET Runtime / WPF",

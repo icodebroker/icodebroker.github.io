@@ -1571,6 +1571,41 @@
     - path: '[exe]\CONFIGURATION\BigMock.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 마지막 탭과 폴더, 받을 범위, 포트, 규칙을 저장해요. 웹훅 비밀 키는 Windows 사용자 계정으로 암호화(DPAPI)해서 다른 PC나 다른 계정에서는 다시 입력해야 하고, 응답 헤더와 본문 같은 나머지 규칙 내용은 평문이에요. 받은 요청은 저장하지 않아요. 파일이 깨져 있으면 BigMock.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요. 지우면 규칙이 모두 사라져요.", en: "Theme, language, zoom, window position, the last tab and folder, listening scope, port and rules. Webhook secrets are encrypted with your Windows account (DPAPI) and must be entered again on another PC or account; the rest of each rule, including response headers and bodies, is plain text. Received requests are not saved. If the file is corrupted, it is moved to BigMock.json.broken-time and the app starts with default settings. Deleting it removes all rules." }
 
+- name: BigLoad
+  category: dev
+  summary: { ko: "정해진 속도로 요청을 보내 p95·p99 지연을 재는 HTTP 부하 시험 도구", en: "HTTP load testing tool that sends requests at a fixed rate and measures p95 and p99 latency" }
+  tagline: { ko: "서버가 느려져도 속도를 늦추지 않고, 기다린 시간까지 재요", en: "Keeps the pace when your server slows down, and counts the waiting time too" }
+  intro: { ko: "BigLoad는 내가 관리하는 서버에 정해진 속도로 HTTP 요청을 보내고 응답이 얼마나 걸리는지 재는 프로그램이에요. 응답 시간을 요청을 보냈어야 할 시각부터 재서, 서버가 밀리는 동안 기다린 시간도 빠뜨리지 않아요. 이 컴퓨터(루프백)는 바로 시험할 수 있고, 다른 서버는 소유 증명 파일을 올려야만 요청을 보내요. HTTP/1.1과 HTTPS만 지원하고 HTTP/2, HTTP/3, WebSocket, 여러 요청을 잇는 시나리오, 여러 PC로 나눠 보내기는 지원하지 않아요. 네트워크로 연결된 실제 다른 PC의 서버로는 아직 확인하지 못했어요.", en: "BigLoad sends HTTP requests at a fixed rate to a server you manage and measures how long the responses take. Response time starts when each request should have been sent, so time spent waiting while the server falls behind is not left out. This computer (loopback) can be tested right away; any other server receives requests only after you upload an ownership file to it. It supports HTTP/1.1 and HTTPS only, not HTTP/2, HTTP/3, WebSocket, multi-step scenarios or load spread over several PCs. It has not yet been tested against a server on another physical PC." }
+  screenshot_credit: { ko: "화면은 이 컴퓨터에 띄운 시험용 서버를 잰 결과예요. 14~18초에 일부러 느려지게 했어요.", en: "Results from a test server on the same computer, made to slow down on purpose between 14 and 18 seconds." }
+  features:
+    - title: { ko: "정해진 속도로 보내기", en: "Fixed request rate" }
+      text: { ko: "앞선 응답을 기다리지 않고 계획한 시각에 요청을 보내요. 이 컴퓨터에는 초당 20,000건까지, 소유를 증명한 서버에는 초당 1,000건까지, 한 번에 최대 600초 동안 시험해요.", en: "Requests go out on schedule without waiting for earlier responses. Send up to 20,000 per second to this computer or 1,000 per second to a verified server, for up to 600 seconds per test." }
+    - title: { ko: "응답 시간과 서비스 시간", en: "Response time and service time" }
+      text: { ko: "보냈어야 할 시각부터 잰 응답 시간과 실제로 보낸 시각부터 잰 서비스 시간을 나란히 보여 줘요. p50, p95, p99, 최대를 볼 수 있어요.", en: "See response time, measured from when a request should have been sent, next to service time, measured from when it was actually sent. Both show p50, p95, p99 and the maximum." }
+    - title: { ko: "실시간 그래프", en: "Live charts" }
+      text: { ko: "초당 요청 수의 목표와 실제, p95·p99 응답 시간을 시험하는 동안 그려요. 점 하나에 요청이 1,000개 이상 들어가게 묶고, 모자라면 '표본 부족'으로 표시해요.", en: "Target and actual requests per second and p95/p99 response time are drawn during the test. Each point covers at least 1,000 requests; with fewer, it says 'Too few samples'." }
+    - title: { ko: "믿을 수 없는 결과 알림", en: "Flags results you cannot trust" }
+      text: { ko: "계획한 요청의 99%를 보내지 못했거나, 이 PC가 늦은 시간이 응답 시간 p99의 10%를 넘으면 '무효: 부하 발생기 한계'로 표시해요. 응답이 1ms보다 빠른 서버에서는 이 때문에 무효가 나올 수 있어요.", en: "If less than 99% of the planned requests were sent, or this PC's own delay is over 10% of the p99 response time, the result is marked 'Invalid: load generator limit'. Servers that answer in under 1 ms can trigger this." }
+    - title: { ko: "내 서버에만 보내는 안전장치", en: "Safeguards for your servers only" }
+      text: { ko: "다른 서버는 /.well-known/bigload.txt 파일로 소유를 확인하고, 시험 중에도 30초마다 다시 확인해요. 증명 파일이 사라지거나, 10초 동안 오류가 절반을 넘거나, 서버가 429로 답하면 시험을 멈춰요.", en: "Other servers are verified with a /.well-known/bigload.txt file, checked again every 30 seconds during a test. The test stops if the file disappears, more than half of the requests fail for 10 seconds, or the server answers 429." }
+    - title: { ko: "요청 기록 저장", en: "Export the request log" }
+      text: { ko: "요청마다 보냈어야 할 시각, 보낸 시각, 첫 바이트와 완료 시각, 상태 코드, 결과를 CSV 파일로 저장해요.", en: "Save a CSV file with the due, sent, first-byte and completed times, status code and outcome of every request." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Korean or English UI, light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "요청 정하기", en: "Set up the request" }
+      text: { ko: "'주소 (URL)'에 시험할 주소를 넣고 메서드를 고르세요. 필요하면 헤더를 한 줄에 '이름: 값'으로, 본문은 '본문' 칸에 적으세요.", en: "Enter the address under 'URL' and choose the method. If needed, add headers as one 'Name: value' per line and fill in 'Body'." }
+    - title: { ko: "다른 서버라면 소유 증명하기", en: "Verify ownership of another server" }
+      text: { ko: "'소유 증명...'을 누르고 '파일로 저장...'으로 만든 파일을 서버의 /.well-known/bigload.txt에 올린 뒤 '확인'을 누르세요. 파일의 max-rps가 그 서버가 받을 초당 요청 수의 상한이에요. localhost 같은 이 컴퓨터 주소는 건너뛰어도 돼요.", en: "Click 'Ownership...', create the file with 'Save as File...', upload it to /.well-known/bigload.txt on the server and click 'Check'. The max-rps value in the file caps the requests per second for that server. Skip this for addresses on this computer, such as localhost." }
+    - title: { ko: "속도와 시간을 정하고 시작하기", en: "Choose rate and duration, then start" }
+      text: { ko: "'초당 요청 수'와 '시간 (초)'을 적고 '시작'을 누르세요. 실제 서비스에 영향을 줄 수 있으니 작은 값부터 올려 보세요. '중지'를 누르면 바로 멈춰요.", en: "Enter 'Requests/second' and 'Duration (s)' and click 'Start'. Load can affect a live service, so begin small and work up. Click 'Stop' to end the test at once." }
+    - title: { ko: "결과 읽고 저장하기", en: "Read and save the results" }
+      text: { ko: "'지연 (ms)'에서 p95·p99를, '응답'에서 상태 코드와 오류 수를 보세요. '무효'가 나온 결과는 쓰지 마세요. '파일' > '요청 기록 저장...'으로 CSV를 남길 수 있어요.", en: "Check p95 and p99 under 'Latency (ms)', and status codes and errors under 'Responses'. Do not use a result marked 'Invalid'. Choose 'File' > 'Export Request Log...' to save a CSV." }
+  uses: { ko: ["내 API가 목표한 초당 요청 수를 견디는지 배포 전에 확인할 때", "평균에 가려진 느린 응답을 p95·p99로 찾을 때", "코드나 설정을 바꾼 뒤 같은 부하로 다시 재 볼 때"], en: ["When you check before release that your API can take the target request rate", "When you look for slow responses hidden by the average, using p95 and p99", "When you measure again under the same load after changing code or settings"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigLoad.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 마지막 폴더, 마지막 요청(주소, 메서드, 헤더, 본문, 속도, 시간)을 저장해요. 헤더와 본문은 평문이라 토큰이나 암호를 적었다면 주의하세요. 소유 증명 토큰을 만드는 비밀 키는 Windows 사용자 계정으로 암호화(DPAPI)해요. 파일을 지우거나 다른 PC·계정에서 쓰면 토큰이 새로 만들어져 서버의 증명 파일도 바꿔야 해요. 파일이 깨져 있으면 BigLoad.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, last folder and the last request (URL, method, headers, body, rate and duration). Headers and body are plain text, so take care if they contain tokens or passwords. The secret used to create ownership tokens is encrypted with your Windows account (DPAPI). If you delete the file or use it on another PC or account, new tokens are created and the ownership files on your servers must be replaced. If the file is corrupted, it is moved to BigLoad.json.broken-time and the app starts with default settings." }
+
 - name: BigDocker
   category: dev
   summary: { ko: "도커 이미지 레이어 탐색기", en: "Explore Docker image layers" }

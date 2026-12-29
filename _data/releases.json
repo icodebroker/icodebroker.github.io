@@ -607,6 +607,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLife-v1.0.3/BigLife-1.0.3-win-x64.zip",
                     "released":  "2026-12-27"
                 },
+    "BigLoad":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigLoad-1.0.0-win-x64.zip",
+                    "size":  60331355,
+                    "sha256":  "3d80e1f1d0e09da46365fe49facaf441c18c25d28da6b289b1a36c56cf7b93c1",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigLoad-v1.0.0/BigLoad-1.0.0-win-x64.zip",
+                    "released":  "2026-12-30"
+                },
     "BigLockingProcess":  {
                               "version":  "1.0.4",
                               "zip":  "BigLockingProcess-1.0.4-win-x64.zip",
