@@ -695,6 +695,14 @@
                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMindMap-v1.0.5/BigMindMap-1.0.5-win-x64.zip",
                        "released":  "2026-12-27"
                    },
+    "BigMock":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigMock-1.0.0-win-x64.zip",
+                    "size":  60282069,
+                    "sha256":  "ae1d29fb503cb36d2d7b2c2fdbd13ff9ee76e78b18999383c373282771d8447f",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMock-v1.0.0/BigMock-1.0.0-win-x64.zip",
+                    "released":  "2026-12-30"
+                },
     "BigNeural":  {
                       "version":  "1.0.3",
                       "zip":  "BigNeural-1.0.3-win-x64.zip",
