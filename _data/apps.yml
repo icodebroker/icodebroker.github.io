@@ -4740,6 +4740,43 @@
     - path: '[exe]\CONFIGURATION\SavedSky.json'
       text: { ko: "'저장한 하늘'의 이름, 위치, 시간대, 시각, 보는 방향을 저장해요. 지우면 저장한 하늘이 모두 사라져요.", en: "The names, locations, time zones, times and viewing directions of your saved skies. Deleting it removes all saved skies." }
 
+- name: BigRoom
+  category: desktop
+  summary: { ko: "방의 어디에 언제 햇빛이 드는지 오차와 함께 계산하는 도구", en: "Calculates where and when sunlight enters a room, with error ranges" }
+  tagline: { ko: "방을 그리면 햇빛이 드는 자리와 시간이 나와요", en: "Draw your room to see where and when the sun comes in" }
+  intro: { ko: "BigRoom은 방의 평면도를 그리고 방위와 위치를 넣으면, 원하는 날짜와 시각에 직사광이 어디에 드는지 계산해 주는 프로그램이에요. 결과를 평면도와 3D로 보여 주고, 줄자로 잰 값의 오차 때문에 결과가 얼마나 달라질 수 있는지도 95% 범위로 알려 줘요. 직사광만 계산하고, 간접광과 밝기(lux)는 계산하지 않아요. 실제 방에서 잰 값과 맞는지는 아직 확인하지 못했어요. 인터넷에 접속하지 않아요.", en: "BigRoom calculates where direct sunlight falls in a room on any date and time, once you draw the floor plan and enter its orientation and location. It shows the result on the plan and in 3D, and gives a 95% range for how much tape-measure errors could change it. Only direct sunlight is calculated, not indirect light or brightness (lux). The results have not yet been checked against measurements in a real room. The app does not connect to the internet." }
+  features:
+    - title: { ko: "평면도 그리기", en: "Draw the floor plan" }
+      text: { ko: "벽을 그리고 창·문·통로·가구를 놓은 뒤, 치수를 숫자로 고쳐요. 앞 건물이나 처마처럼 햇빛을 가리는 것도 장애물로 넣을 수 있어요.", en: "Draw walls, place windows, doors, passages and furniture, then set exact sizes by number. Things that block the sun, such as buildings in front or eaves, can be added as obstacles." }
+    - title: { ko: "줄자 실측에 맞추기", en: "Fit to tape measurements" }
+      text: { ko: "벽 길이와 대각선을 재서 넣으면 방 모양을 실측값에 맞춰 줘요. 모서리가 직각이 아니어도 되고, 잘못 잰 것 같은 값은 빨간색으로 표시해요.", en: "Enter wall lengths and diagonals and the room shape is adjusted to match them. Corners need not be right angles, and measurements that look wrong are marked in red." }
+    - title: { ko: "평면도와 3D로 보기", en: "Plan and 3D views" }
+      text: { ko: "평면도와 3D를 나란히 보거나 하나만 크게 볼 수 있어요. 3D에서는 방을 돌려 보거나 눈높이로 걸어 다닐 수 있어요.", en: "See the plan and 3D side by side, or just one of them. In 3D you can orbit the room or walk through it at eye level." }
+    - title: { ko: "하루의 햇빛", en: "Sunlight through the day" }
+      text: { ko: "날짜와 시각을 바꾸거나 하루를 재생하면서 햇빛이 움직이는 모습을 봐요. 오늘·동지·하지는 버튼으로 고르고, '일조 시간'을 누르면 바닥의 자리마다 하루에 해가 드는 시간이 색으로 나와요.", en: "Change the date and time, or play a whole day to watch the sunlight move. Buttons jump to today and the winter and summer solstices, and Hours colors the floor by how long each spot gets sun that day." }
+    - title: { ko: "결과의 오차", en: "Error ranges" }
+      text: { ko: "햇빛의 넓이와 모서리 위치를 95% 범위와 함께 보여 줘요. 방위, 벽 길이, 창 치수 가운데 무엇이 오차를 가장 키우는지도 알려 줘서 어디를 다시 재면 좋을지 알 수 있어요.", en: "The area and corner positions of the sunlight come with 95% ranges. The app also shows which inputs, such as orientation, wall lengths or window sizes, add the most error, so you know what to measure again." }
+    - title: { ko: "동지 일조 시간", en: "Winter solstice sunlight" }
+      text: { ko: "동짓날 창이 받는 일조 시간을 계산해 '연속 2시간 또는 합계 4시간'이라는 참고 기준과 비교해 줘요. 참고용이고 법적 판단이 아니에요.", en: "Calculates how long a window gets sun on the winter solstice and compares it with a reference used in a Korean court case: 2 hours in a row or 4 hours in total. This is for reference only, not a legal judgement." }
+    - title: { ko: "저장과 내보내기", en: "Save and export" }
+      text: { ko: "방 문서와 예측 자료는 JSON 파일로, 3D 화면은 PNG 그림으로 저장해요.", en: "Save rooms and prediction data as JSON files, and the 3D view as a PNG image." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/− 화면 확대를 쓸 수 있어요.", en: "Korean and English screens, light and dark modes, and Ctrl +/− screen zoom are available." }
+  howto:
+    - title: { ko: "방 그리기", en: "Draw the room" }
+      text: { ko: "BigRoom.exe를 실행하면 가상의 방이 열려요. Ctrl+N으로 새로 만들고 '벽'으로 방을 그린 뒤 '창'과 '문'을 벽에 놓으세요.", en: "BigRoom.exe opens with a sample room. Press Ctrl+N to start a new one, draw the room with Wall, then place Windows and Doors on the walls." }
+    - title: { ko: "잰 값 넣기", en: "Enter measurements" }
+      text: { ko: "'실측'을 누르고 모서리 두 곳을 골라 줄자로 잰 길이를 넣으세요. 벽과 대각선을 다 넣었으면 '조정하기'를 누르세요.", en: "Click Measure, pick two corners and enter the length you measured. When the walls and diagonals are in, click Adjust." }
+    - title: { ko: "방위와 위치 넣기", en: "Set orientation and location" }
+      text: { ko: "'위치' 패널에 평면도 위쪽의 방위와 위도·경도를 넣으세요. 햇빛을 가리는 건물이나 처마는 '장애물'로 그리세요.", en: "In the Site panel, enter the direction the top of the plan faces and the latitude and longitude. Draw buildings or eaves that block the sun with Obstacle." }
+    - title: { ko: "햇빛 확인하기", en: "Check the sunlight" }
+      text: { ko: "아래쪽에서 날짜와 시각을 고르고 '빛' 패널에서 결과와 오차를 보세요. Ctrl+S로 방을 저장할 수 있어요.", en: "Choose the date and time at the bottom and read the results and error ranges in the Light panel. Press Ctrl+S to save the room." }
+  uses: { ko: ["겨울에 거실 어디까지 햇빛이 들어오는지 알고 싶을 때", "햇빛을 피하거나 받도록 책상과 침대 자리를 정할 때", "앞 건물이나 처마가 햇빛을 얼마나 가리는지 궁금할 때"], en: ["When you want to know how far the winter sun reaches into your living room", "When you are placing a desk or bed in or out of the sun", "When you wonder how much a building or eaves in front block the sun"] }
+  screenshot_credit: { ko: "스크린샷의 방은 프로그램에 들어 있는 가상의 방이에요. 실제 방을 잰 결과가 아니에요.", en: "The room in the screenshot is the made-up sample room included in the app, not a measured one." }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigRoom.json'
+      text: { ko: "테마, 언어, 화면 확대, 창 위치, 마지막으로 연 방 파일의 경로, 화면 나누기, 평면도와 3D의 보는 위치, 날짜와 시각을 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigRoom.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, screen zoom, window position, the path of the last opened room file, view layout, plan and 3D view positions, and the date and time. Deleting it resets these settings. If the file is corrupted, it is moved to BigRoom.json.broken-time and the app starts with default settings." }
+
 - name: BigLH
   category: desktop
   summary: { ko: "LH 분양·임대 공고 알리미", en: "LH sale and rental notice alerts" }

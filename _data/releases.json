@@ -895,6 +895,14 @@
                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRenameImage-v1.0.2/BigRenameImage-1.0.2-win-x64.zip",
                            "released":  "2026-12-28"
                        },
+    "BigRoom":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigRoom-1.0.0-win-x64.zip",
+                    "size":  102629538,
+                    "sha256":  "d406fb0efc1e67dbcc2694a6555b48c129f8f80322d019255e7d77f36db32ae7",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRoom-v1.0.0/BigRoom-1.0.0-win-x64.zip",
+                    "released":  "2026-12-29"
+                },
     "BigS3":  {
                   "version":  "1.0.6",
                   "zip":  "BigS3-1.0.6-win-x64.zip",

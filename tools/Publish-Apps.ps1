@@ -136,6 +136,8 @@ function Get-PackageLicense([string]$name, [string]$version)
         'Dirkster.AvalonDock.Serializer.Xml' = 'MS-PL'
         'Dirkster.AvalonDock.Themes.VS'    = 'MS-PL'
         'Dirkster.AvalonDock.Themes.VS2013' = 'MS-PL'
+        # Clipper2(BigRoom)는 nuspec license type="file"이고 패키지의 License.txt가 Boost Software License 1.0이다.
+        'Clipper2'                         = 'BSL-1.0'
         # OpenTK 4.3.0 하위 패키지는 nuspec에 라이선스가 없다 (같은 버전 OpenTK 메타패키지는 MIT).
         'OpenTK.Core'                      = 'MIT'
         'OpenTK.Compute'                   = 'MIT'
@@ -381,8 +383,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'Wikidata (city name and coordinate checks)'; license = 'CC0-1.0'; url = 'https://www.wikidata.org/' })
     }
 
-    # BigSky : exe에 내장한 천문·시간대 자료와 ERFA 이식 코드 (Stellarium·OSM 파생 자료 파일은 zip의 DATA 폴더에도 넣는다)
-    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigSky')
+    # BigSky·BigRoom : exe에 내장한 천문·시간대 자료와 ERFA 이식 코드 (BigRoom은 BigSkyLibrary를 참조한다. Stellarium·OSM 파생 자료 파일은 zip의 DATA 폴더에도 넣는다)
+    if(@('BigSky', 'BigRoom') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'JPL DE440s planetary ephemeris, courtesy NASA/JPL-Caltech'; license = 'Public data (NASA/JPL)'; url = 'https://ssd.jpl.nasa.gov/planets/eph_export.html' })
         [void]$list.Add([ordered]@{ name = 'Hipparcos Catalogue (ESA 1997) and Hipparcos, the New Reduction (van Leeuwen 2007)'; license = 'Public scientific data (source acknowledged)'; url = 'https://cdsarc.cds.unistra.fr/viz-bin/cat/I/311' })
@@ -391,12 +393,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'IERS Earth orientation parameters and leap seconds'; license = 'Public scientific data (source acknowledged)'; url = 'https://www.iers.org' })
         [void]$list.Add([ordered]@{ name = 'IANA Time Zone Database 2026f'; license = 'Public domain'; url = 'https://www.iana.org/time-zones' })
         [void]$list.Add([ordered]@{ name = 'timezone-boundary-builder 2026f (converted into TimeZoneBoundary.bin in the DATA folder), (c) OpenStreetMap contributors'; license = 'ODbL-1.0'; url = 'https://github.com/evansiroky/timezone-boundary-builder' })
-        # 전문은 앱 폴더의 ERFA-LICENSE.txt가 LICENSES에 들어간다.
+        # 전문은 BigSkyLibrary의 ERFA-LICENSE.txt가 LICENSES에 들어간다.
         [void]$list.Add([ordered]@{ name = 'ERFA'; license = 'BSD-3-Clause'; url = 'https://github.com/liberfa/erfa' })
     }
 
-    # BigImageEdit·BigExplorer·BigGlobe·BigSky·BigChartGallery·BigDownloadWebImage : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
-    if(@('BigImageEdit', 'BigExplorer', 'BigGlobe', 'BigSky', 'BigChartGallery', 'BigDownloadWebImage', 'BigAtrium') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigImageEdit·BigExplorer·BigGlobe·BigSky·BigRoom·BigChartGallery·BigDownloadWebImage : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
+    if(@('BigImageEdit', 'BigExplorer', 'BigGlobe', 'BigSky', 'BigRoom', 'BigChartGallery', 'BigDownloadWebImage', 'BigAtrium') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'Skia (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://skia.org' })
         [void]$list.Add([ordered]@{ name = 'libwebp (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://chromium.googlesource.com/webm/libwebp' })
@@ -576,6 +578,12 @@ function Get-LicenseFileList([string]$appDirectoryPath)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigMarkdown')
     {
         $searchPathList += Join-Path (Split-Path -Parent $appDirectoryPath) 'BigMermaid\BigMermaidLibrary'
+    }
+
+    # BigRoom은 다른 폴더의 BigSkyLibrary(ERFA 이식 코드)를 참조한다.
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigRoom')
+    {
+        $searchPathList += Join-Path (Split-Path -Parent $appDirectoryPath) 'BigSky\BigSkyLibrary'
     }
 
     # 검증용 파이썬 가상 환경(.venv, venv)의 패키지와 조사 자료(RESEARCH)는 배포본에 들어가지 않는다.
@@ -1036,15 +1044,15 @@ foreach($appDirectory in $appDirectoryList)
         Copy-Item $railwayDataFilePath (Join-Path $stagePath 'DATA')
     }
 
-    # BigSky : OSM(ODbL)·Stellarium(CC BY-SA) 파생 자료 파일과 ODbL 전문
-    if($name -eq 'BigSky')
+    # BigSky·BigRoom : OSM(ODbL)·Stellarium(CC BY-SA) 파생 자료 파일과 ODbL 전문
+    if(@('BigSky', 'BigRoom') -contains $name)
     {
         Copy-Item $odblLicenseFilePath (Join-Path $stagePath 'LICENSES')
         New-Item -ItemType Directory -Force (Join-Path $stagePath 'DATA') | Out-Null
 
         foreach($dataFileName in @('TimeZoneBoundary.bin', 'Constellation.bin', 'Star.bin'))
         {
-            Copy-Item (Join-Path $appDirectory.FullName "BigSkyLibrary\DATA\$dataFileName") (Join-Path $stagePath 'DATA')
+            Copy-Item (Join-Path $utilityRootPath "BigSky\BigSkyLibrary\DATA\$dataFileName") (Join-Path $stagePath 'DATA')
         }
     }
 
