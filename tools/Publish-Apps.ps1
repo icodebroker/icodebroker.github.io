@@ -442,6 +442,15 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'libzueci 1.0.1 (in ZXing.dll), Copyright (C) 2022 gitlost'; license = 'BSD-3-Clause'; url = 'https://github.com/gitlost/libzueci' })
     }
 
+    # BigBarCode : ZXingCpp 0.5.7의 ZXing.dll(zxing-cpp 3.2.3)에 들어 있는 libzueci·libzint와 내장한 GS1 구문 사전 (전문은 zip의 LICENSES 폴더에 넣는 앱 내장 고지)
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigBarCode')
+    {
+        [void]$list.Add([ordered]@{ name = 'zxing-cpp 3.2.3 (native core, ZXing.dll), Copyright 2016 ZXing authors, 2016 Nu-book Inc., 2017-2026 Axel Waggershauser'; license = 'Apache-2.0'; url = 'https://github.com/zxing-cpp/zxing-cpp' })
+        [void]$list.Add([ordered]@{ name = 'libzueci 1.0.1 (in ZXing.dll), Copyright (C) 2022 gitlost'; license = 'BSD-3-Clause'; url = 'https://github.com/gitlost/libzueci' })
+        [void]$list.Add([ordered]@{ name = 'libzint (in ZXing.dll), Copyright (C) 2008-2026 Robin Stuart and the Zint contributors'; license = 'BSD-3-Clause'; url = 'https://github.com/zint/zint' })
+        [void]$list.Add([ordered]@{ name = 'GS1 Barcode Syntax Dictionary (commit 941f2a3e), Copyright (c) 2020-2021 BWIPP project, 2020-2021 Zint Project, 2021-2026 GS1 AISBL'; license = 'Apache-2.0'; url = 'https://github.com/gs1/gs1-syntax-dictionary' })
+    }
+
     # BigOTP : 단어 조합 비밀번호용 EFF Large Wordlist(7,776단어)를 exe에 내장
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigOTP')
     {
@@ -1001,10 +1010,10 @@ foreach($appDirectory in $appDirectoryList)
         Copy-Item (Join-Path $appDirectory.FullName 'INSTALL.txt') $stagePath
     }
 
-    # BigQR은 libzueci BSD-3-Clause 조건 전문과 Apache-2.0 전문이 든 앱 내장 고지(도움말 > 타사 라이선스와 같은 내용)를 그대로 넣는다.
-    if($name -eq 'BigQR')
+    # BigQR·BigBarCode는 libzueci BSD-3-Clause 조건 전문과 Apache-2.0 전문이 든 앱 내장 고지(도움말 > 타사 라이선스와 같은 내용)를 그대로 넣는다.
+    if(@('BigQR', 'BigBarCode') -contains $name)
     {
-        Copy-Item (Join-Path $appDirectory.FullName 'BigQR\RESOURCE\THIRD-PARTY-NOTICES.txt') (Join-Path (Join-Path $stagePath 'LICENSES') 'BigQR-THIRD-PARTY-LICENSES.txt')
+        Copy-Item (Join-Path $appDirectory.FullName "$name\RESOURCE\THIRD-PARTY-NOTICES.txt") (Join-Path (Join-Path $stagePath 'LICENSES') "$name-THIRD-PARTY-LICENSES.txt")
     }
 
     # BigOTP는 BigQR과 같은 ZXingCpp 0.5.4를 써서 libzueci BSD-3-Clause 조건 전문과 Apache-2.0 전문을 넣는다 (BigQR 내장 고지에서 ZXing 부분만 옮긴 파일).

@@ -3572,6 +3572,40 @@
     - path: '[exe]\CONFIGURATION\BigQR.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 마지막 탭, 오류 정정 레벨, PNG 모듈 크기, 마지막으로 만든 내용, 고른 카메라를 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window position, the last tab, error correction level, PNG module size, the last content you encoded and the selected camera. Deleting it resets these settings." }
 
+- name: BigBarCode
+  category: media
+  summary: { ko: "인쇄 규격에 맞춘 바코드 만들기와 이미지·웹캠으로 읽기", en: "Make barcodes sized to print specifications and read them from images or a webcam" }
+  tagline: { ko: "규격에 맞는 크기로 바코드를 만들고, 사진 속 바코드를 읽어요", en: "Make barcodes at the right print size and read the ones in your pictures" }
+  intro: { ko: "BigBarCode는 EAN-13·GS1-128·Data Matrix 등 14가지 바코드를 만들어 PNG·SVG로 저장하고, 그림 파일·클립보드·웹캠에서 바코드를 읽는 프로그램이에요. 틀린 검사 숫자나 GS1 규칙에 어긋난 데이터는 바코드로 만들지 않고 이유를 알려 주며, 프린터 해상도에 맞춘 실제 크기가 GS1 규격 안인지 보여 줘요. 만든 바코드는 다른 해독 프로그램으로 읽어 대조했지만, 인쇄해서 자로 잰 확인과 실제 웹캠 확인은 아직 하지 못했어요. 인터넷에 접속하지 않아요. QR 코드를 만들려면 BigQR을 쓰세요.", en: "BigBarCode makes 14 kinds of barcodes, including EAN-13, GS1-128 and Data Matrix, saves them as PNG or SVG, and reads barcodes from image files, the clipboard or a webcam. It refuses wrong check digits and data that breaks GS1 rules and tells you why, and it shows whether the actual size at your printer's resolution is within the GS1 specification. The barcodes were cross-checked with other decoders, but printed sizes have not been measured and reading with a real webcam has not been tested yet. It does not connect to the internet. To make QR codes, use BigQR." }
+  features:
+    - title: { ko: "14가지 형식", en: "14 formats" }
+      text: { ko: "EAN-13, EAN-8, UPC-A, UPC-E, ITF-14, GS1-128, GS1 DataMatrix, Code 128, Code 39, Code 93, Codabar, Data Matrix, PDF417, Aztec을 만들어요. 한글은 Data Matrix, PDF417, Aztec에만 넣을 수 있어요.", en: "Creates EAN-13, EAN-8, UPC-A, UPC-E, ITF-14, GS1-128, GS1 DataMatrix, Code 128, Code 39, Code 93, Codabar, Data Matrix, PDF417 and Aztec. Non-ASCII text such as Korean fits only in Data Matrix, PDF417 and Aztec." }
+    - title: { ko: "입력 검사", en: "Input checks" }
+      text: { ko: "빠진 검사 숫자는 계산해서 제안하고, 틀린 검사 숫자나 쓸 수 없는 글자는 이유를 알려 줘요. 입력을 몰래 바꾸지 않고, '적용'을 눌러야 제안한 값이 들어가요.", en: "It calculates and suggests a missing check digit and explains wrong check digits or characters that are not allowed. Your input is never changed silently; a suggestion is used only when you click Apply." }
+    - title: { ko: "GS1 규칙 확인", en: "GS1 rules" }
+      text: { ko: "(01)08801234567893(10)ABC처럼 괄호로 AI를 적으면 길이, 문자, 날짜, 검사 숫자, 함께 써야 하는 AI까지 확인해요.", en: "Type AIs in parentheses, such as (01)08801234567893(10)ABC, and it checks lengths, characters, dates, check digits and which AIs must go together." }
+    - title: { ko: "인쇄 크기 판정", en: "Print size check" }
+      text: { ko: "프린터 해상도를 고르면 가장 좁은 막대를 도트의 정수 배로 맞춰요. EAN·UPC·ITF-14·GS1 형식은 소매 POS, 물류 유통 같은 용도별로 '규격 안'인지 알려 주고, 규격 밖이면 저장하기 전에 물어봐요.", en: "Pick your printer's resolution and the narrowest bar is snapped to whole dots. For EAN, UPC, ITF-14 and GS1 formats it shows whether the size is within specification for uses such as retail POS or general distribution, and asks before exporting one that is not." }
+    - title: { ko: "이미지에서 읽기", en: "Read from images" }
+      text: { ko: "그림 파일을 열거나 끌어다 놓거나 Ctrl+V로 붙여 넣으면 한 장 안의 여러 바코드와 QR 코드를 읽어요. GS1 데이터는 AI별로 나눠 보여 줘요. 흐리거나 초점이 맞지 않은 사진은 읽지 못하는 경우가 많아요.", en: "Open, drop or paste (Ctrl+V) a picture and it reads the barcodes and QR codes in it. GS1 data is broken down by AI. Blurry or out-of-focus photos often cannot be read." }
+    - title: { ko: "읽은 값이 믿을 만한지 표시", en: "Shows how far to trust a result" }
+      text: { ko: "읽은 값을 '데이터 검증됨', '데이터 오류', '데이터 검증 불가'로 나눠 이유와 함께 보여 줘요. 흐린 사진은 잘못 읽고도 검사 숫자가 우연히 맞을 수 있으니 인쇄된 숫자와 비교하세요.", en: "Each result is marked Data verified, Data error or Data cannot be verified, with the reason. A misread of a blurry photo can still have a matching check digit, so compare it with the printed digits." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Korean or English UI, light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "형식과 데이터 넣기", en: "Choose a format and enter data" }
+      text: { ko: "'만들기' 탭에서 '형식'과 '용도'를 고르고 '데이터'에 번호나 글자를 넣으세요. 문제가 있으면 바로 아래에 이유가 나오고, 제안이 있으면 '적용'을 눌러 넣을 수 있어요.", en: "On the 'Create' tab, choose a 'Format' and 'Use', then enter the number or text under 'Data'. Any problem is explained right below, and you can click 'Apply' to use a suggestion." }
+    - title: { ko: "인쇄 크기 맞추기", en: "Set the print size" }
+      text: { ko: "'프린터'에서 해상도를 고르세요. 'X 치수'는 가장 좁은 막대의 폭이고, '막대 높이'를 비워 두면 최소 높이를 써요. 미리보기 아래에 '규격 안'이 나오는지 확인하세요.", en: "Choose the resolution under 'Printer'. 'X-dimension' is the width of the narrowest bar, and an empty 'Bar height' means the minimum height. Check that 'Within specification' appears below the preview." }
+    - title: { ko: "저장하고 인쇄하기", en: "Save and print" }
+      text: { ko: "'PNG 저장'(Ctrl+S)이나 'SVG 저장'을 누르거나 '복사'로 문서에 붙여 넣으세요. 인쇄할 때는 크기를 바꾸지 말고 100%로 인쇄하고, 많이 찍기 전에 쓰실 스캐너로 꼭 시험해 보세요.", en: "Click 'Save PNG' (Ctrl+S) or 'Save SVG', or use 'Copy' to paste it into a document. Print at 100% without resizing, and always test with your own scanner before printing in quantity." }
+    - title: { ko: "바코드 읽기", en: "Read barcodes" }
+      text: { ko: "'이미지 읽기' 탭에서 '이미지 열기'(Ctrl+O)를 누르거나 그림을 끌어다 놓으세요. '읽은 코드 목록'에서 하나를 고르면 내용이 나오고 '텍스트 복사'로 복사해요. 카메라가 있으면 '웹캠' 탭에서 '시작'을 누르고 바코드를 비추세요.", en: "On the 'Read Image' tab, click 'Open Image' (Ctrl+O) or drop a picture. Pick an entry under 'Codes found' to see its content, and copy it with 'Copy Text'. If you have a camera, click 'Start' on the 'Webcam' tab and hold up a barcode." }
+  uses: { ko: ["상품이나 상자에 붙일 바코드를 인쇄할 크기에 맞춰 만들 때", "GS1-128이나 GS1 DataMatrix 데이터가 규칙에 맞는지 확인할 때", "사진이나 캡처한 화면 속 바코드 번호를 PC에서 읽을 때"], en: ["When making barcodes for products or cartons at the right print size", "When checking that GS1-128 or GS1 DataMatrix data follows the rules", "When reading barcode numbers in photos or screenshots on your PC"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigBarCode.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 마지막 탭, 바코드 형식과 용도, 인쇄 크기, 마지막으로 만든 데이터, 고른 카메라, 마지막 폴더를 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window position, the last tab, barcode format and use, print size, the last data you encoded, the selected camera and the last folder. Deleting it resets these settings." }
+
 - name: BigCalculator
   category: desktop
   summary: { ko: "공학·프로그래머 모드와 변환기 계산기", en: "Standard, scientific and programmer calculator" }

@@ -39,6 +39,14 @@
                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigAutomata-v1.0.4/BigAutomata-1.0.4-win-x64.zip",
                         "released":  "2026-12-27"
                     },
+    "BigBarCode":  {
+                       "version":  "1.0.0",
+                       "zip":  "BigBarCode-1.0.0-win-x64.zip",
+                       "size":  67517482,
+                       "sha256":  "c9358cd4bd12f3563d498f135e4270049e12363acf6b1a05c42198388d828275",
+                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigBarCode-v1.0.0/BigBarCode-1.0.0-win-x64.zip",
+                       "released":  "2026-12-30"
+                   },
     "BigBLE":  {
                    "version":  "1.0.1",
                    "zip":  "BigBLE-1.0.1-win-x64.zip",
