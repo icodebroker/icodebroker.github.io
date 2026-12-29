@@ -888,12 +888,12 @@
                       "released":  "2026-12-27"
                   },
     "BigRenameImage":  {
-                           "version":  "1.0.2",
-                           "zip":  "BigRenameImage-1.0.2-win-x64.zip",
-                           "size":  66349741,
-                           "sha256":  "825cabcfbacf27aff0af39114fb39a64aefef2fe4657bf1453aebc9f317880d2",
-                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRenameImage-v1.0.2/BigRenameImage-1.0.2-win-x64.zip",
-                           "released":  "2026-12-28"
+                           "version":  "1.0.3",
+                           "zip":  "BigRenameImage-1.0.3-win-x64.zip",
+                           "size":  66349807,
+                           "sha256":  "e798f4b60e98f4c8e5577ce638cbda7e10afff6f95f4c9f52caea6c02fdd0bea",
+                           "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigRenameImage-v1.0.3/BigRenameImage-1.0.3-win-x64.zip",
+                           "released":  "2026-12-29"
                        },
     "BigRoom":  {
                     "version":  "1.0.0",

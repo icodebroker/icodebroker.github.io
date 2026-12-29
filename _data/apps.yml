@@ -370,7 +370,7 @@
     - title: { ko: "새 이름 만들기", en: "Make the new names" }
       text: { ko: "'명칭 정규화'를 누르면 자릿수를 맞춘 이름이 '타겟 항목명'에 나와요. 필요하면 '문자열 변경'이나 '순번 버튼'을 쓰거나 칸을 직접 고치세요. 아직 실제 이름은 바뀌지 않아요.", en: "Click 'Normalize names' to fill 'Target name' with padded numbers. Use 'Replace string' or 'Number', or edit a cell yourself, if needed. Nothing on disk has changed yet." }
     - title: { ko: "실행하기", en: "Run it" }
-      text: { ko: "'상태' 칸에 문제가 없는지 보고 '명칭 정규화 실행'을 누르세요. <b>확인 창 없이 선택한 항목의 이름이 바로 바뀌어요.</b> 마음에 들지 않으면 '되돌리기'를 누르세요.", en: "Check that 'Status' shows no problems, then click 'Execute normalization'. <b>The selected items are renamed right away, without a confirmation.</b> Click 'Undo' if you don't like the result." }
+      text: { ko: "'상태' 칸에 문제가 없는지 보고 '명칭 변경'을 누르세요. <b>확인 창 없이 선택한 항목의 이름이 바로 바뀌어요.</b> 마음에 들지 않으면 '되돌리기'를 누르세요.", en: "Check that 'Status' shows no problems, then click 'Rename'. <b>The selected items are renamed right away, without a confirmation.</b> Click 'Undo' if you don't like the result." }
     - title: { ko: "한 폴더로 모으기", en: "Gather into one folder" }
       text: { ko: "하위 폴더의 파일을 한곳에 모으려면 '파일 복사'를 누르고, 복사할 개수와 이름을 확인한 뒤 계속하세요. <b>'되돌리기'는 이름 바꾸기에만 쓸 수 있어요.</b> 복사한 파일은 직접 지워야 해요.", en: "To gather the files from subfolders, click 'Copy files', check the count and names, and confirm. <b>'Undo' only works for renaming,</b> so copied files have to be deleted by hand." }
   uses: { ko: ["회차별 이미지 폴더가 1, 10, 2 순서로 뒤섞여 보일 때", "여러 폴더에 나뉜 이미지를 한 폴더에 순서대로 모을 때", "스캔한 쪽 이미지에 차례대로 번호를 붙일 때"], en: ["When chapter folders are shown out of order as 1, 10, 2", "When you want images from many folders in one folder, in order", "When you need to number scanned pages in sequence"] }
