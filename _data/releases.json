@@ -368,12 +368,12 @@
                         "released":  "2026-12-15"
                     },
     "BigExplorer":  {
-                        "version":  "1.0.8",
-                        "zip":  "BigExplorer-1.0.8-win-x64.zip",
-                        "size":  68123469,
-                        "sha256":  "1dfdceb62708d8dafebd62c07b0af181ba7afd0d364cd91d55af0acfa3f66e9e",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigExplorer-v1.0.8/BigExplorer-1.0.8-win-x64.zip",
-                        "released":  "2026-12-23"
+                        "version":  "1.0.9",
+                        "zip":  "BigExplorer-1.0.9-win-x64.zip",
+                        "size":  68123009,
+                        "sha256":  "e2a412023a2e696281b47e7099d1ff744fa3b37cdc6b6243c4e21afc5b4a3175",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigExplorer-v1.0.9/BigExplorer-1.0.9-win-x64.zip",
+                        "released":  "2026-12-30"
                     },
     "BigFileMon":  {
                        "version":  "1.0.1",
