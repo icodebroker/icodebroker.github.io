@@ -3329,6 +3329,49 @@
     - path: '%LOCALAPPDATA%\BigScribe\RUNTIME\, FFMPEG\, VAD\'
       text: { ko: "처음 쓸 때 풀어 두는 whisper.cpp 런타임(CPU·Vulkan·CUDA), FFmpeg DLL, 음성 구간 검출(Silero VAD) 모델이에요. 지워도 다시 풀어요.", en: "The whisper.cpp runtimes (CPU, Vulkan, CUDA), FFmpeg DLLs and the voice activity detection (Silero VAD) model, unpacked the first time they are needed. Safe to delete; they are unpacked again." }
 
+- name: BigTTS
+  category: media
+  summary: { ko: "목소리를 분석해 그 목소리로 글을 읽는 음성을 내 PC에서 만들기", en: "Analyzes a voice and reads text aloud in it, on your own PC" }
+  tagline: { ko: "10초쯤 녹음하면, 그 목소리로 글을 읽어요", en: "Record about 10 seconds, then hear your text in that voice" }
+  intro: { ko: "BigTTS는 짧은 녹음에서 목소리의 특징을 분석해, 그 목소리로 글을 읽는 음성을 만드는 프로그램이에요. Qwen3-TTS 모델을 qwentts.cpp로 내 PC에서 돌리므로 녹음과 글을 인터넷으로 보내지 않아요. 인터넷은 모델 파일(기본 약 2.4GB)을 Hugging Face에서 내려받을 때만 써요. 내 목소리나 본인에게 허락받은 목소리만 쓰세요. 품질은 한국어로만 시험했고, 사람이 듣는 평가는 아직 하지 못했어요.", en: "BigTTS analyzes a short recording and creates speech that reads your text in that voice. It runs the Qwen3-TTS model on your own PC with qwentts.cpp, so your recordings and text are never sent over the internet. The internet is used only to download the model files (about 2.4 GB by default) from Hugging Face. Use only your own voice or a voice whose owner gave you permission. Quality was tested in Korean only, and no human listening test has been done yet." }
+  features:
+    - title: { ko: "짧은 녹음으로 음색 분석", en: "Voice from a short recording" }
+      text: { ko: "8~15초 구간이면 충분해요. 말소리 비율, 잡음, 소리 잘림, 원고와의 길이 차이를 검사해 알맞은 참조 음성인지 알려 주고, 좋은 구간을 추천해요.", en: "A segment of 8 to 15 seconds is enough. The app checks speech ratio, noise, clipping and whether the transcript fits the length, tells you if the reference is suitable, and can suggest a good segment." }
+    - title: { ko: "음원·동영상·마이크", en: "Audio, video or microphone" }
+      text: { ko: "WAV·MP3·M4A·FLAC·OGG·Opus와 MP4·MKV·MOV 같은 동영상의 소리를 열거나 마이크로 바로 녹음해요. 파일을 창에 끌어다 놓아도 돼요.", en: "Open WAV, MP3, M4A, FLAC, OGG and Opus files or the audio in videos such as MP4, MKV and MOV, or record from the microphone. You can also drag a file onto the window." }
+    - title: { ko: "문장마다 검사", en: "Every sentence is checked" }
+      text: { ko: "글을 문장으로 나눠 만들고, 길이로 빠뜨림·반복을 검사해 이상하면 다시 만들어요. 짧은 낱말 하나가 빠지거나 바뀐 것은 찾지 못하니 중요한 음성은 직접 들어 보세요. 영어 글은 정상인 문장도 '너무 김'으로 표시하고 여러 번 다시 만들 수 있어요.", en: "Text is created sentence by sentence, and each one is checked by its length for omissions and repeats and retried if it looks wrong. A single missing or changed word cannot be found this way, so listen to important audio yourself. With English text, good sentences may be marked too long and retried several times." }
+    - title: { ko: "걸리는 시간 미리 보기", en: "Time estimate" }
+      text: { ko: "이 PC의 속도를 재서 만들어질 음성의 길이와 걸리는 시간을 범위로 보여 주고, 만드는 동안 남은 시간을 고쳐 알려요.", en: "The app measures the speed of your PC and shows how long the speech will be and how long it takes, as a range. The remaining time is updated while it works." }
+    - title: { ko: "GPU 또는 CPU", en: "GPU or CPU" }
+      text: { ko: "Vulkan을 지원하는 GPU로 만들고, 없으면 CPU로 만들어요. 음성 1초를 만드는 데 RTX 4070 Ti에서 약 0.13초, Ryzen 9 7950X CPU에서 약 1.44초 걸렸어요(1.7B 모델). AMD·Intel GPU에서는 시험하지 못했어요.", en: "Runs on a GPU that supports Vulkan, or on the CPU if there is none. One second of speech took about 0.13 s on an RTX 4070 Ti and about 1.44 s on a Ryzen 9 7950X CPU (1.7B model). AMD and Intel GPUs have not been tested." }
+    - title: { ko: "음색 파일과 시드", en: "Voice files and seeds" }
+      text: { ko: "분석한 음색을 .bigvoice 파일로 저장해 두고 다시 써요. 음색, 글, 시드, 장치가 같으면 같은 소리가 나와요. 음색을 저장할 때는 누구의 목소리인지 답해야 해요.", en: "Save an analyzed voice as a .bigvoice file and use it again. The same voice, text, seed and device give the same sound. When you save a voice, you must state whose voice it is." }
+    - title: { ko: "AI 음성 표시", en: "Marked as AI speech" }
+      text: { ko: "저장한 WAV 파일 안에 AI로 만든 음성이라는 표시와 읽은 글, 시드, 음색 이름이 들어가요. 파일을 나눠 줄 때 글도 함께 전해진다는 점을 기억하세요.", en: "Saved WAV files contain a mark that the speech was made by AI, along with the text, seed and voice name. Keep in mind that the text travels with the file when you share it." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어, 밝은/어두운 테마, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Switch between Korean and English and light or dark themes, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "모델 받기", en: "Download a model" }
+      text: { ko: "처음에는 모델이 없어요. '모델 관리'에서 1.7B(기본, 약 2.4GB)의 '내려받기'를 누르세요. GPU 메모리가 4GB 안팎이거나 CPU만 있으면 0.6B(약 1.3GB)를 고르세요. 받다 끊기면 다음에 이어받아요.", en: "There is no model at first. Open Models and click Download for 1.7B (default, about 2.4 GB). If your GPU has around 4 GB of memory or you only have a CPU, choose 0.6B (about 1.3 GB). An interrupted download resumes next time." }
+    - title: { ko: "목소리 넣기", en: "Add a voice" }
+      text: { ko: "'음원 파일 열기'나 '마이크로 녹음'으로 목소리를 넣고, 파형을 끌어 8~15초 구간을 고르세요. '구간 추천'을 눌러도 돼요.", en: "Add a voice with Open Audio or Record, then drag on the waveform to select 8 to 15 seconds. You can also click Suggest." }
+    - title: { ko: "음색 분석하기", en: "Analyze the voice" }
+      text: { ko: "'구간 원고'에 들리는 말을 그대로 적고 '음색 분석'을 누르세요. 원고가 없어도 되지만 원래 목소리와 덜 비슷해져요. 다시 쓰려면 '음색 저장'을 누르세요.", en: "Type exactly what is said under Segment transcript and click Analyze Voice. It works without a transcript, but the result sounds less like the original. Click Save Voice to use it again later." }
+    - title: { ko: "음성 만들고 저장하기", en: "Create and save speech" }
+      text: { ko: "'읽을 글'에 글을 넣고 '음성 만들기'를 누르세요. '재생'으로 듣거나 목록의 문장을 두 번 눌러 그 문장만 들어 보고, 마음에 들지 않으면 '다른 시드'로 다시 만드세요. 'WAV 저장'(Ctrl+S)으로 저장해요.", en: "Enter your text under Text to read and click Create Speech. Listen with Play, or double-click a sentence in the list to hear only that one. If you don't like the result, click New Seed and create it again. Save it with Save WAV (Ctrl+S)." }
+  uses: { ko: ["영상에 넣을 해설을 내 목소리로 만들 때", "긴 글을 녹음하지 않고 내 목소리로 들려주고 싶을 때", "녹음과 글을 외부 서비스로 보내기 곤란할 때"], en: ["When making narration for a video in your own voice", "When you want to share a long text in your voice without recording it all", "When you'd rather not send recordings or text to an online service"] }
+  screenshot_credit: { ko: "스크린샷의 견본 음성: Mozilla Common Voice 한국어(CC0), MiniMaxAI TTS-Multilingual-Test-Set에서 가져옴. 프로그램에는 들어 있지 않아요.", en: "Sample voice in the screenshot: Mozilla Common Voice Korean (CC0), taken from the MiniMaxAI TTS-Multilingual-Test-Set. It is not included with the app." }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigTTS.json'
+      text: { ko: "테마, 언어, 확대, 창, 고른 모델과 장치, 마이크, 마지막 폴더를 저장해요. 지우면 처음 설정으로 돌아가요.", en: "Theme, language, zoom, window, selected model and device, microphone and last folders. Deleting it resets these settings." }
+    - path: '[exe]\CONFIGURATION\BigTTS.performance.json'
+      text: { ko: "걸리는 시간을 예상하려고 재 둔 이 PC의 속도와 음색별 말 속도예요. 지우면 다시 재요.", en: "The measured speed of this PC and the speaking rate of each voice, used for time estimates. If deleted, they are measured again." }
+    - path: '[exe]\MODEL\'
+      text: { ko: "모델 관리에서 내려받은 음성 모델(*.gguf)이에요. 받는 중인 파일은 .part로 남아요. 지우면 다시 받아야 해요.", en: "Speech models downloaded in Models (*.gguf). A download in progress is kept as .part. If deleted, you need to download them again." }
+    - path: '%LOCALAPPDATA%\BigTTS\ENGINE\, FFMPEG\'
+      text: { ko: "처음 쓸 때 풀어 두는 음성 엔진(qwentts.cpp, ggml)과 FFmpeg DLL이에요. 지워도 다시 풀어요.", en: "The speech engine (qwentts.cpp, ggml) and FFmpeg DLLs, unpacked the first time they are needed. Safe to delete; they are unpacked again." }
+
 - name: BigSubtitle
   category: media
   summary: { ko: "파형을 보며 맞추는 SRT·VTT·ASS 자막 편집기", en: "An SRT, VTT and ASS subtitle editor you sync against the waveform" }

@@ -1103,6 +1103,14 @@
                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTrain-v1.0.1/BigTrain-1.0.1-win-x64.zip",
                      "released":  "2026-12-27"
                  },
+    "BigTTS":  {
+                   "version":  "1.0.0",
+                   "zip":  "BigTTS-1.0.0-win-x64.zip",
+                   "size":  133090882,
+                   "sha256":  "f365769054933b3a1bcf24cdd03ed76850362346e5ad928ca2e7f79f1e8b14b6",
+                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigTTS-v1.0.0/BigTTS-1.0.0-win-x64.zip",
+                   "released":  "2026-12-29"
+               },
     "BigUninstall":  {
                          "version":  "1.0.4",
                          "zip":  "BigUninstall-1.0.4-win-x64.zip",
