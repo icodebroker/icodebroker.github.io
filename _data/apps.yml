@@ -1221,7 +1221,7 @@
     - title: { ko: "게시판 만들기", en: "Create a board" }
       text: { ko: "왼쪽 '자료' 패널 아래의 + 단추로 게시판을 추가하고, 위쪽 '자료실 설정'에서 분류 이름과 조회 기간을 정하세요.", en: "Add a board with the + button under the Boards panel on the left, then set its category names and search period in Board Settings at the top." }
     - title: { ko: "자료 추가하기", en: "Add an item" }
-      text: { ko: "'정보' 패널의 '추가'를 누르고 제목과 분류를 적으세요. 첨부 파일을 둘 저장소도 골라야 저장할 수 있어요. 따로 등록한 저장소가 없으면 기본 저장소인 'BigDocument'를 고르세요. '설명' 패널에 내용을 쓰고 '저장'을 누르면 돼요.", en: "Click Add in the Information panel and fill in the subject and categories. You also need to select a storage for attachments before you can save. If you haven't registered one, select the default storage, BigDocument. Write the content in the Description panel, then click Save." }
+      text: { ko: "'정보' 패널의 '추가'를 누르고 제목과 분류를 적으세요. 첨부 파일을 둘 저장소는 게시판에 등록한 것 가운데 파일 크기 합계가 가장 작은 곳으로 자동 선택돼요. 등록한 저장소가 없으면 비어 있으니 기본 저장소인 'BigDocument'를 고르세요. 저장소가 비어 있으면 저장할 수 없어요. '설명' 패널에 내용을 쓰고 '저장'을 누르면 돼요.", en: "Click Add in the Information panel and fill in the subject and categories. The storage for attachments is set automatically to the board's registered storage with the smallest total file size. If you haven't registered one, it stays empty, so select the default storage, BigDocument. You can't save without a storage. Write the content in the Description panel, then click Save." }
     - title: { ko: "파일 붙이기", en: "Attach files" }
       text: { ko: "자료를 고르고 '파일' 패널에서 '파일 추가'를 누르거나 파일을 끌어 놓으세요.", en: "Select an item, then click Add File in the Files panel or drag files onto it." }
     - title: { ko: "찾기", en: "Find items" }
