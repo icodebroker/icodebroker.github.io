@@ -1637,6 +1637,118 @@
                                     "url":  null
                                 }
                             ],
+    "BigDump":  [
+                    {
+                        "name":  ".NET Runtime / WPF",
+                        "license":  "MIT",
+                        "url":  "https://github.com/dotnet/runtime"
+                    },
+                    {
+                        "name":  "Azure.Core",
+                        "license":  "MIT",
+                        "url":  "https://github.com/Azure/azure-sdk-for-net/blob/Azure.Core_1.53.0/sdk/core/Azure.Core/README.md"
+                    },
+                    {
+                        "name":  "Azure.Identity",
+                        "license":  "MIT",
+                        "url":  "https://github.com/Azure/azure-sdk-for-net/blob/Azure.Identity_1.21.0/sdk/identity/Azure.Identity/README.md"
+                    },
+                    {
+                        "name":  "Microsoft.Bcl.AsyncInterfaces",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "Microsoft.Diagnostics.NETCore.Client",
+                        "license":  "MIT",
+                        "url":  "https://github.com/dotnet/diagnostics"
+                    },
+                    {
+                        "name":  "Microsoft.Diagnostics.Runtime",
+                        "license":  "MIT",
+                        "url":  "https://github.com/Microsoft/clrmd"
+                    },
+                    {
+                        "name":  "Microsoft.Extensions.Configuration.Abstractions",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "Microsoft.Extensions.Diagnostics.Abstractions",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "Microsoft.Extensions.FileProviders.Abstractions",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "Microsoft.Extensions.Hosting.Abstractions",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "Microsoft.Extensions.Logging.Abstractions",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "Microsoft.Extensions.Options",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "Microsoft.Extensions.Primitives",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "Microsoft.Identity.Client",
+                        "license":  "MIT",
+                        "url":  "https://go.microsoft.com/fwlink/?linkid=844761"
+                    },
+                    {
+                        "name":  "Microsoft.Identity.Client.Extensions.Msal",
+                        "license":  "MIT",
+                        "url":  "https://go.microsoft.com/fwlink/?linkid=844761"
+                    },
+                    {
+                        "name":  "Microsoft.IdentityModel.Abstractions",
+                        "license":  "MIT",
+                        "url":  "https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet"
+                    },
+                    {
+                        "name":  "Microsoft.Security.AntiSSRF",
+                        "license":  "MIT",
+                        "url":  "https://github.com/Microsoft/AntiSSRF"
+                    },
+                    {
+                        "name":  "System.ClientModel",
+                        "license":  "MIT",
+                        "url":  "https://github.com/Azure/azure-sdk-for-net/blob/System.ClientModel_1.10.0/sdk/core/System.ClientModel/README.md"
+                    },
+                    {
+                        "name":  "System.Memory.Data",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "System.Security.Cryptography.ProtectedData",
+                        "license":  "MIT",
+                        "url":  "https://dot.net/"
+                    },
+                    {
+                        "name":  "NanumGothicCoding",
+                        "license":  "SIL OFL 1.1",
+                        "url":  null
+                    }
+                ],
     "BigDuplicate":  [
                          {
                              "name":  ".NET Runtime / WPF",

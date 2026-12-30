@@ -311,6 +311,14 @@
                                 "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDownloadWebImage-v1.0.1/BigDownloadWebImage-1.0.1-win-x64.zip",
                                 "released":  "2026-12-27"
                             },
+    "BigDump":  {
+                    "version":  "1.0.0",
+                    "zip":  "BigDump-1.0.0-win-x64.zip",
+                    "size":  61850772,
+                    "sha256":  "7c99bef0e0b0faefde15103d53a1caec5a7a4c8a0452ec5304d344a4c0434b76",
+                    "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDump-v1.0.0/BigDump-1.0.0-win-x64.zip",
+                    "released":  "2026-12-30"
+                },
     "BigDuplicate":  {
                          "version":  "1.0.5",
                          "zip":  "BigDuplicate-1.0.5-win-x64.zip",

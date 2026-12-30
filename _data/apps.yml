@@ -2116,6 +2116,43 @@
     - path: '[exe]\CONFIGURATION\BigPE.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 파일 대화 상자의 마지막 폴더, 구조 목록·16진수 보기·상세 영역 크기를 저장해요. 연 파일은 기억하지 않아요. 파일이 깨져 있으면 BigPE.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the last folder of the file dialog, and the sizes of the structure list, hex view and detail areas. Opened files are not remembered. If the file is corrupted, it is moved to BigPE.json.broken-time and the app starts with default settings." }
 
+- name: BigDump
+  category: dev
+  summary: { ko: "충돌 덤프에서 원인 코드까지 찾아가는 덤프 분석 도구", en: "Crash dump analyzer that leads you from a dump to the code behind the crash" }
+  tagline: { ko: "어떤 예외가 어느 코드에서 났는지, 근거와 함께 답해요", en: "Which exception, in which code, answered with the evidence" }
+  intro: { ko: "BigDump는 프로그램이 충돌할 때 남은 덤프 파일(.dmp)을 열어 네 가지 질문에 답하는 프로그램이에요. 어떤 예외였는지, 어느 코드에서 났는지, 그 코드가 원인인지, .NET 힙을 무엇이 붙잡고 있는지를 '확정', '추정', '알 수 없음'으로 나눠 근거와 함께 보여 줘요. 64비트(x64) Windows 프로그램의 사용자 모드 덤프만 분석하고, .NET(Core)과 네이티브 코드를 지원해요. 블루스크린에서 생기는 커널 덤프는 열 수 없고, x86·ARM64 프로그램은 예외 코드와 모듈 목록까지만 보여 줘요. .NET Framework와 Native AOT의 .NET 힙도 분석하지 않아요. 지금까지는 직접 만든 시험용 덤프로만 확인했고, 실제로 쓰는 프로그램의 덤프와 .NET 10이 아닌 .NET 버전으로는 아직 확인하지 못했어요.", en: "BigDump opens the dump file (.dmp) left by a crashed program and answers four questions: which exception it was, which code raised it, whether that code is the cause, and what is holding the .NET heap. Each answer is marked 'Confirmed', 'Estimated' or 'Unknown' and comes with its evidence. It analyzes user-mode dumps of 64-bit (x64) Windows programs, both .NET (Core) and native code. It cannot open kernel dumps from blue screens, and shows only the exception code and module list for x86 and ARM64 programs. The .NET heap of .NET Framework and Native AOT programs is not analyzed. So far it has been checked only with purpose-made test dumps, not with dumps from real-world programs or .NET versions other than .NET 10." }
+  screenshot_credit: { ko: "화면은 일부러 충돌하게 만든 예시 프로그램의 덤프를 연 결과예요.", en: "Results from the dump of a sample program made to crash on purpose." }
+  features:
+    - title: { ko: "네 가지 질문에 답하기", en: "Four questions answered" }
+      text: { ko: "예외, 난 자리, 원인, .NET 힙을 카드 네 장으로 보여 줘요. 답마다 확정·추정·알 수 없음이 붙고, 근거를 누르면 그 프레임이나 객체로 가요. 다음에 할 일도 알려 줘요.", en: "Four cards cover the exception, its location, the cause and the .NET heap. Each answer is marked Confirmed, Estimated or Unknown; click the evidence to jump to that frame or object. Next steps are suggested too." }
+    - title: { ko: "원인 후보 찾기", en: "Cause candidates" }
+      text: { ko: "스택에서 Windows와 .NET을 건너뛰고 처음 나온 코드를 원인 후보로 보여 줘요. 외부 라이브러리도 사용자 코드로 셀 수 있어요. 메모리 손상이나 엉뚱한 포인터처럼 멈춘 코드가 피해자일 수 있으면 범인을 지목하지 않아요.", en: "The first code on the stack outside Windows and .NET is shown as the cause candidate; third-party libraries can count as user code. When the code that stopped may only be a victim, as with memory corruption or wild pointers, no culprit is named." }
+    - title: { ko: "호출 스택과 소스 줄", en: "Call stacks and source lines" }
+      text: { ko: "모든 스레드의 스택을 .NET과 네이티브 프레임까지 함께 보여 줘요. 같은 빌드의 PDB가 있으면 소스 파일과 줄 번호까지 나오고, 줄을 알 수 없으면 그 이유를 알려 줘요.", en: "See the stack of every thread, with .NET and native frames together. With the PDB from the same build you also get the source file and line number, and when the line is not known you are told why." }
+    - title: { ko: ".NET 힙 분석", en: ".NET heap analysis" }
+      text: { ko: "메모리를 많이 붙잡고 있는 객체와 타입을 유지 크기로 보여 주고, 루트에서 그 객체까지 가는 가장 짧은 경로를 찾아요. 전체 메모리가 든 덤프가 필요해요.", en: "Lists the objects and types holding the most memory by retained size, and finds the shortest path to each object from a root. This needs a full memory dump." }
+    - title: { ko: "두 덤프 비교로 누수 후보 찾기", en: "Leak candidates from two dumps" }
+      text: { ko: "같은 프로세스에서 시간을 두고 뜬 덤프 두 개를 비교해, 살아 있는 객체가 100개 이상이면서 10% 이상 늘어난 타입과 그것을 붙잡는 경로를 보여 줘요. 정상으로 쌓이는 자료일 수도 있어요.", en: "Compare two dumps taken at different times from the same process to see the types whose live objects grew by at least 100 and at least 10%, and the paths holding them. Data that is meant to accumulate can match too." }
+    - title: { ko: "덤프 내용은 PC 안에만", en: "Dump contents stay on your PC" }
+      text: { ko: "Microsoft 심볼 서버는 허락한 뒤에만 써요. 그때도 Windows와 .NET 모듈의 파일 이름과 빌드 식별자만 보내고, 덤프 내용과 내 프로그램의 모듈 이름은 보내지 않아요.", en: "The Microsoft symbol server is used only after you allow it. Even then, only file names and build identifiers of Windows and .NET modules are sent, never the dump contents or your own module names." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요.", en: "Korean or English UI, light or dark mode, and zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "덤프 준비하기", en: "Get a dump" }
+      text: { ko: "충돌할 때 남은 .dmp 파일을 준비하세요. 실행 중인 프로그램은 작업 관리자에서 프로세스를 오른쪽 클릭해 덤프 파일을 만들 수 있어요. .NET 힙까지 보려면 전체 메모리가 든 덤프여야 해요.", en: "Find the .dmp file left by the crash. For a running program, right-click its process in Task Manager and create a dump file. To see the .NET heap, the dump must contain full memory." }
+    - title: { ko: "덤프 열기", en: "Open the dump" }
+      text: { ko: "'덤프 열기'를 눌러 파일을 고르세요. 처음 한 번 Microsoft 심볼 서버를 쓸지 물어요. '아니요'를 골라도 PC에 있는 파일만으로 분석하고, '기호' 메뉴에서 언제든 바꿀 수 있어요.", en: "Click 'Open Dump' and choose the file. The first time, you are asked whether to use the Microsoft symbol server. If you choose 'No', only files on this PC are used; you can change this any time in the 'Symbols' menu." }
+    - title: { ko: "답과 근거 보기", en: "Read the answers" }
+      text: { ko: "'답' 탭에서 네 가지 답을 보고, 파란색 근거를 눌러 '스택'이나 '.NET 힙' 탭으로 가세요. 소스 줄이 안 나오면 '기호' > 'PDB 폴더 추가...'에서 같은 빌드의 PDB가 있는 폴더를 고르세요.", en: "Read the four answers on the 'Answers' tab and click the blue evidence to go to the 'Stacks' or '.NET Heap' tab. If no source line is shown, choose 'Symbols' > 'Add PDB Folder...' and pick the folder with the PDB from the same build." }
+    - title: { ko: "누수인지 비교하기", en: "Compare for leaks" }
+      text: { ko: "덤프 하나를 연 뒤 '덤프 비교'를 누르고, 같은 프로세스에서 다른 때에 뜬 덤프를 고르세요. '전후 비교' 탭에 늘어난 타입과 누수 후보가 나와요.", en: "With one dump open, click 'Compare' and choose another dump taken from the same process at a different time. The 'Comparison' tab lists the types that grew and the leak candidates." }
+  uses: { ko: ["내 프로그램이 다른 PC에서 충돌해 덤프 파일만 받았을 때", "충돌한 자리가 어느 소스 파일 몇 번째 줄인지 알고 싶을 때", ".NET 프로그램의 메모리가 계속 늘어 무엇이 붙잡고 있는지 찾을 때"], en: ["When your program crashed on another PC and all you have is the dump file", "When you want to know which source file and line a crash happened on", "When a .NET program's memory keeps growing and you need to find what is holding it"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigDump.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 마지막 폴더, PDB 폴더 목록, 심볼 서버를 허락했는지를 저장해요. 분석 결과는 저장하지 않아요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigDump.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, last folder, the list of PDB folders and whether the symbol server is allowed. Analysis results are not saved. Deleting it resets these settings. If the file is corrupted, it is moved to BigDump.json.broken-time and the app starts with default settings." }
+    - path: '[exe]\CONFIGURATION\SYMBOL'
+      text: { ko: "심볼 서버를 허락했을 때 받은 PDB와 .NET 디버깅 파일을 두는 폴더예요. 지워도 되고, 필요하면 다시 받아요.", en: "PDB and .NET debugging files downloaded when the symbol server is allowed. You can delete it; files are downloaded again when needed." }
+
 - name: BigPacket
   category: network
   summary: { ko: "계층별로 보는 패킷 모니터", en: "A packet monitor sorted by layer" }

@@ -140,6 +140,8 @@ function Get-PackageLicense([string]$name, [string]$version)
         'Clipper2'                         = 'BSL-1.0'
         # HdrHistogram(BigLoad)은 nuspec이 licenseUrl(GitHub LICENSE.txt)이고 전문이 CC0 1.0과 BSD-2-Clause 중 선택이다.
         'HdrHistogram'                     = 'CC0-1.0 / BSD-2-Clause'
+        # System.Security.Cryptography.ProtectedData(BigDump, ClrMD 의존)는 nuspec이 licenseUrl(corefx LICENSE.TXT)이고 패키지의 LICENSE.TXT가 MIT다.
+        'System.Security.Cryptography.ProtectedData' = 'MIT'
         # OpenTK 4.3.0 하위 패키지는 nuspec에 라이선스가 없다 (같은 버전 OpenTK 메타패키지는 MIT).
         'OpenTK.Core'                      = 'MIT'
         'OpenTK.Compute'                   = 'MIT'
