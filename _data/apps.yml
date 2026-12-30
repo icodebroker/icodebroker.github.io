@@ -1197,11 +1197,11 @@
     - path: '%LOCALAPPDATA%\BigMEMO\BigMEMO.json'
       text: { ko: "데이터베이스 위치, 메모 목록 창, 확대, 다크 모드, 언어를 저장해요. 지우면 설정이 처음으로 돌아가고 기본 데이터베이스를 써요.", en: "Database location, note list window, zoom, dark mode and language. Deleting it resets these settings and switches back to the default database." }
 
-- name: BigDocument
+- name: BigDataBook
   category: docs
   summary: { ko: "글, 그림, 표, 첨부 파일을 게시판별로 모아 두고 찾는 자료 관리", en: "Keep notes, pictures, tables and attachments in boards and find them again" }
   tagline: { ko: "모아 둔 자료를 게시판별로 정리하고 바로 찾아요", en: "Sort what you collect into boards and find it right away" }
-  intro: { ko: "BigDocument는 글과 그림, 표, 첨부 파일을 자료 하나로 묶어 게시판별로 보관하는 프로그램이에요. 제목, 날짜, 직접 이름 붙인 분류로 찾고, 설명은 워드처럼 서식을 넣어 써요. 자료는 내 PC의 데이터베이스 파일에 저장하고, 저장할 때 그대로 남지 않는 서식이 있으면 먼저 알려 줘요. 인터넷에 자료를 올리지 않아요. 예전에 쓰던 ARCA 자료실의 자료를 가져올 때만 직접 입력한 PostgreSQL 서버에 접속해요.", en: "BigDocument keeps text, pictures, tables and attachments together as one item and stores items in boards. Find them by subject, date or categories you name yourself, and write descriptions with formatting, much like in a word processor. Everything is saved in a database file on your PC, and if some formatting can't be kept when you save, you are told first. Nothing is uploaded to the internet. The app connects to a PostgreSQL server you enter only when importing items from ARCA, an earlier document library app." }
+  intro: { ko: "BigDataBook은 글과 그림, 표, 첨부 파일을 자료 하나로 묶어 게시판별로 보관하는 프로그램이에요. 제목, 날짜, 직접 이름 붙인 분류로 찾고, 설명은 워드처럼 서식을 넣어 써요. 자료는 내 PC의 데이터베이스 파일에 저장하고, 저장할 때 그대로 남지 않는 서식이 있으면 먼저 알려 줘요. 인터넷에 자료를 올리지 않아요. 예전에 쓰던 ARCA 자료실의 자료를 가져올 때만 직접 입력한 PostgreSQL 서버에 접속해요.", en: "BigDataBook keeps text, pictures, tables and attachments together as one item and stores items in boards. Find them by subject, date or categories you name yourself, and write descriptions with formatting, much like in a word processor. Everything is saved in a database file on your PC, and if some formatting can't be kept when you save, you are told first. Nothing is uploaded to the internet. The app connects to a PostgreSQL server you enter only when importing items from ARCA, an earlier document library app." }
   features:
     - title: { ko: "게시판과 분류", en: "Boards and categories" }
       text: { ko: "여행 기록, 회의 자료처럼 게시판을 나누고, 게시판마다 분류를 8개까지 이름 붙여 써요. '분류'를 누르면 분류 값별로 자료가 몇 건인지 세어 줘요.", en: "Split items into boards such as travel or meetings, and name up to eight categories for each board. Categories shows how many items each category value has." }
@@ -1223,7 +1223,7 @@
     - title: { ko: "게시판 만들기", en: "Create a board" }
       text: { ko: "왼쪽 '자료' 패널 아래의 + 단추로 게시판을 추가하고, 위쪽 '자료실 설정'에서 분류 이름과 조회 기간을 정하세요.", en: "Add a board with the + button under the Boards panel on the left, then set its category names and search period in Board Settings at the top." }
     - title: { ko: "자료 추가하기", en: "Add an item" }
-      text: { ko: "'정보' 패널의 '추가'를 누르고 제목과 분류를 적으세요. 첨부 파일을 둘 저장소는 게시판에 등록한 것 가운데 파일 크기 합계가 가장 작은 곳으로 자동 선택돼요. 등록한 저장소가 없으면 비어 있으니 기본 저장소인 'BigDocument'를 고르세요. 저장소가 비어 있으면 저장할 수 없어요. '설명' 패널에 내용을 쓰고 '저장'을 누르면 돼요.", en: "Click Add in the Information panel and fill in the subject and categories. The storage for attachments is set automatically to the board's registered storage with the smallest total file size. If you haven't registered one, it stays empty, so select the default storage, BigDocument. You can't save without a storage. Write the content in the Description panel, then click Save." }
+      text: { ko: "'정보' 패널의 '추가'를 누르고 제목과 분류를 적으세요. 첨부 파일을 둘 저장소는 게시판에 등록한 것 가운데 파일 크기 합계가 가장 작은 곳으로 자동 선택돼요. 등록한 저장소가 없으면 비어 있으니 기본 저장소인 'BigDataBook'을 고르세요. 저장소가 비어 있으면 저장할 수 없어요. '설명' 패널에 내용을 쓰고 '저장'을 누르면 돼요.", en: "Click Add in the Information panel and fill in the subject and categories. The storage for attachments is set automatically to the board's registered storage with the smallest total file size. If you haven't registered one, it stays empty, so select the default storage, BigDataBook. You can't save without a storage. Write the content in the Description panel, then click Save." }
     - title: { ko: "파일 붙이기", en: "Attach files" }
       text: { ko: "자료를 고르고 '파일' 패널에서 '파일 추가'를 누르거나 파일을 끌어 놓으세요.", en: "Select an item, then click Add File in the Files panel or drag files onto it." }
     - title: { ko: "찾기", en: "Find items" }
@@ -1231,13 +1231,13 @@
   uses: { ko: ["여기저기 흩어진 메모와 파일을 주제별로 모아 둘 때", "그림과 표가 들어간 기록을 오래 보관하고 다시 찾을 때", "모아 둔 자료를 워드나 마크다운 파일로 꺼낼 때"], en: ["When you want to gather scattered notes and files by topic", "When you want to keep records with pictures and tables and find them later", "When you want to take your items out as Word or Markdown files"] }
   screenshot_credit: { ko: "화면의 자료는 예시로 만든 내용이에요.", en: "The items shown are made-up examples." }
   data_files:
-    - path: '%APPDATA%\BigDocument\LIBRARY\'
+    - path: '%APPDATA%\BigDataBook\LIBRARY\'
       text: { ko: "자료 데이터베이스(library.db)와 첨부 파일(FILE 폴더)이에요. 지우면 모아 둔 자료가 사라지니, 백업할 때는 프로그램을 끄고 이 폴더를 통째로 복사하세요. 처음에는 암호화되어 있지 않고, '설정' 메뉴에서 데이터베이스를 암호화할 수 있어요. 다른 데이터베이스 파일을 열면 첨부 파일은 그 파일 옆 FILE 폴더에 있어요.", en: "The item database (library.db) and attachments (FILE folder). Deleting it removes everything you have collected. To back up, close the app and copy the whole folder. The database is not encrypted at first; you can encrypt it from the Settings menu. If you open another database file, its attachments are in the FILE folder next to that file." }
-    - path: '%APPDATA%\BigDocument\settings.json'
+    - path: '%APPDATA%\BigDataBook\settings.json'
       text: { ko: "창 위치, 확대, 테마, 언어, 마지막으로 연 게시판, 고른 데이터베이스 파일의 위치를 저장해요. 비밀번호는 저장하지 않아요. 지우면 처음 설정으로 돌아가요.", en: "Window position, zoom, theme, language, the last opened board and the location of the database file you chose. Passwords are not saved. Deleting it resets these settings." }
-    - path: '%APPDATA%\BigDocument\LAYOUT\'
+    - path: '%APPDATA%\BigDataBook\LAYOUT\'
       text: { ko: "게시판별 패널 배치예요. 지우면 기본 배치로 돌아가요.", en: "The panel layout of each board. Deleting it restores the default layout." }
-    - path: '%LOCALAPPDATA%\BigDocument\log\BigDocument.log'
+    - path: '%LOCALAPPDATA%\BigDataBook\log\BigDataBook.log'
       text: { ko: "오류를 기록하는 파일이에요. 자료 내용은 적지 않아요. 지워도 괜찮아요.", en: "An error log. It does not contain your items. Safe to delete." }
     - path: '<storage folder>\'
       text: { ko: "저장소를 직접 등록한 게시판은 첨부 파일을 그 폴더에 저장해요. 자료나 게시판을 지우면 그 첨부 파일도 함께 지워요.", en: "Boards with a storage you registered keep their attachments in that folder. Deleting an item or the board deletes its attachments there too." }

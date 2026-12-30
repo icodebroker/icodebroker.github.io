@@ -1328,6 +1328,93 @@
                         "url":  null
                     }
                 ],
+    "BigDataBook":  [
+                        {
+                            "name":  ".NET Runtime / WPF",
+                            "license":  "MIT",
+                            "url":  "https://github.com/dotnet/runtime"
+                        },
+                        {
+                            "name":  "Dirkster.AvalonDock",
+                            "license":  "MS-PL",
+                            "url":  "https://github.com/Dirkster99/AvalonDock"
+                        },
+                        {
+                            "name":  "Dirkster.AvalonDock.Core",
+                            "license":  "MS-PL",
+                            "url":  "https://github.com/Dirkster99/AvalonDock"
+                        },
+                        {
+                            "name":  "Dirkster.AvalonDock.Serializer.Xml",
+                            "license":  "MS-PL",
+                            "url":  "https://github.com/Dirkster99/AvalonDock"
+                        },
+                        {
+                            "name":  "Dirkster.AvalonDock.Themes.VS",
+                            "license":  "MS-PL",
+                            "url":  "https://github.com/Dirkster99/AvalonDock"
+                        },
+                        {
+                            "name":  "Dirkster.AvalonDock.Themes.VS2013",
+                            "license":  "MS-PL",
+                            "url":  "https://github.com/Dirkster99/AvalonDock"
+                        },
+                        {
+                            "name":  "DocumentFormat.OpenXml",
+                            "license":  "MIT",
+                            "url":  "https://github.com/dotnet/Open-XML-SDK"
+                        },
+                        {
+                            "name":  "DocumentFormat.OpenXml.Framework",
+                            "license":  "MIT",
+                            "url":  "https://github.com/dotnet/Open-XML-SDK"
+                        },
+                        {
+                            "name":  "Microsoft.Data.Sqlite.Core",
+                            "license":  "MIT",
+                            "url":  "https://docs.microsoft.com/dotnet/standard/data/sqlite/"
+                        },
+                        {
+                            "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                            "license":  "MIT",
+                            "url":  "https://dot.net/"
+                        },
+                        {
+                            "name":  "Microsoft.Extensions.Logging.Abstractions",
+                            "license":  "MIT",
+                            "url":  "https://dot.net/"
+                        },
+                        {
+                            "name":  "Npgsql",
+                            "license":  "PostgreSQL",
+                            "url":  "https://github.com/npgsql/npgsql"
+                        },
+                        {
+                            "name":  "SQLite3MC.PCLRaw.bundle",
+                            "license":  "MIT",
+                            "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
+                        },
+                        {
+                            "name":  "SQLite3MC.PCLRaw.lib",
+                            "license":  "MIT",
+                            "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
+                        },
+                        {
+                            "name":  "SQLite3MC.PCLRaw.provider",
+                            "license":  "MIT",
+                            "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
+                        },
+                        {
+                            "name":  "SQLitePCLRaw.core",
+                            "license":  "Apache-2.0",
+                            "url":  "https://www.nuget.org/packages/SQLitePCLRaw.core"
+                        },
+                        {
+                            "name":  "NanumGothicCoding",
+                            "license":  "SIL OFL 1.1",
+                            "url":  null
+                        }
+                    ],
     "BigDataStructure":  [
                              {
                                  "name":  ".NET Runtime / WPF",
@@ -1456,93 +1543,6 @@
                           "url":  null
                       }
                   ],
-    "BigDocument":  [
-                        {
-                            "name":  ".NET Runtime / WPF",
-                            "license":  "MIT",
-                            "url":  "https://github.com/dotnet/runtime"
-                        },
-                        {
-                            "name":  "Dirkster.AvalonDock",
-                            "license":  "MS-PL",
-                            "url":  "https://github.com/Dirkster99/AvalonDock"
-                        },
-                        {
-                            "name":  "Dirkster.AvalonDock.Core",
-                            "license":  "MS-PL",
-                            "url":  "https://github.com/Dirkster99/AvalonDock"
-                        },
-                        {
-                            "name":  "Dirkster.AvalonDock.Serializer.Xml",
-                            "license":  "MS-PL",
-                            "url":  "https://github.com/Dirkster99/AvalonDock"
-                        },
-                        {
-                            "name":  "Dirkster.AvalonDock.Themes.VS",
-                            "license":  "MS-PL",
-                            "url":  "https://github.com/Dirkster99/AvalonDock"
-                        },
-                        {
-                            "name":  "Dirkster.AvalonDock.Themes.VS2013",
-                            "license":  "MS-PL",
-                            "url":  "https://github.com/Dirkster99/AvalonDock"
-                        },
-                        {
-                            "name":  "DocumentFormat.OpenXml",
-                            "license":  "MIT",
-                            "url":  "https://github.com/dotnet/Open-XML-SDK"
-                        },
-                        {
-                            "name":  "DocumentFormat.OpenXml.Framework",
-                            "license":  "MIT",
-                            "url":  "https://github.com/dotnet/Open-XML-SDK"
-                        },
-                        {
-                            "name":  "Microsoft.Data.Sqlite.Core",
-                            "license":  "MIT",
-                            "url":  "https://docs.microsoft.com/dotnet/standard/data/sqlite/"
-                        },
-                        {
-                            "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
-                            "license":  "MIT",
-                            "url":  "https://dot.net/"
-                        },
-                        {
-                            "name":  "Microsoft.Extensions.Logging.Abstractions",
-                            "license":  "MIT",
-                            "url":  "https://dot.net/"
-                        },
-                        {
-                            "name":  "Npgsql",
-                            "license":  "PostgreSQL",
-                            "url":  "https://github.com/npgsql/npgsql"
-                        },
-                        {
-                            "name":  "SQLite3MC.PCLRaw.bundle",
-                            "license":  "MIT",
-                            "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
-                        },
-                        {
-                            "name":  "SQLite3MC.PCLRaw.lib",
-                            "license":  "MIT",
-                            "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
-                        },
-                        {
-                            "name":  "SQLite3MC.PCLRaw.provider",
-                            "license":  "MIT",
-                            "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
-                        },
-                        {
-                            "name":  "SQLitePCLRaw.core",
-                            "license":  "Apache-2.0",
-                            "url":  "https://www.nuget.org/packages/SQLitePCLRaw.core"
-                        },
-                        {
-                            "name":  "NanumGothicCoding",
-                            "license":  "SIL OFL 1.1",
-                            "url":  null
-                        }
-                    ],
     "BigDocumentConvert":  [
                                {
                                    "name":  ".NET Runtime / WPF",

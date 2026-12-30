@@ -215,6 +215,14 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigCURL-v1.0.6/BigCURL-1.0.6-win-x64.zip",
                     "released":  "2026-12-27"
                 },
+    "BigDataBook":  {
+                        "version":  "1.0.33",
+                        "zip":  "BigDataBook-1.0.33-win-x64.zip",
+                        "size":  64940887,
+                        "sha256":  "7a96a56354d92a61ed46250c560a19ecf397ac7b0a2792eb560ee21059ea9577",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDataBook-v1.0.33/BigDataBook-1.0.33-win-x64.zip",
+                        "released":  "2026-12-31"
+                    },
     "BigDataStructure":  {
                              "version":  "1.0.4",
                              "zip":  "BigDataStructure-1.0.4-win-x64.zip",
@@ -287,14 +295,6 @@
                       "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDocker-v1.0.1/BigDocker-1.0.1-win-x64.zip",
                       "released":  "2026-12-15"
                   },
-    "BigDocument":  {
-                        "version":  "1.0.33",
-                        "zip":  "BigDocument-1.0.33-win-x64.zip",
-                        "size":  64941460,
-                        "sha256":  "0b98a79a0db46884395919f10629819f72f057a3a5facfa4c7d180524e8abb8b",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDocument-v1.0.33/BigDocument-1.0.33-win-x64.zip",
-                        "released":  "2026-12-31"
-                    },
     "BigDocumentConvert":  {
                                "version":  "1.0.4",
                                "zip":  "BigDocumentConvert-1.0.4-win-x64.zip",

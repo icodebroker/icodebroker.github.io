@@ -130,7 +130,7 @@ function Get-PackageLicense([string]$name, [string]$version)
         'JsonSchema.Net'                   = 'MIT (binary: Open Source Maintenance Fee EULA)'
         # Ude.NetStandard(z440.atl.core 의존)는 nuspec license type="file"인 COPYING에 "See license directory"만 있다. Mozilla Universal Charset Detector 이식이라 원본과 같은 3중 라이선스.
         'Ude.NetStandard'                  = 'MPL-1.1 / GPL-2.0 / LGPL-2.1'
-        # AvalonDock(BigDocument)은 nuspec license type="file"이고 패키지의 LICENSE가 Ms-PL이다.
+        # AvalonDock(BigDataBook)은 nuspec license type="file"이고 패키지의 LICENSE가 Ms-PL이다.
         'Dirkster.AvalonDock'              = 'MS-PL'
         'Dirkster.AvalonDock.Core'         = 'MS-PL'
         'Dirkster.AvalonDock.Serializer.Xml' = 'MS-PL'
