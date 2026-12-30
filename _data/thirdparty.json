@@ -2887,118 +2887,6 @@
                              "url":  null
                          }
                      ],
-    "BigImageGallery":  [
-                            {
-                                "name":  ".NET Runtime / WPF",
-                                "license":  "MIT",
-                                "url":  "https://github.com/dotnet/runtime"
-                            },
-                            {
-                                "name":  "Skia (in libSkiaSharp)",
-                                "license":  "BSD-3-Clause",
-                                "url":  "https://skia.org"
-                            },
-                            {
-                                "name":  "libwebp (in libSkiaSharp)",
-                                "license":  "BSD-3-Clause",
-                                "url":  "https://chromium.googlesource.com/webm/libwebp"
-                            },
-                            {
-                                "name":  "libjpeg-turbo (in libSkiaSharp)",
-                                "license":  "IJG, BSD-3-Clause",
-                                "url":  "https://libjpeg-turbo.org"
-                            },
-                            {
-                                "name":  "libpng (in libSkiaSharp)",
-                                "license":  "libpng-2.0",
-                                "url":  "http://www.libpng.org/pub/png/libpng.html"
-                            },
-                            {
-                                "name":  "zlib (in libSkiaSharp)",
-                                "license":  "Zlib",
-                                "url":  "https://zlib.net"
-                            },
-                            {
-                                "name":  "Dirkster.AvalonDock",
-                                "license":  "MS-PL",
-                                "url":  "https://github.com/Dirkster99/AvalonDock"
-                            },
-                            {
-                                "name":  "Dirkster.AvalonDock.Core",
-                                "license":  "MS-PL",
-                                "url":  "https://github.com/Dirkster99/AvalonDock"
-                            },
-                            {
-                                "name":  "Dirkster.AvalonDock.Serializer.Xml",
-                                "license":  "MS-PL",
-                                "url":  "https://github.com/Dirkster99/AvalonDock"
-                            },
-                            {
-                                "name":  "Dirkster.AvalonDock.Themes.VS",
-                                "license":  "MS-PL",
-                                "url":  "https://github.com/Dirkster99/AvalonDock"
-                            },
-                            {
-                                "name":  "Dirkster.AvalonDock.Themes.VS2013",
-                                "license":  "MS-PL",
-                                "url":  "https://github.com/Dirkster99/AvalonDock"
-                            },
-                            {
-                                "name":  "Microsoft.Data.Sqlite.Core",
-                                "license":  "MIT",
-                                "url":  "https://docs.microsoft.com/dotnet/standard/data/sqlite/"
-                            },
-                            {
-                                "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
-                                "license":  "MIT",
-                                "url":  "https://dot.net/"
-                            },
-                            {
-                                "name":  "Microsoft.Extensions.Logging.Abstractions",
-                                "license":  "MIT",
-                                "url":  "https://dot.net/"
-                            },
-                            {
-                                "name":  "Npgsql",
-                                "license":  "PostgreSQL",
-                                "url":  "https://github.com/npgsql/npgsql"
-                            },
-                            {
-                                "name":  "SkiaSharp",
-                                "license":  "MIT",
-                                "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
-                            },
-                            {
-                                "name":  "SkiaSharp.NativeAssets.Win32",
-                                "license":  "MIT",
-                                "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
-                            },
-                            {
-                                "name":  "SQLite3MC.PCLRaw.bundle",
-                                "license":  "MIT",
-                                "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
-                            },
-                            {
-                                "name":  "SQLite3MC.PCLRaw.lib",
-                                "license":  "MIT",
-                                "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
-                            },
-                            {
-                                "name":  "SQLite3MC.PCLRaw.provider",
-                                "license":  "MIT",
-                                "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
-                            },
-                            {
-                                "name":  "SQLitePCLRaw.core",
-                                "license":  "Apache-2.0",
-                                "url":  "https://www.nuget.org/packages/SQLitePCLRaw.core"
-                            },
-                            {
-                                "name":  "NanumGothicCoding",
-                                "license":  "SIL OFL 1.1",
-                                "url":  null
-                            }
-                        ],
     "BigImageView":  [
                          {
                              "name":  ".NET Runtime / WPF",
@@ -4139,6 +4027,118 @@
                       "url":  null
                   }
               ],
+    "BigPhotoBook":  [
+                         {
+                             "name":  ".NET Runtime / WPF",
+                             "license":  "MIT",
+                             "url":  "https://github.com/dotnet/runtime"
+                         },
+                         {
+                             "name":  "Skia (in libSkiaSharp)",
+                             "license":  "BSD-3-Clause",
+                             "url":  "https://skia.org"
+                         },
+                         {
+                             "name":  "libwebp (in libSkiaSharp)",
+                             "license":  "BSD-3-Clause",
+                             "url":  "https://chromium.googlesource.com/webm/libwebp"
+                         },
+                         {
+                             "name":  "libjpeg-turbo (in libSkiaSharp)",
+                             "license":  "IJG, BSD-3-Clause",
+                             "url":  "https://libjpeg-turbo.org"
+                         },
+                         {
+                             "name":  "libpng (in libSkiaSharp)",
+                             "license":  "libpng-2.0",
+                             "url":  "http://www.libpng.org/pub/png/libpng.html"
+                         },
+                         {
+                             "name":  "zlib (in libSkiaSharp)",
+                             "license":  "Zlib",
+                             "url":  "https://zlib.net"
+                         },
+                         {
+                             "name":  "Dirkster.AvalonDock",
+                             "license":  "MS-PL",
+                             "url":  "https://github.com/Dirkster99/AvalonDock"
+                         },
+                         {
+                             "name":  "Dirkster.AvalonDock.Core",
+                             "license":  "MS-PL",
+                             "url":  "https://github.com/Dirkster99/AvalonDock"
+                         },
+                         {
+                             "name":  "Dirkster.AvalonDock.Serializer.Xml",
+                             "license":  "MS-PL",
+                             "url":  "https://github.com/Dirkster99/AvalonDock"
+                         },
+                         {
+                             "name":  "Dirkster.AvalonDock.Themes.VS",
+                             "license":  "MS-PL",
+                             "url":  "https://github.com/Dirkster99/AvalonDock"
+                         },
+                         {
+                             "name":  "Dirkster.AvalonDock.Themes.VS2013",
+                             "license":  "MS-PL",
+                             "url":  "https://github.com/Dirkster99/AvalonDock"
+                         },
+                         {
+                             "name":  "Microsoft.Data.Sqlite.Core",
+                             "license":  "MIT",
+                             "url":  "https://docs.microsoft.com/dotnet/standard/data/sqlite/"
+                         },
+                         {
+                             "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                             "license":  "MIT",
+                             "url":  "https://dot.net/"
+                         },
+                         {
+                             "name":  "Microsoft.Extensions.Logging.Abstractions",
+                             "license":  "MIT",
+                             "url":  "https://dot.net/"
+                         },
+                         {
+                             "name":  "Npgsql",
+                             "license":  "PostgreSQL",
+                             "url":  "https://github.com/npgsql/npgsql"
+                         },
+                         {
+                             "name":  "SkiaSharp",
+                             "license":  "MIT",
+                             "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                         },
+                         {
+                             "name":  "SkiaSharp.NativeAssets.Win32",
+                             "license":  "MIT",
+                             "url":  "https://go.microsoft.com/fwlink/?linkid=868515"
+                         },
+                         {
+                             "name":  "SQLite3MC.PCLRaw.bundle",
+                             "license":  "MIT",
+                             "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
+                         },
+                         {
+                             "name":  "SQLite3MC.PCLRaw.lib",
+                             "license":  "MIT",
+                             "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
+                         },
+                         {
+                             "name":  "SQLite3MC.PCLRaw.provider",
+                             "license":  "MIT",
+                             "url":  "https://utelle.github.io/SQLite3MultipleCiphers/"
+                         },
+                         {
+                             "name":  "SQLitePCLRaw.core",
+                             "license":  "Apache-2.0",
+                             "url":  "https://www.nuget.org/packages/SQLitePCLRaw.core"
+                         },
+                         {
+                             "name":  "NanumGothicCoding",
+                             "license":  "SIL OFL 1.1",
+                             "url":  null
+                         }
+                     ],
     "BigPiano":  [
                      {
                          "name":  ".NET Runtime / WPF",
