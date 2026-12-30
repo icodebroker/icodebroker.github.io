@@ -4862,6 +4862,28 @@
                       "url":  null
                   }
               ],
+    "BigSchedule":  [
+                        {
+                            "name":  ".NET Runtime / WPF",
+                            "license":  "MIT",
+                            "url":  "https://github.com/dotnet/runtime"
+                        },
+                        {
+                            "name":  "IANA Time Zone Database 2026f",
+                            "license":  "Public domain",
+                            "url":  "https://www.iana.org/time-zones"
+                        },
+                        {
+                            "name":  "NodaTime",
+                            "license":  "Apache-2.0",
+                            "url":  "https://nodatime.org/"
+                        },
+                        {
+                            "name":  "NanumGothicCoding",
+                            "license":  "SIL OFL 1.1",
+                            "url":  null
+                        }
+                    ],
     "BigScraping":  [
                         {
                             "name":  ".NET Runtime / WPF",

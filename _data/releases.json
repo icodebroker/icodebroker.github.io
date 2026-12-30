@@ -951,6 +951,14 @@
                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigS3-v1.0.6/BigS3-1.0.6-win-x64.zip",
                   "released":  "2026-12-27"
               },
+    "BigSchedule":  {
+                        "version":  "1.0.0",
+                        "zip":  "BigSchedule-1.0.0-win-x64.zip",
+                        "size":  66556891,
+                        "sha256":  "029858f9eb8492b0ece5376d03dcc63f366aed3850b7539705251c37244431f9",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSchedule-v1.0.0/BigSchedule-1.0.0-win-x64.zip",
+                        "released":  "2026-12-31"
+                    },
     "BigScraping":  {
                         "version":  "1.0.5",
                         "zip":  "BigScraping-1.0.5-win-x64.zip",

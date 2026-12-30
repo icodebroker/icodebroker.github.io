@@ -238,6 +238,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'Unicode CLDR 49'; license = 'Unicode-3.0'; url = 'https://cldr.unicode.org/' })
     }
 
+    # BigSchedule : NodaTime에 내장된 tzdb
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigSchedule')
+    {
+        [void]$list.Add([ordered]@{ name = 'IANA Time Zone Database 2026f'; license = 'Public domain'; url = 'https://www.iana.org/time-zones' })
+    }
+
     # BigContourMap : SQLitePCLRaw가 싣는 네이티브 SQLite와 미리 정의한 색상표 값 (ColorRampPresetHelper)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigContourMap')
     {

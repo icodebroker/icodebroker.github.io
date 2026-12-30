@@ -3991,6 +3991,46 @@
     - path: '%APPDATA%\BigCalendar\BigCalendar.db'
       text: { ko: "메모(붙여 넣은 그림 포함)와 공휴일·특일 캐시를 담은 데이터베이스예요. 백업할 파일은 이것이고, 지우면 메모가 모두 사라져요. 위치를 바꾸면 원래 파일은 그대로 남으니 필요 없으면 지우세요.", en: "The database with your memos (including pasted pictures) and the holiday cache. This is the file to back up; deleting it loses every memo. Moving it leaves the original file in place, so delete that copy if you no longer need it." }
 
+- name: BigSchedule
+  category: desktop
+  summary: { ko: "프로젝트와 여행 일정을 관리하는 간트 차트", en: "A Gantt chart for project and travel schedules" }
+  tagline: { ko: "막대를 끌어 일정을 옮기면 상위 일정도 알아서 맞춰져요", en: "Drag a bar to reschedule, and its parent items adjust to fit" }
+  intro: { ko: "BigSchedule은 일정을 상위와 하위로 나눠 간트 차트로 보여 주는 프로그램이에요. 하위 일정이 상위 일정의 기간을 벗어나면 상위 일정이 저절로 늘어나고, 시작과 종료의 시간대를 따로 정할 수 있어 비행기 일정도 그대로 적을 수 있어요. 일정은 내 PC의 파일에 저장하고, 공휴일을 가져올 때만 공공데이터포털에 접속해요. 작업 사이의 선후 관계 연결, 알림, 다른 사람과 함께 편집하기는 지원하지 않아요.", en: "BigSchedule shows your plans as a Gantt chart of parent and child items. When a child item goes beyond its parent, the parent stretches to contain it, and the start and end can have different time zones, so you can enter flights exactly as they are. Schedules are saved in files on your PC, and the app goes online only to import holidays from data.go.kr. It does not support links between tasks, reminders or editing with other people." }
+  features:
+    - title: { ko: "상위·하위 일정", en: "Parent and child items" }
+      text: { ko: "일정 아래에 하위 일정을 여러 단계로 넣어요. 상위 일정을 옮기면 하위 일정도 같은 만큼 옮겨지고, 하위 일정이 벗어나면 상위 일정이 늘어나요. 하위 일정을 줄여도 상위 일정은 줄이지 않아요.", en: "Nest child items as many levels deep as you need. Moving a parent moves its children by the same amount, and a parent stretches when a child goes beyond it. Shortening a child does not shorten its parent." }
+    - title: { ko: "끌어서 바꾸기", en: "Drag to change" }
+      text: { ko: "막대를 끌면 일정이 옮겨지고, 양 끝을 끌면 기간이 바뀌어요. 끄는 동안 바뀔 기간을 보여 주고, 실수하면 Ctrl+Z로 되돌려요.", en: "Drag a bar to move an item, or drag either end to change its length. The new period is shown while you drag, and Ctrl+Z undoes mistakes." }
+    - title: { ko: "시작과 종료마다 시간대", en: "A time zone for each end" }
+      text: { ko: "날짜 단위나 시각 단위로 일정을 적고, 시각 단위 일정은 시작과 종료의 시간대를 따로 골라요. 서머타임 때문에 없거나 두 번 있는 시각도 구분해요. 시간축의 기준 시간대는 언제든 바꿀 수 있어요.", en: "Enter items by date or by time, and choose separate start and end time zones for timed items. Times that are skipped or repeated because of daylight saving time are handled too. You can change the base time zone of the time axis at any time." }
+    - title: { ko: "담당자와 진척률", en: "Assignees and progress" }
+      text: { ko: "담당자를 여러 명 적고, 진척률은 가장 아래 일정에만 입력해요. 상위 일정의 진척률은 기간 길이에 맞춰 자동으로 계산해 막대에 표시해요.", en: "List one or more assignees, and enter progress only for the lowest-level items. The progress of parent items is calculated from them, weighted by length, and shown on the bars." }
+    - title: { ko: "주말과 공휴일 표시", en: "Weekends and holidays" }
+      text: { ko: "주말과 공휴일을 차트에 회색 배경으로 칠해요. 공휴일은 직접 적거나, 공공데이터포털 서비스 키를 넣어 한국천문연구원 자료로 한 해씩 가져와요. 눈금이 주 단위 이상이면 칠하지 않아요.", en: "Weekends and holidays get a gray background in the chart. Enter holidays yourself, or import South Korean holidays a year at a time from KASI data with a data.go.kr service key. They are not shaded when the scale is a week or longer." }
+    - title: { ko: "시간축 확대와 화면 설정", en: "Time axis zoom and display" }
+      text: { ko: "차트에서 Ctrl+휠로 시간축을 분 단위부터 여러 해까지 확대하고 축소해요. 한국어/영어 화면, 라이트/다크 테마, Ctrl +/− 화면 확대를 지원해요.", en: "Use Ctrl+wheel on the chart to zoom the time axis from minutes to many years. Korean or English interface, light or dark theme, and screen zoom with Ctrl +/−." }
+  howto:
+    - title: { ko: "일정 추가하기", en: "Add an item" }
+      text: { ko: "'일정 추가'(Ctrl+N)를 누르고 제목과 시작·종료를 적은 뒤 '저장'을 누르세요. 비행기처럼 시각이 중요한 일정은 단위를 '시각'으로 바꾸고 시간대를 고르세요.", en: "Click 'Add' (Ctrl+N), enter a title, start and end, and click 'Save'. For items such as flights, switch the unit to 'Times' and choose the time zones." }
+    - title: { ko: "하위 일정으로 나누기", en: "Break it into child items" }
+      text: { ko: "일정을 고르고 '하위 추가'(Ctrl+Enter)를 누르세요. 순서는 Alt+↑/↓로 바꿔요.", en: "Select an item and click 'Add Child' (Ctrl+Enter). Change the order with Alt+↑/↓." }
+    - title: { ko: "차트에서 고치기", en: "Edit on the chart" }
+      text: { ko: "막대를 끌어 옮기고, 두 번 클릭하면 수정 창이 열려요. 빈 곳을 끌면 차트가 움직이고, '전체 맞춤'(Ctrl+Home)을 누르면 모든 일정이 한눈에 보여요.", en: "Drag bars to move them, or double-click one to edit it. Drag an empty area to move around the chart, and click 'Fit All' (Ctrl+Home) to see the whole schedule." }
+    - title: { ko: "파일로 나눠 보관하기", en: "Keep separate files" }
+      text: { ko: "바꾼 내용은 바로 저장돼요. 다른 일정표를 만들려면 파일 > 새 일정표(Ctrl+Shift+N)에서 저장할 파일을 정하고, 파일 > 열기(Ctrl+O)로 오가세요.", en: "Changes are saved right away. To start another schedule, choose its file in File > New Schedule (Ctrl+Shift+N), and switch between schedules with File > Open (Ctrl+O)." }
+  uses: { ko: ["프로젝트를 작업별로 나누고 진척률을 한눈에 볼 때", "시간대가 다른 곳으로 가는 출장이나 여행 일정을 짤 때", "공휴일을 피해 일정을 잡을 때"], en: ["When you want to split a project into tasks and see progress at a glance", "When you plan a business trip or vacation across time zones", "When you need to schedule around holidays"] }
+  screenshot_credit: { ko: "화면의 일정과 이름은 예시로 만든 것이에요.", en: "The schedule and names shown are made-up examples." }
+  apis_note: { ko: "공휴일을 자동으로 채울 때만 필요해요. 공공데이터포털(data.go.kr)에 회원가입·로그인한 뒤 아래 페이지에서 [활용신청]을 누르고, 발급받은 인증키를 BigSchedule의 '공휴일' 창에 넣으세요. 키가 없어도 공휴일을 직접 적을 수 있고, 나머지 기능은 모두 쓸 수 있어요.", en: "Only needed to fill in South Korean holidays automatically. Sign up and log in at data.go.kr, press [활용신청] (Apply for use) on the page below, and enter the key you receive in the 'Holidays' window of BigSchedule. Without a key you can still enter holidays yourself and use everything else." }
+  apis:
+    - name: { ko: "한국천문연구원_특일 정보", en: "KASI special day information" }
+      url: https://www.data.go.kr/data/15012690/openapi.do
+      use: { ko: "한 해의 공휴일 가져오기", en: "Importing a year of holidays" }
+  data_files:
+    - path: '[exe]\CONFIGURATION\Schedule.json'
+      text: { ko: "기본 일정표예요. 암호화하지 않아요. 백업할 파일은 이것과 직접 만든 일정표 파일이고, 지우면 일정이 사라져요. 파일이 깨져 있으면 Schedule.json.broken-시각 이름으로 옮겨 두고 빈 일정표로 시작해요.", en: "The default schedule. It is not encrypted. Back up this file and any schedule files you created; deleting it loses the schedule. If the file is corrupted, it is moved to Schedule.json.broken-time and the app starts with an empty schedule." }
+    - path: '[exe]\CONFIGURATION\BigSchedule.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 마지막으로 연 일정표, 공휴일 목록과 서비스 키를 저장해요. 서비스 키는 Windows 사용자 계정으로 암호화(DPAPI)해서 다른 PC나 계정에서는 다시 넣어야 해요. 지우면 공휴일 목록도 사라져요. 파일이 깨져 있으면 BigSchedule.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, the last opened schedule, the holiday list and the service key. The key is encrypted with your Windows account (DPAPI), so it must be entered again on another PC or account. Deleting it also removes the holiday list. If the file is corrupted, it is moved to BigSchedule.json.broken-time and the app starts with default settings." }
+
 - name: BigLauncher
   category: desktop
   summary: { ko: "자주 쓰는 프로그램을 그룹으로 모아 실행하는 런처", en: "A launcher that keeps your favorite programs in groups" }
