@@ -288,12 +288,12 @@
                       "released":  "2026-12-15"
                   },
     "BigDocument":  {
-                        "version":  "1.0.32",
-                        "zip":  "BigDocument-1.0.32-win-x64.zip",
-                        "size":  64941262,
-                        "sha256":  "254da59884635f533c8495a570190ec14a61af3984e9c7f547c4c487222e0d6b",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDocument-v1.0.32/BigDocument-1.0.32-win-x64.zip",
-                        "released":  "2026-12-30"
+                        "version":  "1.0.33",
+                        "zip":  "BigDocument-1.0.33-win-x64.zip",
+                        "size":  64941460,
+                        "sha256":  "0b98a79a0db46884395919f10629819f72f057a3a5facfa4c7d180524e8abb8b",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDocument-v1.0.33/BigDocument-1.0.33-win-x64.zip",
+                        "released":  "2026-12-31"
                     },
     "BigDocumentConvert":  {
                                "version":  "1.0.4",
