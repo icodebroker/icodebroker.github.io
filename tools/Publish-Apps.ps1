@@ -401,8 +401,8 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'ERFA'; license = 'BSD-3-Clause'; url = 'https://github.com/liberfa/erfa' })
     }
 
-    # BigImageEdit·BigExplorer·BigGlobe·BigSky·BigRoom·BigChartGallery·BigDownloadWebImage : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
-    if(@('BigImageEdit', 'BigExplorer', 'BigGlobe', 'BigSky', 'BigRoom', 'BigChartGallery', 'BigDownloadWebImage', 'BigAtrium') -contains (Split-Path -Leaf $appDirectoryPath))
+    # BigImageEdit·BigExplorer·BigGlobe·BigSky·BigRoom·BigChartGallery·BigDownloadWebImage·BigImageGallery : SkiaSharp 네이티브 라이브러리(libSkiaSharp.dll)에 들어 있는 Skia와 코덱
+    if(@('BigImageEdit', 'BigExplorer', 'BigGlobe', 'BigSky', 'BigRoom', 'BigChartGallery', 'BigDownloadWebImage', 'BigAtrium', 'BigImageGallery') -contains (Split-Path -Leaf $appDirectoryPath))
     {
         [void]$list.Add([ordered]@{ name = 'Skia (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://skia.org' })
         [void]$list.Add([ordered]@{ name = 'libwebp (in libSkiaSharp)'; license = 'BSD-3-Clause'; url = 'https://chromium.googlesource.com/webm/libwebp' })

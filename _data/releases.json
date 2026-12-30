@@ -551,6 +551,14 @@
                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageEdit-v1.0.7/BigImageEdit-1.0.7-win-x64.zip",
                          "released":  "2026-12-27"
                      },
+    "BigImageGallery":  {
+                            "version":  "1.0.6",
+                            "zip":  "BigImageGallery-1.0.6-win-x64.zip",
+                            "size":  68408834,
+                            "sha256":  "cb39f137a7c58936c12c41ff15eb5563136a6a9f307aa6dfb03bf12d42b846f5",
+                            "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageGallery-v1.0.6/BigImageGallery-1.0.6-win-x64.zip",
+                            "released":  "2026-12-31"
+                        },
     "BigImageView":  {
                          "version":  "1.0.4",
                          "zip":  "BigImageView-1.0.4-win-x64.zip",
