@@ -792,11 +792,11 @@
                   "released":  "2026-12-31"
               },
     "BigPhotoBook":  {
-                         "version":  "1.0.7",
-                         "zip":  "BigPhotoBook-1.0.7-win-x64.zip",
-                         "size":  68424684,
-                         "sha256":  "b41e0ad84f208cc56005f0946d63eb2f11569eb70f87628e3e2d0000ad3499d1",
-                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPhotoBook-v1.0.7/BigPhotoBook-1.0.7-win-x64.zip",
+                         "version":  "1.0.8",
+                         "zip":  "BigPhotoBook-1.0.8-win-x64.zip",
+                         "size":  68450025,
+                         "sha256":  "c08521220a2eab00a608273fe546eba75610dc4f2623856dc7b1d9181766c5e0",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPhotoBook-v1.0.8/BigPhotoBook-1.0.8-win-x64.zip",
                          "released":  "2026-12-31"
                      },
     "BigPiano":  {
