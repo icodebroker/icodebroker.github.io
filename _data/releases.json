@@ -216,11 +216,11 @@
                     "released":  "2026-12-31"
                 },
     "BigDataBook":  {
-                        "version":  "1.0.34",
-                        "zip":  "BigDataBook-1.0.34-win-x64.zip",
-                        "size":  64958513,
-                        "sha256":  "670b35710be8b8510f7ed786f7be82baa667dd432668523c5c3d5c778e0fc150",
-                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDataBook-v1.0.34/BigDataBook-1.0.34-win-x64.zip",
+                        "version":  "1.0.35",
+                        "zip":  "BigDataBook-1.0.35-win-x64.zip",
+                        "size":  64958818,
+                        "sha256":  "7b80bbe1bbe1cc84cb27f638986c4f0e233e6f77d55f9cc5118d4daa69252521",
+                        "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigDataBook-v1.0.35/BigDataBook-1.0.35-win-x64.zip",
                         "released":  "2026-12-31"
                     },
     "BigDataStructure":  {
@@ -794,8 +794,8 @@
     "BigPhotoBook":  {
                          "version":  "1.0.8",
                          "zip":  "BigPhotoBook-1.0.8-win-x64.zip",
-                         "size":  68450025,
-                         "sha256":  "c08521220a2eab00a608273fe546eba75610dc4f2623856dc7b1d9181766c5e0",
+                         "size":  68455142,
+                         "sha256":  "5e628e9da45d4d0578a3e5e58111d085087d2c61d76561e1970148b6314e81a6",
                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPhotoBook-v1.0.8/BigPhotoBook-1.0.8-win-x64.zip",
                          "released":  "2026-12-31"
                      },
