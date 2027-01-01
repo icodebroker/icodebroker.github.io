@@ -840,11 +840,11 @@
                          "released":  "2026-12-15"
                      },
     "BigPostgreSQL":  {
-                          "version":  "1.0.3",
-                          "zip":  "BigPostgreSQL-1.0.3-win-x64.zip",
-                          "size":  71530389,
-                          "sha256":  "4bbe77528ad8fcfb0170060172c803daa79ef362a854199bd227a6ded8f80076",
-                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPostgreSQL-v1.0.3/BigPostgreSQL-1.0.3-win-x64.zip",
+                          "version":  "1.0.4",
+                          "zip":  "BigPostgreSQL-1.0.4-win-x64.zip",
+                          "size":  71530934,
+                          "sha256":  "7b7e87a7a8fe8eb01bb106eb44418693dc448ad64410608742c2be859cc62a59",
+                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPostgreSQL-v1.0.4/BigPostgreSQL-1.0.4-win-x64.zip",
                           "released":  "2027-01-02"
                       },
     "BigProcess":  {
