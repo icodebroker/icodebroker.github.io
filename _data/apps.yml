@@ -1308,11 +1308,11 @@
     - path: '%TEMP%\BigEML\FONT'
       text: { ko: "PDF로 저장할 때 프로그램에 든 나눔고딕코딩 글꼴을 여기에 풀어 두고 써요. 지워도 다음에 PDF로 저장할 때 다시 만들어요.", en: "When saving as PDF, the NanumGothicCoding font built into the app is unpacked here and used. If you delete it, it is created again the next time you save a PDF." }
 
-- name: BigSQL
+- name: BigPostgreSQL
   category: dev
   summary: { ko: "PostgreSQL 전용 가벼운 쿼리 도구", en: "A light query tool made just for PostgreSQL" }
   tagline: { ko: "PostgreSQL 쿼리, 편하고 안전하게 실행해요", en: "Run your PostgreSQL queries comfortably and safely" }
-  intro: { ko: "BigSQL은 PostgreSQL 데이터베이스에 접속해 쿼리를 실행하고 결과를 바로 고칠 수 있는 도구예요. 객체 트리에서 테이블과 함수를 살펴보고, 자주 쓰는 쿼리는 이름을 붙여 저장해 둘 수 있어요. PostgreSQL 14 이상 서버가 필요해요.", en: "BigSQL connects to a PostgreSQL database so you can run queries and edit the results right away. Browse tables and functions in the object tree, and keep the queries you use often in a named list. You need a PostgreSQL 14 or later server." }
+  intro: { ko: "BigPostgreSQL은 PostgreSQL 데이터베이스에 접속해 쿼리를 실행하고 결과를 바로 고칠 수 있는 도구예요. 객체 트리에서 테이블과 함수를 살펴보고, 자주 쓰는 쿼리는 이름을 붙여 저장해 둘 수 있어요. PostgreSQL 14 이상 서버가 필요해요.", en: "BigPostgreSQL connects to a PostgreSQL database so you can run queries and edit the results right away. Browse tables and functions in the object tree, and keep the queries you use often in a named list. You need a PostgreSQL 14 or later server." }
   features:
     - title: { ko: "SQL 편집기", en: "SQL editor" }
       text: { ko: "키워드·문자열·주석에 색이 들어간 편집기에서 전체, 선택 영역, 캐럿이 있는 문장만 골라 실행하고 Esc로 취소할 수 있어요.", en: "Run the whole script, a selection or just the statement under the caret in a syntax-colored editor, and cancel with Esc." }
@@ -1320,8 +1320,10 @@
       text: { ko: "키가 있는 테이블 결과에서 행 추가·삭제, NULL 넣기를 하고 변경 저장으로 반영해요.", en: "Add or delete rows and set NULL in results from keyed tables, then apply them with Save changes." }
     - title: { ko: "트랜잭션 제어", en: "Transaction control" }
       text: { ko: "자동 커밋을 끄면 커밋과 롤백을 직접 골라 실수로 데이터를 바꾸는 일을 막아요.", en: "Turn off auto-commit to choose commit or rollback yourself and avoid accidental changes." }
+    - title: { ko: "큰 테이블도 이어 보기", en: "Scroll through large tables" }
+      text: { ko: "테이블이나 뷰를 고르면 데이터를 1,000행씩 읽고, 맨 아래로 스크롤하면 다음 데이터를 이어서 읽어요. 데이터는 따로 연 읽기 전용 연결로 읽어요.", en: "Select a table or view to read its data 1,000 rows at a time; scroll to the bottom and the next rows are added. Data is read over a separate read-only connection." }
     - title: { ko: "객체 트리와 DDL", en: "Object tree and DDL" }
-      text: { ko: "컬럼·제약조건·인덱스·트리거 정보와 DDL을 보고, 여러 객체를 골라 CREATE/INSERT/UPDATE/DELETE 문을 만들어 편집기에 넣어요.", en: "See columns, constraints, indexes, triggers and DDL, and generate CREATE/INSERT/UPDATE/DELETE statements for selected objects." }
+      text: { ko: "데이터와 컬럼·제약조건·인덱스·트리거 정보, DDL을 보고, 여러 객체를 골라 CREATE/INSERT/UPDATE/DELETE 문을 만들어 편집기에 넣어요.", en: "See data, columns, constraints, indexes, triggers and DDL, and generate CREATE/INSERT/UPDATE/DELETE statements for selected objects." }
     - title: { ko: "접속·쿼리 목록", en: "Saved connections & queries" }
       text: { ko: "이름 붙인 접속 목록(SSL 모드, 비밀번호 암호화 저장)과 쿼리 목록을 저장해 두고 다시 써요.", en: "Keep named connections (with SSL mode and encrypted passwords) and a named query list for reuse." }
     - title: { ko: "보기 설정", en: "View options" }
@@ -1334,14 +1336,14 @@
     - title: { ko: "결과 고쳐 저장하기", en: "Edit and save results" }
       text: { ko: "키가 있는 테이블을 조회한 결과에서 셀 값을 고치거나 '행 추가', '행 삭제', 'NULL'을 써요. '변경 저장'을 누르면 실행할 문장을 미리 보여 주고, '실행'한 뒤 '커밋'이나 '롤백'을 골라 마무리해요.", en: "In results from a keyed table, edit cell values or use Add Row, Delete Row and NULL. Click Save Changes to preview the statements, click Run, then finish with Commit or Rollback." }
     - title: { ko: "객체 살펴보고 문장 만들기", en: "Browse objects and generate SQL" }
-      text: { ko: "왼쪽 '객체' 탭에서 테이블이나 함수를 고르면 '객체 정보'에 컬럼·제약조건·인덱스·트리거와 DDL이 나오고, 'DDL 복사'로 가져갈 수 있어요. Ctrl/Shift+클릭으로 여러 객체를 고른 뒤 오른쪽 클릭해 'CREATE 문 생성'부터 'DELETE 문 생성'까지 골라 편집기에 넣어요.", en: "Select a table or function on the Objects tab to see its columns, constraints, indexes, triggers and DDL under Object Info, and use Copy DDL to take it with you. Ctrl/Shift+click several objects, then right-click and choose Generate CREATE, INSERT, UPDATE or DELETE to put the statements in the editor." }
+      text: { ko: "왼쪽 '객체' 탭에서 테이블을 고르면 '객체 정보'에 데이터와 컬럼·제약조건·인덱스·트리거·DDL이 나와요. 데이터는 맨 아래로 스크롤하면 이어서 읽어요. 뷰는 데이터와 DDL, 함수는 DDL이 나오고, 'DDL 복사'로 가져갈 수 있어요. Ctrl/Shift+클릭으로 여러 객체를 고른 뒤 오른쪽 클릭해 'CREATE 문 생성'부터 'DELETE 문 생성'까지 골라 편집기에 넣어요.", en: "Select a table on the Objects tab to see its data, columns, constraints, indexes, triggers and DDL under Object Info; scroll to the bottom of the data to read more. Views show data and DDL, and functions show DDL. Use Copy DDL to take it with you. Ctrl/Shift+click several objects, then right-click and choose Generate CREATE, INSERT, UPDATE or DELETE to put the statements in the editor." }
     - title: { ko: "쿼리 모아 두고 안전하게 쓰기", en: "Save queries and work safely" }
       text: { ko: "'쿼리 목록' 탭의 '추가'를 누르면 편집기의 선택 영역(없으면 전체)을 이름 붙여 저장해요. 저장한 쿼리는 '실행'으로 바로 돌리거나 '편집기로'(두 번 클릭)로 불러와요. 데이터를 바꿀 때는 '자동 커밋'을 끄고, 확인한 뒤 '커밋' 또는 '롤백'을 누르세요.", en: "On the Saved Queries tab, Add saves the editor selection (or the whole script) under a name. Run a saved query right away with Run, or bring it into the editor with To Editor (or a double-click). When changing data, turn off Auto Commit, check the result, then click Commit or Rollback." }
   uses: { ko: ["PostgreSQL 데이터를 조회하고 조금씩 고칠 때", "테이블이나 함수의 DDL을 확인하고 복사할 때", "자주 쓰는 쿼리를 모아 두고 바로 실행하고 싶을 때"], en: ["When you query PostgreSQL data and make small edits", "When you need to check or copy the DDL of a table or function", "When you want your frequent queries saved and ready to run"] }
   data_files:
-    - path: '%APPDATA%\BigSQL\BigSQL.json'
+    - path: '%APPDATA%\BigPostgreSQL\BigPostgreSQL.json'
       text: { ko: "테마, 언어, 창, 글꼴, 확대, 행 제한, 시간 제한과 연결 목록(호스트, 포트, 사용자, 데이터베이스, SSL)을 저장해요. 암호는 '저장'을 체크했을 때만 Windows 사용자 계정으로 암호화(DPAPI)해서 저장해요. 지우면 저장한 연결이 사라져요.", en: "Theme, language, window, font, zoom, row limit, timeout and the connection list (host, port, user, database, SSL). Passwords are saved only when 'Save' is ticked, encrypted with your Windows account (DPAPI). Deleting it removes saved connections." }
-    - path: '%APPDATA%\BigSQL\SavedQuery.json'
+    - path: '%APPDATA%\BigPostgreSQL\SavedQuery.json'
       text: { ko: "저장한 SQL 쿼리예요. 암호화하지 않아요. 지우면 저장한 쿼리가 사라져요.", en: "Your saved SQL queries, stored as plain text. Deleting it removes them." }
 
 - name: BigSQLite
@@ -1355,7 +1357,7 @@
     - title: { ko: "저장된 값 그대로", en: "Values as stored" }
       text: { ko: "NULL은 기울임꼴로, 올바르지 않은 UTF-8 글자는 원래 바이트로 보여 주고, 툴팁에 저장 형식(typeof)을 알려 줘요.", en: "NULL shows in italics, invalid UTF-8 text shows its original bytes, and the tooltip tells you the storage class (typeof)." }
     - title: { ko: "객체 정보", en: "Object info" }
-      text: { ko: "테이블·뷰·인덱스·트리거를 트리로 보고, 데이터를 페이지로 넘겨 보며 컬럼·인덱스·외래 키·DDL을 확인해요. 파일 헤더 정보(페이지 크기, 인코딩 등)도 볼 수 있어요.", en: "Browse tables, views, indexes and triggers in a tree, page through data, and check columns, indexes, foreign keys and DDL. You can also see file header details such as page size and encoding." }
+      text: { ko: "테이블·뷰·인덱스·트리거를 트리로 보고, 컬럼·인덱스·외래 키·DDL을 확인해요. 데이터는 1,000행씩 읽고, 맨 아래로 스크롤하면 이어서 읽어요. 파일 헤더 정보(페이지 크기, 인코딩 등)도 볼 수 있어요.", en: "Browse tables, views, indexes and triggers in a tree, and check columns, indexes, foreign keys and DDL. Data is read 1,000 rows at a time, and more is added when you scroll to the bottom. You can also see file header details such as page size and encoding." }
     - title: { ko: "SQL 편집기와 실행 계획", en: "SQL editor and query plan" }
       text: { ko: "전체, 선택 영역, 캐럿이 있는 문장만 골라 실행하고 Esc로 멈춰요. 실행 계획(EXPLAIN QUERY PLAN)과 무결성 검사(integrity_check 등)도 버튼 하나로 돌려요.", en: "Run the whole script, a selection or just the statement under the caret, and stop with Esc. Query Plan (EXPLAIN QUERY PLAN) and integrity checks (integrity_check and more) are one click away." }
     - title: { ko: "SQL 생성과 쿼리 목록", en: "SQL generation & saved queries" }
@@ -1366,7 +1368,7 @@
     - title: { ko: "파일 열기", en: "Open a file" }
       text: { ko: "'열기'(Ctrl+O)로 SQLite 파일을 고르거나 창에 끌어다 놓아요. 전에 연 파일은 '최근 파일'에서 다시 열 수 있고, 아래 상태 표시줄에 열린 모드(읽기 전용 등)가 보여요.", en: "Pick an SQLite file with Open (Ctrl+O), or drag it onto the window. Reopen earlier files from Recent; the status bar at the bottom shows the open mode (such as Read-only)." }
     - title: { ko: "테이블 살펴보기", en: "Browse tables" }
-      text: { ko: "왼쪽 '객체' 탭에서 테이블을 고르면 '객체 정보'에 데이터가 나와요. '처음', '이전', '다음'으로 페이지를 넘기고, '컬럼'·'인덱스'·'외래 키'·'DDL' 탭에서 구조를 확인해요. 'DDL 복사'로 정의를 가져갈 수 있어요.", en: "Select a table on the Objects tab to see its data under Object Info. Page through it with First, Previous and Next, and check its structure on the Columns, Indexes, Foreign Keys and DDL tabs. Copy DDL takes the definition with you." }
+      text: { ko: "왼쪽 '객체' 탭에서 테이블을 고르면 '객체 정보'에 데이터가 나와요. 맨 아래로 스크롤하면 다음 데이터를 이어서 읽고, '새로 고침'으로 처음부터 다시 읽어요. '컬럼'·'인덱스'·'외래 키'·'DDL' 탭에서 구조를 확인해요. 'DDL 복사'로 정의를 가져갈 수 있어요.", en: "Select a table on the Objects tab to see its data under Object Info. Scroll to the bottom to read more, or click Refresh to read from the start. Check its structure on the Columns, Indexes, Foreign Keys and DDL tabs. Copy DDL takes the definition with you." }
     - title: { ko: "쿼리 실행하기", en: "Run queries" }
       text: { ko: "'SQL' 탭 편집기에 쿼리를 쓰고 F5(또는 Ctrl+F9)를 누르면 선택한 부분이, 선택이 없으면 전체가 실행돼요. Ctrl+Enter는 캐럿이 있는 문장만 실행하고, Esc는 실행을 멈춰요. '실행 계획'과 '진단'으로 쿼리 계획과 파일 상태를 확인해요.", en: "Write a query in the editor on the SQL tab and press F5 (or Ctrl+F9) to run the selection, or everything if nothing is selected. Ctrl+Enter runs only the statement under the caret, and Esc stops it. Use Query Plan and Diagnose to check the query plan and the file's health." }
     - title: { ko: "데이터 고치기", en: "Change data" }

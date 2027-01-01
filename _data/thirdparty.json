@@ -4354,6 +4354,38 @@
                              "url":  null
                          }
                      ],
+    "BigPostgreSQL":  [
+                          {
+                              "name":  ".NET Runtime / WPF",
+                              "license":  "MIT",
+                              "url":  "https://github.com/dotnet/runtime"
+                          },
+                          {
+                              "name":  "AvalonEdit",
+                              "license":  "MIT",
+                              "url":  "http://www.avalonedit.net/"
+                          },
+                          {
+                              "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
+                              "license":  "MIT",
+                              "url":  "https://dot.net/"
+                          },
+                          {
+                              "name":  "Microsoft.Extensions.Logging.Abstractions",
+                              "license":  "MIT",
+                              "url":  "https://dot.net/"
+                          },
+                          {
+                              "name":  "Npgsql",
+                              "license":  "PostgreSQL",
+                              "url":  "https://github.com/npgsql/npgsql"
+                          },
+                          {
+                              "name":  "NanumGothicCoding",
+                              "license":  "SIL OFL 1.1",
+                              "url":  null
+                          }
+                      ],
     "BigProcess":  [
                        {
                            "name":  ".NET Runtime / WPF",
@@ -5207,38 +5239,6 @@
                         "url":  null
                     }
                 ],
-    "BigSQL":  [
-                   {
-                       "name":  ".NET Runtime / WPF",
-                       "license":  "MIT",
-                       "url":  "https://github.com/dotnet/runtime"
-                   },
-                   {
-                       "name":  "AvalonEdit",
-                       "license":  "MIT",
-                       "url":  "http://www.avalonedit.net/"
-                   },
-                   {
-                       "name":  "Microsoft.Extensions.DependencyInjection.Abstractions",
-                       "license":  "MIT",
-                       "url":  "https://dot.net/"
-                   },
-                   {
-                       "name":  "Microsoft.Extensions.Logging.Abstractions",
-                       "license":  "MIT",
-                       "url":  "https://dot.net/"
-                   },
-                   {
-                       "name":  "Npgsql",
-                       "license":  "PostgreSQL",
-                       "url":  "https://github.com/npgsql/npgsql"
-                   },
-                   {
-                       "name":  "NanumGothicCoding",
-                       "license":  "SIL OFL 1.1",
-                       "url":  null
-                   }
-               ],
     "BigSQLite":  [
                       {
                           "name":  ".NET Runtime / WPF",

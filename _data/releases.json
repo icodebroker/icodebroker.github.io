@@ -839,6 +839,14 @@
                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPortPulse-v1.0.1/BigPortPulse-1.0.1-win-x64.zip",
                          "released":  "2026-12-15"
                      },
+    "BigPostgreSQL":  {
+                          "version":  "1.0.3",
+                          "zip":  "BigPostgreSQL-1.0.3-win-x64.zip",
+                          "size":  71530389,
+                          "sha256":  "4bbe77528ad8fcfb0170060172c803daa79ef362a854199bd227a6ded8f80076",
+                          "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigPostgreSQL-v1.0.3/BigPostgreSQL-1.0.3-win-x64.zip",
+                          "released":  "2027-01-02"
+                      },
     "BigProcess":  {
                        "version":  "1.0.1",
                        "zip":  "BigProcess-1.0.1-win-x64.zip",
@@ -1031,21 +1039,13 @@
                     "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSort-v1.0.1/BigSort-1.0.1-win-x64.zip",
                     "released":  "2026-12-15"
                 },
-    "BigSQL":  {
-                   "version":  "1.0.2",
-                   "zip":  "BigSQL-1.0.2-win-x64.zip",
-                   "size":  71524830,
-                   "sha256":  "19f5813b8092f528c06046d8751bf41defcdce09d7b1f3c70e8f1af49d4bd3b3",
-                   "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSQL-v1.0.2/BigSQL-1.0.2-win-x64.zip",
-                   "released":  "2026-12-15"
-               },
     "BigSQLite":  {
-                      "version":  "1.0.6",
-                      "zip":  "BigSQLite-1.0.6-win-x64.zip",
-                      "size":  72206555,
-                      "sha256":  "fb110670ee5aeeccb8a5200e877f613c903859d2709398b1bc5afdde7a49bfeb",
-                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSQLite-v1.0.6/BigSQLite-1.0.6-win-x64.zip",
-                      "released":  "2026-12-31"
+                      "version":  "1.0.7",
+                      "zip":  "BigSQLite-1.0.7-win-x64.zip",
+                      "size":  72206069,
+                      "sha256":  "fff92f9ce33265a349c83e61bec0b7a1cf5a2025c24a1df81ffa124889e15bb7",
+                      "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigSQLite-v1.0.7/BigSQLite-1.0.7-win-x64.zip",
+                      "released":  "2027-01-02"
                   },
     "BigSSH":  {
                    "version":  "1.0.1",
