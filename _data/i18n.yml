@@ -3,6 +3,7 @@
 ko:
   lang_name: 한국어
   theme_toggle: 다크 모드
+  blog: 블로그
   home_title: 설치 없이 바로 쓰는 무료 윈도우 프로그램
   home_desc: 설치 없이 바로 쓰는 무료 윈도우 프로그램 모음. 광고 없이, 버튼 한 번으로 받으세요.
   hero_kicker: 무료 프로그램 모음
@@ -80,6 +81,7 @@ ko:
 en:
   lang_name: English
   theme_toggle: Dark mode
+  blog: Blog
   # 한국어 첫 화면의 영어 안내 띠 (한국어 페이지에서도 영어로 보여 주므로 en에만 있다)
   lang_banner: This page is in Korean. View it in English
   lang_banner_close: Close

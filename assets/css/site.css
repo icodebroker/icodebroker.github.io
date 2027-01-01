@@ -103,6 +103,8 @@ h1, h2, h3 { line-height: 1.3; margin: 0; }
 .lang-switch .lang-on { background: var(--green-soft); color: var(--green-dark); font-weight: 700; }
 .lang-switch a:hover { color: var(--text); }
 .header-tools { display: flex; align-items: center; gap: 8px; }
+.header-link { padding: 4px 8px; text-decoration: none; color: var(--muted); font-size: .95rem; font-weight: 600; white-space: nowrap; }
+.header-link:hover { color: var(--text); }
 .theme-toggle { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--muted); cursor: pointer; }
 .theme-toggle:hover { color: var(--text); }
 .theme-toggle svg { width: 18px; height: 18px; }

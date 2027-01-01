@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://devlack.com/sitemap.xml
+Sitemap: https://devlack.com/blog/sitemap.xml
