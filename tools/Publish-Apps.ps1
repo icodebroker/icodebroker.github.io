@@ -244,6 +244,12 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
         [void]$list.Add([ordered]@{ name = 'IANA Time Zone Database 2026f'; license = 'Public domain'; url = 'https://www.iana.org/time-zones' })
     }
 
+    # BigMetronome : 추 모형의 실측 자료와 녹음한 틱 소리
+    if((Split-Path -Leaf $appDirectoryPath) -eq 'BigMetronome')
+    {
+        [void]$list.Add([ordered]@{ name = 'bmetr (Neewer NW-707 measurements, pendulum model, recorded tick)'; license = 'MIT'; url = 'https://github.com/Enchufa2/bmetr' })
+    }
+
     # BigContourMap : SQLitePCLRaw가 싣는 네이티브 SQLite와 미리 정의한 색상표 값 (ColorRampPresetHelper)
     if((Split-Path -Leaf $appDirectoryPath) -eq 'BigContourMap')
     {
@@ -514,9 +520,9 @@ function Get-ThirdPartyList([string]$appDirectoryPath)
 
     $packageTable = [ordered]@{}
 
-    # 테스트·검증 프로젝트(VERIFICATION)와 조사 자료(RESEARCH, 내려받은 원본 소스)의 패키지는 배포본에 들어가지 않는다.
+    # 테스트·검증 프로젝트(VERIFICATION, verify)와 조사 자료(RESEARCH, 내려받은 원본 소스)의 패키지는 배포본에 들어가지 않는다.
     $projectFileList = Get-ChildItem $appDirectoryPath -Recurse -Filter *.csproj |
-        Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|RESEARCH|VERIFICATION)\\' } |
+        Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|RESEARCH|VERIFICATION|verify)\\' } |
         Where-Object { $_.Name -notmatch 'Tests?\.csproj$' }
 
     foreach($projectFile in $projectFileList)
@@ -606,9 +612,9 @@ function Get-LicenseFileList([string]$appDirectoryPath)
         $searchPathList += Join-Path (Split-Path -Parent $appDirectoryPath) 'BigSky\BigSkyLibrary'
     }
 
-    # 검증용 파이썬 가상 환경(.venv, venv)의 패키지와 조사 자료(RESEARCH)는 배포본에 들어가지 않는다.
+    # 검증용 파이썬 가상 환경(.venv, venv)의 패키지와 조사 자료(RESEARCH), 검증 자료(verify)는 배포본에 들어가지 않는다.
     return Get-ChildItem $searchPathList -Recurse -File -Include '*LICENSE*.txt', '*OFL*.txt' |
-        Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|\.?venv|RESEARCH)\\' } |
+        Where-Object { $_.FullName -notmatch '\\(bin|obj|publish|\.?venv|RESEARCH|verify)\\' } |
         Sort-Object Name -Unique
 }
 
@@ -1025,6 +1031,12 @@ foreach($appDirectory in $appDirectoryList)
     if(@('BigQR', 'BigBarCode') -contains $name)
     {
         Copy-Item (Join-Path $appDirectory.FullName "$name\RESOURCE\THIRD-PARTY-NOTICES.txt") (Join-Path (Join-Path $stagePath 'LICENSES') "$name-THIRD-PARTY-LICENSES.txt")
+    }
+
+    # BigMetronome은 bmetr·NAudio의 MIT 전문이 든 앱 내장 고지(도움말 > 자료 출처와 라이선스와 같은 내용)를 그대로 넣는다.
+    if($name -eq 'BigMetronome')
+    {
+        Copy-Item (Join-Path $appDirectory.FullName 'BigMetronome\RESOURCE\THIRD-PARTY-NOTICES.txt') (Join-Path (Join-Path $stagePath 'LICENSES') 'BigMetronome-THIRD-PARTY-LICENSES.txt')
     }
 
     # BigOTP는 BigQR과 같은 ZXingCpp 0.5.4를 써서 libzueci BSD-3-Clause 조건 전문과 Apache-2.0 전문을 넣는다 (BigQR 내장 고지에서 ZXing 부분만 옮긴 파일).

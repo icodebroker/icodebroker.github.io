@@ -3631,6 +3631,38 @@
     - path: '[exe]\CONFIGURATION\BigMIDI.json'
       text: { ko: "테마, 언어, 확대, 창 위치, 마지막으로 쓴 폴더, 격자, 피아노 롤 축척, 드럼 채널 소리 끄기 여부를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigMIDI.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, last used folders, grid, piano-roll scale and whether the drum channel is muted. Deleting it resets these settings. If the file is corrupted, it is moved to BigMIDI.json.broken-time and the app starts with default settings." }
 
+- name: BigMetronome
+  category: media
+  summary: { ko: "추가 실물처럼 흔들리는 피아노 연습용 메트로놈", en: "A piano practice metronome with a lifelike swinging pendulum" }
+  tagline: { ko: "추를 위아래로 끌어 빠르기를 맞추고, 소리와 함께 움직이는 막대를 보며 연습해요", en: "Drag the weight to set the tempo, then practice with a pendulum that swings in time with the sound" }
+  intro: { ko: "BigMetronome은 태엽 메트로놈의 모습과 움직임을 그대로 옮긴 피아노 연습용 메트로놈이에요. 추의 위치와 흔들림은 실제 기계식 메트로놈을 잰 자료로 계산하고, 박은 오디오 샘플 단위로 계산해서 오래 켜 두어도 밀리지 않아요. 빠르기는 40~208 사이에서 정해요. 화면과 소리는 60Hz 모니터에서 맞췄고, 다른 주사율이나 블루투스 스피커에서는 조금 어긋나 보일 수 있어요. 연주 채점, 탭 템포, 점점 빠르게 하기는 지원하지 않아요. 인터넷에 접속하지 않아요.", en: "BigMetronome is a piano practice metronome that recreates the look and motion of a wind-up metronome. The weight position and swing are computed from measurements of a real mechanical metronome, and beats are timed by audio sample so they do not drift however long it runs. The tempo ranges from 40 to 208. Picture and sound were matched on a 60 Hz monitor, so they may look slightly off at other refresh rates or with Bluetooth speakers. It does not score your playing, and has no tap tempo or gradual speed-up. It does not connect to the internet." }
+  features:
+    - title: { ko: "실물 같은 추", en: "A lifelike pendulum" }
+      text: { ko: "추를 위로 올리면 느려지고 아래로 내리면 빨라져요. 막대는 한 박에 한 번 건너가고, 정지하면 흔들림이 줄면서 가운데에 서요.", en: "Move the weight up to slow down and down to speed up. The rod crosses once per beat, and when you stop, it swings less and less until it rests in the middle." }
+    - title: { ko: "밀리지 않는 박", en: "Beats that do not drift" }
+      text: { ko: "박마다 소리 낼 위치를 처음부터 다시 계산해 오차가 쌓이지 않아요. 연주 중에 빠르기를 바꿔도 박이 겹치거나 빠지지 않아요.", en: "The position of every beat is calculated afresh, so errors never add up. Changing the tempo while it plays does not double or drop a beat." }
+    - title: { ko: "박자표 7가지", en: "Seven time signatures" }
+      text: { ko: "2/4, 3/4, 4/4, 3/8, 6/8, 9/8, 12/8을 골라요. 첫 박에는 종소리가 나고, 아래 동그라미로 지금 몇 번째 박인지 보여 줘요. 6/8, 9/8, 12/8은 점4분음표를 한 박으로 세요.", en: "Choose 2/4, 3/4, 4/4, 3/8, 6/8, 9/8 or 12/8. A bell marks the first beat, and the circles below show which beat you are on. In 6/8, 9/8 and 12/8, a dotted quarter note is one beat." }
+    - title: { ko: "박 나누기", en: "Subdivisions" }
+      text: { ko: "한 박을 2, 3, 4등분해 사이사이에 작은 소리를 넣어요. 셋잇단음표나 16분음표를 고르게 치는 연습에 좋아요.", en: "Split each beat into 2, 3 or 4 parts with softer clicks in between, handy for practicing even triplets or sixteenth notes." }
+    - title: { ko: "클릭 트랙 내보내기", en: "Click track export" }
+      text: { ko: "지금 설정 그대로 1, 3, 5, 10분짜리 WAV 파일을 만들어요. 녹음 프로그램에 넣거나 휴대폰에 옮겨 쓸 수 있어요.", en: "Save a 1, 3, 5 or 10 minute WAV file with the current settings, to use in a recording program or copy to your phone." }
+    - title: { ko: "언어·테마·확대", en: "Language, theme, zoom" }
+      text: { ko: "한국어/영어 화면, 라이트/다크 모드, Ctrl +/−로 화면 확대를 쓸 수 있어요. 처음에는 Windows 설정을 따라요.", en: "Korean or English UI, light or dark mode, and zoom with Ctrl +/−. Language and theme follow Windows at first." }
+  howto:
+    - title: { ko: "빠르기 맞추기", en: "Set the tempo" }
+      text: { ko: "메트로놈의 추를 위아래로 끌거나, 오른쪽 '빠르기'의 막대와 −/+ 단추로 맞추세요. Andante 같은 빠르기말도 함께 보여 줘요.", en: "Drag the weight on the metronome up or down, or use the slider and the −/+ buttons under 'Tempo' on the right. The matching tempo name, such as Andante, is shown too." }
+    - title: { ko: "박자 고르기", en: "Choose the beat" }
+      text: { ko: "'박자표'에서 악보의 박자를 고르고, 필요하면 '박 나누기'에서 2~4등분을 고르세요.", en: "Pick the time signature of your piece under 'Time signature', and 2 to 4 parts under 'Subdivision' if you need them." }
+    - title: { ko: "시작하고 멈추기", en: "Start and stop" }
+      text: { ko: "'시작'을 누르거나 Space를 누르세요. 추를 끝에서 놓으며 시작해서 첫 소리는 한 박이 조금 안 되어 나요. 다시 누르면 멈춰요.", en: "Click 'Start' or press Space. The pendulum is released from one side, so the first click comes a little less than one beat later. Press again to stop." }
+    - title: { ko: "WAV로 내보내기", en: "Export to WAV" }
+      text: { ko: "'클릭 트랙'에서 길이를 고르고 'WAV로 내보내기'(Ctrl+S)를 누른 뒤 저장할 곳을 정하세요.", en: "Choose a length under 'Click track', click 'Export to WAV' (Ctrl+S) and pick where to save it." }
+  uses: { ko: ["피아노를 일정한 빠르기로 연습할 때", "소리만으로 박을 잡기 어려워 추의 움직임을 보며 치고 싶을 때", "녹음할 때 깔아 둘 클릭 트랙이 필요할 때"], en: ["When you practice the piano at a steady tempo", "When sound alone is not enough and you want to watch the pendulum as you play", "When you need a click track for recording"] }
+  data_files:
+    - path: '[exe]\CONFIGURATION\BigMetronome.json'
+      text: { ko: "테마, 언어, 확대, 창 위치, 빠르기, 박자표, 박 나누기, 음량, 내보내기 길이와 마지막으로 쓴 폴더를 저장해요. 지우면 처음 설정으로 돌아가요. 파일이 깨져 있으면 BigMetronome.json.broken-시각 이름으로 옮겨 두고 처음 설정으로 시작해요.", en: "Theme, language, zoom, window position, tempo, time signature, subdivision, volume, export length and the last used folder. Deleting it resets these settings. If the file is corrupted, it is moved to BigMetronome.json.broken-time and the app starts with default settings." }
+
 - name: BigSteganography
   category: media
   summary: { ko: "이미지 픽셀에 암호화한 텍스트 숨기기", en: "Hide encrypted text inside image pixels" }

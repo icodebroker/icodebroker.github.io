@@ -3441,6 +3441,38 @@
                            "url":  null
                        }
                    ],
+    "BigMetronome":  [
+                         {
+                             "name":  ".NET Runtime / WPF",
+                             "license":  "MIT",
+                             "url":  "https://github.com/dotnet/runtime"
+                         },
+                         {
+                             "name":  "bmetr (Neewer NW-707 measurements, pendulum model, recorded tick)",
+                             "license":  "MIT",
+                             "url":  "https://github.com/Enchufa2/bmetr"
+                         },
+                         {
+                             "name":  "NAudio.Core",
+                             "license":  "MIT",
+                             "url":  "https://naudio.github.io/NAudio/"
+                         },
+                         {
+                             "name":  "NAudio.Wasapi",
+                             "license":  "MIT",
+                             "url":  "https://naudio.github.io/NAudio/"
+                         },
+                         {
+                             "name":  "System.Numerics.Tensors",
+                             "license":  "MIT",
+                             "url":  "https://dot.net/"
+                         },
+                         {
+                             "name":  "NanumGothicCoding",
+                             "license":  "SIL OFL 1.1",
+                             "url":  null
+                         }
+                     ],
     "BigMIDI":  [
                     {
                         "name":  ".NET Runtime / WPF",
