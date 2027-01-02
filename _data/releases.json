@@ -544,12 +544,12 @@
                             "released":  "2026-12-31"
                         },
     "BigImageEdit":  {
-                         "version":  "1.0.8",
-                         "zip":  "BigImageEdit-1.0.8-win-x64.zip",
-                         "size":  66044304,
-                         "sha256":  "27638e4a6b39d9883c767eb7117ce0e42457fbe5c77d18c22ecd1aa3bfe8256e",
-                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageEdit-v1.0.8/BigImageEdit-1.0.8-win-x64.zip",
-                         "released":  "2026-12-31"
+                         "version":  "1.0.9",
+                         "zip":  "BigImageEdit-1.0.9-win-x64.zip",
+                         "size":  66044198,
+                         "sha256":  "b0784617e2b7676aebe742a5c2a0e971badb9023349aa50f16c9ba7e81a450bc",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigImageEdit-v1.0.9/BigImageEdit-1.0.9-win-x64.zip",
+                         "released":  "2027-01-02"
                      },
     "BigImageView":  {
                          "version":  "1.0.4",
