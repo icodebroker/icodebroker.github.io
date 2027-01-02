@@ -3463,9 +3463,39 @@
                              "url":  "https://naudio.github.io/NAudio/"
                          },
                          {
+                             "name":  "SharpGen.Runtime",
+                             "license":  "MIT",
+                             "url":  "https://github.com/SharpGenTools/SharpGenTools"
+                         },
+                         {
+                             "name":  "SharpGen.Runtime.COM",
+                             "license":  "MIT",
+                             "url":  "https://github.com/SharpGenTools/SharpGenTools"
+                         },
+                         {
                              "name":  "System.Numerics.Tensors",
                              "license":  "MIT",
                              "url":  "https://dot.net/"
+                         },
+                         {
+                             "name":  "Vortice.Direct3D11",
+                             "license":  "MIT",
+                             "url":  "https://www.nuget.org/packages/Vortice.Direct3D11"
+                         },
+                         {
+                             "name":  "Vortice.DirectX",
+                             "license":  "MIT",
+                             "url":  "https://www.nuget.org/packages/Vortice.DirectX"
+                         },
+                         {
+                             "name":  "Vortice.DXGI",
+                             "license":  "MIT",
+                             "url":  "https://www.nuget.org/packages/Vortice.DXGI"
+                         },
+                         {
+                             "name":  "Vortice.Mathematics",
+                             "license":  "MIT",
+                             "url":  "https://github.com/amerkoleci/Vortice.Mathematics"
                          },
                          {
                              "name":  "NanumGothicCoding",
