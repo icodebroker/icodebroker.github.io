@@ -688,11 +688,11 @@
                        "released":  "2026-12-31"
                    },
     "BigMetronome":  {
-                         "version":  "1.0.1",
-                         "zip":  "BigMetronome-1.0.1-win-x64.zip",
-                         "size":  61232056,
-                         "sha256":  "62f59520fa9cfc917a08ddfa5b83d6399efa1a0ed838609c8d0b633edc1bf371",
-                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMetronome-v1.0.1/BigMetronome-1.0.1-win-x64.zip",
+                         "version":  "1.0.3",
+                         "zip":  "BigMetronome-1.0.3-win-x64.zip",
+                         "size":  61232721,
+                         "sha256":  "5ccd47493e2c7841849a86278e84eddbb87fbc28f660f5ab52d9c642ae5d85ca",
+                         "url":  "https://github.com/icodebroker/icodebroker.github.io/releases/download/BigMetronome-v1.0.3/BigMetronome-1.0.3-win-x64.zip",
                          "released":  "2027-01-03"
                      },
     "BigMIDI":  {
